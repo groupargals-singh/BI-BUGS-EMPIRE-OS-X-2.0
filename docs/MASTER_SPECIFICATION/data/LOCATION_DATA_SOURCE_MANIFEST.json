@@ -1,6 +1,6 @@
 {
   "catalogue_id": "BBE-LOCATION-REFERENCE-DATA-001",
-  "retrieved_utc": "2026-11-22T20:33:22.871871+00:00",
+  "retrieved_utc": "2026-12-25T18:20:32.056216+00:00",
   "purpose": "Reference data for a searchable location selector. Not proof of BI-BUGS operational coverage.",
   "datasets": {
     "india_lgd": {
@@ -10,7 +10,8 @@
       "ut_count": 8,
       "district_count": 770,
       "output_bytes": 188229,
-      "output_sha256": "b3bd0ccf73613e3cdd6c617368770b55fd36172fbaae60e5518089474d5bed54"
+      "output_sha256": "af4d7a3e701aeda738685f1cb220a3b185b47c5b64e91d177d2676c3c2858f80",
+      "retrieved_utc": "2026-12-25T18:20:32.056216+00:00"
     },
     "un_m49": {
       "path": "docs/MASTER_SPECIFICATION/data/UN_M49_COUNTRY_AREA_CATALOGUE.csv",
@@ -42,6 +43,47 @@
       "source_url": "https://download.geonames.org/export/dump/IN.zip",
       "output_bytes": 10825902,
       "output_sha256": "9563a2696e861d1fd890a8082e325537890e7ade05b43e50b95c5123244b11e3"
+    },
+    "lgd_urban_local_bodies": {
+      "path": "docs/MASTER_SPECIFICATION/data/LGD_URBAN_LOCAL_BODIES_08Dec2026.csv.gz",
+      "record_count": 5050,
+      "output_bytes": 97599,
+      "output_sha256": "c5f4dd92ea06669610aa4f3bd46840944c88612c1d9758172402ef71963fa021",
+      "source_snapshot_date": "2026-12-08",
+      "unique_lgd_local_body_codes": 5050
+    },
+    "lgd_statewise_ulbs_coverage": {
+      "path": "docs/MASTER_SPECIFICATION/data/LGD_STATEWISE_ULBS_COVERAGE_08Dec2026.csv.gz",
+      "record_count": 35416,
+      "output_bytes": 457167,
+      "output_sha256": "2ea70fc0cf577416972c0fd973250d45914da7d06f85962b641c2f12ee13180c",
+      "source_snapshot_date": "2026-12-08",
+      "unique_ulb_district_pairs": 5136
+    },
+    "lgd_ulb_district_crosswalk": {
+      "path": "docs/MASTER_SPECIFICATION/data/LGD_ULB_DISTRICT_CROSSWALK_08Dec2026.csv.gz",
+      "record_count": 5136,
+      "output_bytes": 105461,
+      "output_sha256": "cdfc8a1f60b4038c7b0463d754f472b5f581ea2223a317c3f38e4a0bb988ad00",
+      "source_snapshot_date": "2026-12-08",
+      "unmatched_current_lgd_district_codes": 12,
+      "unmatched_coverage_rows": 92,
+      "current_official_districts_with_coverage": 741,
+      "current_official_districts_without_coverage": 29
+    },
+    "lgd_ulb_reconciliation_audit": {
+      "path": "docs/MASTER_SPECIFICATION/data/LGD_ULB_RECONCILIATION_AUDIT_08Dec2026.json",
+      "record_count": 1,
+      "output_bytes": 9867,
+      "output_sha256": "69226bc32fa6b15f6a4f4e25a285dedb67c3d7fbf466fe1e0bb9c0e6f2d31875",
+      "source_snapshot_date": "2026-12-08"
+    },
+    "lgd_ulb_source_snapshot_manifest": {
+      "path": "docs/MASTER_SPECIFICATION/data/LGD_ULB_SOURCE_SNAPSHOT_MANIFEST.json",
+      "archive_count": 2,
+      "source_snapshot_date": "2026-12-08",
+      "output_bytes": 4773,
+      "output_sha256": "f023269563f340b5fb4c0ee3ff042f34938348adab36bcf9caed096799d9cf09"
     }
   },
   "sources": [
@@ -65,6 +107,15 @@
       "url": "https://download.geonames.org/export/dump/IN.zip",
       "license": "CC BY 4.0",
       "role": "Searchable populated-place/locality index; includes villages and other populated-place types, not a government city boundary or service-coverage source."
+    },
+    {
+      "name": "LGD Urban Local Bodies and ULB coverage source archives",
+      "publisher": "ramSeraph/opendata (third-party archive of Indian government LGD source reports)",
+      "url": "https://ramseraph.github.io/opendata/lgd/archives/",
+      "upstream_url": "https://lgdirectory.gov.in/",
+      "official_ogd_resource": "https://data.gov.in/resource/local-government-directory-lgd-local-bodies",
+      "license": "Official OGD resource metadata is published under Government Open Data License-India; third-party archive bundle rights/terms and current status require separate review before public display or redistribution.",
+      "role": "Reference-only ULB master and ULB-to-land-region coverage source snapshots; current State/UT/district validation is against direct official LGD records."
     }
   ],
   "critical_boundaries": [

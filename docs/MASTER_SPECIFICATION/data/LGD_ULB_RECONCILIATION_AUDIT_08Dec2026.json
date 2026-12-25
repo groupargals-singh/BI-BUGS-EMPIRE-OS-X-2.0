@@ -1,0 +1,416 @@
+{
+  "snapshot_date": "2026-12-08",
+  "master_source_file": "LGD_URBAN_LOCAL_BODIES_08Dec2026.csv.gz",
+  "coverage_source_file": "LGD_STATEWISE_ULBS_COVERAGE_08Dec2026.csv.gz",
+  "current_official_lgd_reference_retrieved_utc": "2026-12-25T18:20:32.056216+00:00",
+  "source_boundary": "ULB master and coverage rows are from a third-party archive of LGD source reports; the current State/UT and district reference is fetched directly from the official LGD public directory. The archive is not represented as a direct OGD download.",
+  "counts": {
+    "ulb_master_rows": 5050,
+    "unique_ulb_master_codes": 5050,
+    "coverage_rows": 35416,
+    "unique_coverage_ulb_codes": 5098,
+    "unique_ulb_district_pairs": 5136,
+    "unique_district_codes_in_coverage": 753,
+    "current_official_districts_with_coverage": 741,
+    "current_official_districts_without_coverage": 29,
+    "master_ulbs_without_coverage": 12,
+    "coverage_ulbs_without_master": 60,
+    "unmatched_current_official_district_coverage_rows": 92,
+    "unmatched_current_official_district_codes": 12,
+    "name_mismatches_between_master_and_coverage": 0,
+    "state_mismatches_between_master_and_coverage": 0,
+    "district_name_mismatches_against_current_official_lgd": 0,
+    "district_state_mismatches_against_current_official_lgd": 0,
+    "coverage_rows_missing_ulb_or_district_code": 0
+  },
+  "unmatched_district_codes": [
+    {
+      "code": "664",
+      "district_name": "Alipurduar",
+      "state_name": "West Bengal",
+      "coverage_rows": 9,
+      "ulb_codes": [
+        "249958",
+        "299774"
+      ]
+    },
+    {
+      "code": "672",
+      "district_name": "Arvalli",
+      "state_name": "Gujarat",
+      "coverage_rows": 10,
+      "ulb_codes": [
+        "251077",
+        "253127"
+      ]
+    },
+    {
+      "code": "678",
+      "district_name": "Namsai",
+      "state_name": "Arunachal Pradesh",
+      "coverage_rows": 2,
+      "ulb_codes": [
+        "249710"
+      ]
+    },
+    {
+      "code": "705",
+      "district_name": "Biswanath",
+      "state_name": "Assam",
+      "coverage_rows": 2,
+      "ulb_codes": [
+        "249879",
+        "249880"
+      ]
+    },
+    {
+      "code": "708",
+      "district_name": "Charaideo",
+      "state_name": "Assam",
+      "coverage_rows": 13,
+      "ulb_codes": [
+        "249902",
+        "249908"
+      ]
+    },
+    {
+      "code": "709",
+      "district_name": "Hojai",
+      "state_name": "Assam",
+      "coverage_rows": 3,
+      "ulb_codes": [
+        "249870",
+        "249871",
+        "249872"
+      ]
+    },
+    {
+      "code": "710",
+      "district_name": "West Karbi Anglong",
+      "state_name": "Assam",
+      "coverage_rows": 3,
+      "ulb_codes": [
+        "249923",
+        "249924",
+        "301400"
+      ]
+    },
+    {
+      "code": "711",
+      "district_name": "Kakching",
+      "state_name": "Manipur",
+      "coverage_rows": 15,
+      "ulb_codes": [
+        "276500",
+        "276510",
+        "276536"
+      ]
+    },
+    {
+      "code": "713",
+      "district_name": "Jiribam",
+      "state_name": "Manipur",
+      "coverage_rows": 5,
+      "ulb_codes": [
+        "276503"
+      ]
+    },
+    {
+      "code": "726",
+      "district_name": "Hnahthial",
+      "state_name": "Mizoram",
+      "coverage_rows": 1,
+      "ulb_codes": [
+        "249781"
+      ]
+    },
+    {
+      "code": "735",
+      "district_name": "Mayiladuthurai",
+      "state_name": "Tamil Nadu",
+      "coverage_rows": 27,
+      "ulb_codes": [
+        "252791",
+        "252792",
+        "252793",
+        "252794",
+        "252795",
+        "252796"
+      ]
+    },
+    {
+      "code": "739",
+      "district_name": "Bajali",
+      "state_name": "Assam",
+      "coverage_rows": 2,
+      "ulb_codes": [
+        "249847",
+        "262892"
+      ]
+    }
+  ],
+  "current_official_districts_without_coverage": [
+    {
+      "district_code": "603",
+      "district_name": "Nicobars",
+      "state_code": "35",
+      "state_name": "Andaman And Nicobar Islands"
+    },
+    {
+      "district_code": "632",
+      "district_name": "North And Middle Andaman",
+      "state_code": "35",
+      "state_name": "Andaman And Nicobar Islands"
+    },
+    {
+      "district_code": "745",
+      "district_name": "Alluri Sitharama Raju",
+      "state_code": "28",
+      "state_name": "Andhra Pradesh"
+    },
+    {
+      "district_code": "791",
+      "district_name": "Polavaram",
+      "state_code": "28",
+      "state_name": "Andhra Pradesh"
+    },
+    {
+      "district_code": "787",
+      "district_name": "Bichom",
+      "state_code": "12",
+      "state_name": "Arunachal Pradesh"
+    },
+    {
+      "district_code": "677",
+      "district_name": "Kra Daadi",
+      "state_code": "12",
+      "state_name": "Arunachal Pradesh"
+    },
+    {
+      "district_code": "666",
+      "district_name": "Longding",
+      "state_code": "12",
+      "state_name": "Arunachal Pradesh"
+    },
+    {
+      "district_code": "719",
+      "district_name": "Lower Siang",
+      "state_code": "12",
+      "state_name": "Arunachal Pradesh"
+    },
+    {
+      "district_code": "240",
+      "district_name": "Upper Siang",
+      "state_code": "12",
+      "state_name": "Arunachal Pradesh"
+    },
+    {
+      "district_code": "796",
+      "district_name": "Central North",
+      "state_code": "7",
+      "state_name": "Delhi"
+    },
+    {
+      "district_code": "795",
+      "district_name": "Old Delhi",
+      "state_code": "7",
+      "state_name": "Delhi"
+    },
+    {
+      "district_code": "794",
+      "district_name": "Outer North",
+      "state_code": "7",
+      "state_name": "Delhi"
+    },
+    {
+      "district_code": "19",
+      "district_name": "Kinnaur",
+      "state_code": "2",
+      "state_name": "Himachal Pradesh"
+    },
+    {
+      "district_code": "21",
+      "district_name": "Lahaul And Spiti",
+      "state_code": "2",
+      "state_name": "Himachal Pradesh"
+    },
+    {
+      "district_code": "798",
+      "district_name": "Changthang",
+      "state_code": "37",
+      "state_name": "Ladakh"
+    },
+    {
+      "district_code": "801",
+      "district_name": "Drass",
+      "state_code": "37",
+      "state_name": "Ladakh"
+    },
+    {
+      "district_code": "799",
+      "district_name": "Nubra",
+      "state_code": "37",
+      "state_name": "Ladakh"
+    },
+    {
+      "district_code": "802",
+      "district_name": "Sankoo",
+      "state_code": "37",
+      "state_name": "Ladakh"
+    },
+    {
+      "district_code": "797",
+      "district_name": "Sham",
+      "state_code": "37",
+      "state_name": "Ladakh"
+    },
+    {
+      "district_code": "800",
+      "district_name": "Zanskar",
+      "state_code": "37",
+      "state_name": "Ladakh"
+    },
+    {
+      "district_code": "553",
+      "district_name": "Lakshadweep District",
+      "state_code": "31",
+      "state_name": "Lakshadweep"
+    },
+    {
+      "district_code": "253",
+      "district_name": "Chandel",
+      "state_code": "14",
+      "state_name": "Manipur"
+    },
+    {
+      "district_code": "254",
+      "district_name": "Churachandpur",
+      "state_code": "14",
+      "state_name": "Manipur"
+    },
+    {
+      "district_code": "714",
+      "district_name": "Noney",
+      "state_code": "14",
+      "state_name": "Manipur"
+    },
+    {
+      "district_code": "257",
+      "district_name": "Senapati",
+      "state_code": "14",
+      "state_name": "Manipur"
+    },
+    {
+      "district_code": "258",
+      "district_name": "Tamenglong",
+      "state_code": "14",
+      "state_name": "Manipur"
+    },
+    {
+      "district_code": "716",
+      "district_name": "Tengnoupal",
+      "state_code": "14",
+      "state_name": "Manipur"
+    },
+    {
+      "district_code": "260",
+      "district_name": "Ukhrul",
+      "state_code": "14",
+      "state_name": "Manipur"
+    },
+    {
+      "district_code": "663",
+      "district_name": "South West Garo Hills",
+      "state_code": "17",
+      "state_name": "Meghalaya"
+    }
+  ],
+  "master_ulbs_without_coverage_codes": [
+    "248466",
+    "248470",
+    "249788",
+    "249789",
+    "249790",
+    "249791",
+    "249792",
+    "249794",
+    "262901",
+    "275665",
+    "277183",
+    "294879"
+  ],
+  "coverage_ulbs_without_master_codes": [
+    "264766",
+    "276403",
+    "277255",
+    "277256",
+    "277257",
+    "277258",
+    "277259",
+    "277260",
+    "277261",
+    "277262",
+    "277263",
+    "277264",
+    "277265",
+    "277266",
+    "277267",
+    "277268",
+    "277269",
+    "277270",
+    "277271",
+    "277272",
+    "277273",
+    "277274",
+    "277275",
+    "277276",
+    "277277",
+    "277278",
+    "277279",
+    "277280",
+    "277281",
+    "277282",
+    "277283",
+    "277284",
+    "277285",
+    "277287",
+    "277288",
+    "277289",
+    "277290",
+    "277291",
+    "277292",
+    "277293",
+    "277294",
+    "277295",
+    "277296",
+    "277298",
+    "277299",
+    "277300",
+    "277301",
+    "277302",
+    "277303",
+    "277304",
+    "277305",
+    "277306",
+    "277307",
+    "277308",
+    "277309",
+    "277310",
+    "277311",
+    "277312",
+    "277313",
+    "277314"
+  ],
+  "master_coverage_name_mismatches": [],
+  "master_coverage_state_mismatches": [],
+  "district_name_mismatches": [],
+  "district_state_mismatches": [],
+  "interpretation": [
+    "A coverage row is a reported LGD ULB-to-land-region association; one ULB can cover multiple villages and districts.",
+    "Do not interpret every village or subdistrict association as a separate city or service area.",
+    "A coverage district code absent from the current direct LGD district reference is unresolved; do not infer a replacement code.",
+    "Coverage-only ULB codes are retained in the audit but are not silently added to the current ULB master.",
+    "Master ULBs without a coverage row remain in the master but have no verified district mapping in this snapshot.",
+    "This directory is reference data only and does not approve BI-BUGS service availability in any location."
+  ]
+}

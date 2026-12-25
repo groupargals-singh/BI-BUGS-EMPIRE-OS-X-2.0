@@ -23,7 +23,7 @@ NOT VERIFIED — development preview only; no domain, hosting, or deployment evi
 
 **Current Priority (2026-12-25):**
 
-Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot is imported and validated, with explicit city/ULB and coverage limitations recorded. The internal documentation package is ready for owner review. The active work is owner discovery (OI-01–OI-11), conversion of approved decisions into traceable requirements, final verification, and explicit owner acceptance. Milestone 67 reconciles the audit conclusion, owner-input conversion rules, roadmap wording, and canonical revision ledgers. The new-build source decision is resolved; the remaining business inputs are not. Do not start new product coding before the documentation gate is accepted.
+Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot is imported and validated. A pinned source-derived LGD ULB/coverage snapshot and 5,136-pair district crosswalk are now imported with explicit unresolved exceptions; direct official ULB acquisition and final municipal/GeoNames reconciliation remain open. The internal documentation package is ready for owner review. The active work is owner discovery (OI-01–OI-11), conversion of approved decisions into traceable requirements, final verification, and explicit owner acceptance. Milestone 67 reconciles the audit conclusion, owner-input conversion rules, roadmap wording, and canonical revision ledgers. The new-build source decision is resolved; the remaining business inputs are not. Do not start new product coding before the documentation gate is accepted.
 
 **Current Workflow:**
 
@@ -70,7 +70,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 | 32 | WEBSITE DISCOVERY WORKBOOK | REVIEWED — OWNER INPUT REQUIRED | Complete and approve remaining owner-input groups; source route alone is not full approval |
 | 33 | LIFECYCLE STATUS STANDARD | REVIEWED — OWNER ACCEPTANCE PENDING | Owner acceptance; validator checks metadata only |
 | 34 | CROSS-DOCUMENT TRACEABILITY AUDIT | REVIEWED — FINDINGS OPEN | Close or obtain explicit owner disposition for remaining findings |
-| 35 | LOCATION CATALOGUE AND COVERAGE GOVERNANCE | REVIEWED — OWNER ACCEPTANCE PENDING | Import/validate source-backed location datasets; LGD ULB city cross-check, owner selector approval and service-by-district coverage remain open |
+| 35 | LOCATION CATALOGUE AND COVERAGE GOVERNANCE | REVIEWED — OWNER ACCEPTANCE PENDING | Direct official ULB export/API, 12 unresolved district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames cross-check, owner selector approval and service-by-district coverage remain open |
 
 **Supporting documentation:** Reviewed and reconciled through Milestones 58–60. The auxiliary `DOCUMENTATION_COMPLETION_MATRIX.md` tracks its evidence and remaining gates; it is not a numbered Master Specification.
 
@@ -1679,3 +1679,24 @@ f0ce9b4 Create master specification index
 **GitHub:** Commit `a49701930e20c33d2786a3056aaddec99c5b2848` (`Consolidate documentation owner review decisions`) pushed to `origin/main`; fetch verified local and remote `main` at the exact same hash. A final version-history/progress synchronization commit follows.
 
 **Progress:** Documentation remains 70% provisional. The proposal makes the owner review easier but does not approve owner decisions, prove service capability/coverage, close ULB import/crosswalk work, or satisfy explicit package acceptance. Overall project remains 10% provisional.
+
+
+## M-080 — LGD ULB source import and district coverage reconciliation — 2026-12-25
+
+**Status:** COMPLETE — PINNED SOURCE ARCHIVES IMPORTED, CROSSWALK BUILT, EXCEPTIONS ENUMERATED, STRICT VALIDATORS PASS
+
+**Official administrative hierarchy:** Refreshed States/UTs and districts directly from the LGD public directory on 2026-12-25: 36 States/UTs (28 States + 8 UTs), 770 districts. The direct LGD output checksum and retrieval timestamp are recorded in `LOCATION_DATA_SOURCE_MANIFEST.json`.
+
+**ULB source data:** Downloaded and SHA-256 verified two 2026-12-08 source archives from `ramSeraph/opendata`: `urban_local_bodies.08Dec2026.csv.7z` and `statewise_ulbs_coverage.08Dec2026.csv.7z`. This is a third-party archive of LGD source reports, not a direct data.gov.in download. Archive URLs and hashes are pinned in `LGD_ULB_SOURCE_SNAPSHOT_MANIFEST.json`.
+
+**Measured results:** 5,050 unique ULB master records; 35,416 coverage rows; 5,098 ULB codes in coverage; 5,136 unique ULB/district pairs across 753 district codes. Reconciliation against current direct LGD found 12 district codes/92 coverage rows not present in the current official district hierarchy, 29 current official districts without a coverage row, 60 coverage-only ULB codes and 12 master-only ULB codes. Zero ULB name/State mismatches and zero matched-district name/State mismatches. All exception records are retained and enumerated; no district ID is guessed.
+
+**Created:** `scripts/import_lgd_ulb_reference_data.py`, `scripts/build_lgd_ulb_reference.py`, `scripts/validate_lgd_ulb_reference.py`, `testing/test_build_lgd_ulb_reference.py`, `testing/test_validate_lgd_ulb_reference.py`, `LGD_URBAN_LOCAL_BODIES_08Dec2026.csv.gz`, `LGD_STATEWISE_ULBS_COVERAGE_08Dec2026.csv.gz`, `LGD_ULB_DISTRICT_CROSSWALK_08Dec2026.csv.gz`, `LGD_ULB_RECONCILIATION_AUDIT_08Dec2026.json`, and the source snapshot manifest.
+
+**Verification:** Full project unit suite PASS (42/42); lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate strict PASS (`NEW WEBSITE BUILD`); service catalogue strict PASS (71/71); owner location register strict PASS (25/25); location reference catalogue strict PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); LGD ULB strict validator PASS (5,050 ULB master rows, 35,416 coverage rows, 5,136 pairs, 12 unmatched district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes); archive SHA-256 and output checksums PASS; Node frontend syntax PASS; Python compileall PASS; Markdown integrity PASS (65 files, zero broken relative links, zero unbalanced fences); `git diff --check` PASS after whitespace correction.
+
+**Boundary/remaining:** This completes the reproducible source-derived archive import and district crosswalk audit only. Direct official OGD/LGD ULB export/API, legal/source terms for public redistribution, resolution of 12 district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames reconciliation, owner selector approval, per-service capability/coverage approvals, owner inputs OI-01–OI-11 and explicit documentation package acceptance remain open. No location is activated for service delivery.
+
+**Progress:** Documentation remains 70% provisional; overall project remains 10% provisional. No product coding begins before documentation acceptance.
+
+**GitHub:** Pending selective commit/push and exact local/remote `main` hash verification.

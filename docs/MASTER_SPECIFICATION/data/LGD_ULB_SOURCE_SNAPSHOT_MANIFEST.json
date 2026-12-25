@@ -1,0 +1,90 @@
+{
+  "catalogue_id": "BBE-LGD-ULB-SOURCE-001",
+  "snapshot_date": "2026-12-08",
+  "retrieved_utc": "2026-12-25T18:20:32.056216+00:00",
+  "source_boundary": "ULB master and ULB coverage source reports are third-party archived copies of LGD reports from ramSeraph/opendata. They are not represented as a direct data.gov.in download. State/UT and district authority is separately fetched directly from the official LGD public directory.",
+  "upstream_official_sources": [
+    {
+      "name": "Local Government Directory (LGD), Ministry of Panchayati Raj",
+      "url": "https://lgdirectory.gov.in/",
+      "role": "Current State/UT and district hierarchy; imported directly on 2026-12-25."
+    },
+    {
+      "name": "Open Government Data Platform India — LGD Local Bodies",
+      "url": "https://data.gov.in/resource/local-government-directory-lgd-local-bodies",
+      "catalogue_url": "https://data.gov.in/catalog/local-government-directory-lgd",
+      "role": "Official published resource metadata for LGD local body codes; monthly update cadence."
+    }
+  ],
+  "archive_provider": {
+    "name": "ramSeraph/opendata — LGD daily source archives",
+    "url": "https://ramseraph.github.io/opendata/lgd/archives/",
+    "repository": "https://github.com/ramSeraph/opendata",
+    "description": "Third-party collection and publication of public data sourced from Indian government sources. The source CSV archive is retained with checksums."
+  },
+  "archives": [
+    {
+      "filename": "urban_local_bodies.08Dec2026.csv.7z",
+      "url": "https://github.com/ramSeraph/opendata/releases/download/lgd-latest/urban_local_bodies.08Dec2026.csv.7z",
+      "bytes": 76137,
+      "sha256": "bebd40692f879dbef91082cc1e92cd1fb0a31e9841f1642ea8d68a3d68a395e8"
+    },
+    {
+      "filename": "statewise_ulbs_coverage.08Dec2026.csv.7z",
+      "url": "https://github.com/ramSeraph/opendata/releases/download/lgd-latest/statewise_ulbs_coverage.08Dec2026.csv.7z",
+      "bytes": 358759,
+      "sha256": "fc92993ed2d338e14c691242d7db46b4b4e8aaeacde9de5a64fca0043c18f2f8"
+    }
+  ],
+  "outputs": [
+    {
+      "filename": "LGD_URBAN_LOCAL_BODIES_08Dec2026.csv.gz",
+      "bytes": 97599,
+      "sha256": "c5f4dd92ea06669610aa4f3bd46840944c88612c1d9758172402ef71963fa021"
+    },
+    {
+      "filename": "LGD_STATEWISE_ULBS_COVERAGE_08Dec2026.csv.gz",
+      "bytes": 457167,
+      "sha256": "2ea70fc0cf577416972c0fd973250d45914da7d06f85962b641c2f12ee13180c"
+    },
+    {
+      "filename": "LGD_ULB_DISTRICT_CROSSWALK_08Dec2026.csv.gz",
+      "bytes": 105461,
+      "sha256": "cdfc8a1f60b4038c7b0463d754f472b5f581ea2223a317c3f38e4a0bb988ad00"
+    },
+    {
+      "filename": "LGD_ULB_RECONCILIATION_AUDIT_08Dec2026.json",
+      "bytes": 9867,
+      "sha256": "69226bc32fa6b15f6a4f4e25a285dedb67c3d7fbf466fe1e0bb9c0e6f2d31875"
+    }
+  ],
+  "data_use_constraints": [
+    "The ULB master and coverage snapshots are source-derived third-party archives. Verify current records directly with LGD/OGD before operational use.",
+    "OGD resource metadata identifies the LGD Local Bodies dataset as monthly updated and includes localBodyCode; do not infer that the mirror archive is a direct OGD download.",
+    "The current direct LGD district hierarchy contains 770 districts. Twelve district codes in the archived ULB coverage snapshot are not present in that current hierarchy and remain unresolved.",
+    "Sixty ULB codes appear in coverage but not in the ULB master snapshot; retain as coverage-only exceptions, not active ULBs.",
+    "Twelve ULB master records have no coverage row; do not invent district parents.",
+    "A ULB can map to multiple districts because coverage records describe associated land regions; this is not a customer-service boundary.",
+    "No ULB or district mapping proves BI-BUGS offers pest-control services in that area.",
+    "Public display/redistribution requires review of source license, attribution and current official status."
+  ],
+  "metrics": {
+    "ulb_master_rows": 5050,
+    "unique_ulb_master_codes": 5050,
+    "coverage_rows": 35416,
+    "unique_coverage_ulb_codes": 5098,
+    "unique_ulb_district_pairs": 5136,
+    "unique_district_codes_in_coverage": 753,
+    "current_official_districts_with_coverage": 741,
+    "current_official_districts_without_coverage": 29,
+    "master_ulbs_without_coverage": 12,
+    "coverage_ulbs_without_master": 60,
+    "unmatched_current_official_district_coverage_rows": 92,
+    "unmatched_current_official_district_codes": 12,
+    "name_mismatches_between_master_and_coverage": 0,
+    "state_mismatches_between_master_and_coverage": 0,
+    "district_name_mismatches_against_current_official_lgd": 0,
+    "district_state_mismatches_against_current_official_lgd": 0,
+    "coverage_rows_missing_ulb_or_district_code": 0
+  }
+}

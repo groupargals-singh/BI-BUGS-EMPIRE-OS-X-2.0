@@ -345,3 +345,16 @@ A verification pass found that current lifecycle headers for Specifications 01â€
 **Disposition:** This is a transparent gap inventory, not a reconciliation. GeoNames admin2 identifiers/names are not LGD district identifiers; no fuzzy match or inferred assignment is accepted. The gaps remain unresolved pending a source-backed crosswalk where a district parent is actually required. The official LGD ULB export/city cross-check also remains open.
 
 **Verification boundary:** Two focused unit tests verify grouping, counts and the prohibition on assigning district codes. Full repository verification and GitHub synchronization are recorded in Milestone 79. No product requirement, service availability, selector implementation or owner acceptance is created by this audit.
+
+
+## 15. LGD ULB source archive import and current-district reconciliation â€” 2026-12-25 (M-080)
+
+**Completed:** Pinned and SHA-256 verified the 2026-12-08 ULB master and statewise ULB coverage source archives. Imported 5,050 unique ULB master records and 35,416 coverage rows; built 5,136 distinct ULB/district associations across 753 district codes. Refreshed the State/UT and district hierarchy directly from the official LGD public directory on 2026-12-25 (36 States/UTs, 770 districts).
+
+**Exceptions preserved:** 12 coverage district codes represented in 92 rows are not present in the current official district hierarchy; 29 current official districts have no coverage row in this snapshot; 60 coverage ULB codes are absent from the ULB master snapshot; 12 master ULB codes have no coverage row. No master/coverage name or State mismatches and no matched-district name/State mismatches were found. No district replacement code is inferred.
+
+**Source qualification:** ULB/coverage CSVs are third-party archived copies of LGD source reports, not a direct OGD download. The direct official hierarchy and the third-party ULB source are kept distinct in the source manifests. No public redistribution permission or active service area is inferred.
+
+**Verification:** archive hashes, data output hashes, row counts, uniqueness, crosswalk statuses and district references pass `scripts/validate_lgd_ulb_reference.py --strict`; direct LGD hierarchy, GeoNames and UN M49 pass `scripts/validate_location_catalogue.py --strict`; synthetic exception/duplicate-code tests are included.
+
+**Disposition:** The reproducible ULB archive-import and crosswalk-inventory subtask is complete. Direct official OGD/LGD ULB acquisition, the 12 district-code/92-row exception set, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB records, GeoNames reconciliation, owner selector approval, service-by-district approvals and explicit documentation acceptance remain open. Documentation stays 70% provisional; no product coding is authorized.

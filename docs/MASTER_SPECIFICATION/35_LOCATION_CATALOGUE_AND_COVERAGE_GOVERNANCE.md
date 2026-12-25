@@ -25,14 +25,14 @@ This is a BI-BUGS pest-control website requirement, not a generic geography prod
 - All geographic locations outside the current owner-selected active list remain selectable/searchable but default to `INACTIVE` for BI-BUGS area-selection purposes.
 - The current owner-selected district list is held in `LOCATION_AREA_REGISTER.json`; do not copy it into independent competing lists.
 - The selector dataset must use stable geographic identifiers, parent identifiers, official display names, source, source version/effective date, and a documented update process. Do not invent missing districts, cities, boundaries, or IDs.
-### 2.1 Imported reference-data snapshot — 2026-11-23
+### 2.1 Imported reference-data snapshot — refreshed 2026-12-25
 
 The versioned reference datasets are stored under `data/` and described in `data/README.md` and `data/LOCATION_DATA_SOURCE_MANIFEST.json`:
 
 - **India administrative hierarchy:** the Government of India Local Government Directory (LGD) snapshot contains 36 States/UTs (28 States + 8 UTs) and 770 districts, with LGD codes and district local-language names. This is the primary administrative hierarchy.
 - **International selector:** UN Statistics Division M49 provides 248 country-or-area entries; 247 are in the International selector after India is separated into the domestic selector. The UN list includes territories/areas and is not a sovereignty classification.
 - **City/town/locality search:** GeoNames India extract provides 549,031 active populated-place records, including cities, towns, villages, localities and other populated-place types. It is a broad search index, not a city-only official municipal register. 548,995 records have an LGD State/UT crosswalk and 429,615 have a district crosswalk; unmatched crosswalk fields remain blank rather than guessed.
-- **Still open:** LGD Urban Local Body (ULB) records / official municipal-city cross-check have not been imported in this snapshot. The GeoNames index does not certify official municipal boundaries or exhaustive BI-BUGS city coverage. Owner approval of final labels/selector behavior also remains open.
+- **Urban Local Bodies:** A pinned 2026-12-08 source-derived LGD ULB master and statewise coverage snapshot has now been imported. It contains 5,050 ULB master records, 35,416 land-region coverage rows and 5,136 deduplicated ULB/district associations. It is a third-party archive of LGD source reports, not a direct OGD download; 12 district codes (92 coverage rows) do not exist in the current direct LGD 770-district hierarchy and remain unresolved; 29 current official districts have no coverage row in this source snapshot. Sixty coverage-only ULB codes and 12 master-only ULB codes are retained as exceptions. This does not complete the official municipal-city cross-check against GeoNames or prove BI-BUGS coverage. Owner approval of final labels/selector behavior remains open.
 
 Source attribution, licensing notes, source limits, retrieval timestamp and SHA-256 checksums are in the manifest and data README. The importer and strict validator are reproducible from the repository root.
 
@@ -72,13 +72,17 @@ Run both owner-area and imported-reference-data validators:
 ```bash
 python scripts/validate_location_register.py --strict
 python scripts/validate_location_catalogue.py --strict
+python scripts/validate_lgd_ulb_reference.py --strict
 ```
 
 To explicitly refresh source snapshots, then validate:
 
 ```bash
 python scripts/import_location_reference_data.py
+python scripts/import_lgd_ulb_reference_data.py
 python scripts/validate_location_catalogue.py --strict
+python scripts/validate_lgd_ulb_reference.py --strict
+python scripts/validate_lgd_ulb_reference.py --strict
 ```
 
 Refresh is a reviewed repository change, not an unattended production sync.
@@ -95,7 +99,9 @@ The validator checks the 4 selected Madhya Pradesh divisions, their 21 districts
 - [x] Official India States/UTs and district hierarchy imported from LGD (36 States/UTs, 770 districts), versioned and strictly validated.
 - [x] International UN M49 country-or-area catalogue imported (248 total; 247 International after India is separated), with M49 and ISO identifiers.
 - [x] Broad India populated-place search index imported from GeoNames (549,031 active records) with CC BY 4.0 attribution and explicit limitations; this is not a city-only official list.
-- [ ] LGD Urban Local Body catalogue / official municipal-city cross-check imported and reconciled against the broad populated-place index.
+- [x] A pinned LGD ULB master and district-coverage snapshot imported; 5,050 master records and 35,416 coverage rows reconciled to the current direct LGD district hierarchy with explicit exceptions and checksums.
+- [ ] Direct official OGD/LGD ULB export or documented API independently retrieved and verified; third-party archive provenance/redistribution terms confirmed.
+- [ ] ULB/municipal coverage cross-checked against the broad populated-place index; unresolved district codes and unmatched ULB records resolved from current official evidence.
 - [ ] All unmatched place-to-district crosswalks reviewed where the application requires a district parent; do not infer missing mappings.
 - [ ] Owner approves final location labels and selector behavior.
 - [ ] Approved service-by-district coverage records exist before public availability claims.
@@ -106,19 +112,25 @@ The validator checks the 4 selected Madhya Pradesh divisions, their 21 districts
 The owner-area register, imported reference datasets and validators are documentation/data artifacts. They are not a live selector, geocoder, map, branch locator, routing service, or proof that BI-BUGS provides any specific service in the selected districts. GeoNames is an as-is broad place-name index and must not be represented as official city boundaries. Documentation Phase 1 remains active; no frontend coding is authorized until its acceptance gate is satisfied.
 
 
-## 9. Official LGD Urban Local Body source follow-up — 2026-11-23
+## 9. Official LGD Urban Local Body source follow-up — 2026-12-25
 
 The official Open Government Data Platform India exposes the Ministry of Panchayati Raj resource “Local Government Directory (LGD) — Local Bodies” at:
 
 - https://data.gov.in/resource/local-government-directory-lgd-local-bodies
 - LGD catalogue: https://data.gov.in/catalog/local-government-directory-lgd
-- Ministry of Panchayati Raj LGD overview: https://panchayat.gov.in/lgd/
+- Ministry of Panchayati Raj LGD portal: https://lgdirectory.gov.in/
 
-The OGD resource metadata describes a monthly updated local-body dataset, last shown as updated 16 November 2026 during this review, and exposes state selection before preview/download. The Ministry's LGD overview explicitly includes urban local governments such as municipalities, corporations, notified areas and cantonment boards, alongside rural local bodies.
+The OGD resource metadata identifies a monthly updated Local Bodies dataset and lists `stateCode`, `stateNameEnglish` and `localBodyCode`. The official LGD public directory was queried directly on 2026-12-25 for the current State/UT and district hierarchy (36 States/UTs, 770 districts).
 
-**Acquisition result:** Source discovery is complete, but no verified ULB export file has yet been retrieved/imported into this repository. The publicly visible OGD metadata lists state/local-body codes but does not, in the retrieved metadata alone, establish a complete verified schema for local-body names, type, district parent, effective dates and status. Therefore no count, completeness claim, city-to-ULB crosswalk or ULB dataset checksum is asserted here. Do not substitute third-party mirrors or bypass CAPTCHA/access controls. The next valid acquisition step is an official state-filtered OGD/LGD export or an officially documented open API with terms and complete schema; validate the raw export and reconcile it against GeoNames before import.
+**ULB source acquisition:** A pinned 2026-12-08 source-report archive from `ramSeraph/opendata` was retrieved, SHA-256 checked, extracted and imported. This is explicitly a third-party archive of LGD source reports, not a direct data.gov.in download. The raw archives, source URLs, checksums, extracted compressed CSVs and output checksums are retained in `data/source_archives/lgd_2026_12_08/` and `data/LGD_ULB_SOURCE_SNAPSHOT_MANIFEST.json`.
 
-This closes the source-discovery subtask only. The official ULB data import/reconciliation, unresolved place-to-district mapping review and owner selector approval remain open.
+**Measured snapshot:** 5,050 unique ULB master records; 35,416 ULB-to-land-region coverage rows; 5,098 distinct ULB codes in coverage; 5,136 distinct ULB/district pairs. The master/coverage names and State labels have zero mismatches among matching codes. The source reports are not interchangeable: the master gives ULB identity/type; the coverage report gives the district/subdistrict/village associations. A ULB may be associated with multiple districts through its covered land regions.
+
+**Current-LGD reconciliation:** Against the directly fetched official 770-district hierarchy, 12 district codes appearing in 92 archived coverage rows are not present in the current official district list. These remain `NOT_IN_CURRENT_OFFICIAL_LGD_SNAPSHOT_REVIEW_REQUIRED`; no replacement codes are inferred. A further 29 current official districts have no ULB coverage row in this snapshot. This is a missing association in the archived report, not proof that the district has no urban local body. A further 60 coverage ULB codes are absent from the ULB master snapshot, and 12 master ULB codes have no coverage rows. These exceptions are fully enumerated in `data/LGD_ULB_RECONCILIATION_AUDIT_08Dec2026.json`. No district-name or State mismatch was found for the rows whose district codes do match the current official hierarchy.
+
+**Verification:** `scripts/build_lgd_ulb_reference.py` deterministically builds the deduplicated 5,136-pair crosswalk; `scripts/import_lgd_ulb_reference_data.py` verifies pinned source archive checksums and regenerates the compressed source tables; `scripts/validate_lgd_ulb_reference.py --strict` validates counts, unique codes/pairs, current official district status and source/output hashes. Focused tests cover unresolved district retention and duplicate master-code rejection.
+
+**Still open:** The archive is source-derived and not a direct OGD export. Current official ULB export/API acquisition, legal/source terms review for public redistribution, reconciliation of all 12 district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only ULB codes and 12 master-only ULB codes, and cross-check against GeoNames remain open. No third-party row is represented as an active BI-BUGS service area. This closes the reproducible archive-import and reconciliation-inventory subtask only, not the complete official municipal-city cross-check or owner approval.
 
 ## 10. Unmatched GeoNames-to-LGD district crosswalk audit — 2026-12-25
 
@@ -129,3 +141,13 @@ A reproducible read-only audit utility now inventories every GeoNames populated-
 **Created:** `scripts/audit_location_crosswalk_gaps.py`, `testing/test_audit_location_crosswalk_gaps.py`, and the generated CSV report. Run `python scripts/audit_location_crosswalk_gaps.py` to regenerate it from the versioned GeoNames snapshot.
 
 **Safety boundary:** The audit does not fuzzy-match, assign, or infer any LGD district code. Do not resolve rows automatically from similar names. Any future mapping requires a source-backed, reviewed crosswalk and explicit evidence. The 119,416 rows remain unresolved; the official LGD ULB export/city cross-check and owner approval also remain open.
+
+## 11. LGD ULB import and district-coverage reconciliation — 2026-12-25
+
+Milestone 80 completes a reproducible import of the latest available 2026-12-08 ULB master and statewise coverage CSV archives, with SHA-256 verification and a deterministic ULB/district crosswalk. The current official State/UT and district hierarchy was refreshed directly from LGD on 2026-12-25.
+
+**Snapshot metrics:** 5,050 unique ULB master records; 35,416 coverage rows; 5,098 ULB codes in coverage; 5,136 unique ULB/district pairs across 753 district codes. Current official LGD reconciliation: 12 district codes/92 coverage rows unresolved; 29 current districts without a coverage row; 60 coverage-only ULB codes; 12 master-only ULB codes; zero master/coverage name or State mismatches; zero district-name/State mismatches among codes present in the current official hierarchy.
+
+**Created:** `scripts/import_lgd_ulb_reference_data.py`, `scripts/build_lgd_ulb_reference.py`, `scripts/validate_lgd_ulb_reference.py`, `testing/test_build_lgd_ulb_reference.py`, and the four versioned data/audit files listed in `data/README.md`.
+
+**Boundary:** The ULB source reports are a third-party archive of LGD source reports, not a direct OGD download. Unresolved district/ULB records are retained with explicit statuses; no code is inferred or discarded. The crosswalk describes administrative land-region coverage, not BI-BUGS service coverage, and does not itself authorize public display.

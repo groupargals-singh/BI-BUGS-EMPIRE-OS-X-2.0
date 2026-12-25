@@ -191,3 +191,11 @@ These entries describe source-control changes only. They do not claim a released
 - Added a reproducible audit utility and CSV inventory for GeoNames populated-place records without an LGD district crosswalk.
 - Snapshot result: 119,416 unmatched records across 265 GeoNames admin2 groups; 119,380 state-only and 36 without a State/UT mapping.
 - No district IDs are inferred or assigned. Official LGD ULB/city cross-check and source-backed mapping review remain open. No website feature, software release or production change. Commit `ff61c3491a495afc2eae711e80bc100fefbe2476` pushed to `origin/main`; local/remote `main` verified equal.
+
+
+## Unreleased — 2026-12-25 — LGD ULB source import and crosswalk audit (M-080)
+
+- Refreshed the India State/UT and district hierarchy directly from LGD (36 States/UTs, 770 districts).
+- Imported pinned 2026-12-08 source-derived ULB and coverage archives: 5,050 master records, 35,416 coverage rows and 5,136 ULB/district pairs.
+- Enumerated 12 district codes/92 coverage rows absent from the current direct LGD hierarchy, 29 current official districts without a coverage row, 60 coverage-only ULB codes and 12 master-only ULB codes. No district IDs inferred.
+- Added importer, deterministic crosswalk builder, strict validator, tests, source manifests and checksums. ULB archive is third-party source-derived, not a direct OGD download. No service coverage or public display approval.
