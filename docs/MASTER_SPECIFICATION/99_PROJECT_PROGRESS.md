@@ -21,9 +21,9 @@ PARTIAL — first responsive static website frontend foundation implemented and 
 
 NOT VERIFIED — development preview only; no domain, hosting, or deployment evidence.
 
-**Current Priority (2026-12-25):**
+**Current Priority (2026-12-26):**
 
-Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot is imported and validated. A pinned source-derived LGD ULB/coverage snapshot and 5,136-pair district crosswalk are now imported with explicit unresolved exceptions; direct official ULB acquisition and final municipal/GeoNames reconciliation remain open. The internal documentation package is ready for owner review. The active work is owner discovery (OI-01–OI-11), conversion of approved decisions into traceable requirements, final verification, and explicit owner acceptance. Milestone 67 reconciles the audit conclusion, owner-input conversion rules, roadmap wording, and canonical revision ledgers. The new-build source decision is resolved; the remaining business inputs are not. Do not start new product coding before the documentation gate is accepted.
+Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot and pinned source-derived LGD ULB/coverage snapshot are imported and validated, with explicit unresolved exceptions; direct official ULB acquisition, source-term review and GeoNames district reconciliation remain open. Owner-input status is now reconciled: OI-00 (new website build) is resolved; OI-01 (identity/brand), OI-02 (service catalogue), and OI-03 (selector scope, selected areas and supplied contacts/address) are partially resolved; OI-04–OI-11 remain open for exact customer-journey, privacy, staff, sitemap/content, design/accessibility, hosting, operations and acceptance decisions. The consolidated conservative first-release proposal is recorded in Specification 32 Section 17 but is not owner-approved. The active work is closing internally controllable traceability/data/documentation tasks, converting only approved decisions into testable requirements, final verification, and explicit owner acceptance. Do not start new product coding before the documentation gate is accepted.
 
 **Current Workflow:**
 
@@ -31,7 +31,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 
 ---
 
-# 2. MASTER SPECIFICATION STATUS — CURRENT SNAPSHOT 2026-12-25
+# 2. MASTER SPECIFICATION STATUS — CURRENT SNAPSHOT 2026-12-26
 
 | No. | Specification | Current document-review status | Remaining gate |
 |---:|---|---|---|
@@ -70,7 +70,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 | 32 | WEBSITE DISCOVERY WORKBOOK | REVIEWED — OWNER INPUT REQUIRED | Complete and approve remaining owner-input groups; source route alone is not full approval |
 | 33 | LIFECYCLE STATUS STANDARD | REVIEWED — OWNER ACCEPTANCE PENDING | Owner acceptance; validator checks metadata only |
 | 34 | CROSS-DOCUMENT TRACEABILITY AUDIT | REVIEWED — FINDINGS OPEN | Close or obtain explicit owner disposition for remaining findings |
-| 35 | LOCATION CATALOGUE AND COVERAGE GOVERNANCE | REVIEWED — OWNER ACCEPTANCE PENDING | Direct official ULB export/API, 12 unresolved district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames cross-check, owner selector approval and service-by-district coverage remain open |
+| 35 | LOCATION CATALOGUE AND COVERAGE GOVERNANCE | REVIEWED — OWNER ACCEPTANCE PENDING | Direct official ULB export/API and source terms, 12 unresolved district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames district reconciliation and service-by-district coverage remain open |
 
 **Supporting documentation:** Reviewed and reconciled through Milestones 58–60. The auxiliary `DOCUMENTATION_COMPLETION_MATRIX.md` tracks its evidence and remaining gates; it is not a numbered Master Specification.
 
@@ -1695,8 +1695,22 @@ f0ce9b4 Create master specification index
 
 **Verification:** Full project unit suite PASS (42/42); lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate strict PASS (`NEW WEBSITE BUILD`); service catalogue strict PASS (71/71); owner location register strict PASS (25/25); location reference catalogue strict PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); LGD ULB strict validator PASS (5,050 ULB master rows, 35,416 coverage rows, 5,136 pairs, 12 unmatched district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes); archive SHA-256 and output checksums PASS; Node frontend syntax PASS; Python compileall PASS; Markdown integrity PASS (65 files, zero broken relative links, zero unbalanced fences); `git diff --check` PASS after whitespace correction.
 
-**Boundary/remaining:** This completes the reproducible source-derived archive import and district crosswalk audit only. Direct official OGD/LGD ULB export/API, legal/source terms for public redistribution, resolution of 12 district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames reconciliation, owner selector approval, per-service capability/coverage approvals, owner inputs OI-01–OI-11 and explicit documentation package acceptance remain open. No location is activated for service delivery.
+**Boundary/remaining:** This completes the reproducible source-derived archive import and district crosswalk audit only. Direct official OGD/LGD ULB export/API, legal/source terms for public redistribution, resolution of 12 district codes/92 rows, 29 current districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames district reconciliation, per-service capability/coverage approvals, owner inputs OI-01–OI-11 and explicit documentation package acceptance remain open. No location is activated for service delivery.
 
 **Progress:** Documentation remains 70% provisional; overall project remains 10% provisional. No product coding begins before documentation acceptance.
 
 **GitHub:** Commit `fa5120a2e75577c9bd75d5386cbfad1dfe826d20` (`Import LGD ULB coverage and reconcile districts`) pushed to `origin/main`; fetch verified local and remote `main` at the exact same hash; working tree clean at verification. A small follow-up commit records this synchronization evidence.
+
+
+## M-081 — Owner-input state and cross-document status reconciliation — 2026-12-26
+
+**Status:** COMPLETE — CURRENT-STATE SUMMARIES RECONCILED AND STRICTLY VERIFIED
+
+**Completed:** Reconciled the current project-priority summary, Specification 34 audit status, Documentation Completion Matrix, Master Roadmap, changelog and version history against the canonical OI-01–OI-11 register and the accepted decisions/requirements. The live status now distinguishes OI-00 resolved; OI-01, OI-02 and OI-03 partially resolved; and OI-04–OI-11 awaiting owner decisions. Historical milestone statements are preserved as dated history rather than rewritten.
+
+**Corrections:** Removed stale present-tense wording that treated every owner input as wholly open; corrected the false implication that owner selector approval remains pending; explicitly separated the approved India/International selector and 25 owner-selected districts from actual per-service operational coverage. Updated the current location-gate list to retain direct official ULB source/terms, unresolved crosswalk exceptions, GeoNames gaps and service-by-district evidence as open.
+
+**Evidence boundary:** This milestone closes a current-state documentation consistency gap only. It does not approve any candidate service, customer journey, privacy policy, staff workflow, sitemap, brand, hosting provider, operations role, or production release. The consolidated first-release proposal remains unapproved. No WREQ records were fabricated.
+
+**Verification (2026-12-26):** Lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate PASS; service catalogue PASS (71/71 approval-control records); owner location register PASS (25/25); location reference catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); LGD ULB strict validator PASS (5,050 ULBs, 35,416 coverage rows, 5,136 pairs, all exception counts retained); full project test suite PASS (42/42); GeoNames gap inventory reproducibly regenerated (119,416 unmatched records, 265 admin2 groups); Node syntax PASS; Python compileall PASS; Markdown integrity PASS (64 files, zero broken relative links/fences); `git diff --check` PASS.
+**Progress:** Cross-document consistency/traceability workstream provisionally increases from 80% to 84% based on this verified current-state reconciliation. Documentation Phase 1 recalculates from 70% to 71%; owner-input completion remains 20%, final verification/acceptance remains 50%, and overall project remains 10% provisional.

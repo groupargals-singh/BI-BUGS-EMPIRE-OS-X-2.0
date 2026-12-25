@@ -2,7 +2,7 @@
 
 **Document type:** Auxiliary documentation control artifact (not a numbered Master Specification)
 **Status:** INTERNAL DOCUMENTATION PACKAGE READY FOR OWNER REVIEW; OWNER INPUTS / ACCEPTANCE PENDING
-**Last reviewed:** 2026-11-23
+**Last reviewed:** 2026-12-26
 **Authority:** `00_MASTER_INDEX.md`, `02_ENGINEERING_CONSTITUTION.md`, accepted decisions DEC-BBE-001 and DEC-BBE-002.
 
 ## 1. Purpose and completion rule
@@ -61,7 +61,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | 32 | Website Discovery Workbook | REVIEWED — OWNER INPUT REQUIRED (Milestone 55) | Fill and approve the remaining owner-input groups; source route alone is not full approval |
 | 33 | Lifecycle Status Standard | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 55) | Owner acceptance; strict audit validates metadata only, not semantic approval |
 | 34 | Cross-Document Traceability Audit | REVIEWED — FINDING DISPOSITIONS AND INTERNAL/OWNER GATES RECONCILED (Milestones 62–67) | F-02 remains requirements-gated; F-05 remains blocked by owner inputs and implementation; F-04/F-07–F-11 are monitor items; owner disposition/acceptance pending |
-| 35 | Location Catalogue and Coverage Governance | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 76–80) | Direct official ULB export/API and source terms; 12 unresolved district codes/92 coverage rows; 29 current official districts without a coverage row; 60 coverage-only and 12 master-only ULB codes; GeoNames reconciliation; owner selector approval; per-service coverage approvals |
+| 35 | Location Catalogue and Coverage Governance | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 76–80) | Direct official ULB export/API and source terms; 12 unresolved district codes/92 coverage rows; 29 current official districts without a coverage row; 60 coverage-only and 12 master-only ULB codes; GeoNames district reconciliation; per-service coverage approvals |
 | 99 | Project Progress Tracker | REVIEWED — CURRENT SNAPSHOT RECONCILED (Milestones 61–64) | Maintain current snapshot and dated milestone history; update only from verified evidence |
 
 ## 4. Cross-document and registry completion gates
@@ -132,17 +132,17 @@ Do not mark Section 6.2 complete based on a source-gate PASS, a repository commi
 
 ## 7. Progress accounting
 
-The Documentation Phase estimate is now **70% provisional** under the explicit workstream rubric below (updated after all numbered specifications and supporting documentation received semantic review):
+The Documentation Phase estimate is now **71% provisional** under the explicit workstream rubric below (updated after all numbered specifications and supporting documentation received semantic review):
 
 | Workstream | Weight | Completion | Weighted contribution |
 |---|---:|---:|---:|
 | Numbered and supporting document semantic review | 40% | 100% | 40% |
-| Cross-document consistency and requirement traceability | 25% | 80% | 20% |
+| Cross-document consistency and requirement traceability | 25% | 84% | 21% |
 | Owner requirements and business-input capture | 25% | 20% | 5% |
 | Final verification and explicit package acceptance | 10% | 50% | 5% |
-| **Total** | **100%** |  | **70%** |
+| **Total** | **100%** |  | **71%** |
 
-These are provisional workstream estimates, not a mechanical document count. The 2026-11-21 identity reconciliation partially resolves the legal/business identity fact from WREQ-C-001, but does not approve public display wording or brand assets; OI-02 and OI-03 are partially resolved for catalogue breadth, selector scope, owner-declared initial areas, division/district selections, public contact channels and head-office address text; map pin/coordinates, service-specific capability/coverage, hours/emergency policy and other owner/content decisions remain open, as does final package acceptance. The weighted estimate remains 70% because this selector-scope approval does not confirm operating coverage or close the broader owner-acceptance gates. The per-service approval control structure and owner-area register integrity control are complete. A pinned source-derived ULB/coverage snapshot and district reconciliation audit are now imported, but a direct official OGD/LGD ULB export/API, 12 unresolved district codes/92 coverage rows, 29 current official districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames reconciliation, actual capability/evidence/coverage/owner/content decisions and final package acceptance still prevent Documentation Phase 1 from reaching 100%. The rubric must be updated from evidence as each gate closes.
+These are provisional workstream estimates, not a mechanical document count. The 2026-11-21 identity reconciliation partially resolves the legal/business identity fact from WREQ-C-001, but does not approve public display wording or brand assets; OI-02 and OI-03 are partially resolved for catalogue breadth, selector scope, owner-declared initial areas, division/district selections, public contact channels and head-office address text; map pin/coordinates, service-specific capability/coverage, hours/emergency policy and other owner/content decisions remain open, as does final package acceptance. The owner-input register is now reconciled as OI-00 resolved; OI-01–OI-03 partially resolved; and OI-04–OI-11 open. The selector scope and 25 owner-selected districts are approved for the location experience, but do not confirm per-service operating coverage. Milestone 81 corrected stale current-state summaries across the progress tracker, audit, roadmap and revision ledgers; this raises the cross-document workstream from 80% to 84% and the weighted Documentation estimate from 70% to 71%. The per-service approval control structure and owner-area register integrity control are complete. A pinned source-derived ULB/coverage snapshot and district reconciliation audit are now imported, but a direct official OGD/LGD ULB export/API, 12 unresolved district codes/92 coverage rows, 29 current official districts without a coverage row, 60 coverage-only and 12 master-only ULB codes, GeoNames reconciliation, actual capability/evidence/coverage/owner/content decisions and final package acceptance still prevent Documentation Phase 1 from reaching 100%. The rubric must be updated from evidence as each gate closes.
 
 The overall project estimate remains **10% provisional**. The static frontend shell and documentation tools are limited foundations, not a complete website or business platform.
 
@@ -180,3 +180,10 @@ The 2026-12-08 ULB master and statewise coverage archives have been checksum-ver
 **Verification:** Import archive SHA-256, extracted data checksums, crosswalk uniqueness and current official district status are enforced by `scripts/validate_lgd_ulb_reference.py --strict`; synthetic tests cover exception retention and duplicate-code rejection. The complete verification run is recorded in M-080.
 
 **Still open:** direct official OGD/LGD ULB export/API and public redistribution terms; evidence-based resolution of all exception records; GeoNames/municipal reconciliation; owner approval of selector behavior; per-service operational coverage and explicit package acceptance. Documentation remains 70% provisional; overall project remains 10% provisional.
+
+
+## 12. Current-state reconciliation — Milestone 81 (2026-12-26)
+
+The active owner-input state is OI-00 RESOLVED; OI-01, OI-02 and OI-03 PARTIALLY RESOLVED; OI-04–OI-11 OPEN. The India/International selector scope and the 25 owner-selected districts are already captured as owner-approved selection inputs. This is not approval of per-service operating coverage. The current project summary, cross-document audit, roadmap and revision ledgers have been reconciled to this state. Historical milestone wording is retained as history.
+
+The Documentation estimate is 71% provisional: semantic review 100% (40-point contribution), cross-document consistency/traceability 84% (21-point contribution), owner requirements/business-input capture 20% (5-point contribution), and final verification/explicit package acceptance 50% (5-point contribution). Owner decisions and explicit package acceptance remain outstanding.

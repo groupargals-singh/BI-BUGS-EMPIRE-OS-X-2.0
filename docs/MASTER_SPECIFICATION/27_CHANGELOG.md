@@ -200,3 +200,11 @@ These entries describe source-control changes only. They do not claim a released
 - Enumerated 12 district codes/92 coverage rows absent from the current direct LGD hierarchy, 29 current official districts without a coverage row, 60 coverage-only ULB codes and 12 master-only ULB codes. No district IDs inferred.
 - Added importer, deterministic crosswalk builder, strict validator, tests, source manifests and checksums. ULB archive is third-party source-derived, not a direct OGD download. No service coverage or public display approval.
 - Commit `fa5120a2e75577c9bd75d5386cbfad1dfe826d20` (`Import LGD ULB coverage and reconcile districts`) pushed to `origin/main`; exact local/remote `main` hash verified after fetch.
+
+
+## 33. Current-state owner-input and location-gate reconciliation — 2026-12-26
+
+- Reconciled current owner-input status across the progress tracker, cross-document audit, completion matrix and roadmap: OI-00 resolved; OI-01–OI-03 partially resolved; OI-04–OI-11 open. Historical milestone entries remain unchanged.
+- Corrected stale present-tense references that still listed selector approval as pending. The approved selector and 25 owner-selected districts remain separate from actual service-by-district coverage.
+- Updated Documentation Completion Matrix cross-document workstream to 84% and Documentation Phase estimate to 71%, with explicit evidence and remaining gates.
+- Documentation/project-control only; no service, customer workflow, privacy policy, hosting choice, release or production capability is approved.
