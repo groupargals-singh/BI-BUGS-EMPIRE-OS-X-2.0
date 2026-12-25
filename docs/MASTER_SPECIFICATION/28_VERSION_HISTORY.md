@@ -249,4 +249,4 @@ No software release is declared by these commits. Recheck Git history, remote ta
 
 - Added `scripts/audit_location_crosswalk_gaps.py`, two focused unit tests, and `data/LOCATION_CROSSWALK_GAP_AUDIT.csv`.
 - Inventory groups 119,416 unmatched GeoNames records into 265 admin2 combinations; it does not infer LGD district mappings.
-- Classification: documentation/data-governance tooling only. No software version, release artifact, deployment or service coverage claim is created.
+- Classification: documentation/data-governance tooling only. No software version, release artifact, deployment or service coverage claim is created. Commit `ff61c3491a495afc2eae711e80bc100fefbe2476` pushed to `origin/main`; local/remote `main` verified equal.
