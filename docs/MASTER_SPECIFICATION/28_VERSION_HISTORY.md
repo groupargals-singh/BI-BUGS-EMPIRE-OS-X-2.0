@@ -268,3 +268,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Cross-document consistency/traceability workstream is provisionally 84%; Documentation Phase is 71% under the published weighted rubric. Owner decisions and explicit package acceptance remain pending.
 - Classification: documentation/project-control only; not a product release, deployment or owner acceptance.
 - Commit `0028c16fbd30cac8def2e70c7feda9090df5a5ae` (`Reconcile owner inputs and documentation status`) pushed to `origin/main`; exact remote `main` hash verified. A final ledger synchronization update follows.
+
+
+## 34. GeoNames/LGD exact-match candidate inventory — 2026-12-26
+
+- Added `scripts/suggest_geonames_lgd_crosswalk_candidates.py`, focused tests and `LOCATION_CROSSWALK_CANDIDATES.csv`.
+- Strict normalized exact name-and-State matching produced 48 unique candidates, 217 no-exact-match groups and zero ambiguous groups. Candidate LGD codes are suggestions only; none are assigned to the source GeoNames data.
+- Classification: documentation/data-governance review tooling only. The district crosswalk remains unresolved pending authoritative review; no service coverage or product feature is approved.

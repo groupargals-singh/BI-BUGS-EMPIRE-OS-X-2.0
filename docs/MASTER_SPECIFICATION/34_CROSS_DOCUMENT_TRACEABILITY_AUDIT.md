@@ -369,3 +369,12 @@ A cross-document check compared the canonical OI register in Specification 32 wi
 **Location gate correction:** Owner selector approval is no longer listed as an open item. Remaining location work is direct official ULB data acquisition and source-term review, the 12 unmatched district codes/92 coverage rows, 29 current districts without a coverage row in the pinned snapshot, 60 coverage-only and 12 master-only ULB codes, GeoNames district-parent reconciliation (119,416 unmatched records grouped into 265 admin2 combinations), and per-service coverage evidence/approval. No mapping or service availability is inferred.
 
 **Disposition:** This closes a current-state summary/traceability inconsistency. It does not close the substantive owner-input findings, populate speculative registries, approve the proposed first-release scope, or authorize product coding. Cross-document consistency/traceability is provisionally 84%; explicit owner review and requirement-level traceability remain open.
+
+
+## 23. GeoNames/LGD exact-match candidate inventory — 2026-12-26 (M-082)
+
+A deterministic review utility now compares the 265 GeoNames admin2 groups from the unmatched-place audit with the current direct LGD district list. Matching is deliberately strict: normalized exact State/UT name plus normalized exact district name, with only Unicode accent/punctuation normalization and generic `District` label removal.
+
+**Result:** 48 unique exact name-and-State candidates, 217 groups with no exact candidate, and zero ambiguous candidates. Candidate codes are stored only as suggestions in `LOCATION_CROSSWALK_CANDIDATES.csv`; the source GeoNames records are not changed and all 119,416 places remain without an assigned LGD district code. Four focused tests cover normalization, unique match, state mismatch and ambiguous-match behavior.
+
+**Disposition:** This is a reproducible review aid, not a resolved crosswalk. Each candidate requires independent authoritative verification before assignment. The remaining groups, official ULB source acquisition/terms, ULB exceptions and per-service coverage remain open. Documentation remains 71% provisional.

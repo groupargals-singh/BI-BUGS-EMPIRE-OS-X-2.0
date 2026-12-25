@@ -23,7 +23,7 @@ NOT VERIFIED — development preview only; no domain, hosting, or deployment evi
 
 **Current Priority (2026-12-26):**
 
-Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot and pinned source-derived LGD ULB/coverage snapshot are imported and validated, with explicit unresolved exceptions; direct official ULB acquisition, source-term review and GeoNames district reconciliation remain open. Owner-input status is now reconciled: OI-00 (new website build) is resolved; OI-01 (identity/brand), OI-02 (service catalogue), and OI-03 (selector scope, selected areas and supplied contacts/address) are partially resolved; OI-04–OI-11 remain open for exact customer-journey, privacy, staff, sitemap/content, design/accessibility, hosting, operations and acceptance decisions. The consolidated conservative first-release proposal is recorded in Specification 32 Section 17 but is not owner-approved. The active work is closing internally controllable traceability/data/documentation tasks, converting only approved decisions into testable requirements, final verification, and explicit owner acceptance. Do not start new product coding before the documentation gate is accepted.
+Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot and pinned source-derived LGD ULB/coverage snapshot are imported and validated, with explicit unresolved exceptions; direct official ULB acquisition and source-term review remain open; a strict GeoNames/LGD candidate audit now proposes 48 exact name-and-State candidates for review while all 119,416 place records remain unassigned. Owner-input status is now reconciled: OI-00 (new website build) is resolved; OI-01 (identity/brand), OI-02 (service catalogue), and OI-03 (selector scope, selected areas and supplied contacts/address) are partially resolved; OI-04–OI-11 remain open for exact customer-journey, privacy, staff, sitemap/content, design/accessibility, hosting, operations and acceptance decisions. The consolidated conservative first-release proposal is recorded in Specification 32 Section 17 but is not owner-approved. The active work is closing internally controllable traceability/data/documentation tasks, converting only approved decisions into testable requirements, final verification, and explicit owner acceptance. Do not start new product coding before the documentation gate is accepted.
 
 **Current Workflow:**
 
@@ -1716,3 +1716,19 @@ f0ce9b4 Create master specification index
 **Progress:** Cross-document consistency/traceability workstream provisionally increases from 80% to 84% based on this verified current-state reconciliation. Documentation Phase 1 recalculates from 70% to 71%; owner-input completion remains 20%, final verification/acceptance remains 50%, and overall project remains 10% provisional.
 
 **GitHub:** Commit `0028c16fbd30cac8def2e70c7feda9090df5a5ae` (`Reconcile owner inputs and documentation status`) pushed to `origin/main`; fetch verified local and remote `main` at the exact same hash; working tree clean at the first synchronization check.
+
+
+## M-082 — GeoNames/LGD exact-match district candidate inventory — 2026-12-26
+
+**Status:** COMPLETE — CANDIDATE REPORT GENERATED AND STRICTLY VERIFIED; NO DISTRICT IDS ASSIGNED
+
+**Completed:** Added a deterministic candidate generator comparing 265 unmatched GeoNames admin2 groups with the direct LGD district catalogue. Matching requires exact normalized State/UT and district names after Unicode accent/punctuation normalization and removal of generic `District` labels. No fuzzy matching, geographic proximity, state aliases or inferred assignments are used.
+
+**Measured:** 48 groups have one unique exact name-and-State candidate; 217 have no exact candidate; zero are ambiguous. These are review suggestions only. No source GeoNames row was modified; all 119,416 place records remain without an assigned LGD district code.
+
+**Created:** `scripts/suggest_geonames_lgd_crosswalk_candidates.py`, `testing/test_suggest_geonames_lgd_crosswalk_candidates.py`, and `docs/MASTER_SPECIFICATION/data/LOCATION_CROSSWALK_CANDIDATES.csv`. Four focused tests pass.
+
+**Boundary:** The 48 suggestions require independent authoritative verification before use. The 217 unmatched groups, all source records, official ULB acquisition, ULB exceptions and service-by-district coverage remain open. No location is activated for service delivery.
+
+**Verification (2026-12-26):** Focused candidate tests PASS (4/4); full project test suite PASS (46/46); lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate PASS; service catalogue PASS (71/71); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); LGD ULB validator PASS (5,050 master rows, 35,416 coverage rows, 5,136 pairs and all exception counts retained); candidate report regenerated with 48 unique exact candidates, 217 no-exact-match groups and zero ambiguous; Node syntax PASS; Python compileall PASS; Markdown integrity PASS (64 files, zero broken links/fences); `git diff --check` PASS.
+**Progress:** Documentation remains 71% provisional; this advances the location-data work but does not close the weighted owner-input, requirement-traceability or package-acceptance gates.

@@ -209,3 +209,10 @@ These entries describe source-control changes only. They do not claim a released
 - Updated Documentation Completion Matrix cross-document workstream to 84% and Documentation Phase estimate to 71%, with explicit evidence and remaining gates.
 - Documentation/project-control only; no service, customer workflow, privacy policy, hosting choice, release or production capability is approved.
 - Commit `0028c16fbd30cac8def2e70c7feda9090df5a5ae` (`Reconcile owner inputs and documentation status`) pushed to `origin/main`; exact remote `main` hash verified. Final ledger synchronization follows.
+
+
+## 34. GeoNames/LGD exact-match candidate inventory — 2026-12-26
+
+- Added deterministic strict exact normalized State/UT and district-name candidate generation; no fuzzy matching or automatic assignment.
+- Generated 265 review rows: 48 unique candidates, 217 without exact candidates, zero ambiguous. All 119,416 source GeoNames place records remain unassigned.
+- Added four focused tests and documented the report and evidence boundary. Documentation remains 71% provisional; owner/coverage and package acceptance gates remain open.

@@ -72,3 +72,6 @@ Documentation Phase 1 remains active; the latest reconciled estimate is 71% prov
 
 
 **Current-state reconciliation — 2026-12-26 (M-081):** Corrected live owner-input summaries to OI-00 resolved; OI-01–OI-03 partially resolved; OI-04–OI-11 open. The India/International selector and 25 selected districts are approved as selector inputs, not as per-service coverage. Remaining location work is official ULB acquisition/source terms, unresolved district/ULB exceptions, GeoNames district reconciliation and service-specific coverage evidence. Documentation Phase 1 is 71% provisional after the cross-document status reconciliation; owner acceptance remains pending.
+
+
+**GeoNames/LGD candidate audit — 2026-12-26 (M-082):** Added a strict exact normalized State/UT + district-name candidate report for the 265 unmatched GeoNames admin2 groups: 48 unique candidates, 217 with no exact candidate, zero ambiguous. No IDs were assigned; all 119,416 source place records remain unresolved until independent authoritative review. Documentation remains 71% provisional.

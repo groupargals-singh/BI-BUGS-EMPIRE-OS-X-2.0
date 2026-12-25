@@ -151,3 +151,14 @@ Milestone 80 completes a reproducible import of the latest available 2026-12-08 
 **Created:** `scripts/import_lgd_ulb_reference_data.py`, `scripts/build_lgd_ulb_reference.py`, `scripts/validate_lgd_ulb_reference.py`, `testing/test_build_lgd_ulb_reference.py`, and the four versioned data/audit files listed in `data/README.md`.
 
 **Boundary:** The ULB source reports are a third-party archive of LGD source reports, not a direct OGD download. Unresolved district/ULB records are retained with explicit statuses; no code is inferred or discarded. The crosswalk describes administrative land-region coverage, not BI-BUGS service coverage, and does not itself authorize public display.
+
+
+## 12. GeoNames-to-LGD exact-match candidate review — 2026-12-26 (M-082)
+
+A reproducible candidate generator compares each of the 265 unmatched GeoNames admin2 groups with the current direct-LGD district catalogue. It normalizes Unicode accents, punctuation and generic `District` labels, then requires an exact normalized State/UT name and exact normalized district name. It does not use fuzzy similarity, geographic proximity, alternate-state aliases or inferred administrative relationships.
+
+**Measured candidate inventory:** 48 groups have one exact normalized name-and-State/UT match; 217 groups have no exact match under this deliberately strict rule; zero groups are ambiguous in the current snapshot. The 48 results are **candidates only**, not accepted mappings. The report stores the proposed LGD district code in a field explicitly named `candidate_lgd_district_code`; no `lgd_district_code` is assigned to the source GeoNames records. All 119,416 place records remain unresolved pending independent source-backed review.
+
+**Created:** `scripts/suggest_geonames_lgd_crosswalk_candidates.py`, `testing/test_suggest_geonames_lgd_crosswalk_candidates.py`, and `data/LOCATION_CROSSWALK_CANDIDATES.csv`. Run `python scripts/suggest_geonames_lgd_crosswalk_candidates.py` to regenerate the 265-row candidate inventory. Four focused tests cover accent/prefix normalization, unique exact matches, state mismatch rejection, and ambiguous matches.
+
+**Acceptance boundary:** This reduces manual review effort but does not close the district-parent crosswalk gate, prove municipal boundaries, authorize service coverage, or replace official LGD ULB acquisition. A candidate must be independently checked against an authoritative administrative source before any canonical location data is changed.
