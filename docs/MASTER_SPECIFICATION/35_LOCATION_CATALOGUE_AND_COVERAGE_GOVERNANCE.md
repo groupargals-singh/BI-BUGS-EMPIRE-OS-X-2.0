@@ -162,3 +162,18 @@ A reproducible candidate generator compares each of the 265 unmatched GeoNames a
 **Created:** `scripts/suggest_geonames_lgd_crosswalk_candidates.py`, `testing/test_suggest_geonames_lgd_crosswalk_candidates.py`, and `data/LOCATION_CROSSWALK_CANDIDATES.csv`. Run `python scripts/suggest_geonames_lgd_crosswalk_candidates.py` to regenerate the 265-row candidate inventory. Four focused tests cover accent/prefix normalization, unique exact matches, state mismatch rejection, and ambiguous matches.
 
 **Acceptance boundary:** This reduces manual review effort but does not close the district-parent crosswalk gate, prove municipal boundaries, authorize service coverage, or replace official LGD ULB acquisition. A candidate must be independently checked against an authoritative administrative source before any canonical location data is changed.
+
+
+## 13. Official OGD LGD Local Bodies API acquisition — 2026-12-26 (M-083)
+
+The official OGD resource page for **Local Government Directory (LGD) - Local Bodies** exposes resource UUID 1a6c26ed-d67c-40ea-aa20-d38d35f341a5 and API endpoint https://api.data.gov.in/resource/1a6c26ed-d67c-40ea-aa20-d38d35f341a5. Its API metadata was retrieved on 2026-12-26 and reported source update timestamp 2026-12-25T06:05:37Z, 353,197 total records, and 15 fields. The first 10,000-row page was retrieved and parsed successfully. The fields include State and local-body codes/names, localBodyTypeName, coverage entity code/name/type and coverage type.
+
+**Critical interpretation:** 353,197 is the total row count of the combined local-government/coverage resource, not the count of urban local bodies. The first page contains District Panchayat, Village Panchayat, Intermediate Panchayat and urban types; all types must be counted and filtered independently. The OGD API page's updated_date is the resource metadata timestamp, not proof that every underlying entity was individually updated on that date.
+
+**Bulk acquisition attempt:** The API's page-embedded key allowed the first 10,000 rows, but later paginated requests timed out or returned HTTP 502, and the limit=all export also returned HTTP 502. No incomplete output is retained. A reproducible importer and five focused tests have been added. It requires a registered data.gov.in API key via DATA_GOV_IN_API_KEY; the key is never committed, printed or written into the manifest. The importer uses 10,000-row pages, retries transient failures, checks stable total/update metadata, writes to a temporary file and atomically publishes the snapshot only after all rows are received.
+
+**Licence review:** The OGD resource page links the Government Open Data License-India. That licence permits lawful commercial and non-commercial use of shareable data subject to attribution, non-endorsement, no-warranty/continuity terms and exclusions (including personal/sensitive data, unauthorized material, provider logos, crests and official symbols). A dataset-level licence field must be confirmed before BI-BUGS publicly redistributes the derived dataset. Suggested attribution and limitations are recorded in data/README.md; no government endorsement is implied.
+
+**Created:** scripts/import_official_ogd_lgd_local_bodies.py and testing/test_import_official_ogd_lgd_local_bodies.py. The official resource metadata and acquisition status are recorded in data/LOCATION_DATA_SOURCE_MANIFEST.json.
+
+**Still open:** Complete API pagination using a registered key; verify all 353,197 records; derive the exact urban-only unique ULB master and coverage associations; reconcile it against the 2026-12-08 third-party snapshot; and resolve the existing exception set. No new official full-data snapshot has been committed and no service coverage is inferred.

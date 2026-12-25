@@ -1734,3 +1734,17 @@ f0ce9b4 Create master specification index
 **Progress:** Documentation remains 71% provisional; this advances the location-data work but does not close the weighted owner-input, requirement-traceability or package-acceptance gates.
 
 **GitHub:** Commit `ea37f48c055706976cc0f9e404a84e90c765c65e` (`Generate GeoNames LGD district match candidates`) pushed to `origin/main`; fetch verified local and remote `main` at the exact same hash; working tree clean at the first synchronization check.
+
+
+## M-083 — Official OGD LGD Local Bodies API discovery and safe importer — 2026-12-26
+
+**Status:** PARTIALLY COMPLETE — OFFICIAL RESOURCE VERIFIED; FULL BULK SNAPSHOT BLOCKED ON REGISTERED API KEY
+
+**Completed:** Located the official Ministry of Panchayati Raj OGD Local Bodies resource, resource UUID 1a6c26ed-d67c-40ea-aa20-d38d35f341a5, API endpoint, 15 field definitions, source update timestamp 2026-12-25T06:05:37Z and declared total 353,197 records. Successfully retrieved and parsed the first 10,000-row page. Confirmed this is a mixed rural/urban local-body and coverage dataset, not 353,197 urban bodies.
+
+**Acquisition limitation:** Subsequent paginated calls using the page-embedded API key timed out or returned HTTP 502; limit=all also returned HTTP 502. Partial output was deleted. A registered data.gov.in API key is required to complete the full import reliably. No API key is stored in Git or in the source manifest.
+
+**Created:** scripts/import_official_ogd_lgd_local_bodies.py (10,000-row pagination, retries, stable metadata checks, atomic complete-file publication, progress reporting, checksum and manifest; key supplied only by environment) and testing/test_import_official_ogd_lgd_local_bodies.py (five focused tests). Added official resource metadata, licence conditions and attribution guidance to the location source manifest and documentation.
+
+**Verification (2026-12-26):** Focused importer tests PASS (5/5); full project suite PASS (51/51); lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate PASS; service catalogue PASS (71/71); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); LGD ULB validator PASS (5,050 master rows, 35,416 coverage rows, 5,136 pairs and all exception counts retained); Node syntax PASS; Python compileall PASS; Markdown integrity PASS (64 files, zero broken links/fences); git diff --check PASS.
+**Progress:** Documentation Phase remains 71% provisional. This milestone advances official-source discovery and reproducible tooling but cannot close official ULB acquisition or owner acceptance until the full dataset is imported and reconciled.

@@ -75,3 +75,6 @@ Documentation Phase 1 remains active; the latest reconciled estimate is 71% prov
 
 
 **GeoNames/LGD candidate audit — 2026-12-26 (M-082):** Added a strict exact normalized State/UT + district-name candidate report for the 265 unmatched GeoNames admin2 groups: 48 unique candidates, 217 with no exact candidate, zero ambiguous. No IDs were assigned; all 119,416 source place records remain unresolved until independent authoritative review. Documentation remains 71% provisional.
+
+
+**Official OGD LGD API — 2026-12-26 (M-083):** Verified resource UUID, 15 fields, 353,197 mixed records, 2026-12-25 update timestamp and first 10,000 records. Full paginated export is pending a registered data.gov.in API key because page-embedded key requests time out/return 502. A safe importer and five tests are added. Documentation remains 71% provisional.

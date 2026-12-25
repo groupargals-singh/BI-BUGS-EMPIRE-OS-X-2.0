@@ -216,3 +216,11 @@ These entries describe source-control changes only. They do not claim a released
 - Added deterministic strict exact normalized State/UT and district-name candidate generation; no fuzzy matching or automatic assignment.
 - Generated 265 review rows: 48 unique candidates, 217 without exact candidates, zero ambiguous. All 119,416 source GeoNames place records remain unassigned.
 - Added four focused tests and documented the report and evidence boundary. Documentation remains 71% provisional; owner/coverage and package acceptance gates remain open.
+
+
+## 35. Official OGD LGD Local Bodies API discovery — 2026-12-26
+
+- Verified official OGD Local Bodies resource UUID, API endpoint, 15 fields, 353,197 mixed records and 2026-12-25 update timestamp; successfully retrieved first 10,000 records.
+- Added safe paginated importer with retries, atomic output, stable metadata checks and no credential persistence; added five tests.
+- Full bulk acquisition remains blocked by page-key timeouts/HTTP 502; a registered data.gov.in API key is required. No partial snapshot was retained.
+- Added OGD licence conditions and attribution guidance; Documentation remains 71% provisional.

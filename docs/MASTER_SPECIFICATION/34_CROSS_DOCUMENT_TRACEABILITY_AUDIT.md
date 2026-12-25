@@ -378,3 +378,10 @@ A deterministic review utility now compares the 265 GeoNames admin2 groups from 
 **Result:** 48 unique exact name-and-State candidates, 217 groups with no exact candidate, and zero ambiguous candidates. Candidate codes are stored only as suggestions in `LOCATION_CROSSWALK_CANDIDATES.csv`; the source GeoNames records are not changed and all 119,416 places remain without an assigned LGD district code. Four focused tests cover normalization, unique match, state mismatch and ambiguous-match behavior.
 
 **Disposition:** This is a reproducible review aid, not a resolved crosswalk. Each candidate requires independent authoritative verification before assignment. The remaining groups, official ULB source acquisition/terms, ULB exceptions and per-service coverage remain open. Documentation remains 71% provisional.
+
+
+## 24. Official OGD LGD Local Bodies API source verification — 2026-12-26 (M-083)
+
+The official OGD resource page identifies Ministry of Panchayati Raj's LGD Local Bodies resource UUID 1a6c26ed-d67c-40ea-aa20-d38d35f341a5. API metadata returned 353,197 mixed local-body/coverage records, 15 fields and updated_date=2026-12-25T06:05:37Z; the first 10,000-row page was retrieved. This is not an urban-only count. Further pages timed out or returned HTTP 502 with the page-embedded API key, so the full snapshot remains blocked pending a registered data.gov.in API key.
+
+A safe paginated importer and five focused tests were added. It never stores or prints the API key, rejects inconsistent totals/timestamps, and publishes the compressed output only after complete retrieval. OGD licence and attribution conditions are recorded in the location data README. Documentation remains 71% provisional; no service coverage or product coding is approved.

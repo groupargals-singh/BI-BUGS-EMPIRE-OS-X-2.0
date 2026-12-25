@@ -276,3 +276,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Strict normalized exact name-and-State matching produced 48 unique candidates, 217 no-exact-match groups and zero ambiguous groups. Candidate LGD codes are suggestions only; none are assigned to the source GeoNames data.
 - Classification: documentation/data-governance review tooling only. The district crosswalk remains unresolved pending authoritative review; no service coverage or product feature is approved.
 - Commit `ea37f48c055706976cc0f9e404a84e90c765c65e` (`Generate GeoNames LGD district match candidates`) pushed to `origin/main`; exact remote `main` hash verified. A final ledger synchronization update follows.
+
+
+## 35. Official OGD LGD Local Bodies API discovery — 2026-12-26
+
+- Added official OGD resource metadata, source/licence notes, paginated importer and focused tests.
+- Verified first 10,000 records from the 353,197-row mixed local-body/coverage resource. Full snapshot not yet imported because page-embedded key requests time out/return HTTP 502; registered API key required.
+- Classification: documentation and source-acquisition tooling only; not a product release, not owner acceptance, and not evidence of BI-BUGS service coverage.

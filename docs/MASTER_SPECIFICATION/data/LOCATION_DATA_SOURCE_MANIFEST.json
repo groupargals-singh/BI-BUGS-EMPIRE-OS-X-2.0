@@ -116,6 +116,36 @@
       "official_ogd_resource": "https://data.gov.in/resource/local-government-directory-lgd-local-bodies",
       "license": "Official OGD resource metadata is published under Government Open Data License-India; third-party archive bundle rights/terms and current status require separate review before public display or redistribution.",
       "role": "Reference-only ULB master and ULB-to-land-region coverage source snapshots; current State/UT/district validation is against direct official LGD records."
+    },
+    {
+      "name": "Local Government Directory (LGD) - Local Bodies (official OGD API)",
+      "publisher": "Ministry of Panchayati Raj, Government of India",
+      "url": "https://www.data.gov.in/resource/local-government-directory-lgd-local-bodies",
+      "catalogue_url": "https://www.data.gov.in/catalog/local-government-directory-lgd",
+      "resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+      "api_endpoint": "https://api.data.gov.in/resource/1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+      "observed_updated_date": "2026-12-25T06:05:37Z",
+      "observed_total_records": 353197,
+      "fields": [
+        "stateCode",
+        "stateNameEnglish",
+        "stateNameLocal",
+        "stateCensus2011Code",
+        "localBodyCode",
+        "localBodyNameEnglish",
+        "localBodyNameLocal",
+        "localBodyCensus2011Code",
+        "localBodyTypeCode",
+        "localBodyTypeName",
+        "entityCode",
+        "entityName",
+        "entityType",
+        "coverageType",
+        "date_updated"
+      ],
+      "license": "OGD platform links the Government Open Data License-India; comply with attribution, non-endorsement, no-warranty and exclusions. Confirm resource-specific licence metadata before redistribution.",
+      "acquisition_status": "API resource metadata and first 10,000-row page verified; bulk retrieval with the page-embedded API key encountered request timeouts/502. Full pinned snapshot awaits a registered data.gov.in API key.",
+      "role": "Official OGD resource for local-body master and land-region coverage associations; includes rural and urban local-body types and must be type-filtered before ULB analysis."
     }
   ],
   "critical_boundaries": [
