@@ -258,3 +258,4 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Refreshed direct LGD State/UT and district reference data on 2026-12-25.
 - Added deterministic import/build/strict validation scripts and tests; 12 district codes/92 coverage rows, 29 current official districts without a coverage row, 60 coverage-only ULB codes and 12 master-only ULB codes remain explicit unresolved exceptions.
 - Classification: documentation/reference-data only. Third-party archive is not a direct OGD download; no service coverage, website implementation, software release or deployment is claimed.
+- Commit `fa5120a2e75577c9bd75d5386cbfad1dfe826d20` (`Import LGD ULB coverage and reconcile districts`) pushed to `origin/main`; exact local/remote `main` hash verified after fetch.

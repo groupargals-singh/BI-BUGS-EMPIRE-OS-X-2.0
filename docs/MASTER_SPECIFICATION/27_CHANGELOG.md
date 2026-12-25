@@ -199,3 +199,4 @@ These entries describe source-control changes only. They do not claim a released
 - Imported pinned 2026-12-08 source-derived ULB and coverage archives: 5,050 master records, 35,416 coverage rows and 5,136 ULB/district pairs.
 - Enumerated 12 district codes/92 coverage rows absent from the current direct LGD hierarchy, 29 current official districts without a coverage row, 60 coverage-only ULB codes and 12 master-only ULB codes. No district IDs inferred.
 - Added importer, deterministic crosswalk builder, strict validator, tests, source manifests and checksums. ULB archive is third-party source-derived, not a direct OGD download. No service coverage or public display approval.
+- Commit `fa5120a2e75577c9bd75d5386cbfad1dfe826d20` (`Import LGD ULB coverage and reconcile districts`) pushed to `origin/main`; exact local/remote `main` hash verified after fetch.
