@@ -119,3 +119,13 @@ The OGD resource metadata describes a monthly updated local-body dataset, last s
 **Acquisition result:** Source discovery is complete, but no verified ULB export file has yet been retrieved/imported into this repository. The publicly visible OGD metadata lists state/local-body codes but does not, in the retrieved metadata alone, establish a complete verified schema for local-body names, type, district parent, effective dates and status. Therefore no count, completeness claim, city-to-ULB crosswalk or ULB dataset checksum is asserted here. Do not substitute third-party mirrors or bypass CAPTCHA/access controls. The next valid acquisition step is an official state-filtered OGD/LGD export or an officially documented open API with terms and complete schema; validate the raw export and reconcile it against GeoNames before import.
 
 This closes the source-discovery subtask only. The official ULB data import/reconciliation, unresolved place-to-district mapping review and owner selector approval remain open.
+
+## 10. Unmatched GeoNames-to-LGD district crosswalk audit — 2026-12-25
+
+A reproducible read-only audit utility now inventories every GeoNames populated-place row whose `lgd_district_code` is blank. It creates `data/LOCATION_CROSSWALK_GAP_AUDIT.csv`, grouped by GeoNames State/UT label, GeoNames admin2 code/name and feature-code counts. Each group is explicitly marked `UNRESOLVED_REVIEW_REQUIRED`.
+
+**Snapshot findings:** 119,416 of 549,031 place records have no LGD district crosswalk; 119,380 have a State/UT crosswalk only and 36 lack both State/UT and district crosswalks. The unmatched rows group into 265 distinct GeoNames admin2 combinations. These are review groups, not 265 confirmed missing districts: GeoNames admin2 labels/codes are not LGD district identifiers and may represent divisions, legacy names, renamed districts or other administrative groupings.
+
+**Created:** `scripts/audit_location_crosswalk_gaps.py`, `testing/test_audit_location_crosswalk_gaps.py`, and the generated CSV report. Run `python scripts/audit_location_crosswalk_gaps.py` to regenerate it from the versioned GeoNames snapshot.
+
+**Safety boundary:** The audit does not fuzzy-match, assign, or infer any LGD district code. Do not resolve rows automatically from similar names. Any future mapping requires a source-backed, reviewed crosswalk and explicit evidence. The 119,416 rows remain unresolved; the official LGD ULB export/city cross-check and owner approval also remain open.

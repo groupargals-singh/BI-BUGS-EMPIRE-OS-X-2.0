@@ -244,3 +244,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Recorded official OGD/LGD Local Bodies source discovery in Specification 35 Section 9; no verified ULB export/import is claimed.
 - Commit `a49701930e20c33d2786a3056aaddec99c5b2848` (`Consolidate documentation owner review decisions`) pushed to `origin/main`; exact remote hash verified after fetch.
 - Classification: documentation/project-control only; no product feature, software release, or deployment. Final synchronization revision follows.
+
+## 31. Location crosswalk gap inventory — 2026-12-25
+
+- Added `scripts/audit_location_crosswalk_gaps.py`, two focused unit tests, and `data/LOCATION_CROSSWALK_GAP_AUDIT.csv`.
+- Inventory groups 119,416 unmatched GeoNames records into 265 admin2 combinations; it does not infer LGD district mappings.
+- Classification: documentation/data-governance tooling only. No software version, release artifact, deployment or service coverage claim is created.

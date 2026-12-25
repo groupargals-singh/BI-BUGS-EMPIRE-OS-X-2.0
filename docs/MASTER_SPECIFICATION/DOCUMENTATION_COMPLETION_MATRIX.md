@@ -61,7 +61,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | 32 | Website Discovery Workbook | REVIEWED — OWNER INPUT REQUIRED (Milestone 55) | Fill and approve the remaining owner-input groups; source route alone is not full approval |
 | 33 | Lifecycle Status Standard | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 55) | Owner acceptance; strict audit validates metadata only, not semantic approval |
 | 34 | Cross-Document Traceability Audit | REVIEWED — FINDING DISPOSITIONS AND INTERNAL/OWNER GATES RECONCILED (Milestones 62–67) | F-02 remains requirements-gated; F-05 remains blocked by owner inputs and implementation; F-04/F-07–F-11 are monitor items; owner disposition/acceptance pending |
-| 35 | Location Catalogue and Coverage Governance | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 76–77) | LGD ULB/official city cross-check; unresolved place-to-district crosswalks where required; owner approval of selector behavior; per-service coverage approvals |
+| 35 | Location Catalogue and Coverage Governance | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 76–79) | Official LGD ULB/city cross-check; source-backed resolution only for any district parent required by the selector; owner approval of selector behavior; per-service coverage approvals |
 | 99 | Project Progress Tracker | REVIEWED — CURRENT SNAPSHOT RECONCILED (Milestones 61–64) | Maintain current snapshot and dated milestone history; update only from verified evidence |
 
 ## 4. Cross-document and registry completion gates

@@ -185,3 +185,9 @@ These entries describe source-control changes only. They do not claim a released
 - Identified the official OGD Platform India LGD Local Bodies resource and Ministry LGD overview; documented that a verified ULB export/schema has not yet been retrieved and imported.
 - Updated Specification 35, the cross-document audit, completion matrix and roadmap. Documentation progress remains 70% provisional; no software release or production change.
 - Documentation revision `a49701930e20c33d2786a3056aaddec99c5b2848` pushed to `origin/main`; exact remote hash verified after fetch.
+
+## Unreleased — 2026-12-25 — Location crosswalk gap audit (documentation/data control only)
+
+- Added a reproducible audit utility and CSV inventory for GeoNames populated-place records without an LGD district crosswalk.
+- Snapshot result: 119,416 unmatched records across 265 GeoNames admin2 groups; 119,380 state-only and 36 without a State/UT mapping.
+- No district IDs are inferred or assigned. Official LGD ULB/city cross-check and source-backed mapping review remain open. No website feature, software release or production change.

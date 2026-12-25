@@ -64,3 +64,5 @@ Documentation Phase 1 remains active at 70% provisional. The specification-by-sp
 
 
 **Owner-review consolidation — 2026-11-23 (M-078):** Specification 32 Section 17 now contains one conservative first-release proposal covering OI-01–OI-11, so the owner can review a coherent baseline instead of receiving repeated fragmented questions. All proposed choices remain unapproved until explicitly accepted or edited. Specification 35 Section 9 records discovery of the official OGD/LGD Local Bodies resource; a verified ULB export/import and cross-check remain open. Documentation remains 70% provisional; no product coding begins before owner acceptance.
+
+**Location crosswalk gap audit — 2026-12-25 (M-079):** Added a reproducible, non-authoritative inventory of 119,416 GeoNames records lacking an LGD district crosswalk, grouped into 265 GeoNames admin2 combinations. The report deliberately assigns no district IDs. The remaining official LGD ULB/city cross-check, source-backed mapping review where required, owner decisions and explicit documentation acceptance remain open. Documentation remains 70% provisional; no product coding begins before acceptance.

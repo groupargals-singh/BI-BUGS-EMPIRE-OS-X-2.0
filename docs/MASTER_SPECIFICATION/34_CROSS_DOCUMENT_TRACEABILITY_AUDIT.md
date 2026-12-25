@@ -337,3 +337,11 @@ A verification pass found that current lifecycle headers for Specifications 01�
 **Geographic source follow-up:** Identified the official OGD Platform India LGD Local Bodies resource and Ministry LGD overview. The official source includes urban local-government categories, but no verified export/schema sufficient for an auditable ULB import was retrieved in this milestone. Specification 35 records the source and the exact acquisition limitation. No third-party mirror or access-control bypass is used.
 
 **Remaining:** OI-01–OI-11 owner dispositions; per-service evidence and approvals for all 71 candidates; official ULB export and reconciliation; district-parent crosswalk review where required; final verification and explicit owner package acceptance. The 70% provisional documentation estimate remains unchanged. No product coding is authorized before the documentation gate is accepted.
+
+## 14. GeoNames district-crosswalk gap inventory — 2026-12-25
+
+**Completed:** Added a deterministic audit utility and generated report for the imported GeoNames snapshot. It identifies 119,416 records without an LGD district code, grouped into 265 GeoNames admin2 combinations; 119,380 retain a State/UT mapping and 36 do not.
+
+**Disposition:** This is a transparent gap inventory, not a reconciliation. GeoNames admin2 identifiers/names are not LGD district identifiers; no fuzzy match or inferred assignment is accepted. The gaps remain unresolved pending a source-backed crosswalk where a district parent is actually required. The official LGD ULB export/city cross-check also remains open.
+
+**Verification boundary:** Two focused unit tests verify grouping, counts and the prohibition on assigning district codes. Full repository verification and GitHub synchronization are recorded in Milestone 79. No product requirement, service availability, selector implementation or owner acceptance is created by this audit.

@@ -21,7 +21,7 @@ PARTIAL — first responsive static website frontend foundation implemented and 
 
 NOT VERIFIED — development preview only; no domain, hosting, or deployment evidence.
 
-**Current Priority (2026-11-23):**
+**Current Priority (2026-12-25):**
 
 Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot is imported and validated, with explicit city/ULB and coverage limitations recorded. The internal documentation package is ready for owner review. The active work is owner discovery (OI-01–OI-11), conversion of approved decisions into traceable requirements, final verification, and explicit owner acceptance. Milestone 67 reconciles the audit conclusion, owner-input conversion rules, roadmap wording, and canonical revision ledgers. The new-build source decision is resolved; the remaining business inputs are not. Do not start new product coding before the documentation gate is accepted.
 
@@ -31,7 +31,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 
 ---
 
-# 2. MASTER SPECIFICATION STATUS — CURRENT SNAPSHOT 2026-11-23
+# 2. MASTER SPECIFICATION STATUS — CURRENT SNAPSHOT 2026-12-25
 
 | No. | Specification | Current document-review status | Remaining gate |
 |---:|---|---|---|
