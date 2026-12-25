@@ -275,3 +275,4 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Added `scripts/suggest_geonames_lgd_crosswalk_candidates.py`, focused tests and `LOCATION_CROSSWALK_CANDIDATES.csv`.
 - Strict normalized exact name-and-State matching produced 48 unique candidates, 217 no-exact-match groups and zero ambiguous groups. Candidate LGD codes are suggestions only; none are assigned to the source GeoNames data.
 - Classification: documentation/data-governance review tooling only. The district crosswalk remains unresolved pending authoritative review; no service coverage or product feature is approved.
+- Commit `ea37f48c055706976cc0f9e404a84e90c765c65e` (`Generate GeoNames LGD district match candidates`) pushed to `origin/main`; exact remote `main` hash verified. A final ledger synchronization update follows.
