@@ -224,3 +224,5 @@ These entries describe source-control changes only. They do not claim a released
 - Added safe paginated importer with retries, atomic output, stable metadata checks and no credential persistence; added five tests.
 - Full bulk acquisition remains blocked by page-key timeouts/HTTP 502; a registered data.gov.in API key is required. No partial snapshot was retained.
 - Added OGD licence conditions and attribution guidance; Documentation remains 71% provisional.
+
+- Commit `14ae95a013c9d280471417d17a5936c4bf65e86f` (`Add official OGD LGD API importer and source review`) pushed to `origin/main`; exact remote `main` hash verified. Final ledger synchronization follows.

@@ -283,3 +283,5 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Added official OGD resource metadata, source/licence notes, paginated importer and focused tests.
 - Verified first 10,000 records from the 353,197-row mixed local-body/coverage resource. Full snapshot not yet imported because page-embedded key requests time out/return HTTP 502; registered API key required.
 - Classification: documentation and source-acquisition tooling only; not a product release, not owner acceptance, and not evidence of BI-BUGS service coverage.
+
+- Commit `14ae95a013c9d280471417d17a5936c4bf65e86f` (`Add official OGD LGD API importer and source review`) pushed to `origin/main`; exact remote `main` hash verified. A final ledger synchronization update follows.
