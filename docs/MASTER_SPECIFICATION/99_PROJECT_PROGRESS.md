@@ -60,7 +60,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 | 22 | API REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified API contracts/endpoints |
 | 23 | DATABASE REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified application database/schema |
 | 24 | AI REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified AI runtime/capability |
-| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Ten canonical decisions DEC-BBE-001–010 are reconciled and checked by a read-only validator; owner schema acceptance and any runtime registry service remain pending |
+| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Eleven canonical decisions DEC-BBE-001–011 are reconciled and checked by a read-only validator; owner schema acceptance and any runtime registry service remain pending |
 | 26 | IDEA VAULT | REVIEWED — OWNER ACCEPTANCE PENDING | No verified idea inventory imported |
 | 27 | CHANGELOG | REVIEWED — OWNER ACCEPTANCE PENDING | Documentation changes recorded; software releases await approved artifacts |
 | 28 | VERSION HISTORY | REVIEWED — OWNER ACCEPTANCE PENDING | External/out-of-repository release history needs owner confirmation |

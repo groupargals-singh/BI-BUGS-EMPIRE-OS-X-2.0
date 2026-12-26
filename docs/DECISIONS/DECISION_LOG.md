@@ -206,3 +206,17 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Reversal conditions / review date:** Change only on explicit instruction from the project owner, subject to applicable legal requirements.
 - **Related records:** DEC-BBE-007, DEC-BBE-009; Specification 31 WREQ-CJ-002; Specification 32 OI-05/OI-06; Security and Database specifications.
 - **Reversal conditions:** Change only on explicit instruction from the project owner, subject to applicable legal requirements.
+
+
+## DEC-BBE-011 — Minimal first-release website scope: contact, address and previous-work record
+
+- **Status:** ACCEPTED — OWNER-DIRECTED SITEMAP SCOPE
+- **Options considered:** (1) Multi-page marketing/service site; (2) limited release with contact, address and previous-work record.
+- **Date:** 2026-12-27
+- **Owner / approver:** Project Owner.
+- **Evidence, assumptions, and uncertainty:** Owner instruction: only contact, address and previous work record. The previously approved enquiry-form presence remains part of Contact; data processing remains gated by OI-05.
+- **Decision and rationale:** Option 2 accepted. Do not add separate Home, About, service catalogue, service-area, FAQ, industry or staff pages unless the owner changes scope.
+- **Context and constraints:** This decision narrows the public content scope only; DEC-BBE-007 enquiry form presence remains part of Contact and privacy/security gates still apply. No portfolio content is authorized without evidence and publication permission.
+- **Consequences, risks, and alternatives rejected:** Previous-work entries must be genuine, supported by owner-provided evidence and approved for publication. Never invent clients, jobs, dates, locations, photos, outcomes or testimonials. Do not publish identifying customer material without permission.
+- **Related requirements, features, modules, commits, and tests:** DEC-BBE-002, DEC-BBE-007; Specification 32 OI-07. Scope decision only; no implementation claimed.
+- **Reversal conditions / review date:** Change only on explicit owner instruction.

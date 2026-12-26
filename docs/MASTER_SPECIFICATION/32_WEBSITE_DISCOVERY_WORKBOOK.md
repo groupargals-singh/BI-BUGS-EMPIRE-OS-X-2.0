@@ -334,24 +334,9 @@ The existence of a first-release enquiry form is owner-approved by DEC-BBE-007. 
 
 Apply least privilege. No staff account, permission, notification recipient, or workflow is assumed by this workbook.
 
-## 8. Candidate sitemap for owner review
+## 8. Owner-approved first-release sitemap — DEC-BBE-011
 
-The following is a discussion checklist, not an approved sitemap. Mark each row APPROVED, DEFERRED, or NOT_APPLICABLE.
-
-| Candidate page/area | Decision | Approved content source / notes |
-|---|---|---|
-| Home | UNKNOWN |  |
-| About the company | UNKNOWN |  |
-| Services overview | UNKNOWN |  |
-| Individual service details | UNKNOWN |  |
-| Service areas | UNKNOWN |  |
-| Pest/safety information or FAQs | UNKNOWN |  |
-| Contact / enquiry | UNKNOWN |  |
-| Privacy notice | UNKNOWN |  |
-| Terms / disclaimers | UNKNOWN |  |
-| Staff-only administration | UNKNOWN |  |
-
-Page labels and navigation must be finalized from approved content and user journeys, not copied blindly from this candidate list.
+Only three public content areas are approved: Contact (including the previously approved enquiry-form presence, subject to privacy/security gates); the owner-supplied business address; and Previous Work / Work Record containing only genuine completed work supported by owner-provided evidence and approved for publication. Do not add separate Home, About, Services, Service Areas, industry, FAQ or staff pages unless the owner changes scope. Never invent work examples or publish customer-identifying material without permission.
 
 ## 9. Design, accessibility, and language
 
@@ -443,7 +428,7 @@ This section is the concise working register for completing the open business de
 | OI-04 | Customer journey | First-release customer action; whether enquiry, callback, appointment, payment, account or channel handoff is in scope | WREQ for the owner-selected first-release customer action | PARTIALLY RESOLVED — enquiry form in addition to phone/email approved (DEC-BBE-007); callback, booking, payment, account and handoff remain unknown |
 | OI-05 | Customer data and privacy | Exact minimum fields, purpose, notice/consent, retention/deletion, access roles, exports and incident handling for the approved enquiry form | WREQ for approved data-purpose/privacy/retention controls | PARTIALLY RESOLVED — DEC-BBE-010 records owner preference for long-term enquiry retention with no automatic time-based deletion; privacy notice, lawful basis/consent where applicable, minimum fields, security, review/archive, legal/customer-rights exceptions and secure handling remain OPEN; real-data collection remains blocked |
 | OI-06 | Enquiry ownership and operations | Who receives/views enquiries, authorization, assignment, status transitions, response/escalation, audit history and account lifecycle | WREQ for approved enquiry authority and workflow | PARTIALLY RESOLVED — DEC-BBE-009 confirms the project owner is sole owner/founder and sole authorized enquiry handler; official company email bibugspest24@gmail.com is the sole designated destination. No other staff access or recipient. Detailed status/audit workflow and secure delivery remain subject to OI-05 and implementation gates |
-| OI-07 | Sitemap and content | Approved pages, page owner, source material, calls-to-action and legal notices | WREQ for approved sitemap/page/content requirements | OPEN — OWNER INPUT REQUIRED |
+| OI-07 | Sitemap and content | Approved pages, page owner, source material, calls-to-action and legal notices | WREQ for approved sitemap/page/content requirements | PARTIALLY RESOLVED — DEC-BBE-011 limits release 1 to Contact, supplied address and evidence-backed Previous Work / Work Record; exact copy, portfolio evidence/permissions and legal notices remain OPEN |
 | OI-08 | Design and accessibility | Approved visual references, mobile requirements, languages, accessibility target and acceptance method | WREQ for approved language/design/accessibility criteria | OPEN — OWNER INPUT REQUIRED |
 | OI-09 | Technical and hosting | Domain/DNS owner, hosting preference, budget, data region, framework constraints and integrations | WREQ for approved technical/hosting constraints | OPEN — OWNER INPUT REQUIRED |
 | OI-10 | Operations and release | Support owner, monitoring, backups/recovery, incident contact, release approver and rollback authority | WREQ for approved operational/release requirements | OPEN — OWNER INPUT REQUIRED |
