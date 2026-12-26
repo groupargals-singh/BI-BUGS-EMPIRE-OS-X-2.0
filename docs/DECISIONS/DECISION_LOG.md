@@ -160,3 +160,17 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Evidence, assumptions, and uncertainty:** The source is the owner's explicit instruction to include an enquiry form. It establishes form presence only; it does not authorize collecting, transmitting or storing personal data.
 - **Consequences, risks, and alternatives rejected:** A visible form without an approved secure processing path could expose customer information or silently lose enquiries. The UI and processing must remain non-operational for real customer data until privacy, security, recipient, retention, validation, failure handling and release checks pass. No response-time promise is authorized.
 - **Related requirements, features, modules, commits, and tests:** WREQ-CJ-002; Specification 31 Section 25; Specification 32 OI-04/OI-05/OI-06; Specifications 15, 18 and 29; DEC-BBE-007 scope audit in Specification 34. No form implementation is claimed.
+
+
+## DEC-BBE-008 — Exclude fertilizer / khad-bhandar premises and stock from pest-control services
+
+- **Status:** ACCEPTED — OWNER-DIRECTED SERVICE EXCLUSION
+- **Date:** 2026-12-27
+- **Owner / approver:** Project Owner (explicit instruction in the current conversation: “khad bhandar wala pura hata dena or baki sab dal dena”).
+- **Context and constraints:** The broad BI-BUGS discovery catalogue contains generic warehouse/godown, stored-product and commodity categories. These could otherwise be misread as including fertilizer shops, fertilizer stores (khad bhandars), fertilizer godowns or fertilizer-stock treatment.
+- **Options considered:** (1) Leave fertilizer premises/stock implicitly covered by generic warehouse wording; (2) explicitly exclude fertilizer/khad-bhandar premises and fertilizer stock while retaining unrelated eligible warehouse, grain and food-storage pest-control candidates.
+- **Evidence, assumptions, and uncertainty:** The owner's instruction expressly excludes “khad bhandar” work and asks to retain the remaining services. “Khad bhandar” is recorded as fertilizer shop/store/godown; no wider exclusion of all warehouses, grain storage or food commodities is inferred.
+- **Decision and rationale:** Option 2 is ACCEPTED. Exclude fertilizer shops/stores/khad bhandars, fertilizer godowns, fertilizer-stock/commodity pest treatment, inspection and fumigation from BI-BUGS service scope. Explicitly state this exclusion in generic warehouse and commodity entries so they cannot imply fertilizer work. Retain the other candidate services, subject to their individual capability, evidence, coverage, safety/compliance and publication gates.
+- **Consequences, risks, and alternatives rejected:** No fertilizer-store service may be listed, advertised, inferred from generic warehouse services or published. Do not remove unrelated warehouse/godown, stored-grain, food-commodity or pipeline services. This decision does not approve the remaining 113 candidates as services BI-BUGS actually delivers.
+- **Related requirements, features, modules, commits, and tests:** Specification 31 Section 19; Specification 32 OI-02, Sections 4.5, 4.6 and 4.11; `scripts/validate_service_catalogue.py`; `testing/test_validate_service_catalogue.py`. No product implementation is claimed.
+- **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision.

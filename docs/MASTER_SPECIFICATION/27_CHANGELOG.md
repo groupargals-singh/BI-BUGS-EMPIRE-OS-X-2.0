@@ -314,3 +314,13 @@ These entries describe source-control changes only. They do not claim a released
 - Added pipeline, drainage/sewer, stormwater, utility duct, cable conduit, HVAC/service void, pipe-rack, manhole, pump/valve chamber, pipeline-corridor rodent proofing and integrated-management candidates.
 - Expanded the read-only catalogue validator and focused tests from 71 to 113 sequential entries.
 - All 113 entries remain blocked pending per-service capability, evidence, coverage, compliance/safety, owner and public-content approvals. Documentation/project-control change only; no service availability or product implementation is claimed.
+
+
+## Unreleased — 2026-12-27 — Exclude fertilizer / khad-bhandar services
+
+- Recorded DEC-BBE-008 in the canonical decision log and registry.
+- Explicitly excluded fertilizer shops/stores, fertilizer godowns and fertilizer-stock/commodity pest treatment, inspection and fumigation.
+- Tightened generic warehouse/godown and commodity service scopes; retained unrelated warehouse, stored-grain and eligible food-storage services.
+- Added a regression test for the exclusion; the controlled candidate catalogue remains 113 entries and all publication gates remain in force.
+
+- 2026-12-27: Added DEC-BBE-008 and excluded fertilizer/khad-bhandar premises and fertilizer-stock treatments; all other candidate services remain individually gated.

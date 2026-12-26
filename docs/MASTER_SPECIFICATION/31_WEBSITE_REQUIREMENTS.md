@@ -238,12 +238,20 @@ No new business requirements are created from unknown workbook fields. When an o
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
 
-The owner directed: “Jo jo pest control service hoti h sab dalo isme” — include the broad range of pest-control services in the website catalogue. Specification 32 Section 4 now records 113 candidate entries: the original 71 plus 40 additional spray/application-method and pipeline/infrastructure candidates, alongside residential/general, termite/wood, commercial/institutional, rodent/vector/bird, stored-product/fabric, specialist/controlled treatments, inspection/prevention programmes, and separately labelled allied services. Pipeline-related candidates include drainage/sewer lines, stormwater drains, underground utility ducts, cable conduits, HVAC/service voids, pipe racks, manholes, pump/valve chambers, pipeline corridors and associated rodent/insect proofing.
+The owner directed: “Jo jo pest control service hoti h sab dalo isme” — include the broad range of pest-control services in the website catalogue. Specification 32 Section 4 now records 113 candidate entries: the original 71 plus 42 additional spray/application-method and pipeline/infrastructure candidates, alongside residential/general, termite/wood, commercial/institutional, rodent/vector/bird, stored-product/fabric, specialist/controlled treatments, inspection/prevention programmes, and separately labelled allied services. DEC-BBE-008 explicitly excludes fertilizer/khad-bhandar premises and fertilizer-stock treatments; generic warehouse entries must not imply this excluded work. Pipeline-related candidates include drainage/sewer lines, stormwater drains, underground utility ducts, cable conduits, HVAC/service voids, pipe racks, manholes, pump/valve chambers, pipeline corridors and associated rodent/insect proofing.
 
 This owner direction approves the breadth of the discovery catalogue, not a factual claim that BI-BUGS provides every listed service. Before any item is promoted to an approved `WREQ-*` product requirement or published as available, BI-BUGS must confirm capability (in-house/partner/referral/not offered), service area, qualifications/permissions, treatment and safety controls, exclusions, and exact approved customer-facing wording/claims. Specialist fumigation and wildlife-related entries require additional qualification/legal checks; disinfection, sanitization, water-tank cleaning, drain/sewer cleaning and weed management are separately labelled allied/adjacent services, not silently represented as core pest control.
 
 **Acceptance boundary:** Catalogue taxonomy captured: COMPLETE for the owner-directed discovery task. Individual service approvals and claims: PENDING. No service booking, pricing, guarantees, treatment instruction, or public availability is implied.
 
+
+## 19A. Owner-directed fertilizer / khad-bhandar exclusion — 2026-12-27
+
+**Decision:** DEC-BBE-008 — ACCEPTED. Fertilizer shops/stores (khad bhandars), fertilizer godowns and fertilizer-stock/commodity pest treatment, inspection and fumigation are excluded from BI-BUGS service scope.
+
+**Requirement boundary:** Generic warehouse/godown, stored-grain, food-commodity and eligible storage pest-control candidates must explicitly exclude fertilizer premises and stock. Do not infer fertilizer-store service from generic warehouse wording. Other candidate services remain subject to per-service capability, provider evidence, coverage, safety/compliance, owner approval and public-content approval.
+
+**Scope note:** This is an explicit service exclusion, not a removal of all warehouse, grain-storage or food-storage pest management.
 
 ## 20. Service catalogue capability and publication controls — 2026-11-23
 

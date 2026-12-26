@@ -34,6 +34,15 @@ class ServiceCatalogueTests(unittest.TestCase):
         self.assertIn("Pipeline Exterior Spray", by_id["WDS-112"])
         self.assertIn("Non-Potable", by_id["WDS-113"])
 
+    def test_fertilizer_khad_bhandar_scope_is_explicitly_excluded(self):
+        text = WORKBOOK.read_text(encoding="utf-8").casefold()
+        rows, errors = parse_catalogue(WORKBOOK.read_text(encoding="utf-8"))
+        self.assertFalse(errors)
+        self.assertIn("fertilizer/khad-bhandar shops", text)
+        self.assertIn("fertilizer godowns", text)
+        self.assertIn("excludes fertilizer/khad-bhandar", text)
+        self.assertFalse(any("fertilizer" in row["Candidate service"].casefold() or "khad bhandar" in row["Candidate service"].casefold() for row in rows))
+
     def test_missing_catalogue_entry_fails(self):
         rows = [sample_row(f"WDS-{i:03d}") for i in range(1, 113)]
         passed, errors, _ = evaluate(minimal(rows))

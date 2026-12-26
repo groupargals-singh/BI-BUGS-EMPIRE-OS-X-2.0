@@ -364,7 +364,7 @@ A verification pass found that current lifecycle headers for Specifications 01�
 
 A cross-document check compared the canonical OI register in Specification 32 with the current summaries in Specification 99, the Documentation Completion Matrix, this audit, the Master Roadmap, Changelog and Version History. Several live summaries still described OI-01–OI-11 as wholly open and still listed owner selector approval as pending, despite later owner inputs and accepted geographic decisions. Those present-tense summaries are now corrected; dated historical milestone entries remain unchanged.
 
-**Canonical current state:** OI-00 new-build route RESOLVED; OI-01 identity/brand PARTIALLY RESOLVED; OI-02 113-entry catalogue breadth PARTIALLY RESOLVED; OI-03 selector scope, 25 selected districts, supplied contact channels and head-office address PARTIALLY RESOLVED; OI-04 PARTIALLY RESOLVED — enquiry form presence approved, with fields/processing open; OI-05–OI-11 OPEN — OWNER INPUT REQUIRED. The India/International selector scope is approved; actual service availability by service and district is not.
+**Canonical current state:** OI-00 new-build route RESOLVED; OI-01 identity/brand PARTIALLY RESOLVED; OI-02 113-entry candidate taxonomy and fertilizer/khad-bhandar exclusion recorded; individual service capability/coverage remains OPEN; OI-03 selector scope, 25 selected districts, supplied contact channels and head-office address PARTIALLY RESOLVED; OI-04 PARTIALLY RESOLVED — enquiry form presence approved, with fields/processing open; OI-05–OI-11 OPEN — OWNER INPUT REQUIRED. The India/International selector scope is approved; actual service availability by service and district is not.
 
 **Location gate correction:** Owner selector approval is no longer listed as an open item. Remaining location work is direct official ULB data acquisition and source-term review, the 12 unmatched district codes/92 coverage rows, 29 current districts without a coverage row in the pinned snapshot, 60 coverage-only and 12 master-only ULB codes, GeoNames district-parent reconciliation (119,416 unmatched records grouped into 265 admin2 combinations), and per-service coverage evidence/approval. No mapping or service availability is inferred.
 
@@ -462,3 +462,12 @@ The M-092 website requirement validator has been strengthened to enforce the nar
 **Focused verification:** nine tests cover the valid baseline, missing owner input, duplicate requirement, proposed-requirement promotion, missing decision reference, accidental approval of personal-data fields, lifecycle promotion and closure of the privacy/staff-workflow gate.
 
 **Boundary:** This is a documentation integrity control only. It does not decide the form fields, privacy wording, lawful basis, retention, recipient, staff roles or submission destination. OI-05–OI-11 remain open; no personal data collection, product implementation or production release is authorized.
+
+
+## 34. Owner-directed fertilizer / khad-bhandar exclusion — 2026-12-27 (DEC-BBE-008)
+
+The owner instructed that fertilizer/khad-bhandar work be removed while retaining the other pest-control service candidates. DEC-BBE-008 records the accepted exclusion: fertilizer shops/stores, fertilizer godowns and fertilizer-stock/commodity pest treatment, inspection and fumigation are outside BI-BUGS service scope. Generic warehouse/godown, stored-grain and food-commodity candidates are retained only with explicit fertilizer exclusions. The catalogue remains 113 candidate rows; the exclusion is applied to service scope and generic wording, not by deleting unrelated warehouse/grain services.
+
+**Verification:** The service-catalogue validator and focused tests assert that fertilizer/khad-bhandar is explicitly excluded and is not a candidate service name. The Decision Log and Decision Registry both record DEC-BBE-008.
+
+**Boundary:** OI-02 taxonomy/exclusion direction is recorded; actual BI-BUGS capability, partner/referral status, service-specific coverage, evidence, compliance and publishable claims for the remaining candidates remain unverified. No public service availability is implied.

@@ -363,3 +363,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Added 42 candidate entries to the prior 71-entry catalogue, including spray/fogging/application methods and pipeline/infrastructure pest-management categories.
 - Updated the strict catalogue validator and focused tests to require 113 sequential entries.
 - All entries remain blocked and unapproved for public availability; this is a documentation/project-control update, not a software release.
+
+
+## 48. Fertilizer / khad-bhandar service exclusion — 2026-12-27
+
+- Added owner decision DEC-BBE-008 and reconciled the canonical decision registry.
+- Excluded fertilizer shops/stores, fertilizer godowns and fertilizer-stock treatment/inspection/fumigation; retained unrelated warehouse, grain and eligible food-storage candidates.
+- Updated catalogue scope wording and regression tests. No product implementation or public service launch is claimed.

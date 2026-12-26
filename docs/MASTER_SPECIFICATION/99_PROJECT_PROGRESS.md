@@ -21,9 +21,9 @@ PARTIAL — first responsive static website frontend foundation implemented and 
 
 NOT VERIFIED — development preview only; no domain, hosting, or deployment evidence.
 
-**Current Priority (2026-12-26):**
+**Current Priority (2026-12-27):**
 
-Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot and pinned source-derived LGD ULB/coverage snapshot are imported and validated, with explicit unresolved exceptions; authoritative disposition of the consolidated source exceptions and resource-specific redistribution review remain open; a strict GeoNames/LGD candidate audit now proposes 48 exact name-and-State candidates for review while all 119,416 place records remain unassigned. Owner-input status is now reconciled: OI-00 (new website build) is resolved; OI-01 (identity/brand), OI-02 (service catalogue), and OI-03 (selector scope, selected areas and supplied contacts/address) are partially resolved; OI-04 is partially resolved by the owner-approved first-release enquiry-form presence (DEC-BBE-007); exact form schema/processing remain open. OI-05–OI-11 remain open for privacy, staff, sitemap/content, design/accessibility, hosting, operations and acceptance decisions. The consolidated conservative first-release proposal is recorded in Specification 32 Section 19 but is not owner-approved. The full official OGD mixed local-body API snapshot is imported; 577 known ULB/district/GeoNames exceptions are consolidated into a review-only register with no inferred assignments. The active work is closing internally controllable traceability/data/documentation tasks. M-092 adds a read-only WREQ/OI/decision-reference validator; seven owner-input groups remain open, and only explicitly approved decisions may become testable requirements. Final verification and explicit owner acceptance remain. Do not start new product coding before the documentation gate is accepted.
+Numbered Specifications 00–35 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot and pinned source-derived LGD ULB/coverage snapshot are imported and validated, with explicit unresolved exceptions; authoritative disposition of the consolidated source exceptions and resource-specific redistribution review remain open; a strict GeoNames/LGD candidate audit now proposes 48 exact name-and-State candidates for review while all 119,416 place records remain unassigned. Owner-input status is now reconciled: OI-00 (new website build) is resolved; OI-01 (identity/brand), OI-02 (service catalogue), and OI-03 (selector scope, selected areas and supplied contacts/address) are partially resolved; OI-04 is partially resolved by the owner-approved first-release enquiry-form presence (DEC-BBE-007); exact form schema/processing remain open. OI-05–OI-11 remain open for privacy, staff, sitemap/content, design/accessibility, hosting, operations and acceptance decisions. The consolidated conservative first-release proposal is recorded in Specification 32 Section 19 but is not owner-approved. The full official OGD mixed local-body API snapshot is imported; 577 known ULB/district/GeoNames exceptions are consolidated into a review-only register with no inferred assignments. DEC-BBE-008 explicitly excludes fertilizer/khad-bhandar shops, fertilizer godowns and fertilizer-stock treatments while retaining unrelated warehouse, grain and eligible food-storage candidates. The active work is closing internally controllable traceability/data/documentation tasks. M-092 adds a read-only WREQ/OI/decision-reference validator; DEC-BBE-008 records the fertilizer/khad-bhandar exclusion; seven owner-input groups remain open, and only explicitly approved decisions may become testable requirements. Final verification and explicit owner acceptance remain. Do not start new product coding before the documentation gate is accepted.
 
 **Current Workflow:**
 
@@ -60,7 +60,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 | 22 | API REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified API contracts/endpoints |
 | 23 | DATABASE REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified application database/schema |
 | 24 | AI REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified AI runtime/capability |
-| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Seven canonical decisions DEC-BBE-001–007 are reconciled and checked by a read-only validator; owner schema acceptance and any runtime registry service remain pending |
+| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Eight canonical decisions DEC-BBE-001–008 are reconciled and checked by a read-only validator; owner schema acceptance and any runtime registry service remain pending |
 | 26 | IDEA VAULT | REVIEWED — OWNER ACCEPTANCE PENDING | No verified idea inventory imported |
 | 27 | CHANGELOG | REVIEWED — OWNER ACCEPTANCE PENDING | Documentation changes recorded; software releases await approved artifacts |
 | 28 | VERSION HISTORY | REVIEWED — OWNER ACCEPTANCE PENDING | External/out-of-repository release history needs owner confirmation |
@@ -1904,4 +1904,17 @@ M-092 commit `ad9672ef822f57955f0829bdfc2d0a26ce348671` (`Validate website requi
 
 **Validation update:** Expanded the strict service-catalogue validator from 71 to 113 sequential IDs and added a focused test for pipeline and spray categories. All entries remain `UNKNOWN` delivery model, `NOT PROVIDED` evidence, `UNKNOWN` coverage, `PENDING` compliance/owner/content approvals and `BLOCKED` website publication.
 
-**Boundary:** This expands the discovery catalogue only. It does not assert BI-BUGS provides any of the 111 candidates, approve pesticide use, authorize specialist work, or publish services. Each candidate still requires provider capability, evidence, coverage, compliance/safety review and exact owner/content approval. The user has not yet identified services BI-BUGS does not provide; no entries were removed.
+**Boundary:** This expands the discovery catalogue only. It does not assert BI-BUGS provides any candidate, approve pesticide use, authorize specialist work, or publish services. Each candidate still requires provider capability, evidence, coverage, compliance/safety review and exact owner/content approval.
+
+
+## M-096 — Owner-directed fertilizer / khad-bhandar exclusion — 2026-12-27
+
+**Status:** COMPLETE — OWNER EXCLUSION RECORDED, CATALOGUE WORDING AND TESTS UPDATED.
+
+**Owner instruction:** Remove all fertilizer/khad-bhandar-related pest-control work and retain the other candidate services.
+
+**Completed:** Added DEC-BBE-008 to the canonical Decision Log and Decision Registry. Explicitly excluded fertilizer shops/stores/khad bhandars, fertilizer godowns and fertilizer-stock/commodity pest treatment, inspection and fumigation. Updated generic warehouse/godown, warehouse commodity inspection and warehouse/commodity fumigation wording so those entries cannot imply fertilizer premises or stock. Retained unrelated warehouse, stored-grain and eligible food-commodity services. The 113 candidate IDs remain stable; no unrelated service was deleted. Updated Specifications 31, 32 and 34, the completion matrix and roadmap. Added a focused test ensuring the exclusion is explicit and fertilizer/khad-bhandar is not offered as a candidate service.
+
+**Owner-input effect:** OI-02 now records both the broad candidate catalogue and the fertilizer/khad-bhandar exclusion. Remaining capability, delivery model, evidence, service-specific coverage, compliance and public-content approval remain open.
+
+**Verification:** Eight decision records are schema-checked against the registry; 113 catalogue rows pass the strict gate; all project tests and documentation validators must remain green before push.
