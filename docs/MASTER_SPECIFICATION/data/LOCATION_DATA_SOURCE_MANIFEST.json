@@ -136,6 +136,24 @@
       "status": "IMPORTED_AND_VALIDATED_REFERENCE_ONLY",
       "source_total_records": 353197,
       "page_count": 36
+    },
+    "lgd_ogd_district_crosswalk_audit": {
+      "path": "LGD_OGD_DISTRICT_CROSSWALK_AUDIT_2026-12-26.json",
+      "description": "official OGD urban ULB District entityCode compared with current direct LGD district codes; exceptions retained",
+      "record_count": 1,
+      "output_bytes": 19722,
+      "output_sha256": "210b1d505b74fbbee0173d5d0bff3fb7365667e371db13a570c85710a255941a",
+      "retrieved_utc": "2026-12-26T15:20:00Z",
+      "status": "REVIEW_ONLY_NO_SOURCE_MAPPING_ASSIGNED"
+    },
+    "geonames_lgd_fuzzy_review": {
+      "path": "LOCATION_CROSSWALK_FUZZY_REVIEW.csv",
+      "description": "non-authoritative fuzzy candidate triage for GeoNames admin2 groups; no IDs assigned",
+      "record_count": 265,
+      "output_bytes": 35321,
+      "output_sha256": "869ab78b2b1f0c8c45f2933fa64f1d400413e8bcf9b38b37e486a68f3e0b4b11",
+      "retrieved_utc": "2026-12-26T15:20:00Z",
+      "status": "REVIEW_ONLY_NO_SOURCE_MAPPING_ASSIGNED"
     }
   },
   "sources": [

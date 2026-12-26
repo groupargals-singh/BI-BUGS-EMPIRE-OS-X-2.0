@@ -189,3 +189,11 @@ The reproducible urban extractor uses the explicit type allowlist Town Panchayat
 **Outputs:** `data/LGD_OGD_LOCAL_BODIES_API.csv.gz`, its manifest, `data/LGD_OGD_URBAN_LOCAL_BODIES_2026-12-26.csv.gz`, `data/LGD_OGD_URBAN_LOCAL_BODY_COVERAGE_2026-12-26.csv.gz`, and `data/LGD_OGD_URBAN_ULB_RECONCILIATION_2026-12-26.json`. Builder: `scripts/build_official_ogd_ulb_reference.py`; focused tests: `testing/test_build_official_ogd_ulb_reference.py`.
 
 **Boundary:** Coverage `entityCode` and `entityType` are retained as source fields; no district ID, city boundary or BI-BUGS service area is inferred. The source archive comparison remains a review queue. The source-specific licence metadata still requires confirmation before production redistribution.
+
+## 15. OGD district-entity crosswalk and GeoNames fuzzy review — 2026-12-26 (M-085)
+
+The 11,083-row urban ULB coverage extract contains 3,151 rows whose `entityType` is `District`, representing 679 unique nonblank entity codes. Compared directly by code with the current 770-district LGD hierarchy: 662 codes exist in LGD; 643 have normalized State/name agreement, while 19 same-code records have source/canonical State or name variants. Seventeen codes are absent from the current LGD snapshot. Eight codes have multiple source descriptors. No code substitution was made, and no absent code was mapped by name. Audit: `data/LGD_OGD_DISTRICT_CROSSWALK_AUDIT_2026-12-26.json`; tool: `scripts/audit_official_ogd_district_crosswalk.py`.
+
+The GeoNames unmatched admin2 inventory contains 265 groups. Existing exact normalized State+name candidates remain 48 (suggestions only). A new fuzzy triage adds 31 high-similarity and 41 possible-similarity candidates for human review; 145 groups have weak/no reliable fuzzy candidate. The CSV stores top/runner-up scores and gaps; no LGD IDs are assigned and no GeoNames source rows are modified. Tool: `scripts/suggest_geonames_lgd_fuzzy_review.py`; output: `data/LOCATION_CROSSWALK_FUZZY_REVIEW.csv`.
+
+These two audits improve review prioritization only. They do not resolve district identities, establish municipal boundaries, prove current official coverage, or activate BI-BUGS service coverage. Owner/authoritative source review remains required for every proposed match and variant.

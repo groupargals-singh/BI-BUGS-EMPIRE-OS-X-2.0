@@ -291,3 +291,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Full official source snapshot and deterministic urban-only reference generated and checksummed.
 - Review exceptions retained: 74 multi-type codes, 29 multi-name codes; source archive differences enumerated.
 - Documentation/reference-data milestone only; no product implementation or service coverage activation.
+
+## 37. OGD district crosswalk and GeoNames fuzzy review — 2026-12-26
+
+- Added read-only OGD District entityCode comparison with current LGD and preserved absent/name-variant exceptions.
+- Added non-authoritative fuzzy candidate ranking to prioritize manual review; no crosswalk IDs assigned.
+- Documentation/reference-data governance only; no BI-BUGS service coverage or product feature approved.

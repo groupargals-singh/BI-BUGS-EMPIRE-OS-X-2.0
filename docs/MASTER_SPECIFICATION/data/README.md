@@ -92,3 +92,9 @@ Suggested attribution: Ministry of Panchayati Raj, Government of India, Local Go
 The official source contains 11,083 rows across those urban types and 5,048 unique codes. Seventy-four codes have multiple urban type labels and 29 have multiple English-name variants; these variants are preserved and flagged `REVIEW_REQUIRED`, not silently resolved. No State assignment conflicts were found. The 2026-12-08 archived source snapshot has 5,050 unique codes: 4,978 overlap, 72 appear only in the archive, and 70 only in the 2026-12-26 OGD snapshot; 31 matched codes have English-name differences. These are snapshot differences requiring review, not presumed additions/deletions.
 
 The coverage rows retain their source entityCode/entityType/coverageType fields. They are not converted into district IDs, municipal boundaries or BI-BUGS service areas. This reference does not activate any service location. Four focused tests cover urban filtering, code deduplication, conflict retention, coverage preservation and checksum rejection.
+
+### District-code crosswalk and GeoNames review tooling — 2026-12-26 (M-085)
+
+`scripts/audit_official_ogd_district_crosswalk.py` compares only OGD urban coverage rows with `entityType=District` against current LGD district codes. It found 3,151 rows, 679 unique codes, 662 codes present in LGD (643 normalized name/State matches and 19 same-code name/State variants), 17 codes absent from the current hierarchy, and 8 codes with multiple source descriptors. The audit JSON preserves all exceptions. No absent code is mapped by name.
+
+`scripts/suggest_geonames_lgd_fuzzy_review.py` supplements the exact candidate inventory with review-only fuzzy triage: 48 exact candidates, 31 high-similarity, 41 possible-similarity and 145 weak/no-match groups. It stores a top candidate, runner-up and score gap, but does not assign any LGD ID. Human/authoritative verification is mandatory; fuzzy similarity is not proof of geographic identity.

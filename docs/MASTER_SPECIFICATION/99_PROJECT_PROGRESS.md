@@ -1769,3 +1769,18 @@ f0ce9b4 Create master specification index
 **Progress:** Documentation remains 71% provisional. This milestone closes the full official OGD bulk-acquisition and reproducible urban extraction subtask, but not source conflict review, GeoNames reconciliation, dataset-specific redistribution terms, owner requirements or explicit documentation package acceptance.
 
 **GitHub:** Commit `08ade30fd2bb41a8dae443cb4f653cbfe089d749` (`Import official OGD LGD data and derive urban ULBs`) pushed to `origin/main`; fetch verified local and remote `main` at the exact same hash. A separate progress-ledger synchronization commit follows.
+
+## M-085 — OGD district-code crosswalk and GeoNames fuzzy review — 2026-12-26
+
+**Status:** COMPLETE — READ-ONLY RECONCILIATION AND REVIEW INVENTORIES GENERATED; ALL UNRESOLVED ITEMS RETAINED
+
+**OGD district audit:** Among urban ULB coverage rows, 3,151 have `entityType=District` and 679 unique nonblank entity codes. 662 codes exist in the current LGD hierarchy: 643 have normalized State/name agreement and 19 have same-code State/name variants. Seventeen codes are absent from current LGD; eight codes have multiple source descriptors. No name-only replacement code was assigned. Added `scripts/audit_official_ogd_district_crosswalk.py`, `data/LGD_OGD_DISTRICT_CROSSWALK_AUDIT_2026-12-26.json`, and a focused test.
+
+**GeoNames review:** For 265 unmatched admin2 groups, preserved 48 exact State/name candidates and generated fuzzy triage: 31 high-similarity, 41 possible-similarity and 145 weak/no-match. Candidate scores, runner-up and score gap are recorded in `data/LOCATION_CROSSWALK_FUZZY_REVIEW.csv`. Added `scripts/suggest_geonames_lgd_fuzzy_review.py` and two focused tests. No candidate was assigned to any source GeoNames record.
+
+**Boundary:** Similarity scores are not evidence of identity; all fuzzy/exact candidates and same-code spelling variants require authoritative human review. The 17 codes absent from current LGD remain unresolved. No municipal boundary or BI-BUGS service coverage is inferred.
+
+**Verification:** Focused district-audit test PASS (1/1); fuzzy review tests PASS (2/2). Full strict verification and GitHub sync recorded below after execution. Documentation remains 71% provisional; owner inputs and explicit package acceptance remain open.
+
+**Full verification:** Project unit suite PASS (58/58); lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate PASS; service catalogue strict PASS (71/71); owner location register strict PASS (25/25); location catalogue strict PASS (36 States/UTs, 770 districts, 248 UN M49 entries, 549,031 populated places); archived LGD ULB validator PASS (5,050 master rows, 35,416 coverage rows, 5,136 pairs and exceptions retained); official urban extractor PASS (5,048 codes / 11,083 coverage rows); OGD District audit PASS; GeoNames exact and fuzzy review generators PASS; Python compileall PASS; frontend Node syntax PASS; Markdown integrity PASS (64 files, zero broken links/fences); `git diff --check` PASS.
+**Current boundary:** Source-data review tooling is complete for this pass, but source exceptions and all suggested matches remain unresolved pending authoritative verification. OI-04–OI-11 still need owner decisions; OI-01–OI-03 remain partially resolved. No production service coverage is asserted. Documentation remains 71% provisional.

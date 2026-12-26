@@ -391,3 +391,9 @@ A safe paginated importer and five focused tests were added. It never stores or 
 The official OGD API snapshot now contains all 353,197 declared rows, retrieved over 36 pages and checksummed. The urban allowlist extractor generated 5,048 unique localBodyCode records and 11,083 urban coverage rows. It preserves 74 multiple-type codes and 29 multiple-English-name codes as explicit review exceptions.
 
 The official OGD snapshot and 2026-12-08 archived source differ: 4,978 common codes, 72 archive-only, 70 OGD-only and 31 common-code English-name differences. These differences are enumerated; no code or spelling is silently reconciled. No district mapping or service coverage is inferred.
+
+## 26. OGD district-code reconciliation and GeoNames fuzzy triage — 2026-12-26 (M-085)
+
+The official OGD urban coverage extract yields 3,151 District entity rows and 679 unique codes: 662 codes exist in current LGD, of which 643 have normalized State/name agreement and 19 carry same-code name/State variants; 17 codes are absent from the current 770-district snapshot; eight codes have multiple source descriptors. No replacement codes were inferred.
+
+The 265 GeoNames unmatched admin2 groups now have 48 exact-name/State suggestions, plus fuzzy triage of 31 high-similarity and 41 possible-similarity candidates; 145 remain weak/no-match. All remain suggestions only. Fuzzy score is not evidence of identity. Independent authoritative review is still required before any crosswalk assignment.

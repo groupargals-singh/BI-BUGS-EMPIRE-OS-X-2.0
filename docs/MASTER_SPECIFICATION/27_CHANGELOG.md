@@ -233,3 +233,9 @@ These entries describe source-control changes only. They do not claim a released
 - Built a reproducible urban-only reference: 5,048 unique local-body codes, 11,083 coverage rows, explicit type allowlist and preserved name/type conflicts.
 - Reconciled against the 2026-12-08 archive: 4,978 common codes, 72 archive-only, 70 OGD-only and 31 common-code English-name differences.
 - Added builder, audit outputs, manifest records and four focused tests. No district mapping or BI-BUGS service coverage inferred.
+
+## 37. OGD district-code reconciliation and GeoNames fuzzy review — 2026-12-26
+
+- Added reproducible comparison of 3,151 OGD urban coverage District rows / 679 codes against current LGD: 662 code matches (643 normalized name/State agreements; 19 spelling/descriptor variants), 17 codes absent from current hierarchy, 8 multi-descriptor codes. No replacements inferred.
+- Added fuzzy GeoNames candidate triage for 265 groups: 48 exact candidates, 31 high-similarity, 41 possible-similarity, 145 weak/no match; no assignments.
+- Added audit outputs, source manifest entries and focused tests.
