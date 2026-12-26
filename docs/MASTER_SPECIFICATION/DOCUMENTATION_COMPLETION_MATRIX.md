@@ -132,17 +132,17 @@ Do not mark Section 6.2 complete based on a source-gate PASS, a repository commi
 
 ## 7. Progress accounting
 
-The Documentation Phase estimate is now **71% provisional** under the explicit workstream rubric below (updated after all numbered specifications and supporting documentation received semantic review):
+The Documentation Phase estimate is now **74% provisional** under the explicit workstream rubric below (updated after all numbered specifications and supporting documentation received semantic review):
 
 | Workstream | Weight | Completion | Weighted contribution |
 |---|---:|---:|---:|
 | Numbered and supporting document semantic review | 40% | 100% | 40% |
-| Cross-document consistency and requirement traceability | 25% | 84% | 21% |
-| Owner requirements and business-input capture | 25% | 20% | 5% |
-| Final verification and explicit package acceptance | 10% | 50% | 5% |
-| **Total** | **100%** |  | **71%** |
+| Cross-document consistency and requirement traceability | 25% | 88% | 22% |
+| Owner requirements and business-input capture | 25% | 24% | 6% |
+| Final verification and explicit package acceptance | 10% | 60% | 6% |
+| **Total** | **100%** |  | **74%** |
 
-These are provisional workstream estimates, not a mechanical document count. The 2026-11-21 identity reconciliation partially resolves the legal/business identity fact from WREQ-C-001, but does not approve public display wording or brand assets; OI-02 and OI-03 are partially resolved for catalogue breadth, selector scope, owner-declared initial areas, division/district selections, public contact channels and head-office address text; map pin/coordinates, service-specific capability/coverage, hours/emergency policy and other owner/content decisions remain open, as does final package acceptance. The owner-input register is now reconciled as OI-00 resolved; OI-01–OI-03 partially resolved; and OI-04 partially resolved (first-release enquiry-form presence approved); OI-05–OI-11 open. The selector scope and 25 owner-selected districts are approved for the location experience, but do not confirm per-service operating coverage. Milestone 81 corrected stale current-state summaries across the progress tracker, audit, roadmap and revision ledgers; this raises the cross-document workstream from 80% to 84% and the weighted Documentation estimate from 70% to 71%. The per-service approval control structure and owner-area register integrity control are complete. A pinned source-derived ULB/coverage snapshot and complete 353,197-row official OGD snapshot are now imported; an urban-only extraction, 679-code OGD District entity audit and GeoNames fuzzy review inventory are generated. Remaining source-data issues include 74 ULB type conflicts, 29 name variants, 72 archive-only and 70 OGD-only ULB codes; 17 OGD District codes absent from current LGD; 19 same-code name/State variants; 12 older archive district codes/92 coverage rows, 29 current districts without an archive coverage row, 60 coverage-only and 12 master-only ULB codes; and GeoNames candidates that remain unassigned (48 exact, 31 high-similarity, 41 possible-similarity, 145 weak/no-match). Dataset-specific redistribution terms, actual service capability/evidence/coverage, remaining owner decisions, requirement traceability and final package acceptance still prevent Documentation Phase 1 from reaching 100%. The rubric must be updated from evidence as each gate closes.
+These are provisional workstream estimates, not a mechanical document count. The 2026-11-21 identity reconciliation partially resolves the legal/business identity fact from WREQ-C-001, but does not approve public display wording or brand assets; OI-02 and OI-03 are partially resolved for catalogue breadth, selector scope, owner-declared initial areas, division/district selections, public contact channels and head-office address text; map pin/coordinates, service-specific capability/coverage, hours/emergency policy and other owner/content decisions remain open, as does final package acceptance. The owner-input register is now reconciled as OI-00 resolved; OI-01–OI-03 partially resolved; and OI-04 partially resolved (first-release enquiry-form presence approved); OI-05–OI-11 remain open for owner approval. A detailed first-release proposal is drafted in Specification 32 Section 19; proposed defaults are not owner-approved. The selector scope and 25 owner-selected districts are approved for the location experience, but do not confirm per-service operating coverage. Milestone 81 corrected stale current-state summaries across the progress tracker, audit, roadmap and revision ledgers; Milestone 87 traces the proposed first-release journey across requirements, discovery, UI/UX and security. The cross-document workstream is now 88%, owner-input capture 24%, and final verification 60%, producing a provisional weighted Documentation estimate of 74%. The per-service approval control structure and owner-area register integrity control are complete. A pinned source-derived ULB/coverage snapshot and complete 353,197-row official OGD snapshot are now imported; an urban-only extraction, 679-code OGD District entity audit and GeoNames fuzzy review inventory are generated. Remaining source-data issues include 74 ULB type conflicts, 29 name variants, 72 archive-only and 70 OGD-only ULB codes; 17 OGD District codes absent from current LGD; 19 same-code name/State variants; 12 older archive district codes/92 coverage rows, 29 current districts without an archive coverage row, 60 coverage-only and 12 master-only ULB codes; and GeoNames candidates that remain unassigned (48 exact, 31 high-similarity, 41 possible-similarity, 145 weak/no-match). Dataset-specific redistribution terms, actual service capability/evidence/coverage, remaining owner decisions, requirement traceability and final package acceptance still prevent Documentation Phase 1 from reaching 100%. The rubric must be updated from evidence as each gate closes.
 
 The overall project estimate remains **10% provisional**. The static frontend shell and documentation tools are limited foundations, not a complete website or business platform.
 
@@ -186,7 +186,7 @@ The 2026-12-08 ULB master and statewise coverage archives have been checksum-ver
 
 The active owner-input state is OI-00 RESOLVED; OI-01, OI-02 and OI-03 PARTIALLY RESOLVED; OI-04 PARTIALLY RESOLVED (first-release enquiry-form presence approved); OI-05–OI-11 OPEN. The India/International selector scope and the 25 owner-selected districts are already captured as owner-approved selection inputs. This is not approval of per-service operating coverage. The current project summary, cross-document audit, roadmap and revision ledgers have been reconciled to this state. Historical milestone wording is retained as history.
 
-The Documentation estimate is 71% provisional: semantic review 100% (40-point contribution), cross-document consistency/traceability 84% (21-point contribution), owner requirements/business-input capture 20% (5-point contribution), and final verification/explicit package acceptance 50% (5-point contribution). Owner decisions and explicit package acceptance remain outstanding.
+The Documentation estimate is 74% provisional: semantic review 100% (40-point contribution), cross-document consistency/traceability 84% (21-point contribution), owner requirements/business-input capture 20% (5-point contribution), and final verification/explicit package acceptance 50% (5-point contribution). Owner decisions and explicit package acceptance remain outstanding.
 
 
 ## 13. Official OGD LGD source acquisition — Milestone 83
@@ -195,7 +195,7 @@ The Documentation estimate is 71% provisional: semantic review 100% (40-point co
 - First 10,000-row API page retrieved and parsed. This is not an urban-only row count.
 - Full pagination is not complete: page-embedded API key requests timed out/returned HTTP 502. Registered data.gov.in API key is required. No partial snapshot retained and no key stored in Git.
 - Safe importer and five focused tests added; full project suite passes 51/51 and strict validators pass.
-- Documentation remains 71% provisional; owner-input and explicit package-acceptance gates remain open.
+- Documentation remains 74% provisional; owner-input and explicit package-acceptance gates remain open.
 
 ## 14. Official OGD full import and urban ULB reconciliation — Milestone 84
 
@@ -211,3 +211,10 @@ The Documentation estimate is 71% provisional: semantic review 100% (40-point co
 - GeoNames 265 unmatched admin2 groups: 48 exact candidates retained, 31 high-similarity fuzzy and 41 possible-similarity fuzzy candidates surfaced for review, 145 weak/no match. None assigned.
 - Focused tests validate same-code variants, absent-code retention, state-gated fuzzy matching and no-assignment policy.
 - Remaining: authoritative review of all candidates/variants, current source hierarchy differences, service-by-service coverage and owner requirements/acceptance.
+
+
+## 8. Milestone 87 proposal review — 2026-12-26
+
+Specification 32 Section 19 is the consolidated proposed first-release brief. It supplies practical defaults so the project can proceed without repeatedly stopping for fragmented questions. It is not owner acceptance of the privacy notice, data retention, staff roles, service capability, public brand, launch languages, hosting or release.
+
+The latest provisional rubric is 40% semantic review (100% = 40 points), 25% cross-document traceability (88% = 22 points), 25% owner-input capture (24% = 6 points), and 10% final verification/acceptance (60% = 6 points), for **74%**. This is a workstream estimate, not a claim that the documentation is approved for implementation. Explicit owner package acceptance and unresolved authoritative source/data and business gates remain outstanding.

@@ -433,3 +433,88 @@ The owner explicitly decided: “Enquiry form bhi hona chahiye.” The first off
 **Still excluded unless separately approved:** appointment booking, online payment/deposit, customer login/account, WhatsApp integration and callback/response-time promise. A request for a callback is not implied by the form-presence decision.
 
 **Status:** Enquiry form presence OWNER APPROVED; form schema, privacy/data lifecycle and staff handling OPEN; NOT IMPLEMENTED, NOT TESTED, NOT RELEASED.
+
+## 19. Assistant-prepared first-release enquiry and website baseline — 2026-12-26 (PROPOSED FOR OWNER REVIEW)
+
+The owner asked the project team to use sensible defaults, finish the documentation quickly, and present the completed draft for later review. This authorizes a coherent proposal; it does not silently convert unreviewed privacy, legal, operational, service, or hosting decisions into owner-approved facts.
+
+### 19.1 Proposed enquiry form fields
+
+| Order | Field | Required? | Proposed validation / handling |
+|---:|---|---|---|
+| 1 | Full name | Yes | Trim whitespace; sensible length limit; plain text only |
+| 2 | Mobile number | Yes | India-first 10-digit validation with country-code support if international enquiries are later enabled; no assumed OTP |
+| 3 | Email address | No | Validate format only when supplied |
+| 4 | State / UT | No | Searchable selector from the location reference catalogue |
+| 5 | City / district / locality | No | Searchable text/selector; never infer service availability |
+| 6 | Property type | No | Home, apartment/society, shop/office, hotel/restaurant, warehouse/factory, institution, other |
+| 7 | Pest / service of interest | No | Select from candidate catalogue, labelled as interest rather than confirmed availability |
+| 8 | Enquiry message | Yes | Plain text, bounded length, escaped on display |
+
+Deliberately exclude full street address, exact geolocation, government ID, date of birth, payment details, photographs/file uploads, health details, preferred appointment slot, marketing opt-in, account password and other sensitive data from the initial form.
+
+### 19.2 Proposed consent and notice pattern
+
+- Show a concise privacy notice adjacent to submit, linked to a full privacy page before launch.
+- Draft acknowledgement: "I have read the Privacy Notice and agree that BI-BUGS may use the information I submit to review and respond to this enquiry."
+- Do not pre-tick the acknowledgement.
+- Do not bundle marketing consent with enquiry handling.
+- Final notice, lawful basis as applicable, processor disclosures, retention and contact route require jurisdiction-specific review and owner approval.
+- Do not collect or transmit live personal data until these approvals and the secure processing path are complete.
+
+### 19.3 Proposed submission and staff workflow
+
+1. Browser validates required fields and provides accessible inline errors.
+2. Server validates all fields again, normalizes input, limits request size, rejects malformed payloads and applies rate/abuse controls.
+3. Submit only over HTTPS to a controlled backend endpoint. Never place secrets or customer data in frontend source, URL query strings, analytics events or Git.
+4. Store only approved minimum fields in an access-controlled enquiry store; encrypt at rest where supported and restrict access to authorized staff.
+5. Show a neutral success message only after durable server acceptance. Do not promise a callback time.
+6. Staff review the queue and contact the customer using the supplied channel.
+7. Proposed statuses: NEW -> REVIEWING -> CONTACT_ATTEMPTED -> RESOLVED; CLOSED_WITHOUT_ACTION requires a reason. Keep an audit trail for status/assignment changes.
+8. Provide a failure message if submission is not accepted; never silently discard or claim success.
+9. Provide a documented deletion/retention process and handle access/deletion requests through the approved privacy contact.
+
+BI-BUGS must nominate an authorized enquiry handler before launch. No staff name, recipient email, notification provider, response-time promise or escalation commitment is assumed.
+
+### 19.4 Proposed data lifecycle defaults (approval required)
+
+- Purpose: respond to the specific customer-initiated enquiry and manage its resolution.
+- Proposed retention: delete or irreversibly anonymize an enquiry 90 days after closure unless a documented legal/business need requires a different period; review open enquiries periodically.
+- Access: least privilege; no public links or shared unauthenticated inbox exports.
+- Deletion: documented staff action plus scheduled expiry; retain only a deletion event, not the deleted message body.
+- Backups: expiry must propagate through backup lifecycle; document maximum backup expiry before launch.
+- Security incident: follow the approved incident process and applicable notification obligations.
+- These are proposed defaults only; owner/privacy reviewer approval is required before real data collection.
+
+### 19.5 Proposed first-release sitemap
+
+1. Home — concise company introduction, primary enquiry call to action, phone/email contact.
+2. About — approved company facts only; no invented history, licence, certification, guarantee or testimonial.
+3. Services — grouped candidate catalogue; only individually approved services may be presented as offered.
+4. Service Areas — location selector and clear distinction between selectable places and verified service coverage.
+5. Enquiry / Contact — enquiry form, approved phone/email and owner-provided office address if public display is confirmed.
+6. Privacy Notice — approved data-use, retention, rights/contact and processor information.
+7. Terms / Safety Disclaimer — publish only after content review; no unsupported treatment or safety claims.
+
+No customer login, online payment, direct booking, staff portal, WhatsApp integration, live chat, public price list, reviews/testimonials, or appointment calendar in the proposed first release.
+
+### 19.6 Proposed visual and content defaults
+
+- Mobile-first, fast-loading, accessible semantic HTML; clear navigation and one primary enquiry action.
+- Clean professional visual direction using restrained dark navy, white/light neutral surfaces and a green accent; draft tokens only, not an approved corporate brand.
+- Use readable system fonts until approved brand fonts are supplied.
+- No fabricated logo, unlicensed imagery, fake staff/customer photos, fake reviews, unsupported certification badges or invented statistics.
+- Prepare Hindi/English-ready structure; owner must confirm launch languages and approve translations.
+- WCAG 2.2 AA is the proposed accessibility target; test contrast, keyboard flow, focus, labels, errors, screen-reader announcements and touch targets before release. Do not claim conformance until tested.
+
+### 19.7 First-release exclusions and release gates
+
+The first release is an information and enquiry website, not a full business operating system. Booking, payment, customer accounts, technician dispatch, CRM automation, inventory, invoices, AI chat, analytics tracking and third-party messaging are deferred unless separately approved.
+
+Before production: approve service content and per-service coverage; approve public identity/brand and sitemap; approve privacy/data lifecycle and staff ownership; choose domain/hosting and budget; complete threat model and security tests; verify enquiry delivery, abuse protection, backup/deletion, accessibility, mobile performance, monitoring, incident and rollback procedures; obtain explicit release approval.
+
+### 19.8 Status
+
+**Status:** PROPOSED BASELINE — READY FOR OWNER REVIEW, NOT OWNER-APPROVED IN FULL.
+**Owner authority used:** instruction to prepare sensible defaults and present the result for later review, plus DEC-BBE-007 approval of enquiry-form presence.
+**Still open:** exact field approval; privacy/legal review; retention approval; staff role/recipient; operational response policy; service availability and coverage; public brand/content; launch languages; domain/hosting/budget; final acceptance.

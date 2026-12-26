@@ -401,3 +401,13 @@ The 265 GeoNames unmatched admin2 groups now have 48 exact-name/State suggestion
 ## 27. Owner decision — first-release enquiry form presence (2026-12-26)
 
 DEC-BBE-007 records the owner's explicit approval to include a website enquiry form in the first official BI-BUGS website release in addition to phone/email contact. Specification 31 adds `WREQ-CJ-002`; Specification 32 OI-04 is now partially resolved. This approves form presence only. Exact fields, personal-data purpose, consent/privacy, retention/deletion, storage/submission destination, security, staff access/handling, notifications and response promises remain open under OI-05/OI-06. The form must not collect/transmit personal data or be represented as operational before those gates and implementation tests pass. Booking, payment, accounts, WhatsApp and callback promises are not approved.
+
+## 25. First-release enquiry proposal traceability — 2026-12-26
+
+**Milestone:** M-087. Specification 32 Section 19 now contains a proposed first-release customer journey, sitemap, minimal enquiry schema, data minimization, draft consent pattern, staff handling lifecycle, proposed retention, design direction, accessibility target, exclusions and release gates. Specification 31 adds WREQ-CJ-003 as PROPOSED with measurable acceptance criteria. Specifications 15 and 17 trace the security and UI/UX implications.
+
+**Finding F-12 — First-release proposal is coherent but remains unapproved.**
+- Classification: traceability gap / owner-review gate.
+- Resolution: proposal details are linked across discovery, website requirements, security and UI/UX.
+- Boundary: DEC-BBE-007 approves enquiry-form presence only. Proposed fields, privacy notice, lawful basis, retention, staff recipient/roles, service capability, sitemap, brand, language, domain/hosting and production release are not owner-approved. No personal data may be collected and no implementation is claimed.
+- Remaining: owner/privacy review; authoritative source-data exception disposition where used for the selector; service-by-service evidence and coverage; requirement-to-registry population after approved scope; final package acceptance.

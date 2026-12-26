@@ -84,3 +84,7 @@ Documentation Phase 1 remains active; the latest reconciled estimate is 71% prov
 **District reconciliation / GeoNames fuzzy triage — 2026-12-26 (M-085):** Compared 679 OGD District entity codes with current LGD: 662 exist (643 normalized name/State matches, 19 same-code variants), 17 absent, 8 multi-descriptor. Added fuzzy triage across 265 unmatched GeoNames admin2 groups (48 exact, 31 high-similarity, 41 possible, 145 weak/no match). All candidate matches remain unassigned pending authoritative review. Documentation remains 71% provisional.
 
 **First-release enquiry form decision — 2026-12-26 (DEC-BBE-007):** Owner approved a website enquiry form alongside phone/email contact. `WREQ-CJ-002` recorded. Exact fields, privacy/consent, retention, secure destination, staff handling and tests remain open; no personal data may be collected until approved. OI-04 is partially resolved; documentation remains 71% provisional.
+
+## First-release product brief — 2026-12-26
+
+A coherent first-release proposal is recorded in Specification 32 Section 19 and traced into Specifications 31, 15 and 17. It proposes an informational website plus the owner-approved enquiry-form presence, phone and email. Proposed form schema, privacy/data lifecycle, staff workflow, sitemap, visual direction, accessibility target and exclusions are documented for owner review. These remain proposals except for the presence of the form under DEC-BBE-007. Do not begin live customer-data collection or production deployment until owner/privacy/operations/security gates are approved and tested.

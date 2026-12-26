@@ -358,3 +358,45 @@ Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001
 **Dependencies:** DEC-BBE-007; Specification 32 OI-05 (privacy/data) and OI-06 (staff enquiry handling); security, hosting, testing and release gates.
 **Lifecycle:** `OWNER_APPROVED` — requirement definition only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 **Explicit non-approval:** This requirement does not approve any specific personal data fields or processing method.
+
+## 26. Proposed first-release website and enquiry requirements — 2026-12-26
+
+The owner requested sensible defaults now and review after the draft is complete. This section is a proposal; it does not silently approve privacy, legal, staff, service or hosting decisions. See Specification 32 Section 19 for the detailed proposal.
+
+### 26.1 Proposed customer-facing scope
+
+The proposed first release is an informational, mobile-first BI-BUGS website with Home, About, Services, Service Areas, Enquiry/Contact, Privacy Notice and Terms/Safety Disclaimer pages. Phone and email use owner-provided details recorded in Section 22. Enquiry-form presence is required by owner-approved DEC-BBE-007. The office address is owner-provided text; final public presentation must remain consistent with the approved source.
+
+### 26.2 Proposed enquiry requirement
+
+**WREQ-CJ-003 — Minimal general enquiry form schema**
+- Lifecycle: PROPOSED — owner review pending.
+- Proposed fields: full name (required), mobile number (required), email (optional), State/UT (optional), city/district/locality (optional), property type (optional), pest/service of interest (optional), enquiry message (required), and a separate unticked acknowledgement linked to the privacy notice.
+- Do not collect full street address, precise location, government identifiers, payment details, health details, photographs, files, account credentials or marketing preferences in the first version.
+- Service selection expresses customer interest, not a promise that the service is offered in that location. Only owner-approved service entries can be displayed as available.
+- No live personal data collection or transmission until purpose, notice/consent, lawful basis as applicable, retention/deletion, secure destination, staff access, abuse controls and incident handling are approved and tested.
+
+### 26.3 Proposed handling and lifecycle
+
+Use server-side validation, HTTPS, request-size limits, rate/abuse controls, least-privilege staff access, secure storage, auditable status changes, a success message only after durable acceptance, and explicit failure feedback. Proposed staff states are NEW, REVIEWING, CONTACT_ATTEMPTED, RESOLVED and CLOSED_WITHOUT_ACTION (reason required). Proposed retention is 90 days after closure followed by deletion or irreversible anonymization, subject to owner/privacy review and backup expiry controls. No recipient, staff member, response-time promise, external provider or notification integration is assumed.
+
+### 26.4 Proposed exclusions
+
+No direct booking, appointment calendar, payments, customer accounts, WhatsApp integration, live chat, staff portal, automated marketing, public prices, testimonials, guarantees, certifications, unsupported service claims or AI chat in the first release unless separately approved.
+
+### 26.5 Proposed acceptance criteria
+
+1. Proposed pages render responsively at mobile, tablet and desktop sizes.
+2. Navigation and enquiry call-to-action are keyboard accessible and have visible focus.
+3. Only approved business facts, service entries, coverage and imagery are published.
+4. Form labels, required indicators, errors and status announcements are accessible.
+5. Client and server validation reject malformed/oversized submissions.
+6. Abuse controls prevent trivial automated flooding without blocking ordinary users.
+7. No customer data is sent to third parties or exposed in URLs, logs, analytics or source control.
+8. Authorized staff can receive/review enquiries and update status with an audit trail.
+9. Retention/deletion and backup expiry are demonstrably tested.
+10. Success is shown only after durable acceptance; failure is clearly communicated.
+11. Privacy notice and consent wording are approved before any real personal data is collected.
+12. Production release remains blocked until security, accessibility, operational ownership, domain/hosting and rollback checks pass.
+
+These are proposed acceptance criteria, not evidence of implementation or test completion.

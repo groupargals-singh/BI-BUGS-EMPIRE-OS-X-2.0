@@ -1186,3 +1186,20 @@ Before a page is considered design-approved, record: target audience and task; p
 The repository contains a limited static frontend shell with responsive styles, semantic structure, a skip link, and an accessible mobile navigation state. This is not a complete design system, user research result, approved sitemap, visual brand guide, production accessibility audit, or user-tested design. No usability research, visual regression suite, browser/device matrix, analytics, or production UX monitoring is verified.
 
 **Review result:** The generic UI/UX principles are applicable as quality controls; optional interface categories are now explicitly conditional. Owner acceptance of the full specification, sitemap, brand decisions, content, and design remains pending.
+
+## 20. BI-BUGS first-release visual direction proposal — 2026-12-26
+
+**Status:** PROPOSED FOR OWNER REVIEW; not an approved brand system.
+
+- Product posture: trustworthy, calm, professional pest-control website; avoid alarmist imagery and unsupported health/safety promises.
+- Layout: mobile-first responsive content, clear primary navigation, short page sections, phone/email access and a visible Enquiry action.
+- Draft palette: dark navy for primary structure, white/light neutral backgrounds, restrained green accent and semantic success/warning/error states. These are not existing corporate brand facts.
+- Typography: readable system font stack until owner-approved font assets are supplied.
+- Imagery: company-owned or properly licensed only; no fabricated staff/customer images, testimonials, badges, certificates or before/after claims.
+- Proposed pages: Home, About, Services, Service Areas, Enquiry/Contact, Privacy Notice, Terms/Safety Disclaimer.
+- Proposed accessibility target: WCAG 2.2 AA, subject to test evidence; no conformance claim before audit.
+- Forms: visible labels, required/optional status, keyboard support, clear inline errors, non-color error cues, privacy link adjacent to acknowledgement and screen-reader status announcements.
+- Language: prepare Hindi/English-ready structure; launch language selection remains owner approval.
+- Performance: prioritize low-bandwidth mobile delivery, compressed licensed imagery, minimal third-party scripts and progressive enhancement.
+
+The complete page and enquiry proposal is in Specification 32 Section 19. This proposal does not authorize a logo, brand asset, public content or production release.

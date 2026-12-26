@@ -1310,3 +1310,21 @@ A checklist or document alone is not evidence that a control is operating. Each 
 The project owner must assign who administers the domain/hosting, who can publish changes, who receives security reports, and who authorizes emergency suspension or rollback before production launch. Do not assume these roles or invent named people. Review this section whenever a new data flow, integration, account type, public endpoint, or operational capability is proposed.
 
 ---
+
+## 90. Proposed first-release enquiry security baseline — 2026-12-26
+
+**Status:** Design proposal only. No form, backend, database or operational security control is claimed implemented.
+
+Before any real enquiry data is accepted:
+1. Publish only over HTTPS with secure transport configuration.
+2. Validate and normalize all fields on the server; client validation is usability support only.
+3. Enforce request body limits, content-type checks, rate limiting and abuse/spam controls; avoid intrusive third-party CAPTCHA unless separately assessed and approved.
+4. Use parameterized database operations, output encoding, CSRF protection where session/cookie context applies, and strict server-side allowlists.
+5. Keep customer data out of URLs, browser storage, frontend bundles, analytics events, debug logs, Git and public error responses.
+6. Restrict enquiry records to named, authenticated, least-privilege staff; log access and status changes without duplicating message bodies into logs.
+7. Encrypt stored records and backups where supported; manage keys outside source control.
+8. Define retention, deletion, backup expiry, incident response and customer-request handling before launch.
+9. Test duplicate submissions, malformed payloads, oversized content, rate limits, unauthorized access, injection, cross-site scripting, CSRF where applicable, delivery failure and recovery.
+10. Do not claim legal compliance or security certification based solely on this checklist.
+
+The proposed minimum field schema and 90-day post-closure retention are documented in Specification 32 Section 19 and remain subject to owner/privacy approval. This proposal does not override Section 89.3's data/privacy gate.

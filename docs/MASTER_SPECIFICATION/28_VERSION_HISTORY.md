@@ -303,3 +303,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - First-release enquiry form presence approved in addition to phone/email.
 - Requirement `WREQ-CJ-002` recorded; privacy/data and staff workflow remain gated.
 - No implementation, data collection or operational form is claimed.
+
+## 39. First-release enquiry and website proposal — 2026-12-26
+
+- Documentation revision: consolidated first-release website/enquiry proposal and traceability updates across Specifications 15, 17, 31, 32, 34 and 99, the completion matrix and roadmap.
+- Classification: documentation-only revision; no product software release, customer data collection, production deployment or owner acceptance.
+- Verification: 58/58 project tests; strict lifecycle 35/35; source gate PASS; service catalogue 71/71; owner location register 25/25; location catalogue PASS; archived ULB validator PASS; official OGD urban build PASS; OGD district audit PASS; GeoNames fuzzy review PASS; Python compileall PASS; frontend JavaScript syntax PASS; Markdown/link integrity and Git diff checks to be recorded with the synchronization commit.

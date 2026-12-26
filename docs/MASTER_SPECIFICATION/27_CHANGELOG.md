@@ -245,3 +245,10 @@ These entries describe source-control changes only. They do not claim a released
 - Added DEC-BBE-007: first official website release shall include an enquiry form alongside owner-provided phone/email contact.
 - Added `WREQ-CJ-002`; OI-04 is partially resolved.
 - Exact form fields, privacy/consent, retention, secure destination/storage and staff handling remain open; form processing is not implementation-authorized until approved.
+
+## 39. First-release enquiry and website proposal — 2026-12-26
+
+- Added a proposed minimal enquiry form schema, data-minimization exclusions, privacy acknowledgement draft, secure submission/staff workflow, proposed 90-day post-closure retention, sitemap, design/accessibility direction, first-release exclusions and acceptance criteria.
+- Traced proposal through Specifications 31, 32, 15 and 17; added WREQ-CJ-003 as PROPOSED, not approved.
+- DEC-BBE-007 remains limited to enquiry-form presence. No customer data collection, form implementation, staff operation, service availability or production release is claimed.
+- Documentation estimate provisionally recalculated to 74% under the documented workstream rubric. This is not owner acceptance.
