@@ -391,3 +391,13 @@ No software release is declared by these commits. Recheck Git history, remote ta
 ## 2026-12-27 — Documentation decision update
 
 - DEC-BBE-010 records long-term customer enquiry retention as the owner preference, with no automatic time-based deletion and mandatory legal, customer-rights, minimization and security safeguards.
+
+
+## Documentation-only repository milestone — 2026-12-27 (M-099)
+
+- Source: documentation and project-control files only; exact Git commit is recorded by repository history after commit.
+- Scope: DEC-BBE-011 registry table reconciliation; Master Index, completion matrix and progress/changelog consistency update.
+- Verification: 74/74 unit tests; decision registry 11/11; website requirement traceability PASS; lifecycle 35/35; source, service-catalogue, location-register, location-catalogue and ULB validators PASS; compileall, frontend JavaScript syntax and diff checks PASS.
+- Software release: NONE.
+- Artifact, deployment and production status: NOT APPLICABLE / NOT VERIFIED.
+- Owner acceptance of the documentation package: PENDING.

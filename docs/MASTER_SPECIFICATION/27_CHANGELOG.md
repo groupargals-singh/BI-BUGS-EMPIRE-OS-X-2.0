@@ -348,3 +348,5 @@ These entries describe source-control changes only. They do not claim a released
 - Recorded the owner preference to retain customer enquiry records long-term without automatic time-based deletion.
 - Kept data minimization, privacy notice/lawful basis, security, review/archive, legal/customer-rights exceptions and secure processing as mandatory gates.
 - OI-05 is partially resolved; real customer-data collection remains blocked pending full privacy and implementation verification.
+
+- 2026-12-27: Reconciled DEC-BBE-011 into the canonical decision-registry table and updated the Master Index, completion matrix and progress tracker to reflect eleven owner decisions and the limited first-release scope. Re-ran 74 unit tests and current strict validators; documentation/project-control only, not a software release. See M-099.
