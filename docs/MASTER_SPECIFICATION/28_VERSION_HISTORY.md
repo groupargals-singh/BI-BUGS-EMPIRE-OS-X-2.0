@@ -311,3 +311,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Verification: 58/58 project tests; strict lifecycle 35/35; source gate PASS; service catalogue 71/71; owner location register 25/25; location catalogue PASS; archived ULB validator PASS; official OGD urban build PASS; OGD district audit PASS; GeoNames fuzzy review PASS; Python compileall PASS; frontend JavaScript syntax PASS; Markdown/link integrity and Git diff checks to be recorded with the synchronization commit.
 
 - Commit 010521728f3be75c74d87f274e9b2a8ca95bd01e (Specify proposed first-release website and enquiry flow) pushed to origin/main; exact remote hash verified after fetch. A follow-up synchronization commit records this evidence.
+
+## 40. Consolidated location exception review register — 2026-12-26
+
+- Documentation/reference-data governance revision: 577-row exception register, deterministic builder, focused test, corrected official OGD acquisition metadata and source update timestamp.
+- No source crosswalk assignments, public service coverage, product implementation or production release.
+- Verification: focused test, full project suite, strict validators, generated-output checksum, Markdown link/fence audit, Python compilation, frontend JavaScript syntax and Git diff checks recorded in M-088.

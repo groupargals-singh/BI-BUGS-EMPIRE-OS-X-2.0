@@ -254,3 +254,10 @@ These entries describe source-control changes only. They do not claim a released
 - Documentation estimate provisionally recalculated to 74% under the documented workstream rubric. This is not owner acceptance.
 
 - Commit 010521728f3be75c74d87f274e9b2a8ca95bd01e (Specify proposed first-release website and enquiry flow) pushed to origin/main; exact remote hash verified after fetch. A follow-up synchronization commit records this evidence.
+
+## 40. Consolidated location exception review register — 2026-12-26
+
+- Added a reproducible builder, 577-row CSV and focused test consolidating all currently discovered official OGD ULB, district and GeoNames review exceptions across eight categories.
+- Every item remains unresolved with required evidence and no automatic code/name change.
+- Corrected OGD API acquisition status in both manifests to COMPLETE and corrected observed resource update timestamp to 2026-12-26T06:03:00Z.
+- Updated data README, location governance, traceability audit, master index, progress matrix and roadmap. Documentation estimate is 76% provisional; authoritative disposition, licence review, service coverage and owner acceptance remain open.

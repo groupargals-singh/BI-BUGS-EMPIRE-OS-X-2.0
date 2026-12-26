@@ -40,5 +40,6 @@
     "Do not treat every localBodyTypeName as an urban local body.",
     "Do not publish provider logos or official symbols under this dataset license.",
     "Validate record types and anomalies before creating any public selector."
-  ]
+  ],
+  "acquisition_status": "COMPLETE: all declared records retrieved over 36 pages; source and output checksums verified."
 }

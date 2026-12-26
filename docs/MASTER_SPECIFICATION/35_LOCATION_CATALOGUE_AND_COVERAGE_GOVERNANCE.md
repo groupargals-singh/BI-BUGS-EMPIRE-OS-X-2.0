@@ -197,3 +197,10 @@ The 11,083-row urban ULB coverage extract contains 3,151 rows whose `entityType`
 The GeoNames unmatched admin2 inventory contains 265 groups. Existing exact normalized State+name candidates remain 48 (suggestions only). A new fuzzy triage adds 31 high-similarity and 41 possible-similarity candidates for human review; 145 groups have weak/no reliable fuzzy candidate. The CSV stores top/runner-up scores and gaps; no LGD IDs are assigned and no GeoNames source rows are modified. Tool: `scripts/suggest_geonames_lgd_fuzzy_review.py`; output: `data/LOCATION_CROSSWALK_FUZZY_REVIEW.csv`.
 
 These two audits improve review prioritization only. They do not resolve district identities, establish municipal boundaries, prove current official coverage, or activate BI-BUGS service coverage. Owner/authoritative source review remains required for every proposed match and variant.
+
+
+## 14. Consolidated source exception register — 2026-12-26 (M-088)
+
+The full official OGD snapshot and urban-only extraction are already imported (M-084); the older M-083 acquisition blocker above is historical and superseded. M-088 consolidates the current unresolved exceptions into `data/LGD_GEOLOCATION_EXCEPTION_REVIEW_REGISTER_2026-12-26.csv` with 577 rows across eight categories: 74 ULB type variants, 29 ULB name variants, 72 archive-only codes, 70 OGD-only codes, 31 matched-code name differences, 17 OGD District codes absent from current LGD, 19 same-code district name/State variants, and 265 GeoNames admin2 groups. Every row has a required-evidence description and remains review-only; zero code/name assignments are made. The official OGD manifest and source manifest now record the completed 353,197-row acquisition and 2026-12-26T06:03:00Z update timestamp.
+
+**Still unresolved by evidence, not by tooling:** authoritative disposition of these 577 records; resource-specific redistribution permission/terms; 119,416 GeoNames place records lacking an LGD district code; per-service operating coverage; and owner acceptance. The review register is a complete inventory of the known exception population, not a claim that the exceptions themselves are resolved.

@@ -411,3 +411,13 @@ DEC-BBE-007 records the owner's explicit approval to include a website enquiry f
 - Resolution: proposal details are linked across discovery, website requirements, security and UI/UX.
 - Boundary: DEC-BBE-007 approves enquiry-form presence only. Proposed fields, privacy notice, lawful basis, retention, staff recipient/roles, service capability, sitemap, brand, language, domain/hosting and production release are not owner-approved. No personal data may be collected and no implementation is claimed.
 - Remaining: owner/privacy review; authoritative source-data exception disposition where used for the selector; service-by-service evidence and coverage; requirement-to-registry population after approved scope; final package acceptance.
+
+## 28. Consolidated location exception register — 2026-12-26 (M-088)
+
+The 577 currently discovered source exceptions have been consolidated into data/LGD_GEOLOCATION_EXCEPTION_REVIEW_REGISTER_2026-12-26.csv. Category counts are 74 ULB type variants, 29 ULB name variants, 72 archive-only codes, 70 OGD-only codes, 31 matched-code name differences, 17 OGD District codes absent from current LGD, 19 same-code district name/State variants and 265 GeoNames admin2 crosswalk groups.
+
+Each row has a stable issue ID, source key, review priority, required evidence, unresolved status and explicit no-automatic-change disposition. Builder: scripts/build_location_exception_review_register.py; focused test: testing/test_build_location_exception_review_register.py.
+
+**Resolved:** inventory completeness and traceability for the exception population currently exposed by the imported snapshots. Official OGD acquisition status in both source manifests is corrected to COMPLETE; current source update timestamp is 2026-12-26T06:03:00Z.
+
+**Not resolved:** factual identity/current status of any flagged ULB/district, 119,416 GeoNames records without district IDs, source-specific public redistribution terms, BI-BUGS service capability/coverage, owner business inputs and final package acceptance. No candidate is assigned and no customer-facing coverage is activated.

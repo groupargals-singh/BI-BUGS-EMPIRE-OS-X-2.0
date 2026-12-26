@@ -18,6 +18,7 @@
 | `INDIA_POPULATED_PLACES.tsv.gz` | GeoNames India populated-place search index with GeoNames IDs, names, coordinates, feature codes, admin codes, and cautious LGD state/district crosswalk fields | 549,031 active populated-place records |
 | `LOCATION_CROSSWALK_GAP_AUDIT.csv` | Unmatched GeoNames place records grouped into 265 unresolved admin2 review groups | 119,416 place records; no district IDs inferred |
 | `LOCATION_CROSSWALK_CANDIDATES.csv` | Strict exact normalized State/UT + district-name candidate suggestions; suggestions are not assigned mappings | 48 unique candidates; 217 groups without exact candidates; zero ambiguous groups |
+| `LGD_GEOLOCATION_EXCEPTION_REVIEW_REGISTER_2026-12-26.csv` | Consolidated row-level review inventory for ULB, district and GeoNames exceptions; no codes or names automatically assigned | 577 review items across 8 categories |
 | `LOCATION_DATA_SOURCE_MANIFEST.json` | Sources, retrieval timestamp, record counts, source archive checksum, output checksums, license and use boundaries | One manifest |
 
 ## Sources and attribution
@@ -98,3 +99,8 @@ The coverage rows retain their source entityCode/entityType/coverageType fields.
 `scripts/audit_official_ogd_district_crosswalk.py` compares only OGD urban coverage rows with `entityType=District` against current LGD district codes. It found 3,151 rows, 679 unique codes, 662 codes present in LGD (643 normalized name/State matches and 19 same-code name/State variants), 17 codes absent from the current hierarchy, and 8 codes with multiple source descriptors. The audit JSON preserves all exceptions. No absent code is mapped by name.
 
 `scripts/suggest_geonames_lgd_fuzzy_review.py` supplements the exact candidate inventory with review-only fuzzy triage: 48 exact candidates, 31 high-similarity, 41 possible-similarity and 145 weak/no-match groups. It stores a top candidate, runner-up and score gap, but does not assign any LGD ID. Human/authoritative verification is mandatory; fuzzy similarity is not proof of geographic identity.
+
+
+### Consolidated location exception register — 2026-12-26 (M-088)
+
+`LGD_GEOLOCATION_EXCEPTION_REVIEW_REGISTER_2026-12-26.csv` consolidates the existing source-derived exception inventories into 577 individually keyed review rows: 74 ULB type variants, 29 ULB name variants, 72 archive-only codes, 70 OGD-only codes, 31 matched-code name differences, 17 OGD District codes absent from the current LGD hierarchy, 19 same-code district name/State variants, and all 265 GeoNames admin2 crosswalk groups. Each row states the evidence required for disposition. All rows remain `UNRESOLVED_REVIEW_ONLY`; the disposition is explicitly `NO AUTOMATIC CODE OR NAME CHANGE`. This register improves traceability and review handling; it does not resolve source identity, license rights, district history, or BI-BUGS service coverage.

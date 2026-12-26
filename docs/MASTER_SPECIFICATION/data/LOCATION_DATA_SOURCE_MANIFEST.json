@@ -154,6 +154,25 @@
       "output_sha256": "869ab78b2b1f0c8c45f2933fa64f1d400413e8bcf9b38b37e486a68f3e0b4b11",
       "retrieved_utc": "2026-12-26T15:20:00Z",
       "status": "REVIEW_ONLY_NO_SOURCE_MAPPING_ASSIGNED"
+    },
+    "location_exception_review_register": {
+      "path": "LGD_GEOLOCATION_EXCEPTION_REVIEW_REGISTER_2026-12-26.csv",
+      "description": "consolidated exception register for official OGD ULB type/name variants, archive/OGD snapshot differences, district-code variants and GeoNames admin2 crosswalk review; no assignments",
+      "record_count": 577,
+      "output_bytes": 139932,
+      "output_sha256": "4c3ad85f46e95b9cc2e8fc3234e66b32f155babb0c1d3d261ecde7664e3b9221",
+      "retrieved_utc": "2026-12-26T00:00:00Z",
+      "status": "REVIEW_ONLY_NO_AUTOMATIC_ASSIGNMENT",
+      "category_counts": {
+        "OGD_ULB_TYPE_VARIANT": 74,
+        "OGD_ULB_NAME_VARIANT": 29,
+        "ARCHIVE_ONLY_ULB_CODE": 72,
+        "OGD_ONLY_ULB_CODE": 70,
+        "MATCHED_ULB_NAME_DIFF": 31,
+        "OGD_DISTRICT_CODE_ABSENT": 17,
+        "OGD_DISTRICT_SAME_CODE_VARIANT": 19,
+        "GEONAMES_ADMIN2_CROSSWALK": 265
+      }
     }
   },
   "sources": [
@@ -194,7 +213,7 @@
       "catalogue_url": "https://www.data.gov.in/catalog/local-government-directory-lgd",
       "resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
       "api_endpoint": "https://api.data.gov.in/resource/1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
-      "observed_updated_date": "2026-12-25T06:05:37Z",
+      "observed_updated_date": "2026-12-26T06:03:00Z",
       "observed_total_records": 353197,
       "fields": [
         "stateCode",
@@ -214,7 +233,7 @@
         "date_updated"
       ],
       "license": "OGD platform links the Government Open Data License-India; comply with attribution, non-endorsement, no-warranty and exclusions. Confirm resource-specific licence metadata before redistribution.",
-      "acquisition_status": "API resource metadata and first 10,000-row page verified; bulk retrieval with the page-embedded API key encountered request timeouts/502. Full pinned snapshot awaits a registered data.gov.in API key.",
+      "acquisition_status": "COMPLETE: 353,197/353,197 rows retrieved over 36 pages on 2026-12-26; urban extraction and source reconciliation generated. Resource-specific redistribution terms still require review.",
       "role": "Official OGD resource for local-body master and land-region coverage associations; includes rural and urban local-body types and must be type-filtered before ULB analysis."
     }
   ],
