@@ -1883,3 +1883,12 @@ Owner explicitly decided: “Enquiry form bhi hona chahiye.” DEC-BBE-007 recor
 ## M-093 — M-092 GitHub synchronization confirmation — 2026-12-26
 
 M-092 commit `ad9672ef822f57955f0829bdfc2d0a26ce348671` (`Validate website requirement traceability`) is pushed to `origin/main`. After `git fetch origin main`, local HEAD and `refs/remotes/origin/main` matched exactly. Working tree was clean. No new product scope or owner approval was created.
+
+
+## M-094 — Enquiry-form approval boundary hardening — 2026-12-26
+
+**Completed:** Strengthened the website requirement traceability validator to check the DEC-BBE-007 form-presence-only boundary, forbid accidental approval of form fields/schema/data processing, require NOT IMPLEMENTED / NOT TESTED / NOT RELEASED lifecycle markers, and preserve OI-05/OI-06 privacy and staff-handling gates. Updated Specification 31 and added four negative tests.
+
+**Focused verification:** Full project unit suite PASS (72/72); focused requirement traceability tests PASS (9/9); live website requirement validator PASS.
+
+**Boundary:** This closes a narrow requirements-integrity control only. It does not close OI-05–OI-11, approve proposed form fields/privacy/retention/staff workflow, create product features, or authorize personal-data collection. Documentation remains 77% provisional pending owner decisions, source-specific dispositions and explicit package acceptance. Overall project remains approximately 10% provisional.

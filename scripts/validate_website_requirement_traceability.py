@@ -37,10 +37,25 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     approved = []
     for rid in ("WREQ-GEO-001", "WREQ-CJ-002"):
         block = defined.get(rid, "")
-        for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED"):
+        for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
             if marker not in block:
                 errors.append(f"{rid} missing required marker: {marker}")
         approved.append(rid)
+
+    # DEC-BBE-007 approves form presence only, never the form schema or processing.
+    form_presence = defined.get("WREQ-CJ-002", "")
+    for marker in (
+        "DEC-BBE-007",
+        "enquiry form",
+        "No field, requiredness, personal-data purpose",
+        "must not collect or transmit personal data",
+        "does not approve any specific personal data fields",
+    ):
+        if marker not in form_presence:
+            errors.append(f"WREQ-CJ-002 missing form-presence-only boundary: {marker}")
+    if "WREQ-CJ-002" in form_presence and re.search(r"(?i)(?:form fields|personal data fields|schema)\s+(?:are|is)\s+OWNER_APPROVED", form_presence):
+        errors.append("WREQ-CJ-002 must not approve form fields or personal-data schema")
+
     proposal = defined.get("WREQ-CJ-003", "")
     if "PROPOSED" not in proposal or "OWNER_APPROVED" in proposal:
         errors.append("WREQ-CJ-003 must remain proposed and not owner-approved")
@@ -68,6 +83,9 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         rid = f"OI-{n:02d}"
         if rid in status and "OPEN" not in status[rid]:
             errors.append(f"{rid} must remain open")
+    for rid in ("OI-05", "OI-06"):
+        if rid in status and not any(term in status[rid] for term in ("privacy", "handling", "workflow", "destination")):
+            errors.append(f"{rid} must retain its privacy/handling dependency")
     if "OI-00" not in wb or "OWNER APPROVED — NEW_WEBSITE_BUILD" not in wb:
         errors.append("resolved OI-00 new-build decision is missing")
 

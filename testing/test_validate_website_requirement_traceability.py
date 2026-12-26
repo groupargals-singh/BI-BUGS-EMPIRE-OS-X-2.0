@@ -29,16 +29,22 @@ def requirement(rid, status, decision="DEC-BBE-007"):
 **Acceptance criteria:** Observable.
 **Dependencies:** OI-05.
 **Lifecycle:** `{status}`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
-"""
+""" + ("""
+**Presence of an enquiry form** — DEC-BBE-007.
+No field, requiredness, personal-data purpose is approved.
+The form must not collect or transmit personal data before approvals.
+This does not approve any specific personal data fields.
+""" if rid == "WREQ-CJ-002" else "")
+
 
 WB = """# Workbook
 | Register ID | Group | Answer | Conversion | Current status |
 |---|---|---|---|---|
 """ + "\n".join(
-    f"| OI-{n:02d} | Group | Pending | WREQ | " +
+    f"| OI-{n:02d} | " + ("Privacy handling" if n == 5 else "Staff workflow" if n == 6 else "Group") + " | Pending | WREQ | " +
     ("PARTIALLY RESOLVED" if n <= 4 else "OPEN") + " |"
     for n in range(1, 12)
-) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\n"
+) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
 LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 8))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
@@ -91,6 +97,39 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing decisions"):
             self.run_validator()
 
+
+
+    def test_form_presence_approval_does_not_approve_personal_data_fields(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED")
+        altered = valid.replace("No field, requiredness, personal-data purpose", "Specific personal data fields are OWNER_APPROVED")
+        self.write(altered, WB)
+        with self.assertRaisesRegex(ValueError, "form-presence-only boundary"):
+            self.run_validator()
+
+
+    def test_validator_rejects_explicit_approval_of_form_fields(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED")
+        altered = valid.replace(
+            "This does not approve any specific personal data fields.",
+            "This does not approve any specific personal data fields. Form fields are OWNER_APPROVED.",
+        )
+        self.write(altered, WB)
+        with self.assertRaisesRegex(ValueError, "must not approve form fields"):
+            self.run_validator()
+
+    def test_owner_approved_form_must_remain_unimplemented_unreleased(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED")
+        altered = valid.replace("NOT IMPLEMENTED", "IMPLEMENTED", 1)
+        self.write(altered, WB)
+        with self.assertRaisesRegex(ValueError, "missing required marker"):
+            self.run_validator()
+
+    def test_open_privacy_and_staff_workflow_gates_cannot_be_closed(self):
+        altered = WB.replace("| OI-05 | Privacy handling | Pending | WREQ | OPEN |", "| OI-05 | Privacy handling | Pending | WREQ | RESOLVED |")
+        self.write(REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") +
+                   requirement("WREQ-CJ-003", "PROPOSED"), altered)
+        with self.assertRaisesRegex(ValueError, "OI-05 must remain open"):
+            self.run_validator()
 
 if __name__ == "__main__":
     unittest.main()

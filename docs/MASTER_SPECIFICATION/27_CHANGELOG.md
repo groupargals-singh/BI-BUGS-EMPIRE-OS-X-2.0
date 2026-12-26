@@ -298,3 +298,11 @@ These entries describe source-control changes only. They do not claim a released
 - Repository/documentation integrity only; OI-05–OI-11 and explicit owner acceptance remain open. No product implementation or release is authorized by these checks.
 
 - GitHub synchronization: M-092 commit `ad9672ef822f57955f0829bdfc2d0a26ce348671` pushed to `origin/main`; exact fetched remote hash matched local HEAD; working tree clean.
+
+
+## 45. Enquiry-form approval boundary hardening — 2026-12-26
+
+- Strengthened the website requirement validator to enforce DEC-BBE-007's form-presence-only approval boundary and prevent proposed personal-data fields/schema from being promoted to approved.
+- Added checks for NOT IMPLEMENTED / NOT TESTED / NOT RELEASED lifecycle markers and the OI-05/OI-06 privacy and staff-handling gates.
+- Expanded focused requirement-validator tests from 5 to 9, including four negative boundary tests.
+- Documentation/project-control change only; no form processing, product workflow, personal-data collection or release is implemented.

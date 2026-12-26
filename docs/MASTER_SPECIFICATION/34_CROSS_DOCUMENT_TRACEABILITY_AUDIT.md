@@ -451,3 +451,14 @@ The validator checks the four confirmed-fact requirement IDs, the three detailed
 **Current result:** The repository baseline passes. Five focused tests cover a valid baseline, missing owner-input entry, duplicate requirement definition, accidental promotion of a proposed requirement, and a missing decision reference.
 
 **Boundary:** This closes a project-control validation gap only. It does not close OI-05–OI-11, approve the first-release proposal, establish the truth of business facts, create feature/module/API/database records, or implement a product workflow. Requirement-to-implementation/test/release traceability remains open until requirements are approved and product work exists.
+
+
+## 33. Enquiry-form approval boundary hardening — 2026-12-26 (M-094)
+
+The M-092 website requirement validator has been strengthened to enforce the narrow scope of DEC-BBE-007. It now requires all three non-implementation lifecycle markers for the owner-approved form-presence and geography requirements; checks that WREQ-CJ-002 retains the explicit form-presence-only and no-personal-data-processing boundaries; rejects language that promotes form fields/schema to OWNER_APPROVED; and retains the OI-05 privacy/data and OI-06 staff-handling dependencies.
+
+**Artifacts:** updated scripts/validate_website_requirement_traceability.py, testing/test_validate_website_requirement_traceability.py and Specification 31 Section 27.
+
+**Focused verification:** nine tests cover the valid baseline, missing owner input, duplicate requirement, proposed-requirement promotion, missing decision reference, accidental approval of personal-data fields, lifecycle promotion and closure of the privacy/staff-workflow gate.
+
+**Boundary:** This is a documentation integrity control only. It does not decide the form fields, privacy wording, lawful basis, retention, recipient, staff roles or submission destination. OI-05–OI-11 remain open; no personal data collection, product implementation or production release is authorized.

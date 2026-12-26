@@ -349,3 +349,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Commit `ad9672ef822f57955f0829bdfc2d0a26ce348671` (`Validate website requirement traceability`) is present on `origin/main`; local and fetched remote hashes matched exactly.
 - Working tree clean after push.
 - Documentation/project-control change only; owner inputs and explicit documentation acceptance remain pending.
+
+
+## 46. M-094 enquiry-form approval boundary control — 2026-12-26
+
+- Documentation/project-control revision: harden the WREQ validator against over-broad interpretation of DEC-BBE-007.
+- Nine focused tests cover valid records and negative cases for proposed data-field approval, lifecycle promotion and privacy/staff-workflow gate closure.
+- No product release, form implementation, personal-data processing or owner acceptance.

@@ -409,7 +409,8 @@ Run `python scripts/validate_website_requirement_traceability.py` after changing
 The read-only validator checks:
 - confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002` and `WREQ-CJ-003`;
 - duplicate/missing detailed requirement definitions;
-- explicit owner-approved status and acceptance/dependency/lifecycle markers for the two currently approved detailed requirements;
+- explicit owner-approved status and acceptance/dependency/lifecycle markers for the two currently approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
+- DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
 - the proposed-only boundary for `WREQ-CJ-003`;
 - OI-01–OI-11 inventory and the current partial/open status split;
 - requirement references against the canonical Decision Log and Specification 25 registry.

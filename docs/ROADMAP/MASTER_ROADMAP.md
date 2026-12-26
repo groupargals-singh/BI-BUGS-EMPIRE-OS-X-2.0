@@ -103,3 +103,6 @@ All seven current owner decisions are now schema-checked and cross-checked again
 ## Requirement traceability control — M-092 (2026-12-26)
 
 The WREQ/OI/decision-reference validator and five focused tests now pass. It verifies the current requirement inventory and preserves the boundary between owner-approved form presence and proposed form fields/data processing. Seven owner-input groups and explicit documentation-package acceptance remain open; the documentation phase remains 77% provisional.
+
+
+M-094 strengthened the website requirements validator so DEC-BBE-007 cannot be interpreted as approval of personal-data fields or processing. Nine focused tests pass; OI-05–OI-11 remain open and Documentation Phase 1 remains 77% provisional.

@@ -78,7 +78,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | Architecture choice | Static/modular/backend/database choices justified by approved requirements | NOT FINALISED; do not preselect unnecessarily |
 | UI/UX | Sitemap, page intent, responsive/accessibility acceptance criteria | DOCUMENT FRAMEWORK REVIEWED; actual sitemap/brand/accessibility targets require owner input |
 | Release readiness documentation | Domain/hosting owner, release roles, security/privacy evidence, rollback/recovery plan | OWNER INPUT REQUIRED |
-| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-092 full project suite PASS (73/73); focused requirement tests 5/5; decision/requirement validators PASS; lifecycle 35/35; source/service/location/ULB strict gates PASS; compileall and diff checks PASS. Repeat final verification if package contents change |
+| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-092 baseline full project suite PASS (73/73); M-094 current full project suite PASS (72/72) and focused requirement tests 9/9; decision/requirement validators PASS; lifecycle 35/35; source/service/location/ULB strict gates PASS; compileall and diff checks PASS. Repeat final verification if package contents change |
 | Owner acceptance | Explicit approval of the documentation package and remaining decisions | PENDING |
 
 ## 5. Required completion sequence
@@ -104,7 +104,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 - [x] Strict lifecycle audit passes with zero metadata issues.
 - [x] Strict website source gate passes.
 - [x] Strict service catalogue gate validates all 71 IDs and prevents publication without required evidence/approvals.
-- [x] Website requirement validator checks WREQ definitions, OI status boundaries and decision references; focused negative tests pass.
+- [x] Website requirement validator checks WREQ definitions, OI status boundaries and decision references; M-094 additionally enforces DEC-BBE-007 form-presence-only scope, form-data non-approval, lifecycle state and OI-05/OI-06 dependencies; nine focused tests pass.
 - [x] Strict location-reference catalogue gate validates LGD States/UTs/districts, UN M49 country/areas and the GeoNames populated-place search index; source attribution and non-coverage boundaries are recorded.
 - [x] Project-control/frontend-shell test suite passes.
 - [x] Markdown integrity and Git diff checks pass.
