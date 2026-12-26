@@ -252,3 +252,5 @@ These entries describe source-control changes only. They do not claim a released
 - Traced proposal through Specifications 31, 32, 15 and 17; added WREQ-CJ-003 as PROPOSED, not approved.
 - DEC-BBE-007 remains limited to enquiry-form presence. No customer data collection, form implementation, staff operation, service availability or production release is claimed.
 - Documentation estimate provisionally recalculated to 74% under the documented workstream rubric. This is not owner acceptance.
+
+- Commit 010521728f3be75c74d87f274e9b2a8ca95bd01e (Specify proposed first-release website and enquiry flow) pushed to origin/main; exact remote hash verified after fetch. A follow-up synchronization commit records this evidence.
