@@ -138,9 +138,14 @@ This document does not claim that a decision-registry service or automated appro
 
 | Decision ID | Title | Status | Evidence location | Scope boundary |
 |---|---|---|---|---|
-| DEC-BBE-001 | BI-BUGS Pest Control website is the primary project scope | ACCEPTED | `../DECISIONS/DECISION_LOG.md` | Controls project purpose; detailed requirements remain open |
-| DEC-BBE-002 | Build a new official BI-BUGS website from scratch | ACCEPTED | `../DECISIONS/DECISION_LOG.md` | Approves new-build route only; not domain, hosting, content, workflow, payment, or production release |
+| DEC-BBE-001 | BI-BUGS Pest Control website is the primary project scope | ACCEPTED | ../DECISIONS/DECISION_LOG.md | Controls project purpose; detailed requirements remain open |
+| DEC-BBE-002 | Build a new official BI-BUGS website from scratch | ACCEPTED | ../DECISIONS/DECISION_LOG.md | Approves new-build route only; not domain, hosting, content, workflow, payment, or production release |
+| DEC-BBE-003 | India-wide and international geographic selector | ACCEPTED | ../DECISIONS/DECISION_LOG.md; WREQ-GEO-001 | Approves selector scope only; not nationwide or international service availability |
+| DEC-BBE-004 | Initial owner-declared active areas and public contact channels | ACCEPTED — PARTIAL INPUT | ../DECISIONS/DECISION_LOG.md; Specification 31 Sections 22–24 | Owner-provided area/contact inputs only; not proof of per-service coverage; unresolved place-name wording is retained |
+| DEC-BBE-005 | MP division/district and Rajasthan Dholpur selections | ACCEPTED | ../DECISIONS/DECISION_LOG.md; Specification 31 Section 23 | Location-selector selections only; not blanket service coverage |
+| DEC-BBE-006 | Owner-provided Morena head-office address | ACCEPTED — ADDRESS TEXT ONLY | ../DECISIONS/DECISION_LOG.md; Specification 31 Section 24 | Address text captured; no verified coordinates/map pin |
+| DEC-BBE-007 | Include an enquiry form in the first website release | ACCEPTED — FORM PRESENCE ONLY | ../DECISIONS/DECISION_LOG.md; WREQ-CJ-002 | Form presence only; exact fields, privacy, processing, staff handling and operation remain gated |
 
-These two records are the only accepted project decisions identified in the current decision-log baseline. This is a bounded repository inventory, not a claim that no verbal or external business decisions exist. Any additional owner decision must be captured in the canonical log with the complete schema before it is treated as binding.
+Seven owner decisions are recorded in the canonical decision log. DEC-BBE-004 is a partial-input decision; DEC-BBE-006 approves address text only; DEC-BBE-007 approves form presence only. These limits are part of each decision and must not be broadened by implementation or summaries. This is a bounded repository inventory, not a claim that no verbal or external business decisions exist. Any additional owner decision must be captured in the canonical log with the complete schema before it is treated as binding.
 
-**Review result:** Schema and canonical decision-log linkage reviewed. No additional decision records have been invented. Automated registry validation and owner acceptance of the schema remain pending.
+**Review result:** Schema and all seven canonical decision-log entries are reconciled. No additional decision records have been invented. Automated registry validation and owner acceptance of the schema remain pending.

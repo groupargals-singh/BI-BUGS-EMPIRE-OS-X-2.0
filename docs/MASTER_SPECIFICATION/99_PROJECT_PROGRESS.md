@@ -60,7 +60,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 | 22 | API REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified API contracts/endpoints |
 | 23 | DATABASE REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified application database/schema |
 | 24 | AI REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified AI runtime/capability |
-| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Canonical log contains DEC-BBE-001/002; schema acceptance/automation pending |
+| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Seven canonical decisions DEC-BBE-001–007 are reconciled; automated registry service and owner schema acceptance pending |
 | 26 | IDEA VAULT | REVIEWED — OWNER ACCEPTANCE PENDING | No verified idea inventory imported |
 | 27 | CHANGELOG | REVIEWED — OWNER ACCEPTANCE PENDING | Documentation changes recorded; software releases await approved artifacts |
 | 28 | VERSION HISTORY | REVIEWED — OWNER ACCEPTANCE PENDING | External/out-of-repository release history needs owner confirmation |
@@ -1836,3 +1836,16 @@ Owner explicitly decided: “Enquiry form bhi hona chahiye.” DEC-BBE-007 recor
 **Boundary:** Internal source acquisition, validation and private project reference use may continue. Public redistribution/hosting of the OGD snapshot remains conditional pending resource-level licence metadata or publisher confirmation; direct LGD hierarchy and third-party archive reuse remain blocked pending their own source terms; UN M49 licence status remains open. No legal advice or compliance guarantee is claimed.
 
 **Verification:** Full project tests and strict validators remain PASS from M-088; Markdown/link and diff checks rerun for this revision. Documentation remains 76% provisional; this evidence review does not close owner-input or acceptance gates.
+
+
+## M-090 — Decision registry reconciliation — 2026-12-26
+
+**Status:** COMPLETE — seven canonical decisions reconciled.
+
+**Completed:** Specification 25 now inventories DEC-BBE-001–007 from docs/DECISIONS/DECISION_LOG.md. The registry records the evidence link and the narrow scope of each decision: website scope, new-build route, geographic selector, partial active-area/contact inputs, selected districts, Morena address text and enquiry-form presence. The Master Index, current progress snapshot, completion matrix and cross-document audit now point to the seven-decision baseline.
+
+**Boundary:** This closes a registry-to-decision-log inventory inconsistency only. It does not expand the decisions. Service coverage is not approved by selector-area choices; address coordinates are not known; form data processing is not approved by form-presence approval. OI-05–OI-11 remain open. No speculative feature/module/API/database records were created.
+
+**Verification (2026-12-26):** Full project unit suite PASS (59/59); strict lifecycle audit PASS (35 specifications, zero metadata issues); website source gate PASS; service catalogue PASS (71/71); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); archived LGD ULB strict validator PASS; Markdown audit PASS (64 files, zero broken links/fences); Git diff check PASS.
+
+**Progress:** Cross-document traceability 92%; owner-input capture 24%; final verification/acceptance 70%; weighted Documentation Phase 76.5% (rounded to **77% provisional**). Overall project remains approximately 10% provisional.

@@ -322,3 +322,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 
 - Documentation-only source-rights evidence review across official OGD, LGD portal, third-party archive, GeoNames and UN M49.
 - Explicitly separated internal reference use from public redistribution approval; public source-data publication remains gated where resource-specific terms are not confirmed.
+
+
+## 42. Decision registry reconciliation — 2026-12-26
+
+- Documentation-only revision to reconcile seven canonical owner decisions with the Decision Registry and current progress controls.
+- No product implementation, service-coverage approval, personal-data processing approval or production release.

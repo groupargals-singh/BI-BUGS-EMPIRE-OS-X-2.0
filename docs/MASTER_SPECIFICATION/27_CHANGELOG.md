@@ -268,3 +268,10 @@ These entries describe source-control changes only. They do not claim a released
 - Confirmed OGD Terms of Use defer to individual resource licence metadata; current API fields do not expose that metadata, so OGD public redistribution remains conditional.
 - Direct LGD and third-party archive public redistribution remain blocked pending their own source terms; GeoNames CC BY 4.0 attribution recorded; UN M49 terms remain to be checked.
 - No legal advice or blanket permission is claimed. Internal reference work may continue; public data hosting/redistribution remains gated.
+
+
+## 42. Decision registry reconciliation — 2026-12-26
+
+- Reconciled Specification 25 with all seven canonical decisions DEC-BBE-001–007.
+- Recorded narrow approval boundaries and evidence links; no feature/module/API/database records inferred from the decisions.
+- Updated Master Index, progress snapshot, completion matrix and cross-document audit. Documentation estimate 77% provisional; owner-input and package acceptance gates remain open.
