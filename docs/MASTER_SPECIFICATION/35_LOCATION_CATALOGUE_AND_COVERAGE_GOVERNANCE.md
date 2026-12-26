@@ -20,6 +20,8 @@ This is a BI-BUGS pest-control website requirement, not a generic geography prod
 
 ## 2. Selector scope
 
+**Release-1 deferral:** DEC-BBE-011 / WREQ-WEB-001 limits the first release to Contact, supplied Address and evidence-backed Previous Work / Work Record. The India/International selector and owner-selected areas recorded below remain approved future-scope reference data only; do not implement or publish a separate Service Areas selector in release 1.
+
 - India selector: all Indian States and Union Territories and their cities, searchable/selectable through a hierarchical State/UT → district → city experience where authoritative data supports those levels.
 - International / World: a separate option and country selector; do not mix country choices into the Indian State/UT list.
 - All geographic locations outside the current owner-selected active list remain selectable/searchable but default to `INACTIVE` for BI-BUGS area-selection purposes.

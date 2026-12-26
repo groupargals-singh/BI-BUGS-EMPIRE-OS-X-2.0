@@ -46,7 +46,7 @@ These facts do not define the website's exact pages, wording, visual design, ser
 
 ## 4. Candidate first customer journey — not yet approved in detail
 
-The following is a planning candidate only:
+The following is a historical planning candidate, not the current first-release journey. DEC-BBE-011 / WREQ-WEB-001 now controls the first-release scope: Contact, Address and Previous Work / Work Record only.
 
 1. A visitor opens the BI-BUGS website.
 2. The visitor reads company and pest-control service information approved by BI-BUGS.
@@ -69,7 +69,7 @@ The following information has not been established by the inspected repository d
 - Target geographic/service coverage and branch details.
 
 ### 5.2 Website information architecture
-- Approved sitemap and page list.
+- DEC-BBE-011 / WREQ-WEB-001 approves the first-release areas Contact, supplied Address, and evidence-backed Previous Work / Work Record only. Exact page copy, visual design and portfolio evidence remain open.
 - Official company/about content.
 - Comprehensive 113-entry candidate service catalogue is recorded in Specification 32 Section 4 following the owner direction of 2026-11-21. Individual BI-BUGS delivery capability, in-house/partner/referral status, exclusions, service geography, legal permissions, treatment descriptions, safety controls, and publishable claims remain unverified and must be owner-approved before publication.
 - Approved pest information, treatment explanations, FAQs, and safety notices.
@@ -268,10 +268,12 @@ A read-only gate validator is provided at `scripts/validate_service_catalogue.py
 **Title:** India-wide and international location selection
 **Source / approval:** Explicit project-owner instruction received 2026-11-23: “All India sabhi rajy or sabhi Sahar or ek agal se world ke desh ka option bhi rajhnA.”
 **Approval:** `OWNER_APPROVED` for selector scope only; approval date 2026-11-23.
-**Scope:** Website location selection/search for customer enquiry or location capture, subject to the separately approved customer journey and privacy requirements.
-**Priority:** Required discovery/design behavior; implementation remains gated by documentation acceptance.
+**Scope:** Owner-approved future location-selection scope, subject to a later release decision and the separately approved customer journey and privacy requirements.
+**Priority:** Approved as a future capability scope only; explicitly DEFERRED FROM RELEASE 1 by DEC-BBE-011. It is not part of the current three-area Contact / Address / Previous Work release.
 
-**Requirement statement:** The website shall provide an India location option that supports selection/search across all Indian States and Union Territories and their cities, and a separate `International / World` option that allows selection of a country. The international selector is distinct from the India selector.
+**Requirement statement:** If a later owner-approved release includes a location-selection experience, it shall provide an India option that supports selection/search across all Indian States and Union Territories and their cities, and a separate `International / World` option that allows selection of a country. The international selector is distinct from the India selector.
+
+**Release-1 supersession:** DEC-BBE-011 excludes a separate Service Areas page and location selector from the first release. Preserve this requirement as approved future scope, but do not expose or implement the selector in release 1.
 
 **Acceptance criteria:**
 - India is a distinct selectable geographic scope.
@@ -295,7 +297,7 @@ A read-only gate validator is provided at `scripts/validate_service_catalogue.py
 
 **Source:** Explicit owner instruction received 2026-11-23.
 
-**Owner-declared active geographic areas for the website location experience:**
+**Owner-declared active geographic areas for a future location experience (NOT RELEASE 1):** DEC-BBE-011 excludes a separate Service Areas page and location selector from the first release. The following historical owner selections remain reference inputs for a later approved location experience only.
 - Madhya Pradesh: the owner selected the **Chambal, Gwalior, Bhopal and Indore administrative divisions**, and instructed that every district within each selected division be selected. The current official division-to-district mapping used for this register is: **Chambal** — Morena, Bhind, Sheopur; **Gwalior** — Gwalior, Shivpuri, Guna, Ashoknagar, Datia; **Bhopal** — Bhopal, Sehore, Raisen, Rajgarh, Vidisha; **Indore** — Indore, Dhar, Jhabua, Alirajpur, Barwani, Khargone, Khandwa, Burhanpur. Total: 4 divisions and 21 districts.
 - Rajasthan: Jaipur, Jaisalmer and **Dholpur district**.
 - Uttar Pradesh: Agra district.
@@ -328,7 +330,7 @@ A read-only gate validator is provided at `scripts/validate_service_catalogue.py
 
 **Administrative mapping evidence:** [Madhya Pradesh Government District Portal](https://mpdistricts.nic.in/index.html) lists the State's districts and divisions. The division-wise district names above are cross-checked against the [Madhya Pradesh Gazette dated 21 August 2026, Schedule II](https://mpvidhansabha.nic.in/bill_2026/ACT%20No%2011%20of%202026.pdf), which lists Bhopal, Indore, Gwalior and Chambal division district groupings. The [Rajasthan Government Medical & Health Department 2026–27 district listing](https://rajswasthya.rajasthan.gov.in/link/districtrop.php) includes Dholpur; [Rajasthan Tourism](https://www.tourism.rajasthan.gov.in/dholpur.html) also identifies Dholpur as a Rajasthan district.
 
-**Selection semantics:** These are selected/active geographic entries in the website location experience. They do not prove that every BI-BUGS service is operationally available in every selected district. The 113-row per-service evidence, confirmed-coverage, safety/compliance, owner-approval and public-content gates remain mandatory. Other Indian districts and all international countries remain selectable/searchable but inactive until explicitly activated.
+**Selection semantics:** These remain owner-selected entries for a future location experience only; DEC-BBE-011 defers that selector from release 1. They do not prove that every BI-BUGS service is operationally available in every selected district. The 113-row per-service evidence, confirmed-coverage, safety/compliance, owner-approval and public-content gates remain mandatory. Other Indian districts and all international countries remain selectable/searchable but inactive until explicitly activated.
 
 **Lifecycle:** OWNER INPUT CAPTURED; documentation updated; website UI/data implementation NOT STARTED because the Documentation Phase remains active.
 
@@ -367,13 +369,13 @@ Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001
 **Lifecycle:** `OWNER_APPROVED` — requirement definition only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 **Explicit non-approval:** This requirement does not approve any specific personal data fields or processing method.
 
-## 26. Proposed first-release website and enquiry requirements — 2026-12-26
+## 26. Historical proposed first-release website and enquiry requirements — 2026-12-26 (PARTLY SUPERSEDED BY DEC-BBE-009–011)
 
 The owner requested sensible defaults now and review after the draft is complete. This section is a proposal; it does not silently approve privacy, legal, staff, service or hosting decisions. See Specification 32 Section 19 for the detailed proposal.
 
 ### 26.1 Proposed customer-facing scope
 
-The proposed first release is an informational, mobile-first BI-BUGS website with Home, About, Services, Service Areas, Enquiry/Contact, Privacy Notice and Terms/Safety Disclaimer pages. Phone and email use owner-provided details recorded in Section 22. Enquiry-form presence is required by owner-approved DEC-BBE-007. The office address is owner-provided text; final public presentation must remain consistent with the approved source.
+The older seven-page proposal is superseded by DEC-BBE-011 / WREQ-WEB-001. The approved release-1 areas are Contact (including enquiry-form presence under DEC-BBE-007), supplied Address text and evidence-backed Previous Work / Work Record. Phone and email use owner-provided details recorded in Section 22. Exact copy and portfolio evidence/permissions remain open.
 
 ### 26.2 Proposed enquiry requirement
 
@@ -386,7 +388,7 @@ The proposed first release is an informational, mobile-first BI-BUGS website wit
 
 ### 26.3 Proposed handling and lifecycle
 
-Use server-side validation, HTTPS, request-size limits, rate/abuse controls, least-privilege staff access, secure storage, auditable status changes, a success message only after durable acceptance, and explicit failure feedback. Proposed staff states are NEW, REVIEWING, CONTACT_ATTEMPTED, RESOLVED and CLOSED_WITHOUT_ACTION (reason required). Proposed retention is 90 days after closure followed by deletion or irreversible anonymization, subject to owner/privacy review and backup expiry controls. No recipient, staff member, response-time promise, external provider or notification integration is assumed.
+Use server-side validation, HTTPS, request-size limits, rate/abuse controls, least-privilege staff access, secure storage, auditable status changes, a success message only after durable acceptance, and explicit failure feedback. Proposed staff states are NEW, REVIEWING, CONTACT_ATTEMPTED, RESOLVED and CLOSED_WITHOUT_ACTION (reason required). The former 90-day deletion proposal is superseded by DEC-BBE-010. The owner preference is long-term retention with no automatic time-based deletion, subject to law, customer rights, minimum-data and security controls. The exact lawful data lifecycle and secure handling remain open. DEC-BBE-009 confirms the project owner is the sole authorized enquiry handler and bibugspest24@gmail.com is the sole designated destination; no other staff recipient or response-time promise is approved. Secure delivery remains gated.
 
 ### 26.4 Proposed exclusions
 
@@ -415,12 +417,28 @@ These are proposed acceptance criteria, not evidence of implementation or test c
 Run `python scripts/validate_website_requirement_traceability.py` after changing the confirmed-fact register, detailed WREQ records, owner-input workbook or canonical decision registry.
 
 The read-only validator checks:
-- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002` and `WREQ-CJ-003`;
+- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, `WREQ-CJ-003` and `WREQ-WEB-001`;
 - duplicate/missing detailed requirement definitions;
-- explicit owner-approved status and acceptance/dependency/lifecycle markers for the two currently approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
+- explicit owner-approved status and acceptance/dependency/lifecycle markers for the three approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
 - DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
 - the proposed-only boundary for `WREQ-CJ-003`;
 - OI-01–OI-11 inventory and the current partial/open status split;
+- DEC-BBE-011 / WREQ-WEB-001 sitemap boundary, evidence-backed work-record rule and supplied-address-only scope;
 - requirement references against the canonical Decision Log and Specification 25 registry.
 
 A PASS means the current repository records are internally consistent. It does not verify the truth of business facts, grant approval, close owner inputs, populate feature/module/API/database registries, or demonstrate product implementation. The validator intentionally does not create `WREQ-*` entries from unapproved proposals.
+
+
+## 28. Owner-approved minimal first-release sitemap — 2026-12-27 (DEC-BBE-011)
+
+**Requirement ID:** `WREQ-WEB-001`
+**Title:** Limit the first public website release to Contact, Address and Previous Work / Work Record
+**Source / approval:** Explicit project-owner direction recorded as DEC-BBE-011 in the canonical Decision Log and Specification 25 Decision Registry; 2026-12-27.
+**Approval:** `OWNER_APPROVED` for the three-area first-release information architecture only.
+**Requirement statement:** The first official BI-BUGS website release shall contain only: (1) Contact, including the previously approved enquiry-form presence and owner-approved phone/email contact; (2) the owner-supplied Morena head-office address text; and (3) Previous Work / Work Record, populated only with genuine completed work supported by owner-provided evidence and explicitly approved for publication.
+**Explicit exclusions:** No separate Home, About, Services catalogue, Service Areas, FAQ/pest-information, staff portal, or other marketing pages in release 1 unless the owner changes this decision. Do not infer that the 113 candidate services are offered. Do not invent projects, customers, dates, photographs, outcomes, testimonials, or portfolio metrics. If no approved work evidence is available, keep the work-record area empty or withheld. Do not publish customer-identifying material without documented permission.
+**Address boundary:** Use only the supplied postal address text: Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001. No map pin, coordinates, opening hours or coverage claims are approved by this requirement.
+**Acceptance criteria:** (a) release-1 navigation/content inventory contains only the three approved areas; (b) Contact retains the form-presence requirement WREQ-CJ-002 and supplied contact channels; (c) Address matches the owner-provided text; (d) work records are evidence-backed and owner-approved or withheld; (e) no superseded proposed page or unsupported claim is presented as approved.
+**Dependencies:** DEC-BBE-011; DEC-BBE-006; DEC-BBE-007; OI-01, OI-02, OI-05 and OI-08–OI-11 where relevant to public copy, privacy and release.
+**Lifecycle:** `OWNER_APPROVED` — sitemap scope only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Explicit non-approval:** This decision does not approve page copy, portfolio items, image rights, privacy notice, form fields or personal-data processing, brand assets, design/accessibility targets, hosting, or production launch.

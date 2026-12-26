@@ -34,7 +34,7 @@ Each theme needs an owner, acceptance criteria, dependency list, and test eviden
 
 ## Current execution snapshot — 2026-12-27 (reconciled)
 
-Documentation Phase 1 remains active; the latest reconciled estimate is 78% provisional (M-096; updated completion matrix rubric). The specification-by-specification and supporting-document semantic reviews are recorded as complete; the remaining authoritative source exception dispositions, resource-specific redistribution terms, per-service coverage, owner-input, final verification, and acceptance gates are listed in the Documentation Completion Matrix. The source decision is resolved, but business content and first-release workflow are not. Keep phase percentages provisional and do not mark the phase complete until the matrix's acceptance checklist and owner approval are satisfied.
+Documentation Phase 1 remains active; the latest reconciled estimate is 81% provisional (M-100; updated completion matrix rubric). The specification-by-specification and supporting-document semantic reviews are recorded as complete; the remaining authoritative source exception dispositions, resource-specific redistribution terms, per-service coverage, owner-input, final verification, and acceptance gates are listed in the Documentation Completion Matrix. The source decision is resolved, but business content and first-release workflow are not. Keep phase percentages provisional and do not mark the phase complete until the matrix's acceptance checklist and owner approval are satisfied.
 
 
 **Consistency reconciliation — 2026-11-20:** The internal documentation package is ready for owner review, not owner-accepted. OI-01–OI-11 remained open at this historical milestone. Approved decisions alone may become `WREQ-*` records; no speculative registry population is allowed. Milestone 67 updates the canonical audit and revision history.
@@ -124,3 +124,8 @@ M-094 strengthened the website requirements validator so DEC-BBE-007 cannot be i
 - Kept OI-05 privacy, secure delivery, retention/deletion, abuse protection and release verification gates open.
 - Updated the canonical decision registry and website requirements/workbook; strengthened traceability validation and its regression fixture for the new partial-resolution state.
 - Verification: decision registry 9/9 PASS; website requirement traceability PASS (11 groups, 6 fully open); focused tests 9/9 PASS; full suite 74/74 PASS; `git diff --check` PASS.
+
+
+## M-100 — Release-1 sitemap and requirement reconciliation — 2026-12-27
+
+The owner-approved release-1 scope is Contact (including enquiry-form presence), supplied Address and evidence-backed Previous Work / Work Record only. WREQ-WEB-001 is linked to DEC-BBE-011. The older seven-page proposal and 90-day retention proposal are superseded; the India/International selector remains approved future scope but is deferred from release 1. The internal Markdown link/fence validator was added and passed. Full suite PASS (81/81), Markdown integrity PASS (65 files / 10 local links), decision registry 11/11, requirement traceability PASS, lifecycle 35/35, source/service/location/ULB validators PASS. Documentation remains 81% provisional pending remaining owner inputs, source/licensing dispositions and explicit package acceptance. No new product coding is authorized before the documentation package is accepted.

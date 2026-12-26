@@ -19,7 +19,24 @@ REQ = """# Requirements
 **Acceptance criteria:** Observable.
 **Dependencies:** OI-03.
 **Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Scope:** If a later owner-approved release.
+**Priority:** DEFERRED FROM RELEASE 1 by DEC-BBE-011.
 """
+
+def sitemap_requirement(status="OWNER_APPROVED"):
+    return """## 28. Approved sitemap
+**Requirement ID:** `WREQ-WEB-001`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-011
+**Requirement statement:** Contact, Address and Previous Work.
+**Evidence:** evidence-backed.
+**Address:** Near Railway Station, Manohar Nagar, Tussi Pura, Morena.
+**Exclusions:** No separate Home, About, Services catalogue, Service Areas.
+**Acceptance criteria:** Observable.
+**Dependencies:** DEC-BBE-011.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+"""
+
 
 def requirement(rid, status, decision="DEC-BBE-007"):
     return f"""## 3. Requirement
@@ -46,9 +63,9 @@ WB = """# Workbook
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
-LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 10))
+LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 12))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
-    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 10)
+    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 12)
 )
 
 
@@ -71,8 +88,22 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
 
     def test_valid_baseline_passes(self):
         self.write(REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") +
-                   requirement("WREQ-CJ-003", "PROPOSED"), WB)
+                   requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement(), WB)
         self.assertEqual(self.run_validator()["status"], "PASS")
+
+    def test_geographic_selector_is_deferred_from_release_one(self):
+        altered = REQ.replace("DEFERRED FROM RELEASE 1 by DEC-BBE-011.", "ACTIVE IN RELEASE 1.")
+        self.write(altered + requirement("WREQ-CJ-002", "OWNER_APPROVED") +
+                   requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement(), WB)
+        with self.assertRaisesRegex(ValueError, "release-1 deferral boundary"):
+            self.run_validator()
+
+    def test_approved_sitemap_requires_dec_bbe_011_and_three_area_scope(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        altered = valid.replace("Contact, Address and Previous Work", "Home, Services and Contact")
+        self.write(altered, WB)
+        with self.assertRaisesRegex(ValueError, "approved-sitemap boundary"):
+            self.run_validator()
 
     def test_missing_owner_input_fails(self):
         self.write(REQ, WB.replace("| OI-11 |", "| OI-10 |", 1))
@@ -81,7 +112,7 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
 
     def test_duplicate_requirement_fails(self):
         self.write(REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") * 2 +
-                   requirement("WREQ-CJ-003", "PROPOSED"), WB)
+                   requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement(), WB)
         with self.assertRaisesRegex(ValueError, "duplicate detailed"):
             self.run_validator()
 
@@ -93,14 +124,14 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
 
     def test_missing_decision_reference_fails(self):
         self.write(REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED", "DEC-BBE-999") +
-                   requirement("WREQ-CJ-003", "PROPOSED"), WB)
+                   requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement(), WB)
         with self.assertRaisesRegex(ValueError, "missing decisions"):
             self.run_validator()
 
 
 
     def test_form_presence_approval_does_not_approve_personal_data_fields(self):
-        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED")
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
         altered = valid.replace("No field, requiredness, personal-data purpose", "Specific personal data fields are OWNER_APPROVED")
         self.write(altered, WB)
         with self.assertRaisesRegex(ValueError, "form-presence-only boundary"):
@@ -108,7 +139,7 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
 
 
     def test_validator_rejects_explicit_approval_of_form_fields(self):
-        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED")
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
         altered = valid.replace(
             "This does not approve any specific personal data fields.",
             "This does not approve any specific personal data fields. Form fields are OWNER_APPROVED.",
@@ -118,7 +149,7 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
             self.run_validator()
 
     def test_owner_approved_form_must_remain_unimplemented_unreleased(self):
-        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED")
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
         altered = valid.replace("NOT IMPLEMENTED", "IMPLEMENTED", 1)
         self.write(altered, WB)
         with self.assertRaisesRegex(ValueError, "missing required marker"):
@@ -127,7 +158,7 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
     def test_open_privacy_and_staff_workflow_gates_cannot_be_closed(self):
         altered = WB.replace("| OI-05 | Privacy handling | Pending | WREQ | OPEN |", "| OI-05 | Privacy handling | Pending | WREQ | RESOLVED |")
         self.write(REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") +
-                   requirement("WREQ-CJ-003", "PROPOSED"), altered)
+                   requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement(), altered)
         with self.assertRaisesRegex(ValueError, "OI-05 must remain open"):
             self.run_validator()
 

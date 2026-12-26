@@ -350,3 +350,5 @@ These entries describe source-control changes only. They do not claim a released
 - OI-05 is partially resolved; real customer-data collection remains blocked pending full privacy and implementation verification.
 
 - 2026-12-27: Reconciled DEC-BBE-011 into the canonical decision-registry table and updated the Master Index, completion matrix and progress tracker to reflect eleven owner decisions and the limited first-release scope. Re-ran 74 unit tests and current strict validators; documentation/project-control only, not a software release. See M-099.
+
+- 2026-12-27: Added owner-approved WREQ-WEB-001 for the Contact / Address / Previous Work first-release sitemap, superseded conflicting historical sitemap and 90-day retention proposals, deferred the separate location selector from release 1, and extended requirement traceability regression checks. Added a Markdown relative-link/fence integrity validator with five tests. See M-100. Documentation-only; no product implementation or release.

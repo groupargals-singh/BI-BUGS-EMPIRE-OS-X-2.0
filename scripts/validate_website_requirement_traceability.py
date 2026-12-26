@@ -30,17 +30,22 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     expected_facts = {f"WREQ-C-{n:03d}" for n in range(1, 5)}
     if set(facts) != expected_facts or len(facts) != len(set(facts)):
         errors.append("confirmed-fact IDs must be exactly WREQ-C-001 through WREQ-C-004, without duplicates")
-    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003"}
+    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-WEB-001"}
     if set(defined) != expected_detailed:
         errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
 
     approved = []
-    for rid in ("WREQ-GEO-001", "WREQ-CJ-002"):
+    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-WEB-001"):
         block = defined.get(rid, "")
         for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
             if marker not in block:
                 errors.append(f"{rid} missing required marker: {marker}")
         approved.append(rid)
+
+    geo = defined.get("WREQ-GEO-001", "")
+    for marker in ("DEFERRED FROM RELEASE 1", "DEC-BBE-011", "later owner-approved release"):
+        if marker not in geo:
+            errors.append(f"WREQ-GEO-001 missing release-1 deferral boundary: {marker}")
 
     # DEC-BBE-007 approves form presence only, never the form schema or processing.
     form_presence = defined.get("WREQ-CJ-002", "")
@@ -56,6 +61,22 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     if "WREQ-CJ-002" in form_presence and re.search(r"(?i)(?:form fields|personal data fields|schema)\s+(?:are|is)\s+OWNER_APPROVED", form_presence):
         errors.append("WREQ-CJ-002 must not approve form fields or personal-data schema")
 
+    sitemap = defined.get("WREQ-WEB-001", "")
+    for marker in (
+        "DEC-BBE-011",
+        "Contact, Address and Previous Work",
+        "evidence-backed",
+        "Near Railway Station, Manohar Nagar, Tussi Pura, Morena",
+        "No separate Home, About, Services catalogue, Service Areas",
+        "NOT IMPLEMENTED",
+        "NOT TESTED",
+        "NOT RELEASED",
+    ):
+        if marker not in sitemap:
+            errors.append(f"WREQ-WEB-001 missing approved-sitemap boundary: {marker}")
+    if "DEC-BBE-011" not in sitemap:
+        errors.append("WREQ-WEB-001 must reference DEC-BBE-011")
+
     proposal = defined.get("WREQ-CJ-003", "")
     if "PROPOSED" not in proposal or "OWNER_APPROVED" in proposal:
         errors.append("WREQ-CJ-003 must remain proposed and not owner-approved")
@@ -69,6 +90,8 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         errors.append(f"requirement refers to missing decisions: {sorted(refs-log_ids)}")
     if "DEC-BBE-007" not in defined.get("WREQ-CJ-002", ""):
         errors.append("WREQ-CJ-002 must reference DEC-BBE-007")
+    if "DEC-BBE-011" not in defined.get("WREQ-WEB-001", ""):
+        errors.append("WREQ-WEB-001 must reference DEC-BBE-011")
 
     rows = re.findall(r"^\|\s*(OI-\d{2})\s*\|([^\n]*)", wb, re.M)
     oi_ids = [rid for rid, _ in rows]

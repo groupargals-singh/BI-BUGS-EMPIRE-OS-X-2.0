@@ -401,3 +401,13 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Software release: NONE.
 - Artifact, deployment and production status: NOT APPLICABLE / NOT VERIFIED.
 - Owner acceptance of the documentation package: PENDING.
+
+
+## Documentation-only milestone M-100 — 2026-12-27
+
+- Added approved requirement WREQ-WEB-001 for DEC-BBE-011's three-area first-release sitemap.
+- Reconciled superseded historical website sitemap and 90-day retention proposals; sole-owner handling and form-presence boundaries remain explicit.
+- Added validator and regression coverage for the approved sitemap scope.
+- Focused traceability tests: 11/11 PASS; Markdown integrity tests: 5/5 PASS; full repository suite: 81/81 PASS; Markdown audit: 65 files, 10 local links, zero broken links/unclosed fences; strict decision, requirement, lifecycle, source, service and location validators PASS.
+- Software release: NONE. Product implementation and production status unchanged.
+- Documentation package acceptance: PENDING.
