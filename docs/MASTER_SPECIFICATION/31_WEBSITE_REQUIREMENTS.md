@@ -153,7 +153,7 @@ Before implementation planning is approved, produce:
 - Scope alignment: RECORDED in DEC-BBE-001.
 - Requirements inventory: INITIAL BASELINE CREATED; detailed owner inputs remain incomplete.
 - Sitemap: UNKNOWN. Service catalogue: comprehensive 71-entry candidate taxonomy recorded; individual service availability and approved public content remain UNKNOWN / OWNER VERIFICATION REQUIRED.
-- Enquiry/booking rules: UNKNOWN; candidate journey only.
+- Enquiry-form presence: OWNER APPROVED for first release (DEC-BBE-007), in addition to public phone/email. Exact fields, consent/privacy, retention, destination, staff handling and operational response remain UNKNOWN; no form is implemented. Booking/payment/account/WhatsApp remain unapproved.
 - Website implementation: PARTIAL — responsive static frontend foundation exists in `frontend/`; no backend, database, enquiry, booking, payment, or staff workflow is implemented.
 - Frontend foundation tests: 6 unit tests PASS; complete project-control test suite: 19 tests PASS.
 - Production: NOT VERIFIED — the frontend is a development preview and is not approved for public launch.
@@ -199,7 +199,7 @@ This is a limited historical public-search result, not proof that no external we
 
 The initial repository audit in section 11 predates the first frontend implementation. The current working tree now contains a static frontend shell at `frontend/index.html`, styles at `frontend/assets/css/styles.css`, and accessible mobile navigation at `frontend/assets/js/main.js`. The earlier zero-file inventory remains a historical snapshot and is not the current inventory.
 
-The preview contains only the confirmed company name and clearly marked pending content. It intentionally has no enquiry form, booking, payment, customer-data collection, public contact details, approved service descriptions, backend, database, or deployment. See `frontend/README.md` for local preview instructions and `testing/test_website_shell.py` for six passing foundation checks.
+The preview contains only the confirmed company name and clearly marked pending content. It currently has no enquiry form, booking, payment, customer-data collection, public contact details, approved service descriptions, backend, database, or deployment. The owner subsequently approved an enquiry form for the first release (DEC-BBE-007); it is not implemented and its data schema/privacy/handling gates remain open. See `frontend/README.md` for local preview instructions and `testing/test_website_shell.py` for six passing foundation checks.
 
 ## 17. Documentation review and owner-input status — 2026-11-19
 
@@ -207,9 +207,9 @@ This requirements baseline has been reviewed against DEC-BBE-001/002, the Discov
 
 **Confirmed:** BI-BUGS Pest Control Services website is the primary product; the owner selected a new website build from scratch; a limited static frontend shell exists as a preview foundation.
 
-**Still unknown and requiring owner evidence:** approved legal/display name and brand assets; service catalogue and publishable treatment claims; service geography; public phone/WhatsApp/email/address and business hours; sitemap and page content; first customer action (contact/enquiry/quote/booking); exact form fields; privacy/consent/retention; staff roles and enquiry handling; language/accessibility expectations; domain/DNS/hosting/provider/budget; analytics/integrations; operational and release owners.
+**Still unknown and requiring owner evidence:** approved legal/display name and brand assets; service catalogue and publishable treatment claims; per-service geography; business hours; sitemap and page content; exact enquiry form fields and requiredness; privacy/consent/retention; secure form destination/storage; staff roles and enquiry handling; language/accessibility expectations; domain/DNS/hosting/provider/budget; analytics/integrations; operational and release owners. Owner has approved enquiry-form presence plus public phone/email contact (DEC-BBE-007); the form is not yet specified or implemented.
 
-The candidate first customer journey and candidate sitemap remain proposals, not approved requirements. The workbook is the capture mechanism; once a decision is accepted, transfer it into a stable `WREQ-*` requirement with source, owner, scope, priority, acceptance criteria, dependencies, risk, and lifecycle. Link only justified feature/module/API/data/test records. No registry should be populated from assumptions.
+The first-release enquiry-form presence is now owner-approved as `WREQ-CJ-002` (DEC-BBE-007); the rest of the customer journey and candidate sitemap remain proposals, not approved requirements. The workbook is the capture mechanism; once a decision is accepted, transfer it into a stable `WREQ-*` requirement with source, owner, scope, priority, acceptance criteria, dependencies, risk, and lifecycle. Link only justified feature/module/API/data/test records. No registry should be populated from assumptions.
 
 **Review result:** Scope and unknowns are internally consistent. This document is not complete for implementation planning until the owner supplies and accepts the required business inputs and measurable first-release acceptance criteria.
 
@@ -233,7 +233,7 @@ No new business requirements are created from unknown workbook fields. When an o
 
 `RECEIVED` is not `OWNER_APPROVED`; `OWNER_APPROVED` is not `IMPLEMENTED`; implementation is not `TESTED`; test pass is not release or production verification. Do not skip lifecycle states. Keep a requirement in the workbook until its evidence and approval are traceable here.
 
-**Current owner-approved website requirement records:** No service/content/customer-journey requirements have yet been approved beyond the project-level scope facts WREQ-C-001 through WREQ-C-004 and the new-build delivery decision DEC-BBE-002. The customer journey and sitemap remain candidates.
+**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004, geographic selector WREQ-GEO-001, and first-release enquiry-form presence WREQ-CJ-002 (DEC-BBE-007). The rest of the customer journey, form schema/privacy/processing, sitemap and service-specific public content remain open or candidate-only.
 
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
@@ -338,3 +338,23 @@ Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001
 **Limits:** This is an owner-provided postal/location description. No map pin, latitude/longitude, geocoding verification, building/plot number or landmark distance was supplied. Do not invent or infer these. Public website display should use the supplied text; map embed/navigation must wait for an owner-confirmed pin or verified exact coordinates.
 
 **Lifecycle:** OWNER INPUT CAPTURED; documentation updated; frontend implementation remains NOT STARTED under the documentation-first gate.
+
+
+## 25. Owner-approved first-release enquiry form presence — 2026-12-26
+
+**Requirement ID:** `WREQ-CJ-002`
+**Title:** Provide a website enquiry form alongside public phone and email contact
+**Source / approval:** Explicit project-owner instruction received 2026-12-26: “Enquiry form bhi hona chahiye.” Recorded as DEC-BBE-007.
+**Approval:** `OWNER_APPROVED` for the presence of an enquiry form in the first official website release only; approval date 2026-12-26.
+**Requirement statement:** The first BI-BUGS official website release shall provide a customer-facing enquiry form in addition to the owner-approved public phone and email contact channels.
+**Priority / rationale:** MUST for the first official website release; this is the explicit owner-selected enquiry path. Implementation and any data processing remain blocked until dependent privacy, security and operational requirements are approved.
+**Acceptance criteria:**
+- A clearly discoverable enquiry form is included in the approved first-release sitemap/design.
+- The public phone and email contact options remain available alongside the form.
+- No field, requiredness, personal-data purpose, submission destination, storage, notification, acknowledgement or response-time behavior is inferred by this requirement.
+- The form must not collect or transmit personal data until the minimum field schema, purpose, privacy/consent, retention/deletion, security, destination, authorized access and handling workflow are approved and implemented.
+- Do not describe the form as operational until submission, validation, abuse protection, secure delivery/storage, access controls, retention/deletion, error handling and tests pass.
+- Appointment booking, payment, customer accounts, WhatsApp integration and callback/response-time promises are not approved by this requirement.
+**Dependencies:** DEC-BBE-007; Specification 32 OI-05 (privacy/data) and OI-06 (staff enquiry handling); security, hosting, testing and release gates.
+**Lifecycle:** `OWNER_APPROVED` — requirement definition only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Explicit non-approval:** This requirement does not approve any specific personal data fields or processing method.

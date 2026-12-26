@@ -297,3 +297,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Added read-only OGD District entityCode comparison with current LGD and preserved absent/name-variant exceptions.
 - Added non-authoritative fuzzy candidate ranking to prioritize manual review; no crosswalk IDs assigned.
 - Documentation/reference-data governance only; no BI-BUGS service coverage or product feature approved.
+
+## 38. Enquiry form scope decision — 2026-12-26
+
+- First-release enquiry form presence approved in addition to phone/email.
+- Requirement `WREQ-CJ-002` recorded; privacy/data and staff workflow remain gated.
+- No implementation, data collection or operational form is claimed.

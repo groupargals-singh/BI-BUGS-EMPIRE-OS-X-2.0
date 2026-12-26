@@ -96,3 +96,17 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Evidence / limits:** Owner-supplied text; spelling of locality terms is retained as provided. No map pin, latitude/longitude, building/plot number or geocoding verification supplied. Do not fabricate coordinates or map links.
 - **Related records:** Specification 31 Section 24; Specification 32 OI-03 and Section 5.
 - **Reversal / update:** Revise only through a subsequent explicit owner-approved instruction.
+
+
+## DEC-BBE-007 — Include a website enquiry form in first release
+
+- **Status:** ACCEPTED — CUSTOMER-ACTION SCOPE ONLY
+- **Date:** 2026-12-26
+- **Owner / approver:** Project Owner (explicit instruction in current ChatGPT conversation: “Enquiry form bhi hona chahiye”).
+- **Context and constraints:** The first official BI-BUGS website release already has owner-provided public phone and email contact channels. The owner has now explicitly selected an enquiry form as an additional customer contact path.
+- **Options considered:** (1) Phone/email links only; (2) phone/email links plus a website enquiry form.
+- **Decision and rationale:** Option 2 is ACCEPTED. The first website release shall include an enquiry form in addition to the owner-provided phone and email contact channels.
+- **Approval boundary:** This decision approves the presence of an enquiry form only. It does not approve exact field names/requiredness, collection of phone/email/address/location/photos, service selection, preferred appointment/callback date, file uploads, consent wording, privacy notice, retention/deletion, storage provider/database, notification recipient, staff roles, assignment/status workflow, response-time promise, spam controls, analytics, WhatsApp, appointment booking, online payment, or customer accounts. Those remain open under OI-05/OI-06 and related gates. Do not collect or transmit personal data until the minimum data schema, purpose, privacy/consent, retention, security, recipient and handling workflow are approved.
+- **Consequences and risks:** Form UI and processing are not implementation-authorized by this decision alone. The form must not be represented as operational until secure submission, validation, abuse protection, storage/delivery, authorized access, deletion/retention, acknowledgement and failure handling are implemented and tested. Do not promise a callback or response time unless separately approved.
+- **Related records:** Specification 31 `WREQ-CJ-002`; Specification 32 OI-04, OI-05 and OI-06; `docs/MASTER_SPECIFICATION/34_CROSS_DOCUMENT_TRACEABILITY_AUDIT.md`.
+- **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision.

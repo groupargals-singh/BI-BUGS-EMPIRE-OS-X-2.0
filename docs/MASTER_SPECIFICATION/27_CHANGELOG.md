@@ -239,3 +239,9 @@ These entries describe source-control changes only. They do not claim a released
 - Added reproducible comparison of 3,151 OGD urban coverage District rows / 679 codes against current LGD: 662 code matches (643 normalized name/State agreements; 19 spelling/descriptor variants), 17 codes absent from current hierarchy, 8 multi-descriptor codes. No replacements inferred.
 - Added fuzzy GeoNames candidate triage for 265 groups: 48 exact candidates, 31 high-similarity, 41 possible-similarity, 145 weak/no match; no assignments.
 - Added audit outputs, source manifest entries and focused tests.
+
+## 38. Owner-approved first-release enquiry form — 2026-12-26
+
+- Added DEC-BBE-007: first official website release shall include an enquiry form alongside owner-provided phone/email contact.
+- Added `WREQ-CJ-002`; OI-04 is partially resolved.
+- Exact form fields, privacy/consent, retention, secure destination/storage and staff handling remain open; form processing is not implementation-authorized until approved.
