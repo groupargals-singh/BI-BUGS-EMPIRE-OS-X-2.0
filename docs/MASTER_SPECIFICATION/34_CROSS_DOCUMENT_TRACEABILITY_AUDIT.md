@@ -421,3 +421,9 @@ Each row has a stable issue ID, source key, review priority, required evidence, 
 **Resolved:** inventory completeness and traceability for the exception population currently exposed by the imported snapshots. Official OGD acquisition status in both source manifests is corrected to COMPLETE; current source update timestamp is 2026-12-26T06:03:00Z.
 
 **Not resolved:** factual identity/current status of any flagged ULB/district, 119,416 GeoNames records without district IDs, source-specific public redistribution terms, BI-BUGS service capability/coverage, owner business inputs and final package acceptance. No candidate is assigned and no customer-facing coverage is activated.
+
+## 29. Source-specific redistribution gate — 2026-12-26 (M-089)
+
+The source licence review is documented in Specification 35 Section 15 and data README. The OGD platform's general GODL-India licence permits lawful reuse of shareable, non-sensitive data subject to conditions, but OGD Terms of Use explicitly defer to each resource's licence metadata. The imported 15-field API response does not include a licence field, and the dynamically rendered resource page did not expose the full individual metadata in this review. Direct LGD hierarchy and third-party archive terms are separate and not yet confirmed.
+
+**Disposition:** Internal reference acquisition and validation continue. Public redistribution/hosting of the OGD snapshot is conditional pending resource-specific metadata or publisher confirmation; direct LGD and third-party archive public reuse remain blocked pending their own source permission. GeoNames is documented as CC BY 4.0; UN M49 licence disposition remains to be checked. No legal compliance claim is made.

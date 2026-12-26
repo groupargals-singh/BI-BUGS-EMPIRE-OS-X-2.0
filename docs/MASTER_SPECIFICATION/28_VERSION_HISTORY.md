@@ -317,3 +317,8 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Documentation/reference-data governance revision: 577-row exception register, deterministic builder, focused test, corrected official OGD acquisition metadata and source update timestamp.
 - No source crosswalk assignments, public service coverage, product implementation or production release.
 - Verification: focused test, full project suite, strict validators, generated-output checksum, Markdown link/fence audit, Python compilation, frontend JavaScript syntax and Git diff checks recorded in M-088.
+
+## 41. Source-specific redistribution rights review — 2026-12-26
+
+- Documentation-only source-rights evidence review across official OGD, LGD portal, third-party archive, GeoNames and UN M49.
+- Explicitly separated internal reference use from public redistribution approval; public source-data publication remains gated where resource-specific terms are not confirmed.

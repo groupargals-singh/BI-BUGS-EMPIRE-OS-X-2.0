@@ -261,3 +261,10 @@ These entries describe source-control changes only. They do not claim a released
 - Every item remains unresolved with required evidence and no automatic code/name change.
 - Corrected OGD API acquisition status in both manifests to COMPLETE and corrected observed resource update timestamp to 2026-12-26T06:03:00Z.
 - Updated data README, location governance, traceability audit, master index, progress matrix and roadmap. Documentation estimate is 76% provisional; authoritative disposition, licence review, service coverage and owner acceptance remain open.
+
+## 41. Source-specific redistribution rights review — 2026-12-26
+
+- Added a source-by-source rights matrix for OGD Local Bodies, direct LGD hierarchy, third-party ULB archive, GeoNames and UN M49.
+- Confirmed OGD Terms of Use defer to individual resource licence metadata; current API fields do not expose that metadata, so OGD public redistribution remains conditional.
+- Direct LGD and third-party archive public redistribution remain blocked pending their own source terms; GeoNames CC BY 4.0 attribution recorded; UN M49 terms remain to be checked.
+- No legal advice or blanket permission is claimed. Internal reference work may continue; public data hosting/redistribution remains gated.

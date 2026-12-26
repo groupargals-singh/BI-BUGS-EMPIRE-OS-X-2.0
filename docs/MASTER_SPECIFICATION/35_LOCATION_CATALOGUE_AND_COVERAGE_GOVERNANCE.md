@@ -204,3 +204,36 @@ These two audits improve review prioritization only. They do not resolve distric
 The full official OGD snapshot and urban-only extraction are already imported (M-084); the older M-083 acquisition blocker above is historical and superseded. M-088 consolidates the current unresolved exceptions into `data/LGD_GEOLOCATION_EXCEPTION_REVIEW_REGISTER_2026-12-26.csv` with 577 rows across eight categories: 74 ULB type variants, 29 ULB name variants, 72 archive-only codes, 70 OGD-only codes, 31 matched-code name differences, 17 OGD District codes absent from current LGD, 19 same-code district name/State variants, and 265 GeoNames admin2 groups. Every row has a required-evidence description and remains review-only; zero code/name assignments are made. The official OGD manifest and source manifest now record the completed 353,197-row acquisition and 2026-12-26T06:03:00Z update timestamp.
 
 **Still unresolved by evidence, not by tooling:** authoritative disposition of these 577 records; resource-specific redistribution permission/terms; 119,416 GeoNames place records lacking an LGD district code; per-service operating coverage; and owner acceptance. The review register is a complete inventory of the known exception population, not a claim that the exceptions themselves are resolved.
+
+## 15. Dataset-specific licence and redistribution review — 2026-12-26 (M-089)
+
+This is a source-terms evidence review, not legal advice or permission to publish every imported file.
+
+| Source | Evidence found | Current reuse decision |
+|---|---|---|
+| Official OGD LGD Local Bodies resource | OGD platform publishes the Government Open Data License-India (GODL-India) and its general license permits lawful use/adaptation/publication of shareable, non-sensitive government data subject to attribution, non-endorsement, continuity/no-warranty and exclusions. OGD Terms of Use state that the license metadata element on each individual resource governs unless otherwise noted. | CONDITIONAL. The imported API field list has no resource-specific licence field and the dynamically rendered resource record did not expose its complete metadata during this review. Capture the resource-level license metadata or obtain publisher confirmation before production redistribution. |
+| Direct LGD State/UT/district portal data | LGD portal terms disclaim legal status/warranty and direct users to verify with State departments/source authorities; no separately verified blanket redistribution licence for the exact downloaded hierarchy snapshot was captured in this repository. | REFERENCE/INTERNAL REVIEW ONLY until the applicable portal/source permission is confirmed for public redistribution. |
+| 2026-12-08 third-party ULB source-report archive | Archive is a third-party copy of LGD source reports. The archive bundle's own redistribution rights/terms were not independently established. | DO NOT REDISTRIBUTE the archived files publicly unless archive rights/permission are confirmed. Keep separate from direct official OGD source. |
+| GeoNames India populated-place extract | Source documentation identifies CC BY 4.0. | Reuse subject to CC BY 4.0 attribution and its terms; retain source/version/date and attribution notice. |
+| UN M49 country/area list | UN source and statistical purpose are identified; a specific reuse licence decision is not recorded in this project evidence. | Keep source attribution and do not claim a licence conclusion until applicable UN terms are checked. |
+
+### Required public-use controls
+
+1. Treat the resource-level licence metadata as authoritative for each OGD resource; do not infer that the OGD platform footer alone resolves every resource-specific rights question.
+2. If GODL-India applies to the resource, publish the provider, resource title, source URL/URI, retrieval/version date and licence attribution statement.
+3. Do not imply government endorsement. Preserve the no-warranty and continuity limitations.
+4. Exclude personal information, sensitive information and third-party material not covered by the licence; do not reuse government logos, crests or official symbols under GODL-India.
+5. Do not publicly redistribute the third-party archive snapshot or direct LGD hierarchy export until their own source terms are confirmed.
+6. Keep internal reference use separate from public redistribution; no external publication is approved by this specification.
+7. Recheck the exact licence metadata at release time and retain a dated evidence copy.
+
+### Evidence references
+
+- OGD GODL-India: https://www.data.gov.in/Godl
+- OGD Terms of Use (resource-level licence metadata governs): https://www.data.gov.in/terms-of-use
+- Official LGD Local Bodies resource: https://www.data.gov.in/resource/local-government-directory-lgd-local-bodies
+- LGD portal terms: https://lgdirectory.gov.in/termsconditions.do
+- MeitY Gazette GODL-India notification: https://www.meity.gov.in/static/uploads/2024/02/Gazette-Notification_OpenDataLicense_13.02.2017.pdf
+- GeoNames download/terms: https://www.geonames.org/export/
+
+**Disposition:** Source-level licence discovery is documented. Public redistribution approval remains BLOCKED for the OGD resource until resource-specific metadata/confirmation is captured, for direct LGD hierarchy until source permission is confirmed, and for third-party archive until archive terms are confirmed. This does not block continued internal documentation and validation. It does block public dataset hosting/redistribution and public production selector publication from those restricted/uncleared sources.
