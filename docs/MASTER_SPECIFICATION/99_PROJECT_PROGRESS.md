@@ -1892,3 +1892,16 @@ M-092 commit `ad9672ef822f57955f0829bdfc2d0a26ce348671` (`Validate website requi
 **Focused verification:** Full project unit suite PASS (72/72); focused requirement traceability tests PASS (9/9); live website requirement validator PASS.
 
 **Boundary:** This closes a narrow requirements-integrity control only. It does not close OI-05–OI-11, approve proposed form fields/privacy/retention/staff workflow, create product features, or authorize personal-data collection. Documentation remains 77% provisional pending owner decisions, source-specific dispositions and explicit package acceptance. Overall project remains approximately 10% provisional.
+
+
+## M-095 — Expanded spray and pipeline pest-control catalogue — 2026-12-27
+
+**Status:** COMPLETE — 113-ENTRY CANDIDATE CATALOGUE AND STRICT COUNT VALIDATION UPDATED.
+
+**Owner direction:** The owner instructed that all pest-control service candidates be included, specifically adding pipeline-related pest control and any other relevant categories, and asked the team to continue without pausing for questions.
+
+**Completed:** Preserved the original 71 entries and added 42 candidates (WDS-072–WDS-113). Additions cover spray/application methods (residual, space, crack-and-crevice, spot, perimeter, indoor/outdoor, ULV, thermal/cold fogging, larviciding, gel, dust, bait, trapping, heat/steam and non-chemical categories) and pipeline/infrastructure work (pipeline inspection, drainage/sewer/stormwater lines, utility ducts, cable conduits, HVAC ducts, water-pipeline corridor proofing, process pipelines, pipe racks, manholes, pump/valve chambers, subfloor/service voids, rodent proofing, breeding-source reduction and integrated corridor management, pipeline exterior spray/barrier treatment and isolated non-potable drain/pipeline interior treatment). Added explicit specialist safety boundaries for confined spaces, live/pressurised infrastructure, energized equipment, potable-water systems and HVAC air systems.
+
+**Validation update:** Expanded the strict service-catalogue validator from 71 to 113 sequential IDs and added a focused test for pipeline and spray categories. All entries remain `UNKNOWN` delivery model, `NOT PROVIDED` evidence, `UNKNOWN` coverage, `PENDING` compliance/owner/content approvals and `BLOCKED` website publication.
+
+**Boundary:** This expands the discovery catalogue only. It does not assert BI-BUGS provides any of the 111 candidates, approve pesticide use, authorize specialist work, or publish services. Each candidate still requires provider capability, evidence, coverage, compliance/safety review and exact owner/content approval. The user has not yet identified services BI-BUGS does not provide; no entries were removed.

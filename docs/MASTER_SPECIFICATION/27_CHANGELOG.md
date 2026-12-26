@@ -306,3 +306,11 @@ These entries describe source-control changes only. They do not claim a released
 - Added checks for NOT IMPLEMENTED / NOT TESTED / NOT RELEASED lifecycle markers and the OI-05/OI-06 privacy and staff-handling gates.
 - Expanded focused requirement-validator tests from 5 to 9, including four negative boundary tests.
 - Documentation/project-control change only; no form processing, product workflow, personal-data collection or release is implemented.
+
+
+## Unreleased — 2026-12-27 — Expanded spray and pipeline service catalogue
+
+- Preserved the original 71 candidate services and added 42 new candidates (WDS-072–WDS-113) for spray/application methods and pipeline/infrastructure pest management.
+- Added pipeline, drainage/sewer, stormwater, utility duct, cable conduit, HVAC/service void, pipe-rack, manhole, pump/valve chamber, pipeline-corridor rodent proofing and integrated-management candidates.
+- Expanded the read-only catalogue validator and focused tests from 71 to 113 sequential entries.
+- All 113 entries remain blocked pending per-service capability, evidence, coverage, compliance/safety, owner and public-content approvals. Documentation/project-control change only; no service availability or product implementation is claimed.

@@ -336,7 +336,7 @@ A verification pass found that current lifecycle headers for Specifications 01�
 
 **Geographic source follow-up:** Identified the official OGD Platform India LGD Local Bodies resource and Ministry LGD overview. The official source includes urban local-government categories, but no verified export/schema sufficient for an auditable ULB import was retrieved in this milestone. Specification 35 records the source and the exact acquisition limitation. No third-party mirror or access-control bypass is used.
 
-**Remaining:** OI-01–OI-11 owner dispositions; per-service evidence and approvals for all 71 candidates; official ULB export and reconciliation; district-parent crosswalk review where required; final verification and explicit owner package acceptance. The 70% provisional documentation estimate remains unchanged. No product coding is authorized before the documentation gate is accepted.
+**Remaining:** OI-01–OI-11 owner dispositions; per-service evidence and approvals for all 113 candidates; official ULB export and reconciliation; district-parent crosswalk review where required; final verification and explicit owner package acceptance. The 70% provisional documentation estimate remains unchanged. No product coding is authorized before the documentation gate is accepted.
 
 ## 14. GeoNames district-crosswalk gap inventory — 2026-12-25
 
@@ -364,7 +364,7 @@ A verification pass found that current lifecycle headers for Specifications 01�
 
 A cross-document check compared the canonical OI register in Specification 32 with the current summaries in Specification 99, the Documentation Completion Matrix, this audit, the Master Roadmap, Changelog and Version History. Several live summaries still described OI-01–OI-11 as wholly open and still listed owner selector approval as pending, despite later owner inputs and accepted geographic decisions. Those present-tense summaries are now corrected; dated historical milestone entries remain unchanged.
 
-**Canonical current state:** OI-00 new-build route RESOLVED; OI-01 identity/brand PARTIALLY RESOLVED; OI-02 71-entry catalogue breadth PARTIALLY RESOLVED; OI-03 selector scope, 25 selected districts, supplied contact channels and head-office address PARTIALLY RESOLVED; OI-04 PARTIALLY RESOLVED — enquiry form presence approved, with fields/processing open; OI-05–OI-11 OPEN — OWNER INPUT REQUIRED. The India/International selector scope is approved; actual service availability by service and district is not.
+**Canonical current state:** OI-00 new-build route RESOLVED; OI-01 identity/brand PARTIALLY RESOLVED; OI-02 113-entry catalogue breadth PARTIALLY RESOLVED; OI-03 selector scope, 25 selected districts, supplied contact channels and head-office address PARTIALLY RESOLVED; OI-04 PARTIALLY RESOLVED — enquiry form presence approved, with fields/processing open; OI-05–OI-11 OPEN — OWNER INPUT REQUIRED. The India/International selector scope is approved; actual service availability by service and district is not.
 
 **Location gate correction:** Owner selector approval is no longer listed as an open item. Remaining location work is direct official ULB data acquisition and source-term review, the 12 unmatched district codes/92 coverage rows, 29 current districts without a coverage row in the pinned snapshot, 60 coverage-only and 12 master-only ULB codes, GeoNames district-parent reconciliation (119,416 unmatched records grouped into 265 admin2 combinations), and per-service coverage evidence/approval. No mapping or service availability is inferred.
 

@@ -106,3 +106,6 @@ The WREQ/OI/decision-reference validator and five focused tests now pass. It ver
 
 
 M-094 strengthened the website requirements validator so DEC-BBE-007 cannot be interpreted as approval of personal-data fields or processing. Nine focused tests pass; OI-05–OI-11 remain open and Documentation Phase 1 remains 77% provisional.
+
+
+**Expanded service catalogue — 2026-12-27 (M-095):** Preserved the original 71 candidate services and added 42 spray/application and pipeline/infrastructure candidates, bringing the controlled catalogue to 113 entries. The additions include drainage/sewer/stormwater pipelines, utility ducts, cable conduits, HVAC/service voids, pipe racks, manholes, pump/valve chambers, pipeline-corridor rodent proofing, source reduction and integrated pipeline-corridor pest management. The catalogue validator now checks 113 sequential IDs. All entries remain blocked pending individual BI-BUGS capability/evidence/coverage/compliance/owner/content approval; catalogue breadth is not a service-availability claim.

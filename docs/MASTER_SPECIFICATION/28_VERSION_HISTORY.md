@@ -356,3 +356,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Documentation/project-control revision: harden the WREQ validator against over-broad interpretation of DEC-BBE-007.
 - Nine focused tests cover valid records and negative cases for proposed data-field approval, lifecycle promotion and privacy/staff-workflow gate closure.
 - No product release, form implementation, personal-data processing or owner acceptance.
+
+
+## 47. Expanded spray and pipeline pest-control catalogue — 2026-12-27
+
+- Added 42 candidate entries to the prior 71-entry catalogue, including spray/fogging/application methods and pipeline/infrastructure pest-management categories.
+- Updated the strict catalogue validator and focused tests to require 113 sequential entries.
+- All entries remain blocked and unapproved for public availability; this is a documentation/project-control update, not a software release.

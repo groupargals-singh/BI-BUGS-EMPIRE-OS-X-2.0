@@ -34,11 +34,11 @@ def parse_catalogue(markdown: str) -> tuple[list[dict[str, str]], list[str]]:
 def evaluate(markdown: str) -> tuple[bool, list[str], int]:
     rows, errors = parse_catalogue(markdown)
     ids = [r["Catalogue ID"] for r in rows]
-    if len(rows) != 71:
-        errors.append(f"Expected exactly 71 catalogue entries; found {len(rows)}")
+    if len(rows) != 113:
+        errors.append(f"Expected exactly 113 catalogue entries; found {len(rows)}")
     if len(ids) != len(set(ids)):
         errors.append("Duplicate catalogue IDs found")
-    expected = {f"WDS-{i:03d}" for i in range(1, 72)}
+    expected = {f"WDS-{i:03d}" for i in range(1, 114)}
     missing = sorted(expected - set(ids))
     unexpected = sorted(set(ids) - expected)
     if missing:
@@ -82,7 +82,7 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     passed, errors, count = evaluate(args.workbook.read_text(encoding="utf-8"))
     print(f"Service catalogue gate: {'PASS' if passed else 'FAIL'}")
-    print(f"Catalogue entries: {count}/71")
+    print(f"Catalogue entries: {count}/113")
     if passed:
         print("All catalogue rows have required approval controls; unapproved services remain blocked by default.")
         print("PASS validates register integrity only; it does not approve service availability or public claims.")

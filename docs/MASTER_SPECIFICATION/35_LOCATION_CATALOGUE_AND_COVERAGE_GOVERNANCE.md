@@ -54,7 +54,7 @@ The canonical list and IDs are in `LOCATION_AREA_REGISTER.json`. This is an owne
 | Owner area selection | Owner selected the place as an active area in the website | `ACTIVE_OWNER_SELECTED` / `INACTIVE` | No |
 | Per-service coverage | A named service has verified capability and coverage there | `CONFIRMED` only after evidence and approvals | Only after every publication gate passes |
 
-A selected district must not automatically activate all 71 candidate catalogue services. Per-service coverage requires evidence, compliance/safety review, owner service approval, and public-content approval. Until then, service availability is `UNVERIFIED` and public claims are blocked.
+A selected district must not automatically activate all 113 candidate catalogue services. Per-service coverage requires evidence, compliance/safety review, owner service approval, and public-content approval. Until then, service availability is `UNVERIFIED` and public claims are blocked.
 
 ## 5. Data provenance and change control
 

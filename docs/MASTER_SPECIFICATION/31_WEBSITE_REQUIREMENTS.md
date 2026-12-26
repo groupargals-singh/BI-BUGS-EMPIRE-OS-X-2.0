@@ -71,7 +71,7 @@ The following information has not been established by the inspected repository d
 ### 5.2 Website information architecture
 - Approved sitemap and page list.
 - Official company/about content.
-- Comprehensive 71-entry candidate service catalogue is recorded in Specification 32 Section 4 following the owner direction of 2026-11-21. Individual BI-BUGS delivery capability, in-house/partner/referral status, exclusions, service geography, legal permissions, treatment descriptions, safety controls, and publishable claims remain unverified and must be owner-approved before publication.
+- Comprehensive 113-entry candidate service catalogue is recorded in Specification 32 Section 4 following the owner direction of 2026-11-21. Individual BI-BUGS delivery capability, in-house/partner/referral status, exclusions, service geography, legal permissions, treatment descriptions, safety controls, and publishable claims remain unverified and must be owner-approved before publication.
 - Approved pest information, treatment explanations, FAQs, and safety notices.
 - Testimonials, certifications, licences, guarantees, and claims that may legally be published.
 - Required downloads, galleries, case studies, or educational content.
@@ -152,7 +152,7 @@ Before implementation planning is approved, produce:
 
 - Scope alignment: RECORDED in DEC-BBE-001.
 - Requirements inventory: INITIAL BASELINE CREATED; detailed owner inputs remain incomplete.
-- Sitemap: UNKNOWN. Service catalogue: comprehensive 71-entry candidate taxonomy recorded; individual service availability and approved public content remain UNKNOWN / OWNER VERIFICATION REQUIRED.
+- Sitemap: UNKNOWN. Service catalogue: comprehensive 113-entry candidate taxonomy recorded; individual service availability and approved public content remain UNKNOWN / OWNER VERIFICATION REQUIRED.
 - Enquiry-form presence: OWNER APPROVED for first release (DEC-BBE-007), in addition to public phone/email. Exact fields, consent/privacy, retention, destination, staff handling and operational response remain UNKNOWN; no form is implemented. Booking/payment/account/WhatsApp remain unapproved.
 - Website implementation: PARTIAL — responsive static frontend foundation exists in `frontend/`; no backend, database, enquiry, booking, payment, or staff workflow is implemented.
 - Frontend foundation tests: 6 unit tests PASS; complete project-control test suite: 19 tests PASS.
@@ -238,7 +238,7 @@ No new business requirements are created from unknown workbook fields. When an o
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
 
-The owner directed: “Jo jo pest control service hoti h sab dalo isme” — include the broad range of pest-control services in the website catalogue. Specification 32 Section 4 now records 71 candidate entries, grouped into residential/general, termite/wood, commercial/institutional, rodent/vector/bird, stored-product/fabric, specialist/controlled treatments, inspection/prevention programmes, and separately labelled allied services.
+The owner directed: “Jo jo pest control service hoti h sab dalo isme” — include the broad range of pest-control services in the website catalogue. Specification 32 Section 4 now records 113 candidate entries: the original 71 plus 40 additional spray/application-method and pipeline/infrastructure candidates, alongside residential/general, termite/wood, commercial/institutional, rodent/vector/bird, stored-product/fabric, specialist/controlled treatments, inspection/prevention programmes, and separately labelled allied services. Pipeline-related candidates include drainage/sewer lines, stormwater drains, underground utility ducts, cable conduits, HVAC/service voids, pipe racks, manholes, pump/valve chambers, pipeline corridors and associated rodent/insect proofing.
 
 This owner direction approves the breadth of the discovery catalogue, not a factual claim that BI-BUGS provides every listed service. Before any item is promoted to an approved `WREQ-*` product requirement or published as available, BI-BUGS must confirm capability (in-house/partner/referral/not offered), service area, qualifications/permissions, treatment and safety controls, exclusions, and exact approved customer-facing wording/claims. Specialist fumigation and wildlife-related entries require additional qualification/legal checks; disinfection, sanitization, water-tank cleaning, drain/sewer cleaning and weed management are separately labelled allied/adjacent services, not silently represented as core pest control.
 
@@ -247,7 +247,7 @@ This owner direction approves the breadth of the discovery catalogue, not a fact
 
 ## 20. Service catalogue capability and publication controls — 2026-11-23
 
-Specification 32 Section 4 now maintains a per-service control record for all 71 candidate entries: delivery model, non-secret provider evidence, confirmed coverage, compliance/safety review, owner service approval, exact public-content approval, and website publish status. All 71 entries default to `UNKNOWN` / `PENDING` / `BLOCKED`; this is intentional until evidence is supplied.
+Specification 32 Section 4 now maintains a per-service control record for all 113 candidate entries: delivery model, non-secret provider evidence, confirmed coverage, compliance/safety review, owner service approval, exact public-content approval, and website publish status. All 113 entries default to `UNKNOWN` / `PENDING` / `BLOCKED`; this is intentional until evidence is supplied.
 
 Allowed delivery models are `IN_HOUSE`, `APPROVED_PARTNER`, `REFERRAL_ONLY`, `NOT_OFFERED`, and `UNKNOWN`. An item may be marked `APPROVED_FOR_PUBLICATION` only after provider evidence, confirmed coverage, compliance/safety approval, owner approval, and exact public-content approval are recorded. `NOT_OFFERED` must remain blocked. Referral-only entries must be visibly described as referral/coordination, not as BI-BUGS in-house treatment.
 
@@ -320,7 +320,7 @@ A read-only gate validator is provided at `scripts/validate_service_catalogue.py
 
 **Administrative mapping evidence:** [Madhya Pradesh Government District Portal](https://mpdistricts.nic.in/index.html) lists the State's districts and divisions. The division-wise district names above are cross-checked against the [Madhya Pradesh Gazette dated 21 August 2026, Schedule II](https://mpvidhansabha.nic.in/bill_2026/ACT%20No%2011%20of%202026.pdf), which lists Bhopal, Indore, Gwalior and Chambal division district groupings. The [Rajasthan Government Medical & Health Department 2026–27 district listing](https://rajswasthya.rajasthan.gov.in/link/districtrop.php) includes Dholpur; [Rajasthan Tourism](https://www.tourism.rajasthan.gov.in/dholpur.html) also identifies Dholpur as a Rajasthan district.
 
-**Selection semantics:** These are selected/active geographic entries in the website location experience. They do not prove that every BI-BUGS service is operationally available in every selected district. The 71-row per-service evidence, confirmed-coverage, safety/compliance, owner-approval and public-content gates remain mandatory. Other Indian districts and all international countries remain selectable/searchable but inactive until explicitly activated.
+**Selection semantics:** These are selected/active geographic entries in the website location experience. They do not prove that every BI-BUGS service is operationally available in every selected district. The 113-row per-service evidence, confirmed-coverage, safety/compliance, owner-approval and public-content gates remain mandatory. Other Indian districts and all international countries remain selectable/searchable but inactive until explicitly activated.
 
 **Lifecycle:** OWNER INPUT CAPTURED; documentation updated; website UI/data implementation NOT STARTED because the Documentation Phase remains active.
 
