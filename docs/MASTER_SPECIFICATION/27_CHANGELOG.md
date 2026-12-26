@@ -341,3 +341,10 @@ These entries describe source-control changes only. They do not claim a released
 - Kept OI-05 privacy, secure delivery, retention/deletion, abuse protection and release verification gates open.
 - Updated the canonical decision registry and website requirements/workbook; strengthened traceability validation and its regression fixture for the new partial-resolution state.
 - Verification: decision registry 9/9 PASS; website requirement traceability PASS (11 groups, 6 fully open); focused tests 9/9 PASS; full suite 74/74 PASS; `git diff --check` PASS.
+
+
+## 2026-12-27 — DEC-BBE-010
+
+- Recorded the owner preference to retain customer enquiry records long-term without automatic time-based deletion.
+- Kept data minimization, privacy notice/lawful basis, security, review/archive, legal/customer-rights exceptions and secure processing as mandatory gates.
+- OI-05 is partially resolved; real customer-data collection remains blocked pending full privacy and implementation verification.

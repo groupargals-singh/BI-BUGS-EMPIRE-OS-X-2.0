@@ -189,3 +189,20 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Consequences, risks, and alternatives rejected:** Do not create staff accounts, staff assignment, multi-user enquiry access, or alternate recipients. The company email is the sole designated destination. Personal-data collection/transmission remains blocked until OI-05 privacy/data requirements and secure delivery, access, retention, deletion, abuse protection, and failure handling are approved and verified. Do not invent the owner's personal email address or name.
 - **Related requirements, features, modules, commits, and tests:** DEC-BBE-007; Specification 31 WREQ-CJ-002; Specification 32 OI-05/OI-06; enquiry security and release requirements. No form implementation is claimed.
 - **Reversal conditions / review date:** Change only on explicit instruction from the project owner.
+
+
+## DEC-BBE-010 — Long-term retention of customer enquiries
+
+- **Status:** ACCEPTED — OWNER-DIRECTED LONG-TERM RETENTION PREFERENCE
+- **Options considered:** (1) Automatic deletion after a fixed period; (2) retain enquiry records long-term without automatic time-based deletion, subject to legal, customer-rights, minimization and security safeguards.
+- **Date:** 2026-12-27
+- **Owner / approver:** Project Owner (explicit instruction in the current conversation).
+- **Evidence, assumptions, and uncertainty:** Owner instruction: customer relationships should be maintained over the long term and enquiry records should not be automatically removed; the user stated they should always remain saved.
+- **Decision and rationale:** Do not apply automatic time-based deletion to customer enquiry records. Retain records long-term to support continuity of customer relationships and follow-up. Preserve enquiry history and relevant customer interactions under the sole-owner access rule in DEC-BBE-009.
+- **Important limits:** “Long-term” does not authorize insecure or unlimited collection, public exposure, indefinite retention of unnecessary sensitive data, or overriding applicable law and valid customer rights. Collect only approved minimum fields; protect records with access controls, encryption where supported, audit logs, backups and recovery controls. Establish a documented review/archive process and a secure process for correction, export, restriction or deletion when legally required or validly requested. Backups and copies must follow the approved lifecycle. Do not claim legal compliance without jurisdiction-specific review.
+- **Context and constraints:** This decision records the owner’s retention preference, not approval of all enquiry fields, privacy notice, lawful basis, consent wording, storage provider, backup duration, technical implementation or production data collection. Real customer data remains blocked until these controls and secure processing are designed, reviewed and tested.
+- **Consequences, risks, and alternatives rejected:** No automatic expiry job or fixed-age purge may remove enquiry history. Do not interpret this as permission to retain unnecessary sensitive data or disregard lawful requests/obligations. Apply least privilege, encryption where supported, auditability, backup lifecycle and periodic necessity review.
+- **Related requirements, features, modules, commits, and tests:** DEC-BBE-007, DEC-BBE-009; DEC-BBE-010; Specification 31 WREQ-CJ-002; Specification 32 OI-05/OI-06; security, privacy, database and release requirements. No storage or retention implementation is claimed.
+- **Reversal conditions / review date:** Change only on explicit instruction from the project owner, subject to applicable legal requirements.
+- **Related records:** DEC-BBE-007, DEC-BBE-009; Specification 31 WREQ-CJ-002; Specification 32 OI-05/OI-06; Security and Database specifications.
+- **Reversal conditions:** Change only on explicit instruction from the project owner, subject to applicable legal requirements.

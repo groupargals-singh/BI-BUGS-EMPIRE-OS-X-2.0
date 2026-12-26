@@ -386,3 +386,8 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Kept OI-05 privacy, secure delivery, retention/deletion, abuse protection and release verification gates open.
 - Updated the canonical decision registry and website requirements/workbook; strengthened traceability validation and its regression fixture for the new partial-resolution state.
 - Verification: decision registry 9/9 PASS; website requirement traceability PASS (11 groups, 6 fully open); focused tests 9/9 PASS; full suite 74/74 PASS; `git diff --check` PASS.
+
+
+## 2026-12-27 — Documentation decision update
+
+- DEC-BBE-010 records long-term customer enquiry retention as the owner preference, with no automatic time-based deletion and mandatory legal, customer-rights, minimization and security safeguards.

@@ -612,4 +612,4 @@ The current controlling delivery scope remains DEC-BBE-001 and DEC-BBE-002. Spec
 **Index review result:** Authority hierarchy, document map, auxiliary matrix distinction, and current repository evidence are reconciled. Owner acceptance of the Master Index and remaining owner-input documents is pending.
 
 
-Current decision update: DEC-BBE-009 records sole-owner enquiry authority and `bibugspest24@gmail.com` as the sole designated enquiry destination. See `25_DECISION_REGISTRY.md`, `31_WEBSITE_REQUIREMENTS.md`, and `32_WEBSITE_DISCOVERY_WORKBOOK.md`.
+Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `bibugspest24@gmail.com` as the sole designated enquiry destination; DEC-BBE-010 records the owner preference for long-term enquiry retention without automatic time-based deletion, subject to legal/customer-rights and security safeguards. See `25_DECISION_REGISTRY.md`, `31_WEBSITE_REQUIREMENTS.md`, and `32_WEBSITE_DISCOVERY_WORKBOOK.md`.
