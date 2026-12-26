@@ -518,3 +518,8 @@ Before production: approve service content and per-service coverage; approve pub
 **Status:** PROPOSED BASELINE — READY FOR OWNER REVIEW, NOT OWNER-APPROVED IN FULL.
 **Owner authority used:** instruction to prepare sensible defaults and present the result for later review, plus DEC-BBE-007 approval of enquiry-form presence.
 **Still open:** exact field approval; privacy/legal review; retention approval; staff role/recipient; operational response policy; service availability and coverage; public brand/content; launch languages; domain/hosting/budget; final acceptance.
+
+
+### 20. Requirement traceability validator — 2026-12-26
+
+The read-only control `scripts/validate_website_requirement_traceability.py` checks the WREQ definition inventory, approved-versus-proposed boundary, OI-01–OI-11 register completeness/status, and requirement-to-decision references. Its tests are in `testing/test_validate_website_requirement_traceability.py`. A PASS is a repository-integrity result only; it does not approve the open workbook decisions or authorize personal-data processing.

@@ -440,3 +440,14 @@ A read-only validator now checks that the canonical Decision Log and Specificati
 
 **Artifacts:** scripts/validate_decision_registry.py; testing/test_validate_decision_registry.py.
 **Boundary:** This validates repository record integrity, not the truth of the decision evidence or authority of a person beyond the already recorded owner approval. It does not create decisions, approve product features or implement a registry service.
+
+
+## 32. Website requirement and owner-input traceability validator — 2026-12-26 (M-092)
+
+Added `scripts/validate_website_requirement_traceability.py` and `testing/test_validate_website_requirement_traceability.py`.
+
+The validator checks the four confirmed-fact requirement IDs, the three detailed requirement definitions, explicit approval markers and implementation-state boundaries for `WREQ-GEO-001` and `WREQ-CJ-002`, the proposed-only status of `WREQ-CJ-003`, the complete OI-01–OI-11 inventory and its current partial/open state split, and decision references against the canonical Decision Log and Decision Registry.
+
+**Current result:** The repository baseline passes. Five focused tests cover a valid baseline, missing owner-input entry, duplicate requirement definition, accidental promotion of a proposed requirement, and a missing decision reference.
+
+**Boundary:** This closes a project-control validation gap only. It does not close OI-05–OI-11, approve the first-release proposal, establish the truth of business facts, create feature/module/API/database records, or implement a product workflow. Requirement-to-implementation/test/release traceability remains open until requirements are approved and product work exists.

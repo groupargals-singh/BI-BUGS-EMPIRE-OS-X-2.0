@@ -74,11 +74,11 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | Geographic reference datasets | Source-backed State/UT/district, ULB, ULB coverage, country/area and place-name reference data with licensing, attribution and crosswalk controls | PASS WITH EXPLICIT LIMITATIONS: direct LGD State/UT/district refresh, UN M49/GeoNames, complete official OGD mixed local-body API snapshot, urban ULB extraction, and pinned source-derived ULB archive imported; strict validators and source-derived audits pass. Official OGD urban extraction has 74 type conflicts, 29 name variants, 72 archive-only and 70 OGD-only ULB codes; District coverage audit has 17 codes absent from current LGD and 19 same-code name/State variants. Older source-derived ULB archive retains 12 district codes/92 coverage rows, 29 current districts without a row, 60 coverage-only and 12 master-only codes. GeoNames is not an official city-only register; 48 exact and 72 fuzzy candidates remain unassigned, with 145 groups weak/no-match; 119,416 place records remain without district crosswalk |
 | Privacy and data | Approved data fields, purpose, consent, retention, access and deletion requirements | OWNER INPUT REQUIRED |
 | Operational workflow | Enquiry handling, staff roles, assignment, response and escalation | OWNER INPUT REQUIRED |
-| Registry traceability | Stable IDs linked requirement → feature/module → API/data → test → release | TEMPLATE/POPULATION RULES REVIEWED; product records gated by approved requirements and implementation |
+| Registry traceability | Stable IDs linked requirement → feature/module → API/data → test → release | WREQ/OI/decision-reference integrity validator PASS (M-092); product feature/module/API/data/test/release records and end-to-end chain remain gated by approved requirements and implementation |
 | Architecture choice | Static/modular/backend/database choices justified by approved requirements | NOT FINALISED; do not preselect unnecessarily |
 | UI/UX | Sitemap, page intent, responsive/accessibility acceptance criteria | DOCUMENT FRAMEWORK REVIEWED; actual sitemap/brand/accessibility targets require owner input |
 | Release readiness documentation | Domain/hosting owner, release roles, security/privacy evidence, rollback/recovery plan | OWNER INPUT REQUIRED |
-| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, test suite, Markdown/link audit, diff checks | PASS through Milestone 85 after final verification; rerun after each revision |
+| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-092 full project suite PASS (73/73); focused requirement tests 5/5; decision/requirement validators PASS; lifecycle 35/35; source/service/location/ULB strict gates PASS; compileall and diff checks PASS. Repeat final verification if package contents change |
 | Owner acceptance | Explicit approval of the documentation package and remaining decisions | PENDING |
 
 ## 5. Required completion sequence
@@ -95,7 +95,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 ### 6.1 Internal documentation package readiness
 
 - [x] Applicable Specifications 00–35 have a documented semantic-review result.
-- [x] Known cross-document findings F-01–F-11 have a current disposition or explicit blocker.
+- [x] Known cross-document findings F-01–F-12 have a current disposition or explicit blocker.
 - [x] Scope, assumptions, dependencies, lifecycle metadata and evidence boundaries are recorded across the reviewed specifications.
 - [x] Internal links and navigation pass the current Markdown integrity audit.
 - [x] Applicable registries have reviewed schemas and explicit population gates; empty inventories are explained.
@@ -104,6 +104,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 - [x] Strict lifecycle audit passes with zero metadata issues.
 - [x] Strict website source gate passes.
 - [x] Strict service catalogue gate validates all 71 IDs and prevents publication without required evidence/approvals.
+- [x] Website requirement validator checks WREQ definitions, OI status boundaries and decision references; focused negative tests pass.
 - [x] Strict location-reference catalogue gate validates LGD States/UTs/districts, UN M49 country/areas and the GeoNames populated-place search index; source attribution and non-coverage boundaries are recorded.
 - [x] Project-control/frontend-shell test suite passes.
 - [x] Markdown integrity and Git diff checks pass.

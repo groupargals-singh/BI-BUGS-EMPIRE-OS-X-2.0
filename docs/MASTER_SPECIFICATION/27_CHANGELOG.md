@@ -282,3 +282,17 @@ These entries describe source-control changes only. They do not claim a released
 - Standardized the decision-record fields for DEC-BBE-003–007 while preserving their original scope boundaries and owner-supplied evidence.
 - Added four focused tests for successful matching, missing registry entries, duplicate IDs and missing required fields.
 - Validation confirms seven unique matching decisions; no new decisions or feature approvals were created.
+
+## 44. Website requirement traceability validator — 2026-12-26
+
+- Added a read-only validator for WREQ definitions, owner-input register completeness/status, approval boundaries and decision references.
+- Added five focused tests covering valid baseline and key integrity failures.
+- Documentation/project-control tooling only; no product feature, personal-data processing, backend/API/database workflow or production release is implemented.
+- Verification: focused tests PASS (5/5); live validator PASS. Full-suite verification is recorded in M-092 after final audit.
+
+## M-092 verification completion — 2026-12-26
+
+- Full project unit suite: 73/73 PASS, including five requirement-traceability tests.
+- Strict lifecycle, website source, 71-entry service catalogue, 25-entry owner location register, location catalogue, archived LGD ULB, decision registry and website requirement traceability validators: all PASS.
+- Python compileall and git diff --check PASS.
+- Repository/documentation integrity only; OI-05–OI-11 and explicit owner acceptance remain open. No product implementation or release is authorized by these checks.

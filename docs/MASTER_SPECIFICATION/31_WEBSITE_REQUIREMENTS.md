@@ -400,3 +400,18 @@ No direct booking, appointment calendar, payments, customer accounts, WhatsApp i
 12. Production release remains blocked until security, accessibility, operational ownership, domain/hosting and rollback checks pass.
 
 These are proposed acceptance criteria, not evidence of implementation or test completion.
+
+
+## 27. Website requirement traceability validation control — 2026-12-26
+
+Run `python scripts/validate_website_requirement_traceability.py` after changing the confirmed-fact register, detailed WREQ records, owner-input workbook or canonical decision registry.
+
+The read-only validator checks:
+- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002` and `WREQ-CJ-003`;
+- duplicate/missing detailed requirement definitions;
+- explicit owner-approved status and acceptance/dependency/lifecycle markers for the two currently approved detailed requirements;
+- the proposed-only boundary for `WREQ-CJ-003`;
+- OI-01–OI-11 inventory and the current partial/open status split;
+- requirement references against the canonical Decision Log and Specification 25 registry.
+
+A PASS means the current repository records are internally consistent. It does not verify the truth of business facts, grant approval, close owner inputs, populate feature/module/API/database registries, or demonstrate product implementation. The validator intentionally does not create `WREQ-*` entries from unapproved proposals.

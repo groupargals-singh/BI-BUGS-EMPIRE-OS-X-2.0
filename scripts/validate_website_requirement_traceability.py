@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Validate BI-BUGS website requirement IDs and owner-approval boundaries."""
+import argparse
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REQ = ROOT / "docs/MASTER_SPECIFICATION/31_WEBSITE_REQUIREMENTS.md"
+WB = ROOT / "docs/MASTER_SPECIFICATION/32_WEBSITE_DISCOVERY_WORKBOOK.md"
+LOG = ROOT / "docs/DECISIONS/DECISION_LOG.md"
+REG = ROOT / "docs/MASTER_SPECIFICATION/25_DECISION_REGISTRY.md"
+
+
+def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
+    req, wb, log, reg = [p.read_text(encoding="utf-8") for p in (req_path, wb_path, log_path, reg_path)]
+    errors = []
+    facts = re.findall(r"^\|\s*(WREQ-C-\d{3})\s*\|", req, re.M)
+    sections = re.split(r"(?=^##\s+\d+\.\s)", req, flags=re.M)
+    defined = {}
+    for section in sections:
+        match = re.search(r"\*\*Requirement ID:\*\*\s*`(WREQ-[A-Z]+-\d{3})`", section)
+        match = match or re.search(r"\*\*(WREQ-[A-Z]+-\d{3})\s+—", section)
+        if match:
+            rid = match.group(1)
+            if rid in defined:
+                errors.append(f"duplicate detailed requirement: {rid}")
+            defined[rid] = section
+
+    expected_facts = {f"WREQ-C-{n:03d}" for n in range(1, 5)}
+    if set(facts) != expected_facts or len(facts) != len(set(facts)):
+        errors.append("confirmed-fact IDs must be exactly WREQ-C-001 through WREQ-C-004, without duplicates")
+    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003"}
+    if set(defined) != expected_detailed:
+        errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
+
+    approved = []
+    for rid in ("WREQ-GEO-001", "WREQ-CJ-002"):
+        block = defined.get(rid, "")
+        for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED"):
+            if marker not in block:
+                errors.append(f"{rid} missing required marker: {marker}")
+        approved.append(rid)
+    proposal = defined.get("WREQ-CJ-003", "")
+    if "PROPOSED" not in proposal or "OWNER_APPROVED" in proposal:
+        errors.append("WREQ-CJ-003 must remain proposed and not owner-approved")
+
+    log_ids = set(re.findall(r"^##\s+(DEC-BBE-\d{3})\s+—", log, re.M))
+    reg_ids = set(re.findall(r"^\|\s*(DEC-BBE-\d{3})\s*\|", reg, re.M))
+    if log_ids != reg_ids:
+        errors.append("canonical decision log and decision registry IDs do not match")
+    refs = set(re.findall(r"DEC-BBE-\d{3}", " ".join(defined.values())))
+    if refs - log_ids:
+        errors.append(f"requirement refers to missing decisions: {sorted(refs-log_ids)}")
+    if "DEC-BBE-007" not in defined.get("WREQ-CJ-002", ""):
+        errors.append("WREQ-CJ-002 must reference DEC-BBE-007")
+
+    rows = re.findall(r"^\|\s*(OI-\d{2})\s*\|([^\n]*)", wb, re.M)
+    oi_ids = [rid for rid, _ in rows]
+    expected_oi = {f"OI-{n:02d}" for n in range(1, 12)}
+    if set(oi_ids) != expected_oi or len(oi_ids) != len(set(oi_ids)):
+        errors.append("owner-input register must contain each OI-01 through OI-11 exactly once")
+    status = dict(rows)
+    for rid in ("OI-01", "OI-02", "OI-03", "OI-04"):
+        if rid in status and "PARTIALLY RESOLVED" not in status[rid]:
+            errors.append(f"{rid} must remain partially resolved")
+    for n in range(5, 12):
+        rid = f"OI-{n:02d}"
+        if rid in status and "OPEN" not in status[rid]:
+            errors.append(f"{rid} must remain open")
+    if "OI-00" not in wb or "OWNER APPROVED — NEW_WEBSITE_BUILD" not in wb:
+        errors.append("resolved OI-00 new-build decision is missing")
+
+    if errors:
+        raise ValueError("; ".join(errors))
+    return {
+        "status": "PASS",
+        "confirmed_facts": sorted(facts),
+        "detailed_requirements": sorted(defined),
+        "owner_approved_detailed_requirements": sorted(approved),
+        "proposed_requirement": ["WREQ-CJ-003"],
+        "owner_input_groups": len(oi_ids),
+        "open_owner_input_groups": 7,
+        "decision_ids": sorted(log_ids),
+        "requirement_decision_references": sorted(refs),
+        "boundary": "Integrity check only; not owner approval or implementation evidence."
+    }
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--requirements", type=Path, default=REQ)
+    p.add_argument("--workbook", type=Path, default=WB)
+    p.add_argument("--decisions", type=Path, default=LOG)
+    p.add_argument("--decision-registry", type=Path, default=REG)
+    a = p.parse_args()
+    try:
+        result = validate(a.requirements, a.workbook, a.decisions, a.decision_registry)
+    except (OSError, ValueError) as exc:
+        print("Website requirement traceability validation: FAIL")
+        print(exc)
+        return 1
+    print("Website requirement traceability validation: PASS")
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

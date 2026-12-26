@@ -334,3 +334,11 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Added read-only decision registry consistency validator and four unit tests.
 - Standardized record fields for decisions 003–007; no authority or scope expanded.
 - Documentation/project-control tooling only; no product feature implementation.
+
+## 44. Website requirement traceability control — 2026-12-26
+
+- Source revision: M-092 documentation/project-control change; exact commit to be recorded after push.
+- Added `scripts/validate_website_requirement_traceability.py` and five focused tests.
+- Status: repository-integrity validator PASS; not a software release, not a product implementation and not owner acceptance.
+- Final verification: full project suite 73/73; focused tests 5/5; decision registry 7/7; requirement traceability PASS; lifecycle 35/35 with zero metadata issues; website source gate PASS; service catalogue 71/71; owner location register 25/25; location catalogue 36 States/UTs / 770 districts / 248 UN M49 areas / 549,031 populated places; archived LGD ULB validator PASS; Python compileall and git diff --check PASS.
+- Remaining gates: OI-05–OI-11, final owner inputs, source-exception/licensing dispositions where applicable, explicit package acceptance.
