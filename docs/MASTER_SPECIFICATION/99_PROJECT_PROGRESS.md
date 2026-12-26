@@ -60,7 +60,7 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 | 22 | API REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified API contracts/endpoints |
 | 23 | DATABASE REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified application database/schema |
 | 24 | AI REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified AI runtime/capability |
-| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Seven canonical decisions DEC-BBE-001–007 are reconciled; automated registry service and owner schema acceptance pending |
+| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Seven canonical decisions DEC-BBE-001–007 are reconciled and checked by a read-only validator; owner schema acceptance and any runtime registry service remain pending |
 | 26 | IDEA VAULT | REVIEWED — OWNER ACCEPTANCE PENDING | No verified idea inventory imported |
 | 27 | CHANGELOG | REVIEWED — OWNER ACCEPTANCE PENDING | Documentation changes recorded; software releases await approved artifacts |
 | 28 | VERSION HISTORY | REVIEWED — OWNER ACCEPTANCE PENDING | External/out-of-repository release history needs owner confirmation |
@@ -1849,3 +1849,13 @@ Owner explicitly decided: “Enquiry form bhi hona chahiye.” DEC-BBE-007 recor
 **Verification (2026-12-26):** Full project unit suite PASS (59/59); strict lifecycle audit PASS (35 specifications, zero metadata issues); website source gate PASS; service catalogue PASS (71/71); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); archived LGD ULB strict validator PASS; Markdown audit PASS (64 files, zero broken links/fences); Git diff check PASS.
 
 **Progress:** Cross-document traceability 92%; owner-input capture 24%; final verification/acceptance 70%; weighted Documentation Phase 76.5% (rounded to **77% provisional**). Overall project remains approximately 10% provisional.
+
+## M-091 — Decision registry integrity validation — 2026-12-26
+
+**Status:** COMPLETE — all seven current decisions reconcile and pass record-schema validation.
+
+**Completed:** Added scripts/validate_decision_registry.py and testing/test_validate_decision_registry.py. Standardized the full decision-record field set for DEC-BBE-003–007 without changing their accepted scope. The validator compares canonical Decision Log IDs with Specification 25, detects duplicates/missing/extra IDs and checks required fields.
+
+**Verification (2026-12-26):** Decision registry validator PASS (7/7 matching unique IDs); focused decision-registry tests PASS (4/4); full project unit suite PASS (63/63); lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate PASS; service catalogue PASS (71/71); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); archived LGD ULB validator PASS; Python compileall PASS; frontend Node syntax PASS; Markdown audit PASS (64 files, zero broken links/fences); git diff check PASS.
+
+**Boundary:** This is record-integrity validation only. It does not establish legal validity, extend owner approval, create product features or implement an automated approval service.

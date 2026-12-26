@@ -61,6 +61,17 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Reversal conditions:** Change only through a subsequent explicit owner-approved decision.
 
 
+### Standardized decision record fields (M-091)
+
+- **Context and constraints:** The owner wanted the website location selector to support broad geographic discovery while keeping actual BI-BUGS service availability separate.
+- **Options considered:** (1) Limit selector choices to the currently owner-declared areas; (2) provide an India-wide State/UT and city selector plus a separate International/World country option, while keeping unverified areas inactive for service claims.
+- **Evidence, assumptions, and uncertainty:** Owner instruction recorded in this decision. The location catalogue is reference data only; populated-place records are not official municipal boundaries and do not prove service coverage.
+- **Decision and rationale:** Option 2 is accepted as selector scope. It supports location discovery without asserting that services are available everywhere.
+- **Consequences, risks, and alternatives rejected:** Every service/area pair remains subject to its own evidence and approval. Do not label selector availability as service availability.
+- **Related requirements, features, modules, commits, and tests:** WREQ-GEO-001; Specification 31 Section 21; Specification 32 OI-03; location catalogue governance Specification 35. No feature/module implementation is claimed.
+- **Reversal conditions / review date:** Revisit only on explicit owner instruction or if the geographic selector requirement changes.
+
+
 ## DEC-BBE-004 — Initial owner-declared active areas and public contact channels
 
 - **Status:** ACCEPTED — PARTIAL GEOGRAPHIC/CONTACT INPUT
@@ -72,6 +83,17 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Evidence / boundary:** These are owner-provided website area declarations, not independent proof of every service's availability. Each service must still pass its own evidence, coverage, safety/compliance, owner approval and public-content gate. Chambal boundary is not yet defined.
 - **Related records:** OI-03 in `../MASTER_SPECIFICATION/32_WEBSITE_DISCOVERY_WORKBOOK.md`; Specification 31 Section 22.
 - **Reversal / update:** Owner may later activate additional locations or revise this list through an explicit instruction.
+
+
+### Standardized decision record fields (M-091)
+
+- **Context and constraints:** The website needs owner-supplied initial location/contact inputs, but the selector list must not be mistaken for a verified service-coverage map.
+- **Options considered:** (1) Infer broad service availability from the selected areas; (2) record the owner-declared areas and contact channels as selector/content inputs only, with service-level availability separately gated.
+- **Evidence, assumptions, and uncertainty:** Evidence is the owner's supplied area/contact text recorded in this decision and Specification 31. The extra place-name strings Sambhav and Bolpur remain verbatim unresolved inputs; no map pin, hours or emergency policy is inferred.
+- **Decision and rationale:** Option 2 is accepted. Preserve owner-provided inputs and their limits without converting them into unsupported service claims.
+- **Consequences, risks, and alternatives rejected:** Do not publish blanket service coverage. Per-service capability, district coverage, safety/compliance and public wording require separate evidence and approval.
+- **Related requirements, features, modules, commits, and tests:** OI-03; Specification 31 Sections 22–24; Specification 32 Section 5; DEC-BBE-005 and DEC-BBE-006. No implementation is claimed.
+- **Reversal conditions / review date:** Revise only through an explicit owner instruction; clarify unresolved place-name strings before publishing them.
 
 
 ## DEC-BBE-005 — Madhya Pradesh division/district and Rajasthan Dholpur selections
@@ -86,6 +108,17 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Reversal / update:** Change only through a subsequent explicit owner-approved instruction.
 
 
+### Standardized decision record fields (M-091)
+
+- **Context and constraints:** The owner specified initial selector districts by MP division and requested Dholpur in Rajasthan. The selection is not a statement that every pest-control service is operational in each district.
+- **Options considered:** (1) Select the requested districts for the location experience only; (2) treat every selected district as blanket coverage for every service.
+- **Evidence, assumptions, and uncertainty:** Owner selection is recorded in this decision. The division/district grouping evidence cited above supports the administrative grouping; it does not verify BI-BUGS operational service capacity.
+- **Decision and rationale:** Option 1 is accepted. Record the requested districts as selector/owner-area inputs while preserving per-service publication gates.
+- **Consequences, risks, and alternatives rejected:** Do not claim service availability from selector activation. Service-by-service coverage evidence and owner approval remain mandatory.
+- **Related requirements, features, modules, commits, and tests:** Specification 31 Section 23; Specification 32 OI-03 and Section 5; LOCATION_AREA_REGISTER.json and its strict validator. This is not a live selector implementation.
+- **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved instruction.
+
+
 ## DEC-BBE-006 — Owner-provided Morena head-office address
 
 - **Status:** ACCEPTED — ADDRESS TEXT CAPTURED
@@ -96,6 +129,17 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Evidence / limits:** Owner-supplied text; spelling of locality terms is retained as provided. No map pin, latitude/longitude, building/plot number or geocoding verification supplied. Do not fabricate coordinates or map links.
 - **Related records:** Specification 31 Section 24; Specification 32 OI-03 and Section 5.
 - **Reversal / update:** Revise only through a subsequent explicit owner-approved instruction.
+
+
+### Standardized decision record fields (M-091)
+
+- **Context and constraints:** The website needs a source-backed head-office postal address. The owner supplied text but no verified coordinates or map pin.
+- **Options considered:** (1) Publish only the supplied postal address text; (2) infer a map pin, latitude/longitude or additional street/plot details.
+- **Evidence, assumptions, and uncertainty:** The address string is owner-supplied. No geocoding or independent verification is recorded; spelling is retained as provided.
+- **Decision and rationale:** Option 1 is accepted for requirements/content planning. No inferred location detail is added.
+- **Consequences, risks, and alternatives rejected:** Do not create a map link or precise location pin without owner confirmation and independent verification.
+- **Related requirements, features, modules, commits, and tests:** Specification 31 Section 24; Specification 32 OI-03 and Section 5. No map feature or geocoding integration is approved.
+- **Reversal conditions / review date:** Update only after explicit owner confirmation of revised address text or coordinates.
 
 
 ## DEC-BBE-007 — Include a website enquiry form in first release
@@ -110,3 +154,9 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Consequences and risks:** Form UI and processing are not implementation-authorized by this decision alone. The form must not be represented as operational until secure submission, validation, abuse protection, storage/delivery, authorized access, deletion/retention, acknowledgement and failure handling are implemented and tested. Do not promise a callback or response time unless separately approved.
 - **Related records:** Specification 31 `WREQ-CJ-002`; Specification 32 OI-04, OI-05 and OI-06; `docs/MASTER_SPECIFICATION/34_CROSS_DOCUMENT_TRACEABILITY_AUDIT.md`.
 - **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision.
+
+### Standardized decision record fields (M-091)
+
+- **Evidence, assumptions, and uncertainty:** The source is the owner's explicit instruction to include an enquiry form. It establishes form presence only; it does not authorize collecting, transmitting or storing personal data.
+- **Consequences, risks, and alternatives rejected:** A visible form without an approved secure processing path could expose customer information or silently lose enquiries. The UI and processing must remain non-operational for real customer data until privacy, security, recipient, retention, validation, failure handling and release checks pass. No response-time promise is authorized.
+- **Related requirements, features, modules, commits, and tests:** WREQ-CJ-002; Specification 31 Section 25; Specification 32 OI-04/OI-05/OI-06; Specifications 15, 18 and 29; DEC-BBE-007 scope audit in Specification 34. No form implementation is claimed.

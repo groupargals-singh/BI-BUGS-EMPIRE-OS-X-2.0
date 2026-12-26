@@ -328,3 +328,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 
 - Documentation-only revision to reconcile seven canonical owner decisions with the Decision Registry and current progress controls.
 - No product implementation, service-coverage approval, personal-data processing approval or production release.
+
+## 43. Decision registry validator and complete decision records — 2026-12-26
+
+- Added read-only decision registry consistency validator and four unit tests.
+- Standardized record fields for decisions 003–007; no authority or scope expanded.
+- Documentation/project-control tooling only; no product feature implementation.

@@ -232,3 +232,7 @@ The exception inventory and cross-document traceability workstream are complete 
 Specification 25 now inventories all seven owner decisions from the canonical Decision Log (DEC-BBE-001 through DEC-BBE-007) with explicit evidence links and scope boundaries. This closes the stale registry inventory gap. The decisions do not approve all business details: geography selections do not mean service coverage; DEC-BBE-004 is partial input; DEC-BBE-006 is address text only; DEC-BBE-007 is enquiry-form presence only. OI-05–OI-11 remain owner-review gates and the exact enquiry form processing is not approved.
 
 The cross-document traceability workstream is provisionally 92%. The weighted Documentation Phase calculation is 40% semantic review + 23% cross-document traceability + 6% owner-input capture + 7% final verification/acceptance = **76.5%, rounded to 77%**. Owner-input capture remains 24%; final package acceptance is still pending.
+
+## 11. Milestone 91 — Decision registry validation
+
+The canonical decision log and Specification 25 now contain the same seven unique decision IDs. The read-only validator checks the ID set, duplicates, missing/extra records and required fields; four tests cover pass and failure cases. This closes the current decision-record integrity gap. Owner approval of the registry schema, owner-input completion and end-to-end product requirement traceability remain separate gates.

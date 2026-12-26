@@ -275,3 +275,10 @@ These entries describe source-control changes only. They do not claim a released
 - Reconciled Specification 25 with all seven canonical decisions DEC-BBE-001–007.
 - Recorded narrow approval boundaries and evidence links; no feature/module/API/database records inferred from the decisions.
 - Updated Master Index, progress snapshot, completion matrix and cross-document audit. Documentation estimate 77% provisional; owner-input and package acceptance gates remain open.
+
+## 43. Decision registry validator and complete decision records — 2026-12-26
+
+- Added read-only validation of canonical decision-log IDs against Specification 25 and required fields in each record.
+- Standardized the decision-record fields for DEC-BBE-003–007 while preserving their original scope boundaries and owner-supplied evidence.
+- Added four focused tests for successful matching, missing registry entries, duplicate IDs and missing required fields.
+- Validation confirms seven unique matching decisions; no new decisions or feature approvals were created.

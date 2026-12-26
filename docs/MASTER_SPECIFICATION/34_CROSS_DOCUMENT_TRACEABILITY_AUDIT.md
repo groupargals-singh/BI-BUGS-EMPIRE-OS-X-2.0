@@ -433,3 +433,10 @@ The source licence review is documented in Specification 35 Section 15 and data 
 Specification 25 previously listed only DEC-BBE-001/002 despite the canonical Decision Log containing DEC-BBE-003 through DEC-BBE-007. The registry baseline is now reconciled to all seven owner decisions and their linked requirements/evidence. Scope boundaries are explicit: DEC-BBE-003 approves selector scope, not service coverage; DEC-BBE-004 records partial area/contact inputs; DEC-BBE-005 records selector district selections, not service coverage; DEC-BBE-006 records address text only, not coordinates; DEC-BBE-007 approves enquiry-form presence only, not data processing or operational workflow.
 
 **Disposition:** Registry-to-decision-log traceability gap closed for the seven current decisions. Owner-input substance remains partially resolved/open as recorded in OI-01–OI-11. No feature, module, API or database record is invented from these decisions. The requirement-to-implementation/test/release chain remains blocked by incomplete approved requirements and unimplemented product workflows.
+
+## 31. Decision registry completeness and schema validator — 2026-12-26 (M-091)
+
+A read-only validator now checks that the canonical Decision Log and Specification 25 registry contain exactly the same unique DEC-BBE IDs and that each decision block contains the required standard record fields. The validator reports seven matched records (DEC-BBE-001–007). It detects duplicate IDs, missing registry entries, extra registry entries and incomplete decision records.
+
+**Artifacts:** scripts/validate_decision_registry.py; testing/test_validate_decision_registry.py.
+**Boundary:** This validates repository record integrity, not the truth of the decision evidence or authority of a person beyond the already recorded owner approval. It does not create decisions, approve product features or implement a registry service.
