@@ -1918,3 +1918,14 @@ M-092 commit `ad9672ef822f57955f0829bdfc2d0a26ce348671` (`Validate website requi
 **Owner-input effect:** OI-02 now records both the broad candidate catalogue and the fertilizer/khad-bhandar exclusion. Remaining capability, delivery model, evidence, service-specific coverage, compliance and public-content approval remain open.
 
 **Verification:** Eight decision records are schema-checked against the registry; 113 catalogue rows pass the strict gate; all project tests and documentation validators must remain green before push.
+
+
+## M-097 — Full documentation and reference-data verification refresh — 2026-12-27
+
+**Completed:** Corrected the current F-05 resolution wording: DEC-BBE-002 already resolves the new-build route; requirement-to-evidence traceability now waits on owner-approved first-release requirements and subsequent real product artifacts. Reconciled the Documentation Completion Matrix with the latest verification baseline.
+
+**Verification:** Full project unit suite PASS (74/74); decision registry PASS (8/8); website requirement traceability PASS (11 owner-input groups, seven open); strict lifecycle PASS (35 specifications, zero metadata issues); new-build source gate PASS; service catalogue PASS (113/113); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 GeoNames places); archived ULB reference PASS (5,050 master rows, 35,416 coverage rows, 5,136 pairs, exceptions retained); official OGD urban ULB builder PASS (5,048 codes / 11,083 coverage rows); OGD district audit PASS (679 codes, variants retained); GeoNames exact/fuzzy candidate audits PASS (48 exact suggestions, 31 high-similarity, 41 possible-similarity, 145 weak/no-match; no assignments); 577-row exception-register builder PASS (zero automatic assignments); Python compileall, frontend Node syntax and Git diff checks PASS.
+
+**Boundary:** This is documentation/reference-data/project-control verification only. Seven owner-input groups OI-05–OI-11 remain open; remaining brand, service capability/evidence/coverage, sitemap, privacy, staff workflow, design/accessibility, hosting, operations and acceptance details are not invented or approved. Source-specific redistribution rights and 577 source exceptions remain review items. No website enquiry processing, backend/API/database, business workflow, production deployment or product release is claimed.
+
+**Progress:** Documentation remains 78% provisional under the published weighted rubric. The verification refresh is complete, but the composite final-verification/package-acceptance workstream still includes explicit owner acceptance. Internal readiness is not owner acceptance. Overall project remains approximately 10% provisional.

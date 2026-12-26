@@ -78,7 +78,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | Architecture choice | Static/modular/backend/database choices justified by approved requirements | NOT FINALISED; do not preselect unnecessarily |
 | UI/UX | Sitemap, page intent, responsive/accessibility acceptance criteria | DOCUMENT FRAMEWORK REVIEWED; actual sitemap/brand/accessibility targets require owner input |
 | Release readiness documentation | Domain/hosting owner, release roles, security/privacy evidence, rollback/recovery plan | OWNER INPUT REQUIRED |
-| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-092 baseline full project suite PASS (73/73); M-094 current full project suite PASS (72/72) and focused requirement tests 9/9; decision/requirement validators PASS; lifecycle 35/35; source/service/location/ULB strict gates PASS; compileall and diff checks PASS. Repeat final verification if package contents change |
+| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-097 current full project suite PASS (74/74); decision registry PASS (8/8); website requirement traceability PASS (11 owner-input groups, seven open); lifecycle 35/35 with zero metadata issues; new-build source gate PASS; service catalogue 113/113; owner location register 25/25; location catalogue PASS; archived ULB reference PASS; official OGD urban build, district audit, GeoNames exact/fuzzy inventories and 577-row exception-register builder PASS; Python compileall, frontend JavaScript syntax and Git diff checks PASS. Re-run after any package-content change |
 | Owner acceptance | Explicit approval of the documentation package and remaining decisions | PENDING |
 
 ## 5. Required completion sequence
@@ -237,3 +237,12 @@ The cross-document traceability workstream is provisionally 92%. The weighted Do
 ## 11. Milestone 91 — Decision registry validation
 
 The canonical decision log and Specification 25 now contain the same seven unique decision IDs. The read-only validator checks the ID set, duplicates, missing/extra records and required fields; four tests cover pass and failure cases. This closes the current decision-record integrity gap. Owner approval of the registry schema, owner-input completion and end-to-end product requirement traceability remain separate gates.
+
+
+## 16. M-097 current verification refresh — 2026-12-27
+
+The complete current verification set was rerun after M-096. The full project suite passes 74/74. The canonical decision log and registry match at 8/8; website requirement traceability passes with 11 owner-input groups and seven still open; lifecycle metadata passes for all 35 numbered specifications with zero metadata issues; the new-build source gate passes; the service catalogue passes at 113/113; the owner location register passes at 25/25; the location reference catalogue and archived ULB reference validators pass. The official OGD urban ULB build, OGD district crosswalk audit, GeoNames exact/fuzzy candidate inventories and 577-row consolidated exception-register builder all regenerate successfully without assigning unresolved identities. Python compilation, frontend JavaScript syntax and `git diff --check` pass.
+
+**F-05 correction:** DEC-BBE-002 already resolves the new-build route. The remaining F-05 gate is owner-approved first-release requirements followed by justified registry, implementation, test and release evidence.
+
+**Status remains 78% provisional:** this verification refresh closes a current verification task but does not resolve OI-05–OI-11, the remaining OI-01–OI-04 business details, authoritative source exceptions/licensing, per-service capability/coverage, or explicit owner acceptance. The internal package is verified for owner review; it is not owner-accepted and no new product coding is authorized before the documentation gate is accepted.

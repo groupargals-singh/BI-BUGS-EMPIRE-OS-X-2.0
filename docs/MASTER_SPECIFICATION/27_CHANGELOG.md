@@ -324,3 +324,11 @@ These entries describe source-control changes only. They do not claim a released
 - Added a regression test for the exclusion; the controlled candidate catalogue remains 113 entries and all publication gates remain in force.
 
 - 2026-12-27: Added DEC-BBE-008 and excluded fertilizer/khad-bhandar premises and fertilizer-stock treatments; all other candidate services remain individually gated.
+
+
+## 49. Full verification refresh and F-05 wording correction — 2026-12-27 (M-097)
+
+- Corrected the current F-05 resolution text: the new-build route is already resolved by DEC-BBE-002; first-release requirement approval and actual product evidence remain pending.
+- Refreshed the Documentation Completion Matrix with the latest 74/74 full test suite and strict validator/reference-data builder results.
+- Regenerated the OGD urban ULB reference, OGD district audit, GeoNames exact/fuzzy review inventories and 577-row exception register; unresolved records remain unassigned.
+- No owner approval, product implementation, personal-data processing, service availability or production release was created.

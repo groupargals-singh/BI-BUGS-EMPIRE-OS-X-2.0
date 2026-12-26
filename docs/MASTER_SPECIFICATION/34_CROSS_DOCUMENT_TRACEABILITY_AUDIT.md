@@ -63,7 +63,7 @@ The repository state was inspected without resetting or cleaning the working tre
 **Classification:** Traceability gap
 **Evidence:** The registries define the intended chain from requirement to feature/module/API/data/decision/change/test/release. However, the stable-ID scan found no populated registry records, and the repository inventory recorded zero non-placeholder application source files in the implementation areas.
 **Impact:** There is no verified live website journey to trace or test yet.
-**Resolution:** Once the owner resolves the existing-website versus new-build gate and approves the initial requirements, create linked records for only that first slice, then add source/test/release references as those artifacts are actually created.
+**Resolution:** DEC-BBE-002 has resolved the new-build route. After the owner approves the initial website requirements, create linked records for only that first slice, then add source/test/release references as those artifacts are actually created.
 
 ## 4. Consistency checks that passed
 
@@ -471,3 +471,12 @@ The owner instructed that fertilizer/khad-bhandar work be removed while retainin
 **Verification:** The service-catalogue validator and focused tests assert that fertilizer/khad-bhandar is explicitly excluded and is not a candidate service name. The Decision Log and Decision Registry both record DEC-BBE-008.
 
 **Boundary:** OI-02 taxonomy/exclusion direction is recorded; actual BI-BUGS capability, partner/referral status, service-specific coverage, evidence, compliance and publishable claims for the remaining candidates remain unverified. No public service availability is implied.
+
+
+## 35. Current full verification and F-05 gate clarification — 2026-12-27 (M-097)
+
+**F-05 wording correction:** The original finding's proposed resolution referred to the existing-site versus new-build decision as if it were still pending. That prerequisite was resolved by DEC-BBE-002. The current blocker is now accurately stated as approval of the actual first-release requirements, followed by justified registry records and implementation/test/release evidence. This correction does not close F-05; no end-to-end product chain exists yet.
+
+**Verification evidence:** Full project unit suite PASS (74/74); decision registry PASS (8/8); website requirement traceability PASS (11 owner-input groups, seven open); strict lifecycle audit PASS (35 specifications, zero metadata issues); new-build source gate PASS; service catalogue PASS (113/113); owner location register PASS (25/25); location reference catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 GeoNames places); archived ULB reference PASS (5,050 master rows, 35,416 coverage rows, 5,136 ULB/district pairs, exceptions retained); official OGD urban build, district audit, GeoNames exact/fuzzy review inventories and 577-row exception-register builder all PASS. Python compilation, frontend JavaScript syntax and Git whitespace checks PASS.
+
+**Boundary:** These are documentation, reference-data and project-control checks only. They do not resolve authoritative source exceptions/licensing, approve service capability/coverage, approve OI-05–OI-11, create product features/APIs/data models, implement the enquiry form, or constitute owner acceptance or production evidence.

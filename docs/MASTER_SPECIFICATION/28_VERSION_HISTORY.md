@@ -370,3 +370,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Added owner decision DEC-BBE-008 and reconciled the canonical decision registry.
 - Excluded fertilizer shops/stores, fertilizer godowns and fertilizer-stock treatment/inspection/fumigation; retained unrelated warehouse, grain and eligible food-storage candidates.
 - Updated catalogue scope wording and regression tests. No product implementation or public service launch is claimed.
+
+
+## 49. Full documentation verification refresh — 2026-12-27
+
+- Documentation/project-control revision M-097; current full project test suite 74/74 and all listed strict validators/builders pass.
+- Corrected stale F-05 wording without claiming the requirement-to-product evidence chain is complete.
+- No software release, owner package acceptance, production deployment or service-coverage activation.
