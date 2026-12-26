@@ -332,3 +332,12 @@ These entries describe source-control changes only. They do not claim a released
 - Refreshed the Documentation Completion Matrix with the latest 74/74 full test suite and strict validator/reference-data builder results.
 - Regenerated the OGD urban ULB reference, OGD district audit, GeoNames exact/fuzzy review inventories and 577-row exception register; unresolved records remain unassigned.
 - No owner approval, product implementation, personal-data processing, service availability or production release was created.
+
+
+### M-098 — Sole-owner enquiry authority and destination (2026-12-27)
+
+- Recorded DEC-BBE-009: the project owner is the sole owner/founder and only authorized enquiry handler; `bibugspest24@gmail.com` is the sole designated enquiry destination.
+- Updated OI-06 to PARTIALLY RESOLVED; no other staff access or alternate recipient is authorized.
+- Kept OI-05 privacy, secure delivery, retention/deletion, abuse protection and release verification gates open.
+- Updated the canonical decision registry and website requirements/workbook; strengthened traceability validation and its regression fixture for the new partial-resolution state.
+- Verification: decision registry 9/9 PASS; website requirement traceability PASS (11 groups, 6 fully open); focused tests 9/9 PASS; full suite 74/74 PASS; `git diff --check` PASS.

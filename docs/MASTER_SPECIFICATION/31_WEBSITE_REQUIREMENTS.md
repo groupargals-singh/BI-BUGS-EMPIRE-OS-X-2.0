@@ -153,7 +153,7 @@ Before implementation planning is approved, produce:
 - Scope alignment: RECORDED in DEC-BBE-001.
 - Requirements inventory: INITIAL BASELINE CREATED; detailed owner inputs remain incomplete.
 - Sitemap: UNKNOWN. Service catalogue: comprehensive 113-entry candidate taxonomy recorded; individual service availability and approved public content remain UNKNOWN / OWNER VERIFICATION REQUIRED.
-- Enquiry-form presence: OWNER APPROVED for first release (DEC-BBE-007), in addition to public phone/email. Exact fields, consent/privacy, retention, destination, staff handling and operational response remain UNKNOWN; no form is implemented. Booking/payment/account/WhatsApp remain unapproved.
+- Enquiry-form presence: OWNER APPROVED for first release (DEC-BBE-007), in addition to public phone/email. Exact fields, consent/privacy, retention, secure delivery and operational response remain gated; the sole authorized handler is the project owner and the sole designated destination is bibugspest24@gmail.com under DEC-BBE-009. No form is implemented. Booking/payment/account/WhatsApp remain unapproved.
 - Website implementation: PARTIAL — responsive static frontend foundation exists in `frontend/`; no backend, database, enquiry, booking, payment, or staff workflow is implemented.
 - Frontend foundation tests: 6 unit tests PASS; complete project-control test suite: 19 tests PASS.
 - Production: NOT VERIFIED — the frontend is a development preview and is not approved for public launch.
@@ -401,7 +401,7 @@ No direct booking, appointment calendar, payments, customer accounts, WhatsApp i
 5. Client and server validation reject malformed/oversized submissions.
 6. Abuse controls prevent trivial automated flooding without blocking ordinary users.
 7. No customer data is sent to third parties or exposed in URLs, logs, analytics or source control.
-8. Authorized staff can receive/review enquiries and update status with an audit trail.
+8. Only the project owner may receive/review enquiries; the official company email bibugspest24@gmail.com is the sole designated destination (DEC-BBE-009). No staff accounts or alternate recipients are authorized.
 9. Retention/deletion and backup expiry are demonstrably tested.
 10. Success is shown only after durable acceptance; failure is clearly communicated.
 11. Privacy notice and consent wording are approved before any real personal data is collected.

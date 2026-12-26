@@ -610,3 +610,6 @@ The `DOCUMENTATION_COMPLETION_MATRIX.md` file is an **auxiliary documentation co
 The current controlling delivery scope remains DEC-BBE-001 and DEC-BBE-002. Specifications 31 and 32 remain the canonical website requirements and owner-input capture documents. The source/new-build route is resolved; service content, brand, sitemap, customer journey, data/privacy, staff workflow, hosting, domain, and production release are not resolved by that decision.
 
 **Index review result:** Authority hierarchy, document map, auxiliary matrix distinction, and current repository evidence are reconciled. Owner acceptance of the Master Index and remaining owner-input documents is pending.
+
+
+Current decision update: DEC-BBE-009 records sole-owner enquiry authority and `bibugspest24@gmail.com` as the sole designated enquiry destination. See `25_DECISION_REGISTRY.md`, `31_WEBSITE_REQUIREMENTS.md`, and `32_WEBSITE_DISCOVERY_WORKBOOK.md`.

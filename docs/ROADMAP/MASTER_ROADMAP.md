@@ -115,3 +115,12 @@ M-094 strengthened the website requirements validator so DEC-BBE-007 cannot be i
 
 
 **Full verification refresh — 2026-12-27 (M-097):** Re-ran the full 74-test suite and the decision, website requirement, lifecycle, source, 113-service, 25-district, location-catalogue and ULB validators; regenerated the official OGD urban reference, district audit, GeoNames exact/fuzzy inventories and 577-row exception register. All passed, with unresolved source records retained and no inferred assignments. Corrected F-05 wording to reflect that DEC-BBE-002 already resolved the new-build route; approved requirements and actual product evidence remain pending. Documentation stays 78% provisional because owner decisions and explicit package acceptance are still open.
+
+
+### M-098 — Sole-owner enquiry authority and destination (2026-12-27)
+
+- Recorded DEC-BBE-009: the project owner is the sole owner/founder and only authorized enquiry handler; `bibugspest24@gmail.com` is the sole designated enquiry destination.
+- Updated OI-06 to PARTIALLY RESOLVED; no other staff access or alternate recipient is authorized.
+- Kept OI-05 privacy, secure delivery, retention/deletion, abuse protection and release verification gates open.
+- Updated the canonical decision registry and website requirements/workbook; strengthened traceability validation and its regression fixture for the new partial-resolution state.
+- Verification: decision registry 9/9 PASS; website requirement traceability PASS (11 groups, 6 fully open); focused tests 9/9 PASS; full suite 74/74 PASS; `git diff --check` PASS.

@@ -174,3 +174,18 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Consequences, risks, and alternatives rejected:** No fertilizer-store service may be listed, advertised, inferred from generic warehouse services or published. Do not remove unrelated warehouse/godown, stored-grain, food-commodity or pipeline services. This decision does not approve the remaining 113 candidates as services BI-BUGS actually delivers.
 - **Related requirements, features, modules, commits, and tests:** Specification 31 Section 19; Specification 32 OI-02, Sections 4.5, 4.6 and 4.11; `scripts/validate_service_catalogue.py`; `testing/test_validate_service_catalogue.py`. No product implementation is claimed.
 - **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision.
+
+
+## DEC-BBE-009 — Sole-owner enquiry responsibility and company email destination
+
+- **Status:** ACCEPTED — OWNER-DIRECTED AUTHORITY AND ROUTING
+- **Date:** 2026-12-27
+- **Owner / approver:** Project Owner (explicit instruction in the current conversation).
+- **Options considered:** (1) Allow multiple staff recipients/handlers; (2) restrict all enquiry authority to the sole owner/founder and use one company email destination.
+- **Evidence, assumptions, and uncertainty:** Explicit owner instruction in the current conversation confirms sole ownership/founder authority and names `bibugspest24@gmail.com`. No personal email address or staff identity is supplied.
+- **Decision and rationale:** Option 2 is ACCEPTED. The project owner is the sole owner and founder and the only person authorized to receive, view, and handle website enquiries. The official company email `bibugspest24@gmail.com` is the sole designated enquiry destination. No other staff member, role, shared mailbox, or external recipient is authorized unless the owner explicitly changes this decision.
+- **Context and constraints:** The first website release includes an enquiry form under DEC-BBE-007. This decision resolves who owns enquiry responsibility and names the official company email destination; it does not approve a third-party email provider integration, mail credentials, database, public form fields, privacy notice, consent wording, retention/deletion period, security controls, or production transmission.
+- **Evidence:** Owner instruction: “sirf aur sirf mere me hu owner founder sirf me hi or ye company ke gmail par bibugspest24@gmail.com”.
+- **Consequences, risks, and alternatives rejected:** Do not create staff accounts, staff assignment, multi-user enquiry access, or alternate recipients. The company email is the sole designated destination. Personal-data collection/transmission remains blocked until OI-05 privacy/data requirements and secure delivery, access, retention, deletion, abuse protection, and failure handling are approved and verified. Do not invent the owner's personal email address or name.
+- **Related requirements, features, modules, commits, and tests:** DEC-BBE-007; Specification 31 WREQ-CJ-002; Specification 32 OI-05/OI-06; enquiry security and release requirements. No form implementation is claimed.
+- **Reversal conditions / review date:** Change only on explicit instruction from the project owner.

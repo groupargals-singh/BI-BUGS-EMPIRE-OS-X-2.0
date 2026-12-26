@@ -317,13 +317,13 @@ For each approved form, specify:
 - Validation, duplicate-submission handling, confirmation message, and response-time promise.
 - Which fields must never be collected.
 
-The existence of a first-release enquiry form is now owner-approved by DEC-BBE-007. All field-level, privacy, processing, notification, staff-handling and response details remain UNKNOWN until separately approved. The form must not collect or transmit personal data before those gates are complete.
+The existence of a first-release enquiry form is owner-approved by DEC-BBE-007. DEC-BBE-009 resolves enquiry authority: the project owner alone handles enquiries and bibugspest24@gmail.com is the sole designated destination. Field-level, privacy, retention, secure delivery, notification mechanics and response details remain subject to OI-05 and implementation verification. The form must not collect or transmit personal data before those gates are complete.
 
 ## 7. Staff enquiry handling
 
 | Workflow question | Owner answer | Status |
 |---|---|---|
-| Which staff roles can view enquiries? |  | UNKNOWN |
+| Which staff roles can view enquiries? | Sole project owner/founder only; no other staff roles or accounts | RESOLVED — DEC-BBE-009 |
 | Who receives new-enquiry notifications? |  | UNKNOWN |
 | Who assigns enquiries? |  | UNKNOWN |
 | Allowed enquiry statuses and transitions |  | UNKNOWN |
@@ -442,7 +442,7 @@ This section is the concise working register for completing the open business de
 | OI-03 | Service coverage and contact | Selector scope approved; owner selected the Chambal, Gwalior, Bhopal and Indore divisions and all districts in those divisions (21 districts total), plus Rajasthan districts Jaipur, Jaisalmer and Dholpur, and Uttar Pradesh district Agra. Other Indian and international locations remain inactive. Morena head-office address supplied: Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001. No map pin/coordinates supplied. Public phones and email supplied. Business hours/emergency policy still unknown. | WREQ for selector, owner-declared coverage display, public phone/email and supplied head-office address text | PARTIALLY RESOLVED — active-area list/contact channels and head-office address text received 2026-11-23; map pin/coordinates, hours and emergency policy remain OPEN |
 | OI-04 | Customer journey | First-release customer action; whether enquiry, callback, appointment, payment, account or channel handoff is in scope | WREQ for the owner-selected first-release customer action | PARTIALLY RESOLVED — enquiry form in addition to phone/email approved (DEC-BBE-007); callback, booking, payment, account and handoff remain unknown |
 | OI-05 | Customer data and privacy | Exact minimum fields, purpose, notice/consent, retention/deletion, access roles, exports and incident handling for the approved enquiry form | WREQ for approved data-purpose/privacy/retention controls | OPEN — OWNER INPUT REQUIRED; form data collection remains blocked pending approval |
-| OI-06 | Staff operations | Who receives/views the website enquiries, authorization, assignment, status transitions, response/escalation, audit history and account lifecycle | WREQ for approved staff roles and workflow | OPEN — OWNER INPUT REQUIRED; enquiry destination and handling remain undefined |
+| OI-06 | Enquiry ownership and operations | Who receives/views enquiries, authorization, assignment, status transitions, response/escalation, audit history and account lifecycle | WREQ for approved enquiry authority and workflow | PARTIALLY RESOLVED — DEC-BBE-009 confirms the project owner is sole owner/founder and sole authorized enquiry handler; official company email bibugspest24@gmail.com is the sole designated destination. No other staff access or recipient. Detailed status/audit workflow and secure delivery remain subject to OI-05 and implementation gates |
 | OI-07 | Sitemap and content | Approved pages, page owner, source material, calls-to-action and legal notices | WREQ for approved sitemap/page/content requirements | OPEN — OWNER INPUT REQUIRED |
 | OI-08 | Design and accessibility | Approved visual references, mobile requirements, languages, accessibility target and acceptance method | WREQ for approved language/design/accessibility criteria | OPEN — OWNER INPUT REQUIRED |
 | OI-09 | Technical and hosting | Domain/DNS owner, hosting preference, budget, data region, framework constraints and integrations | WREQ for approved technical/hosting constraints | OPEN — OWNER INPUT REQUIRED |
@@ -490,7 +490,7 @@ The owner may approve the entire proposal, approve it with edits, or defer indiv
 **Current result:** The discovery work is now consolidated into one reviewable recommendation set. This improves readiness and reduces repeat questioning; it does not close OI-01–OI-11, authorize implementation, or increase the owner-approval completion score.
 
 
-## 18. Owner-approved enquiry form presence — 2026-12-26 (DEC-BBE-007)
+## 18. Owner-approved enquiry form and sole-owner handling — 2026-12-27 (DEC-BBE-007 / DEC-BBE-009)
 
 The owner explicitly decided: “Enquiry form bhi hona chahiye.” The first official BI-BUGS website release shall include a website enquiry form in addition to the owner-provided public phone numbers and email address. This resolves the form-presence portion of OI-04 only.
 
@@ -540,7 +540,7 @@ Deliberately exclude full street address, exact geolocation, government ID, date
 8. Provide a failure message if submission is not accepted; never silently discard or claim success.
 9. Provide a documented deletion/retention process and handle access/deletion requests through the approved privacy contact.
 
-BI-BUGS must nominate an authorized enquiry handler before launch. No staff name, recipient email, notification provider, response-time promise or escalation commitment is assumed.
+The project owner is the sole owner/founder and sole authorized enquiry handler (DEC-BBE-009). The sole designated enquiry destination is the official company email bibugspest24@gmail.com. No other staff access or recipient is authorized. No third-party mail provider, personal email, response-time promise or escalation commitment is assumed. Secure delivery, privacy, retention/deletion and failure handling remain gated by OI-05 and release verification.
 
 ### 19.4 Proposed data lifecycle defaults (approval required)
 

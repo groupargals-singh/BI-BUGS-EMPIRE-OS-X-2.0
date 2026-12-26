@@ -42,13 +42,13 @@ WB = """# Workbook
 |---|---|---|---|---|
 """ + "\n".join(
     f"| OI-{n:02d} | " + ("Privacy handling" if n == 5 else "Staff workflow" if n == 6 else "Group") + " | Pending | WREQ | " +
-    ("PARTIALLY RESOLVED" if n <= 4 else "OPEN") + " |"
+    ("PARTIALLY RESOLVED" if n <= 4 or n == 6 else "OPEN") + " |"
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
-LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 8))
+LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 10))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
-    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 8)
+    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 10)
 )
 
 

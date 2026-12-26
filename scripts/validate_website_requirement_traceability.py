@@ -79,10 +79,12 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     for rid in ("OI-01", "OI-02", "OI-03", "OI-04"):
         if rid in status and "PARTIALLY RESOLVED" not in status[rid]:
             errors.append(f"{rid} must remain partially resolved")
-    for n in range(5, 12):
+    for n in (5, 7, 8, 9, 10, 11):
         rid = f"OI-{n:02d}"
         if rid in status and "OPEN" not in status[rid]:
             errors.append(f"{rid} must remain open")
+    if "OI-06" in status and "PARTIALLY RESOLVED" not in status["OI-06"]:
+        errors.append("OI-06 must be partially resolved after DEC-BBE-009; privacy and secure workflow gates remain")
     for rid in ("OI-05", "OI-06"):
         if rid in status and not any(term in status[rid] for term in ("privacy", "handling", "workflow", "destination")):
             errors.append(f"{rid} must retain its privacy/handling dependency")
@@ -98,7 +100,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         "owner_approved_detailed_requirements": sorted(approved),
         "proposed_requirement": ["WREQ-CJ-003"],
         "owner_input_groups": len(oi_ids),
-        "open_owner_input_groups": 7,
+        "open_owner_input_groups": 6,
         "decision_ids": sorted(log_ids),
         "requirement_decision_references": sorted(refs),
         "boundary": "Integrity check only; not owner approval or implementation evidence."

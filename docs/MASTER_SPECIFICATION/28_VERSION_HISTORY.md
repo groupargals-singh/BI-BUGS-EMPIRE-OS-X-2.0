@@ -377,3 +377,12 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Documentation/project-control revision M-097; current full project test suite 74/74 and all listed strict validators/builders pass.
 - Corrected stale F-05 wording without claiming the requirement-to-product evidence chain is complete.
 - No software release, owner package acceptance, production deployment or service-coverage activation.
+
+
+### M-098 — Sole-owner enquiry authority and destination (2026-12-27)
+
+- Recorded DEC-BBE-009: the project owner is the sole owner/founder and only authorized enquiry handler; `bibugspest24@gmail.com` is the sole designated enquiry destination.
+- Updated OI-06 to PARTIALLY RESOLVED; no other staff access or alternate recipient is authorized.
+- Kept OI-05 privacy, secure delivery, retention/deletion, abuse protection and release verification gates open.
+- Updated the canonical decision registry and website requirements/workbook; strengthened traceability validation and its regression fixture for the new partial-resolution state.
+- Verification: decision registry 9/9 PASS; website requirement traceability PASS (11 groups, 6 fully open); focused tests 9/9 PASS; full suite 74/74 PASS; `git diff --check` PASS.
