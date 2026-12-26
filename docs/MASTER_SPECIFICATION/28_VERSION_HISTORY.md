@@ -285,3 +285,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Classification: documentation and source-acquisition tooling only; not a product release, not owner acceptance, and not evidence of BI-BUGS service coverage.
 
 - Commit `14ae95a013c9d280471417d17a5936c4bf65e86f` (`Add official OGD LGD API importer and source review`) pushed to `origin/main`; exact remote `main` hash verified. A final ledger synchronization update follows.
+
+## 36. Official OGD full import and urban ULB extraction — 2026-12-26
+
+- Full official source snapshot and deterministic urban-only reference generated and checksummed.
+- Review exceptions retained: 74 multi-type codes, 29 multi-name codes; source archive differences enumerated.
+- Documentation/reference-data milestone only; no product implementation or service coverage activation.

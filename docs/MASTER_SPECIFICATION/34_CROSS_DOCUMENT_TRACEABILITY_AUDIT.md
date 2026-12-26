@@ -385,3 +385,9 @@ A deterministic review utility now compares the 265 GeoNames admin2 groups from 
 The official OGD resource page identifies Ministry of Panchayati Raj's LGD Local Bodies resource UUID 1a6c26ed-d67c-40ea-aa20-d38d35f341a5. API metadata returned 353,197 mixed local-body/coverage records, 15 fields and updated_date=2026-12-25T06:05:37Z; the first 10,000-row page was retrieved. This is not an urban-only count. Further pages timed out or returned HTTP 502 with the page-embedded API key, so the full snapshot remains blocked pending a registered data.gov.in API key.
 
 A safe paginated importer and five focused tests were added. It never stores or prints the API key, rejects inconsistent totals/timestamps, and publishes the compressed output only after complete retrieval. OGD licence and attribution conditions are recorded in the location data README. Documentation remains 71% provisional; no service coverage or product coding is approved.
+
+## 25. Official OGD full snapshot and urban ULB derivation — 2026-12-26 (M-084)
+
+The official OGD API snapshot now contains all 353,197 declared rows, retrieved over 36 pages and checksummed. The urban allowlist extractor generated 5,048 unique localBodyCode records and 11,083 urban coverage rows. It preserves 74 multiple-type codes and 29 multiple-English-name codes as explicit review exceptions.
+
+The official OGD snapshot and 2026-12-08 archived source differ: 4,978 common codes, 72 archive-only, 70 OGD-only and 31 common-code English-name differences. These differences are enumerated; no code or spelling is silently reconciled. No district mapping or service coverage is inferred.

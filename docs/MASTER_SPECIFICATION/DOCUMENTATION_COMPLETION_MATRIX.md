@@ -196,3 +196,11 @@ The Documentation estimate is 71% provisional: semantic review 100% (40-point co
 - Full pagination is not complete: page-embedded API key requests timed out/returned HTTP 502. Registered data.gov.in API key is required. No partial snapshot retained and no key stored in Git.
 - Safe importer and five focused tests added; full project suite passes 51/51 and strict validators pass.
 - Documentation remains 71% provisional; owner-input and explicit package-acceptance gates remain open.
+
+## 14. Official OGD full import and urban ULB reconciliation — Milestone 84
+
+- Full official API import: 353,197/353,197 records, 36 pages; SHA-256 recorded in source manifest. API key not stored or printed.
+- Explicit urban-type filter produced 5,048 unique local-body codes and 11,083 coverage rows.
+- 74 multiple-type codes and 29 multiple-English-name codes preserved and flagged for review; no State conflicts.
+- Comparison with the 2026-12-08 archive: 4,978 common, 72 archive-only, 70 OGD-only and 31 matched-code name differences.
+- Four focused builder tests pass. No district or service coverage is inferred; owner review and production licence verification remain open.

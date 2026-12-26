@@ -84,6 +84,58 @@
       "source_snapshot_date": "2026-12-08",
       "output_bytes": 4773,
       "output_sha256": "f023269563f340b5fb4c0ee3ff042f34938348adab36bcf9caed096799d9cf09"
+    },
+    "lgd_ogd_local_bodies_api": {
+      "path": "LGD_OGD_LOCAL_BODIES_API.csv.gz",
+      "description": "mixed official OGD LGD local-body and coverage source snapshot",
+      "record_count": 353197,
+      "output_bytes": 7931516,
+      "output_sha256": "154de4394f540b96103cc9a7665f3a89bf59c99b823fefc7abc248e0626cec27",
+      "source_resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+      "source_updated_date": "2026-12-26T06:03:00Z",
+      "retrieved_utc": "2026-12-26T14:20:37.205867+00:00",
+      "status": "IMPORTED_AND_VALIDATED_REFERENCE_ONLY",
+      "source_total_records": 353197,
+      "page_count": 36
+    },
+    "lgd_ogd_urban_ulb_master": {
+      "path": "LGD_OGD_URBAN_LOCAL_BODIES_2026-12-26.csv.gz",
+      "description": "urban-only unique-code LGD local-body reference; conflicting variants flagged",
+      "record_count": 5048,
+      "output_bytes": 80231,
+      "output_sha256": "acce87e7e4166c2b5a48764d38f8721ed3225cca91adfc50c25a680e6b245318",
+      "source_resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+      "source_updated_date": "2026-12-26T06:03:00Z",
+      "retrieved_utc": "2026-12-26T14:20:37.205867+00:00",
+      "status": "IMPORTED_AND_VALIDATED_REFERENCE_ONLY",
+      "source_total_records": 353197,
+      "page_count": 36
+    },
+    "lgd_ogd_urban_ulb_coverage": {
+      "path": "LGD_OGD_URBAN_LOCAL_BODY_COVERAGE_2026-12-26.csv.gz",
+      "description": "urban local-body source coverage associations; no district inference",
+      "record_count": 11083,
+      "output_bytes": 181641,
+      "output_sha256": "425fcc5c5a2991d4dc9279ed1db0e5cc4b2e13c8689190029340e3ccd5276d36",
+      "source_resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+      "source_updated_date": "2026-12-26T06:03:00Z",
+      "retrieved_utc": "2026-12-26T14:20:37.205867+00:00",
+      "status": "IMPORTED_AND_VALIDATED_REFERENCE_ONLY",
+      "source_total_records": 353197,
+      "page_count": 36
+    },
+    "lgd_ogd_urban_ulb_reconciliation": {
+      "path": "LGD_OGD_URBAN_ULB_RECONCILIATION_2026-12-26.json",
+      "description": "urban ULB type filter and source-snapshot reconciliation audit",
+      "record_count": 1,
+      "output_bytes": 18825,
+      "output_sha256": "f749fefd2a8bbf4d1b5a4c5e0d90ae4e6d643efe14b5aca492aba094aef4d36b",
+      "source_resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+      "source_updated_date": "2026-12-26T06:03:00Z",
+      "retrieved_utc": "2026-12-26T14:20:37.205867+00:00",
+      "status": "IMPORTED_AND_VALIDATED_REFERENCE_ONLY",
+      "source_total_records": 353197,
+      "page_count": 36
     }
   },
   "sources": [

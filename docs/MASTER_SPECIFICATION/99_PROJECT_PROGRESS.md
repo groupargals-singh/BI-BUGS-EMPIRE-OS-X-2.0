@@ -1750,3 +1750,20 @@ f0ce9b4 Create master specification index
 **Progress:** Documentation Phase remains 71% provisional. This milestone advances official-source discovery and reproducible tooling but cannot close official ULB acquisition or owner acceptance until the full dataset is imported and reconciled.
 
 **GitHub:** Commit `14ae95a013c9d280471417d17a5936c4bf65e86f` (`Add official OGD LGD API importer and source review`) pushed to `origin/main`; fetch verified local and remote `main` at the same hash; working tree clean at the first synchronization check.
+
+## M-084 — Official OGD full import and urban ULB derivation — 2026-12-26
+
+**Status:** COMPLETE — FULL OFFICIAL SNAPSHOT IMPORTED; URBAN EXTRACTION GENERATED; SOURCE CONFLICTS RETAINED FOR REVIEW
+
+**Completed:** Imported all 353,197/353,197 rows from the official Ministry of Panchayati Raj OGD LGD Local Bodies API over 36 pages. Source updated_date: `2026-12-26T06:03:00Z`. Snapshot SHA-256: `154de4394f540b96103cc9a7665f3a89bf59c99b823fefc7abc248e0626cec27`. API key was not stored or printed.
+
+**Urban extraction:** Added `scripts/build_official_ogd_ulb_reference.py`. Its explicit seven-type allowlist produced 11,083 urban coverage rows and 5,048 unique localBodyCode values. Type-specific unique code counts are 61 City Municipal Council, 285 Municipal Corporations, 2,042 Municipality, 1 NCT Municipal Council, 145 Notified Area Council, 126 Town Municipal Council and 2,462 Town Panchayat; categories overlap. Seventy-four codes have multiple type labels, 29 have multiple English names, and zero have multiple State assignments. Conflicting variants are preserved and flagged for review.
+
+**Snapshot reconciliation:** Compared with the 2026-12-08 third-party archive (5,050 codes), 4,978 codes overlap, 72 are archive-only, 70 OGD-only, and 31 common codes have English-name differences. These are review exceptions, not assumed additions/deletions. Coverage entity codes/types remain source fields and are not converted to district IDs.
+
+**Created:** `data/LGD_OGD_LOCAL_BODIES_API.csv.gz`, `data/LGD_OGD_LOCAL_BODIES_API_MANIFEST.json`, `data/LGD_OGD_URBAN_LOCAL_BODIES_2026-12-26.csv.gz`, `data/LGD_OGD_URBAN_LOCAL_BODY_COVERAGE_2026-12-26.csv.gz`, `data/LGD_OGD_URBAN_ULB_RECONCILIATION_2026-12-26.json`, builder script and four focused tests.
+
+**Boundary:** Reference data only. No district mapping, city boundary, BI-BUGS service availability, owner approval or public redistribution permission is inferred. Confirm dataset-specific licence metadata before production redistribution.
+
+**Verification (2026-12-26):** Full project unit suite PASS (55/55); focused official urban builder tests PASS (4/4); lifecycle strict audit PASS (35 specifications, zero metadata issues); website source gate PASS (`NEW WEBSITE BUILD`); service catalogue strict PASS (71/71); owner location register strict PASS (25/25); location catalogue strict PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); archived LGD ULB validator PASS (5,050 master rows, 35,416 coverage rows, 5,136 pairs and all exceptions retained); official urban output regenerated and row-count/SHA-256 verified (353,197 raw rows, 5,048 urban master codes, 11,083 coverage rows); Python compileall PASS; Node syntax PASS; Markdown integrity PASS (64 files, zero broken links/fences); `git diff --check` PASS.
+**Progress:** Documentation remains 71% provisional. This milestone closes the full official OGD bulk-acquisition and reproducible urban extraction subtask, but not source conflict review, GeoNames reconciliation, dataset-specific redistribution terms, owner requirements or explicit documentation package acceptance.

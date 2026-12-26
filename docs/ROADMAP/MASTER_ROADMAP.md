@@ -78,3 +78,5 @@ Documentation Phase 1 remains active; the latest reconciled estimate is 71% prov
 
 
 **Official OGD LGD API — 2026-12-26 (M-083):** Verified resource UUID, 15 fields, 353,197 mixed records, 2026-12-25 update timestamp and first 10,000 records. Full paginated export is pending a registered data.gov.in API key because page-embedded key requests time out/return 502. A safe importer and five tests are added. Documentation remains 71% provisional.
+
+**Official OGD LGD full import and urban ULB derivation — 2026-12-26 (M-084):** Completed all 353,197 official OGD records over 36 pages and generated 5,048 unique urban local-body codes with 11,083 coverage rows. Seventy-four type-conflict codes and 29 name-conflict codes are retained for review. Snapshot comparison with the 2026-12-08 archive enumerates 72 archive-only and 70 OGD-only codes plus 31 name differences. No district or service coverage is inferred. Documentation remains 71% provisional pending owner inputs, review and package acceptance.

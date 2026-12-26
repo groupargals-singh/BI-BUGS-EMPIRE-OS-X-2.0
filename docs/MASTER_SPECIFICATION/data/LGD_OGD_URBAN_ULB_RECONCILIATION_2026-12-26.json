@@ -1,0 +1,980 @@
+{
+  "source_file": "LGD_OGD_LOCAL_BODIES_API.csv.gz",
+  "source_resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+  "source_updated_date": "2026-12-26T06:03:00Z",
+  "source_total_rows": 353197,
+  "urban_type_allowlist": [
+    "City Municipal Council",
+    "Municipal Corporations",
+    "Municipality",
+    "NCT Municipal Council",
+    "Notified Area Council",
+    "Town Municipal Council",
+    "Town Panchayat"
+  ],
+  "counts": {
+    "urban_coverage_rows": 11083,
+    "unique_urban_local_body_codes": 5048,
+    "urban_type_row_counts": {
+      "City Municipal Council": 125,
+      "Municipal Corporations": 794,
+      "Municipality": 4335,
+      "NCT Municipal Council": 1,
+      "Notified Area Council": 311,
+      "Town Municipal Council": 243,
+      "Town Panchayat": 5274
+    },
+    "urban_type_unique_code_counts": {
+      "City Municipal Council": 61,
+      "Municipal Corporations": 285,
+      "Municipality": 2042,
+      "NCT Municipal Council": 1,
+      "Notified Area Council": 145,
+      "Town Municipal Council": 126,
+      "Town Panchayat": 2462
+    },
+    "codes_with_multiple_english_names": 29,
+    "codes_with_multiple_type_labels": 74,
+    "codes_with_multiple_state_assignments": 0,
+    "records_reconciled_to_2026_12_08_archive": true,
+    "archive_unique_codes": 5050,
+    "official_ogd_unique_codes": 5048,
+    "codes_in_both_snapshots": 4978,
+    "archive_only_codes": 72,
+    "ogd_only_codes": 70,
+    "matched_code_name_differences": 31
+  },
+  "type_row_counts": {
+    "City Municipal Council": 125,
+    "Municipal Corporations": 794,
+    "Municipality": 4335,
+    "NCT Municipal Council": 1,
+    "Notified Area Council": 311,
+    "Town Municipal Council": 243,
+    "Town Panchayat": 5274
+  },
+  "multi_name_codes": [
+    {
+      "local_body_code": "248410",
+      "name_variants": [
+        "Barahat-Uttarkashi",
+        "Uttarkashi"
+      ]
+    },
+    {
+      "local_body_code": "248421",
+      "name_variants": [
+        "Devaprayag",
+        "Devprayag"
+      ]
+    },
+    {
+      "local_body_code": "248441",
+      "name_variants": [
+        "Kanvnagri Kotdwar",
+        "Kotdwara"
+      ]
+    },
+    {
+      "local_body_code": "248459",
+      "name_variants": [
+        "Haldwani Kathgodam",
+        "Haldwani-Cumkathgodam"
+      ]
+    },
+    {
+      "local_body_code": "248467",
+      "name_variants": [
+        "Bajpur",
+        "Bazpur"
+      ]
+    },
+    {
+      "local_body_code": "248485",
+      "name_variants": [
+        "Hardwar",
+        "Haridwar"
+      ]
+    },
+    {
+      "local_body_code": "248698",
+      "name_variants": [
+        "Khairthal",
+        "Khairthal-Tijara"
+      ]
+    },
+    {
+      "local_body_code": "248716",
+      "name_variants": [
+        "Hindaun",
+        "Hindaun City"
+      ]
+    },
+    {
+      "local_body_code": "250230",
+      "name_variants": [
+        "Medinipur",
+        "Midnapore"
+      ]
+    },
+    {
+      "local_body_code": "250974",
+      "name_variants": [
+        "Hoshangabad",
+        "Narmadapuram"
+      ]
+    },
+    {
+      "local_body_code": "251114",
+      "name_variants": [
+        "Surendranagar",
+        "Surendranagar-Dudhrej-Wadhwan"
+      ]
+    },
+    {
+      "local_body_code": "251138",
+      "name_variants": [
+        "Porbandar",
+        "Porbandar-Chhaya"
+      ]
+    },
+    {
+      "local_body_code": "259820",
+      "name_variants": [
+        "Pokhari",
+        "Pokhri"
+      ]
+    },
+    {
+      "local_body_code": "262842",
+      "name_variants": [
+        "Chiniyalisaur",
+        "Chinyalisaur"
+      ]
+    },
+    {
+      "local_body_code": "262902",
+      "name_variants": [
+        "Agastmuni",
+        "Augustmuni"
+      ]
+    },
+    {
+      "local_body_code": "262922",
+      "name_variants": [
+        "Banbasa",
+        "Banbasaa"
+      ]
+    },
+    {
+      "local_body_code": "277162",
+      "name_variants": [
+        "Gularbhoj",
+        "Gularboj"
+      ]
+    },
+    {
+      "local_body_code": "296922",
+      "name_variants": [
+        "Paota",
+        "Paota-Pragpura"
+      ]
+    },
+    {
+      "local_body_code": "297136",
+      "name_variants": [
+        "Manpur (Umaria)",
+        "Manpurr"
+      ]
+    },
+    {
+      "local_body_code": "298923",
+      "name_variants": [
+        "Raon",
+        "Roun"
+      ]
+    },
+    {
+      "local_body_code": "298994",
+      "name_variants": [
+        "Uchchain",
+        "Uchhain"
+      ]
+    },
+    {
+      "local_body_code": "299524",
+      "name_variants": [
+        "Dandera",
+        "Dhandera"
+      ]
+    },
+    {
+      "local_body_code": "299934",
+      "name_variants": [
+        "Tapookra",
+        "Tapukara"
+      ]
+    },
+    {
+      "local_body_code": "299941",
+      "name_variants": [
+        "Danta",
+        "Dantaramgarh"
+      ]
+    },
+    {
+      "local_body_code": "300347",
+      "name_variants": [
+        "Baroda Meo",
+        "Baroda Mev"
+      ]
+    },
+    {
+      "local_body_code": "300374",
+      "name_variants": [
+        "Chhatarpur",
+        "Chhatarpur Municipal Corporation"
+      ]
+    },
+    {
+      "local_body_code": "301439",
+      "name_variants": [
+        "Dooni",
+        "Duni"
+      ]
+    },
+    {
+      "local_body_code": "301449",
+      "name_variants": [
+        "Maharana Pratap Nagar Palika Sarada-Chawand",
+        "Sarada"
+      ]
+    },
+    {
+      "local_body_code": "301460",
+      "name_variants": [
+        "Seeswali",
+        "Siswali"
+      ]
+    }
+  ],
+  "multi_type_codes": [
+    {
+      "local_body_code": "248061",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248446",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "248449",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "248456",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248458",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248664",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248665",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248666",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248671",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248676",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248678",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248690",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248698",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248699",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "248702",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248706",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248715",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248722",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248726",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248729",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248740",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248742",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248743",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248744",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248746",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248765",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "248778",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "248783",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248787",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248791",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248794",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248799",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248812",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "248826",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248838",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "248863",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "249615",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "249647",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "249902",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "250621",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "250644",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "251050",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251068",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251114",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251118",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251138",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251174",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251187",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251245",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "251264",
+      "type_variants": [
+        "Municipal Corporations",
+        "Municipality"
+      ]
+    },
+    {
+      "local_body_code": "252344",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252413",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252429",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252432",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252473",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252558",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252601",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252615",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "252830",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "253091",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "262841",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "262842",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "275691",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "277130",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "277232",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "296922",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "296932",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "299536",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "299935",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "300374",
+      "type_variants": [
+        "Municipal Corporations",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "301286",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "301449",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "301455",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    },
+    {
+      "local_body_code": "301911",
+      "type_variants": [
+        "Municipality",
+        "Town Panchayat"
+      ]
+    }
+  ],
+  "multi_state_codes": [],
+  "matched_code_name_difference_codes": [
+    "248140",
+    "248141",
+    "250448",
+    "250450",
+    "250457",
+    "250458",
+    "250469",
+    "250474",
+    "250485",
+    "250491",
+    "250498",
+    "250501",
+    "250503",
+    "250512",
+    "250528",
+    "250542",
+    "250543",
+    "250548",
+    "250550",
+    "250557",
+    "250558",
+    "250560",
+    "250567",
+    "250574",
+    "250733",
+    "250880",
+    "251859",
+    "262987",
+    "263009",
+    "265847",
+    "276568"
+  ],
+  "archive_only_codes": [
+    "249788",
+    "249789",
+    "249790",
+    "249791",
+    "249792",
+    "249794",
+    "294879",
+    "305546",
+    "305548",
+    "305550",
+    "305557",
+    "305558",
+    "305563",
+    "305564",
+    "305565",
+    "305566",
+    "305567",
+    "305568",
+    "305569",
+    "305570",
+    "305571",
+    "305572",
+    "305573",
+    "305594",
+    "305595",
+    "305596",
+    "305597",
+    "305598",
+    "305603",
+    "305604",
+    "305605",
+    "305606",
+    "305620",
+    "305635",
+    "305636",
+    "305638",
+    "305640",
+    "305642",
+    "305653",
+    "305655",
+    "305678",
+    "305697",
+    "305699",
+    "305710",
+    "305834",
+    "305835",
+    "305850",
+    "305851",
+    "305852",
+    "305853",
+    "305854",
+    "305922",
+    "305924",
+    "305926",
+    "305930",
+    "305934",
+    "305935",
+    "305938",
+    "305960",
+    "305963",
+    "305976",
+    "305977",
+    "305979",
+    "305980",
+    "305981",
+    "305995",
+    "306001",
+    "306031",
+    "306237",
+    "306273",
+    "306274",
+    "306307"
+  ],
+  "ogd_only_codes": [
+    "248454",
+    "248736",
+    "248760",
+    "248845",
+    "248847",
+    "251175",
+    "251176",
+    "251210",
+    "260469",
+    "276411",
+    "276412",
+    "276572",
+    "276600",
+    "277133",
+    "277149",
+    "290087",
+    "290148",
+    "293842",
+    "293843",
+    "293844",
+    "296927",
+    "296935",
+    "299096",
+    "299130",
+    "299132",
+    "299149",
+    "299159",
+    "299162",
+    "299337",
+    "299526",
+    "299939",
+    "299940",
+    "300050",
+    "300345",
+    "301353",
+    "301404",
+    "301416",
+    "301434",
+    "301437",
+    "301443",
+    "301448",
+    "301449",
+    "301457",
+    "301458",
+    "301459",
+    "301462",
+    "301666",
+    "301667",
+    "301900",
+    "301903",
+    "301904",
+    "301907",
+    "301910",
+    "301916",
+    "302205",
+    "302223",
+    "302656",
+    "302657",
+    "302658",
+    "302659",
+    "302661",
+    "302663",
+    "302673",
+    "302674",
+    "302675",
+    "302676",
+    "302760",
+    "302762",
+    "302963",
+    "303115"
+  ],
+  "interpretation": [
+    "The OGD resource is a mixed local-government and coverage dataset; the urban allowlist is explicit and does not include rural bodies.",
+    "The master output has one row per localBodyCode. Multiple source names/types are preserved as variants and flagged; no preferred spelling or type is guessed.",
+    "The coverage output preserves source coverage rows; entityCode/entityType are not silently converted to district mappings.",
+    "The 2026-12-08 archive and 2026-12-26 OGD resource are different snapshots; code differences are review items, not assumed additions/deletions.",
+    "This reference data does not activate BI-BUGS service coverage in any location."
+  ],
+  "outputs": {
+    "LGD_OGD_URBAN_LOCAL_BODIES_2026-12-26.csv.gz": {
+      "rows": 5048,
+      "bytes": 80231,
+      "sha256": "acce87e7e4166c2b5a48764d38f8721ed3225cca91adfc50c25a680e6b245318"
+    },
+    "LGD_OGD_URBAN_LOCAL_BODY_COVERAGE_2026-12-26.csv.gz": {
+      "rows": 11083,
+      "bytes": 181641,
+      "sha256": "425fcc5c5a2991d4dc9279ed1db0e5cc4b2e13c8689190029340e3ccd5276d36"
+    }
+  }
+}

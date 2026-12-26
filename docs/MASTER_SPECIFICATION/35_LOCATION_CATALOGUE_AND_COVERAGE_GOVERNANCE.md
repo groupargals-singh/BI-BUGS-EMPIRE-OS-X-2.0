@@ -177,3 +177,15 @@ The official OGD resource page for **Local Government Directory (LGD) - Local Bo
 **Created:** scripts/import_official_ogd_lgd_local_bodies.py and testing/test_import_official_ogd_lgd_local_bodies.py. The official resource metadata and acquisition status are recorded in data/LOCATION_DATA_SOURCE_MANIFEST.json.
 
 **Still open:** Complete API pagination using a registered key; verify all 353,197 records; derive the exact urban-only unique ULB master and coverage associations; reconcile it against the 2026-12-08 third-party snapshot; and resolve the existing exception set. No new official full-data snapshot has been committed and no service coverage is inferred.
+
+## 14. Official OGD full import and urban ULB reconciliation — 2026-12-26 (M-084)
+
+The complete official OGD LGD Local Bodies API snapshot was retrieved successfully: 353,197/353,197 rows over 36 pages; source updated_date `2026-12-26T06:03:00Z`; output SHA-256 `154de4394f540b96103cc9a7665f3a89bf59c99b823fefc7abc248e0626cec27`. The API key was supplied from the local environment and was not stored or printed.
+
+The reproducible urban extractor uses the explicit type allowlist Town Panchayat, Municipality, Municipal Corporations, Notified Area Council, Town Municipal Council, City Municipal Council and NCT Municipal Council. It produced 11,083 urban coverage rows and 5,048 unique local-body codes. The seven type labels have 61, 285, 2,042, 1, 145, 126 and 2,462 unique codes respectively; these counts overlap where a code has multiple source type labels and must not be summed as a total.
+
+**Review exceptions:** 74 codes have multiple type labels; 29 have multiple English-name variants; zero have multiple State assignments. The master output preserves all variants and flags affected codes `REVIEW_REQUIRED`. Against the 2026-12-08 third-party archive: 4,978 codes overlap, 72 archive-only, 70 OGD-only and 31 matched codes have English-name differences. These are source-snapshot differences, not assumed additions/deletions.
+
+**Outputs:** `data/LGD_OGD_LOCAL_BODIES_API.csv.gz`, its manifest, `data/LGD_OGD_URBAN_LOCAL_BODIES_2026-12-26.csv.gz`, `data/LGD_OGD_URBAN_LOCAL_BODY_COVERAGE_2026-12-26.csv.gz`, and `data/LGD_OGD_URBAN_ULB_RECONCILIATION_2026-12-26.json`. Builder: `scripts/build_official_ogd_ulb_reference.py`; focused tests: `testing/test_build_official_ogd_ulb_reference.py`.
+
+**Boundary:** Coverage `entityCode` and `entityType` are retained as source fields; no district ID, city boundary or BI-BUGS service area is inferred. The source archive comparison remains a review queue. The source-specific licence metadata still requires confirmation before production redistribution.

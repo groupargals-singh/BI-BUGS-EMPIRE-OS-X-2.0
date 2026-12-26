@@ -226,3 +226,10 @@ These entries describe source-control changes only. They do not claim a released
 - Added OGD licence conditions and attribution guidance; Documentation remains 71% provisional.
 
 - Commit `14ae95a013c9d280471417d17a5936c4bf65e86f` (`Add official OGD LGD API importer and source review`) pushed to `origin/main`; exact remote `main` hash verified. Final ledger synchronization follows.
+
+## 36. Official OGD full import and urban ULB extraction — 2026-12-26
+
+- Imported the complete official 353,197-row OGD LGD Local Bodies resource over 36 pages; API key not persisted or printed.
+- Built a reproducible urban-only reference: 5,048 unique local-body codes, 11,083 coverage rows, explicit type allowlist and preserved name/type conflicts.
+- Reconciled against the 2026-12-08 archive: 4,978 common codes, 72 archive-only, 70 OGD-only and 31 common-code English-name differences.
+- Added builder, audit outputs, manifest records and four focused tests. No district mapping or BI-BUGS service coverage inferred.
