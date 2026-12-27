@@ -684,3 +684,24 @@ These requirements derive from DEC-BBE-009, -011 and -012. They do not create ne
 9. Use synthetic test data only; do not use real customer data in development/testing.
 
 **Gate status:** OI-05 and OI-06 remain PARTIALLY RESOLVED with live processing BLOCKED. WREQ-DATA-001 in Specification 31 records this proposal as PROPOSED. No personal-data processing or email integration is authorized.
+
+
+
+## 25. Enquiry requiredness and validation proposal — M-109 (2026-12-27)
+
+**Status:** PROPOSAL FOR OWNER REVIEW — NOT APPROVED.
+
+| Field | Suggested requiredness | Suggested input behavior | Still needs owner decision |
+|---|---|---|---|
+| Name | Required | Plain text; allow Unicode; no identity document | Requiredness and max length |
+| Mobile number | Required | Text input; allow common formatting and optional country prefix; no OTP | Accepted number formats and requiredness |
+| Email address | Optional — already approved | Syntax validation only; no verification email | Max length only |
+| City/District | Optional | Plain text; no exact address or selector in Release 1 | Requiredness; text vs future controlled list |
+| Pest-control problem | Required (suggested) | Visitor-written text; no invented service dropdown | Requiredness; free text vs controlled options |
+| Message | Optional (suggested) | Additional notes; no attachments | Requiredness and max length |
+
+**Suggested technical rules:** trim surrounding whitespace; validate on server; allow legitimate Unicode names/place names; avoid narrow ASCII-only patterns; reject unsafe control characters/markup; encode output; provide accessible field errors; never log full message bodies. Final maximum lengths and phone-format policy remain unselected. No OTP, SMS, WhatsApp, third-party CAPTCHA, analytics, tracking or attachments are included in this proposal.
+
+**Privacy gate:** This proposal does not authorize processing. WREQ-DATA-001 remains PROPOSED; no field may collect/transmit live customer data until purpose/lawful basis, notice/consent, provider/processor, retention/rights and security tests are approved.
+
+**Owner action needed to close OI-04:** Approve or change the suggested requiredness for Name, Mobile number, City/District, Pest-control problem and Message. Email is already optional. No response is assumed; all five remain unspecified until explicit approval.

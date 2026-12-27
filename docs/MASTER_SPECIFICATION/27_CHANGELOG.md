@@ -411,3 +411,9 @@ These entries describe source-control changes only. They do not claim a released
 - Added WREQ-DATA-001 as a proposal only, with three processing architecture options and a provisional low-footprint recommendation for review.
 - Documented field minimization, provider/processor unknowns, delivery semantics, retention boundaries, privacy/legal gates and synthetic-data test requirements.
 - Updated Security Specification 15 and Owner Approval Packet; no provider, processing purpose, legal basis or live data collection was approved.
+
+## 58. Unreleased documentation — enquiry requiredness/validation proposal (2026-12-27, M-109)
+
+- Added WREQ-CJ-005 with proposed requiredness and validation guidance for the six owner-approved field concepts.
+- Added an owner-review matrix and kept all five unspecified field requiredness choices unapproved.
+- Extended traceability validation and regression tests to prevent silent approval; no form processing or implementation.

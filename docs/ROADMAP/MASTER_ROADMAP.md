@@ -136,3 +136,5 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 **M-107 update — 2026-12-27:** Converted accepted Release-1 defaults into WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. Added a content/evidence acceptance matrix and validator regression coverage. This improves requirement traceability only; product implementation and release gates remain unchanged.
 
 **M-108 update — 2026-12-27:** Prepared a proposed enquiry privacy/data-flow design with three architecture options, a low-footprint option for owner review, and explicit legal/provider/security blockers. WREQ-DATA-001 remains PROPOSED; no personal-data processing is authorized.
+
+**M-109 update — 2026-12-27:** Added WREQ-CJ-005 with suggested requiredness and validation behavior for the six enquiry fields. Email remains optional; the other five remain unapproved until the owner explicitly decides.

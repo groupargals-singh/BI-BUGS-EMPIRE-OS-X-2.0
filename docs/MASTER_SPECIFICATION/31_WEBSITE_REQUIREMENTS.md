@@ -417,11 +417,11 @@ These are proposed acceptance criteria, not evidence of implementation or test c
 Run `python scripts/validate_website_requirement_traceability.py` after changing the confirmed-fact register, detailed WREQ records, owner-input workbook or canonical decision registry.
 
 The read-only validator checks:
-- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, and `WREQ-WEB-001`;
-- duplicate/missing eleven detailed requirement definitions;
+- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, proposed `WREQ-CJ-005` and `WREQ-DATA-001`, and `WREQ-WEB-001`;
+- duplicate/missing twelve detailed requirement definitions;
 - explicit owner-approved status and acceptance/dependency/lifecycle markers for the nine approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
 - DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
-- proposed-only boundaries for historical `WREQ-CJ-003` and current privacy/data-flow proposal `WREQ-DATA-001`; the owner-approved six-field-only boundary for `WREQ-CJ-004`; and high-level responsive design-only boundary for `WREQ-UX-001`;
+- proposed-only boundaries for historical `WREQ-CJ-003`, current privacy/data-flow proposal `WREQ-DATA-001`, and requiredness/validation proposal `WREQ-CJ-005`; the owner-approved six-field-only boundary for `WREQ-CJ-004`; and high-level responsive design-only boundary for `WREQ-UX-001`;
 - OI-01–OI-11 inventory and the current partial/open status split;
 - DEC-BBE-011 / WREQ-WEB-001 sitemap boundary; WREQ-ID-001 identity, WREQ-CNT-001 contact, WREQ-ADDR-001 address and WREQ-WORK-001 evidence/permission gates;
 - requirement references against the canonical Decision Log and Specification 25 registry.
@@ -536,3 +536,21 @@ A PASS means the current repository records are internally consistent. It does n
 - **Dependencies:** DEC-BBE-009, -010, -012, -014; OI-05/OI-06/OI-09/OI-10/OI-11; Security 15 Sections 89.3/89.4/90; Testing 18; Release Process 29.
 - **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 - **Explicit non-approval:** No purpose, lawful basis, privacy wording, consent text, provider, processor, data region, storage model, email integration or live submission is approved by this proposal. No personal-data collection/transmission/storage or production operation is authorized.
+
+
+
+## 36. WREQ-CJ-005 — Proposed enquiry requiredness and validation rules (NOT OWNER APPROVED)
+
+- **Requirement ID:** `WREQ-CJ-005`
+- **Title:** Proposed minimum requiredness and validation for the six approved enquiry field concepts.
+- **Status:** `PROPOSED — OWNER APPROVAL REQUIRED`; no field requiredness or validation limit is approved by this proposal except Email optional under DEC-BBE-014.
+- **Source:** DEC-BBE-014 approves field concepts only; OI-04/OI-05 remain open for requiredness, validation and processing.
+- **Proposal — suggested requiredness:** Name REQUIRED; Mobile number REQUIRED; Email OPTIONAL (already owner-approved); City/District OPTIONAL; Pest-control problem REQUIRED; Message OPTIONAL. This is a recommendation for owner review, not a recorded decision.
+- **Proposal — suggested input behavior:** Name as plain text; mobile as text input accepting common formatting and optional country prefix (do not force OTP or SMS); email syntax validation only (no verification email); City/District as plain text rather than a service-availability selector; Pest-control problem as visitor-written plain text (do not invent a service dropdown); Message as optional additional notes. No files/photos or precise street address.
+- **Proposed validation guardrails:** Trim surrounding whitespace; reject empty values only for fields the owner approves as required; allow Unicode names and local place names; reject control characters and markup where unsafe; encode output; set conservative field length limits only after owner review; validate mobile/email on server; do not reject valid names/locality text using narrow ASCII-only rules; do not disclose internal validation details in public errors.
+- **Unresolved details:** Exact maximum lengths, accepted phone-number country formats, whether City/District is free text or a future controlled list, whether Pest-control problem should be free text or a controlled list, whether Message is optional, duplicate submission behavior, error copy, accessibility announcements, and server-side request limits require owner/engineering review.
+- **Privacy boundary:** No live collection/transmission until WREQ-DATA-001 preconditions pass. Requiredness approval alone cannot authorize personal-data processing. Do not add OTP, SMS, WhatsApp, CAPTCHA provider, analytics, tracking, attachments or a service-availability claim without separate approval.
+- **Acceptance criteria if approved:** (a) exactly six fields; (b) requiredness matches a later owner decision; (c) Email remains optional; (d) validation accepts legitimate Unicode names/locality text and common phone formatting; (e) invalid input fails safely with accessible errors; (f) no OTP/SMS/WhatsApp or third-party CAPTCHA without approval; (g) no personal data is collected before privacy/security gates pass.
+- **Dependencies:** DEC-BBE-014; OI-04/OI-05/OI-06; WREQ-CJ-004; WREQ-DATA-001; Security 15; Testing 18.
+- **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** Do not treat the suggested requiredness, input type, validation rule, length limit, phone format or error wording as owner-approved.

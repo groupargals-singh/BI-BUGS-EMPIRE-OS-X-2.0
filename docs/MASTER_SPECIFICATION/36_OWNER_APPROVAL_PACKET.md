@@ -169,3 +169,11 @@ The decision-ready data-flow options and risk controls are recorded in Specifica
 **Hard gate:** No live personal-data collection/transmission/storage until owner and qualified privacy/legal review of purpose, lawful basis, notice/consent, field requiredness, provider/processor terms, data region, mailbox security, retention/rights, incident handling and end-to-end failure/delivery tests is complete. DEC-BBE-010's long-term retention preference remains bounded by law, customer rights, minimization, security and review. No fixed retention period is invented.
 
 **Required evidence before processing:** approved data-flow diagram; provider and processor review; owner-only access/MFA/recovery evidence; privacy notice and rights route; retention/archive/backup plan; security test results using synthetic data; end-to-end mailbox receipt and outage/failure test; explicit owner approval of the final processing design. Until then WREQ-DATA-001 remains PROPOSED and the form remains non-operational.
+
+
+
+## 13. Enquiry field requiredness decision — M-109 proposal (2026-12-27)
+
+**Owner decision still required:** DEC-BBE-014 approves the six field concepts only; it deliberately does not determine requiredness for five fields. WREQ-CJ-005 proposes the following conservative default for owner review: Name required; Mobile number required; Email optional (already approved); City/District optional; Pest-control problem required; Message optional. It also proposes visitor-written text for the pest problem rather than an unapproved service dropdown, and no OTP/SMS/WhatsApp or external CAPTCHA provider.
+
+The proposal is not approved and cannot be used to implement live form processing. Exact validation lengths, accepted phone formats, free-text/controlled input choices and error wording remain open. WREQ-DATA-001 privacy/security preconditions still block all real customer-data collection/transmission/storage.

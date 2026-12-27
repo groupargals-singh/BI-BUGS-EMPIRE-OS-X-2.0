@@ -468,4 +468,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - **Status:** DOCUMENTATION PROPOSAL — NOT A SOFTWARE RELEASE.
 - **Scope:** WREQ-DATA-001, three architecture options, data minimization, privacy/security gates and owner approval evidence requirements.
 - **Decision state:** PROPOSED only; no provider, lawful basis, notice/consent, data processing or integration approved.
-- **Verification:** Full suite 101/101; strict project validators PASS; see M-108 and the exact source commit.
+
+## 58. Documentation revision — enquiry requiredness/validation proposal (2026-12-27, M-109)
+
+- **Status:** DOCUMENTATION PROPOSAL — NOT A SOFTWARE RELEASE.
+- **Scope:** WREQ-CJ-005 proposes requiredness and validation defaults for owner review.
+- **Decision state:** Not owner-approved; exact field requiredness and processing remain blocked.
+- **Verification:** Full suite 102/102; strict project validators PASS; see M-109 and the exact source commit.

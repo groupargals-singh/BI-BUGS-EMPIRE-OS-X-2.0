@@ -129,7 +129,18 @@ No personal-data collection/transmission until review and approval.
 **Dependencies:** OI-05; DEC-BBE-010.
 **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 """
-        if "WREQ-CJ-004" not in req:
+        if "WREQ-CJ-005" not in req:
+            req += """
+## 36. Proposed requiredness
+**Requirement ID:** `WREQ-CJ-005`
+**Status:** `PROPOSED — NOT OWNER APPROVED`
+**Proposal:** Name REQUIRED; Mobile number REQUIRED; Email OPTIONAL; City/District OPTIONAL; Pest-control problem REQUIRED; Message OPTIONAL.
+No live collection/transmission until privacy review and approval.
+**Acceptance criteria:** exactly six fields; requiredness only after owner approval.
+**Dependencies:** OI-04; OI-05; WREQ-CJ-004; WREQ-DATA-001.
+**Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+"""
+        if "**Requirement ID:** `WREQ-CJ-004`" not in req:
             req += """
 ## 29. Owner-approved enquiry fields
 **Requirement ID:** `WREQ-CJ-004`
@@ -270,6 +281,17 @@ Do not invent logo or brand assets.
         self.write(valid, WB)
         self.paths[0].write_text(self.paths[0].read_text().replace("PROPOSED — NOT OWNER APPROVED", "OWNER_APPROVED"), encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "WREQ-DATA-001 must remain proposed"):
+            self.run_validator()
+
+
+    def test_field_requiredness_proposal_cannot_be_silently_approved(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        self.write(valid, WB)
+        content = self.paths[0].read_text()
+        before, target = content.split("## 36. Proposed requiredness", 1)
+        target = target.replace("PROPOSED — NOT OWNER APPROVED", "OWNER_APPROVED", 1)
+        self.paths[0].write_text(before + "## 36. Proposed requiredness" + target, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-CJ-005 must remain proposed"):
             self.run_validator()
 
 

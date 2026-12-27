@@ -30,7 +30,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     expected_facts = {f"WREQ-C-{n:03d}" for n in range(1, 5)}
     if set(facts) != expected_facts or len(facts) != len(set(facts)):
         errors.append("confirmed-fact IDs must be exactly WREQ-C-001 through WREQ-C-004, without duplicates")
-    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-DATA-001"}
+    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-DATA-001", "WREQ-CJ-005"}
     if set(defined) != expected_detailed:
         errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
 
@@ -87,6 +87,13 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
             errors.append(f"WREQ-DATA-001 missing proposed privacy boundary: {marker}")
     if "OWNER_APPROVED" in data_proposal:
         errors.append("WREQ-DATA-001 must remain proposed and not owner-approved")
+
+    validation_proposal = defined.get("WREQ-CJ-005", "")
+    for marker in ("PROPOSED", "NOT OWNER APPROVED", "Name REQUIRED", "Mobile number REQUIRED", "Email OPTIONAL", "City/District OPTIONAL", "Pest-control problem REQUIRED", "Message OPTIONAL", "No live collection/transmission", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+        if marker.lower() not in validation_proposal.lower():
+            errors.append(f"WREQ-CJ-005 missing proposed field-validation boundary: {marker}")
+    if "OWNER_APPROVED" in validation_proposal:
+        errors.append("WREQ-CJ-005 must remain proposed and not owner-approved")
 
     approved_form = defined.get("WREQ-CJ-004", "")
     for marker in ("DEC-BBE-014", "Name", "Mobile number", "Email address (optional)", "City/District", "Pest-control problem", "Message", "Requiredness for the other five fields is intentionally unspecified", "No personal-data collection/transmission/storage", "bibugspest24@gmail.com"):
@@ -165,7 +172,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         "owner_approved_detailed_requirements": sorted(approved),
         "owner_approved_requirement_count": len(approved),
         "historical_proposal_count": 1,
-        "proposed_requirement": ["WREQ-CJ-003", "WREQ-DATA-001"],
+        "proposed_requirement": ["WREQ-CJ-003", "WREQ-DATA-001", "WREQ-CJ-005"],
         "owner_input_groups": len(oi_ids),
         "open_owner_input_groups": 6,
         "decision_ids": sorted(log_ids),
