@@ -359,3 +359,10 @@ These entries describe source-control changes only. They do not claim a released
 - Clarified that selector licensing/crosswalk exceptions are future-scope gates because DEC-BBE-011 defers the selector from release 1; no source licence or public redistribution permission is inferred.
 - Updated the Master Index, Documentation Completion Matrix, project progress and roadmap. The packet does not create approvals or close owner-input gates; the documentation estimate remains 81% provisional.
 - Documentation-only; no product implementation, customer-data processing, hosting or production release.
+
+## 51. Current cross-document audit reconciliation — 2026-12-27 (M-102)
+
+- Updated Specification 34 to include Specification 36 and the current DEC-BBE-007–011 boundaries.
+- Replaced stale broad first-release gates with the approved Contact / Address / Previous Work scope and the exact remaining content, privacy, design, hosting, operations and acceptance gates.
+- Kept F-02 and F-05 open until approved requirements and real implementation/test/release evidence exist; F-04 remains a monitored scope-control risk.
+- No owner decision, product requirement, product implementation, customer-data processing or production release was created.

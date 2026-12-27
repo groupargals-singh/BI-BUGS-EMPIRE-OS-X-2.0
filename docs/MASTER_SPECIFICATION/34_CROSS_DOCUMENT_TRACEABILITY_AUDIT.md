@@ -5,10 +5,10 @@
 **Specification ID:** BBEOSX-MS-34
 **Specification status:** DRAFT FOR REVIEW — AUDIT FINDINGS RECORDED; OWNER REVIEW PENDING
 **Implementation status:** PARTIAL — DOCUMENTATION AUDIT REPORT ONLY
-**Testing status:** DOCUMENTATION CHECKS EXECUTED — SEE MILESTONE 31
+**Testing status:** DOCUMENTATION CHECKS EXECUTED — SEE MILESTONES 101–102
 **Production status:** NOT APPLICABLE — DOCUMENTATION/PROJECT-CONTROL RECORD
 **Authority:** `00_MASTER_INDEX.md` and `02_ENGINEERING_CONSTITUTION.md`
-**Related:** `03_MASTER_BLUEPRINT.md`, `06_ENGINEERING_RULES.md`, `07_PROJECT_STRUCTURE.md`, `09_DATABASE_ARCHITECTURE.md`, `10_API_ARCHITECTURE.md`, `15_SECURITY.md`, `18_TESTING.md`, `20_FEATURE_REGISTRY.md`–`24_AI_REGISTRY.md`, `29_RELEASE_PROCESS.md`, `31_WEBSITE_REQUIREMENTS.md`–`35_LOCATION_CATALOGUE_AND_COVERAGE_GOVERNANCE.md`, `99_PROJECT_PROGRESS.md`
+**Related:** `03_MASTER_BLUEPRINT.md`, `06_ENGINEERING_RULES.md`, `07_PROJECT_STRUCTURE.md`, `09_DATABASE_ARCHITECTURE.md`, `10_API_ARCHITECTURE.md`, `15_SECURITY.md`, `18_TESTING.md`, `20_FEATURE_REGISTRY.md`–`24_AI_REGISTRY.md`, `29_RELEASE_PROCESS.md`, `31_WEBSITE_REQUIREMENTS.md`–`36_OWNER_APPROVAL_PACKET.md`, `99_PROJECT_PROGRESS.md`
 
 ---
 
@@ -26,7 +26,7 @@ This is a working-copy documentation audit. It is not owner approval, applicatio
 
 ## 2. Documents reviewed
 
-The review covered the Master Index, Engineering Constitution, Master Blueprint, Engineering Rules, Project Structure, Database Architecture, API Architecture, Security Architecture, Testing Architecture, Feature/Module/API/Database/AI registries, Release Process, Website Requirements, Website Discovery Workbook, Lifecycle Status Standard, Project Progress, and Master Roadmap.
+The review covered the Master Index, Engineering Constitution, Master Blueprint, Engineering Rules, Project Structure, Database Architecture, API Architecture, Security Architecture, Testing Architecture, Feature/Module/API/Database/AI registries, Release Process, Website Requirements, Website Discovery Workbook, Lifecycle Status Standard, Location Catalogue and Coverage Governance, Owner Approval Packet, Project Progress, and Master Roadmap. The M-101 review specifically checked that Specification 36 repeats existing decisions accurately and does not promote proposed defaults to approvals.
 
 The repository state was inspected without resetting or cleaning the working tree. Previously staged, unstaged, and untracked changes were preserved.
 
@@ -80,16 +80,16 @@ The repository state was inspected without resetting or cleaning the working tre
 ## 5. Delivery gates still blocking website implementation
 
 - Owner decision: RESOLVED — build a new official BI-BUGS website from scratch (DEC-BBE-002, 2026-11-17). No existing domain or source has been approved for reuse.
-- Obtain owner-approved domain/hosting and brand assets before publication; verify ownership before connecting any domain.
-- Approve the sitemap, company identity/brand, service catalogue, public contact channels, service geography, and publishable content.
-- Decide the first customer action (contact, quote/callback, appointment, payment, or another approved flow); do not assume these choices.
-- Approve enquiry fields, consent/privacy/retention, staff access, assignment, and follow-up rules.
-- Define the first vertical slice's acceptance criteria and security/test evidence.
-- Populate registries and implement only the approved slice.
+- DEC-BBE-011 / WREQ-WEB-001 already approves the release-1 three-area sitemap: Contact (including enquiry-form presence), supplied Address, and evidence-backed Previous Work / Work Record. Do not reopen or expand this scope without a new owner decision.
+- Confirm exact public identity wording, brand assets, page copy and language; publish no unverified service, licence, safety, coverage or performance claims. The 113-entry service catalogue remains internal and blocked; DEC-BBE-008 fertilizer/khad-bhandar exclusions remain binding.
+- Approve the enquiry form's exact fields and processing only after privacy/security review. DEC-BBE-007 approves form presence only; DEC-BBE-009 authorizes sole-owner handling to the sole designated company email; DEC-BBE-010 records long-term retention preference subject to law, customer rights, minimum-data and security controls.
+- Confirm design/accessibility criteria, domain/DNS/hosting/budget/data-region constraints and operational/release responsibilities before production decisions.
+- Define measurable first-release acceptance criteria and record explicit owner acceptance of the documentation package; product release approval remains separate.
+- Populate registries and implement only the approved slice after the documentation gate is accepted. F-02 and F-05 remain intentionally open until requirements and real implementation/test/release evidence justify records.
 
 ## 6. Implementation and progress boundary
 
-The audit does not change the provisional overall 10% estimate. Website requirements baseline remains 10%. The responsive static frontend foundation is PARTIAL (Milestone 34); backend/API, database, AI/automation, customer/business workflows, product acceptance tests, and deployment/production remain NOT STARTED or NOT VERIFIED. The 19 project-control tests and documentation validators are not customer-facing product acceptance evidence.
+The audit does not change the provisional overall 10% estimate. Website requirements baseline remains 10%. The responsive static frontend foundation is PARTIAL; backend/API, database, AI/automation, customer/business workflows, product acceptance tests, and deployment/production remain NOT STARTED or NOT VERIFIED. The current 82-test project-control/frontend-foundation suite and documentation validators are not customer-facing end-to-end acceptance evidence.
 
 ## 7. Acceptance criteria for this audit
 
@@ -489,3 +489,16 @@ The latest owner decisions DEC-BBE-009, DEC-BBE-010 and DEC-BBE-011 have been tr
 A new atomic approved requirement `WREQ-WEB-001` is recorded in Specification 31 Section 28 and linked to DEC-BBE-011. It specifies the three-area sitemap, evidence-backed portfolio rule, supplied-address-only boundary, explicit exclusions and NOT IMPLEMENTED / NOT TESTED / NOT RELEASED lifecycle. The previously approved India/International location selector remains a future-scope requirement but is explicitly deferred from release 1. The requirement validator is extended to enforce its decision reference and approval boundaries.
 
 **Remaining findings/gates:** F-02 and F-05 remain blocked until approved requirements justify real registry entries and actual code/test/release evidence exist. OI-01–OI-04, OI-05–OI-07 and OI-08–OI-11 retain the partial/open boundaries in the discovery workbook. Source exception assignments and dataset redistribution terms remain unresolved. This reconciliation closes stale-proposal contradictions only; it does not grant privacy, portfolio, service, brand, hosting or production approval.
+
+
+## 37. Owner approval packet and current release-1 gate reconciliation — 2026-12-27 (M-102)
+
+Specification 36 now consolidates DEC-BBE-001–011, the remaining OI-01–OI-11 decision/evidence requests, conservative proposed defaults, the approved three-area release-1 scope, and Documentation Phase 1 acceptance gates. This addendum verifies its consistency with the canonical Decision Log, Specifications 31–35, the Documentation Completion Matrix and the current progress tracker.
+
+**Current owner-decision state:** OI-00 is resolved; OI-01–OI-07 are partially resolved within their recorded narrow boundaries; OI-08–OI-11 remain open. DEC-BBE-011 / WREQ-WEB-001 control the first-release sitemap. DEC-BBE-007 remains form-presence-only; DEC-BBE-009 identifies the sole owner handler and sole company-email destination; DEC-BBE-010 records long-term retention preference with mandatory legal/customer-rights/minimization/security safeguards. DEC-BBE-008's fertilizer/khad-bhandar exclusion remains in force. The packet does not create new decisions or promote proposed defaults.
+
+**Current release-1 gates:** Exact public identity/copy/language and brand assets; genuine previous-work evidence and publication permissions; enquiry form schema and privacy/security processing design; design/accessibility acceptance criteria; domain/hosting/budget/data-region choices; operational/release responsibilities; measurable acceptance criteria and explicit package acceptance. The separate India/International selector is future scope only; its dataset-specific licence and crosswalk exceptions remain future-release gates and no public redistribution permission is inferred.
+
+**Finding disposition:** F-02 remains requirements-gated because no stable feature/module/API/data records should be invented before approved requirements justify them. F-05 remains implementation/test/release-gated because the real product chain does not yet exist. F-04 remains a monitored scope-control risk, now bounded by DEC-BBE-011's three-area release-1 scope and explicit future-capability exclusions. These are valid open gates, not missing documentation that can be closed by fabricated records.
+
+**Verification boundary:** M-101's 82/82 tests, 36/36 lifecycle checks, decision/requirement/Markdown validators and source/service/location validators passed. This addendum is an audit reconciliation only; it does not change the 81% provisional Documentation estimate, authorize product coding, process customer data, publish portfolio material, or approve a production release.
