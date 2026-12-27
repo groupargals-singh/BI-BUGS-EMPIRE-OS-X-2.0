@@ -133,3 +133,8 @@ Exact form schema/privacy notice/lawful basis/consent and live processing; per-s
 ## 9. Documentation Phase 1 package acceptance — DEC-BBE-013
 
 The Project Owner explicitly accepted the complete Documentation Phase 1 package (“Ha”) on 2026-12-27. The acceptance is recorded canonically in `docs/DECISIONS/DECISION_LOG.md` as DEC-BBE-013. Documentation Phase 1 is CLOSED at 100% in the completion matrix and project tracker. The acceptance applies only to the documentation deliverable and the scope/boundaries already recorded. It does not authorize product implementation beyond approved detailed requirements, live personal-data processing, purchases, DNS/hosting changes, or production release.
+
+
+## 10. Phase 2 owner-approved enquiry schema and responsive design direction — DEC-BBE-014
+
+On 2026-12-27 the owner accepted the proposed six-field enquiry inventory and high-level design direction. The canonical decision is DEC-BBE-014; the traceable requirements are WREQ-CJ-004 (Name, Mobile number, optional Email, City/District, Pest-control problem, Message) and WREQ-UX-001 (modern, professional, mobile-first responsive direction). Requiredness of the five non-email fields is not specified. The owner-only enquiry handler and sole destination remain governed by DEC-BBE-009. No live customer-data collection/transmission/storage, email integration, privacy/legal approval, or production release is authorized. Purpose/lawful basis, privacy notice/consent, secure data flow, validation, abuse/failure controls, rights handling and end-to-end tests remain mandatory gates.

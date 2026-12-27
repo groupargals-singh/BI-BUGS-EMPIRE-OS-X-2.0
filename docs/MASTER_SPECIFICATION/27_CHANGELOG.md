@@ -390,3 +390,11 @@ These entries describe source-control changes only. They do not claim a released
 - Closed Phase 1 at 100.00%: semantic review 100%, cross-document reconciliation 100%, owner-input dispositions 100%, final verification/package acceptance 100%.
 - Updated the decision registry, owner approval packet, completion matrix, roadmap and project progress.
 - Product implementation, live personal-data processing, purchases, DNS/hosting changes and production release remain separately gated.
+
+
+## 55. Unreleased documentation — Phase 2 enquiry requirements baseline (2026-12-27, M-106)
+
+- Added DEC-BBE-014 for the owner-approved six-field enquiry inventory and modern/professional/mobile-first responsive direction.
+- Added WREQ-CJ-003 and WREQ-UX-001; Email is optional and other requiredness remains unspecified.
+- Clarified that live customer-data processing, privacy/consent, secure delivery, storage, integrations and production release remain blocked.
+- Documentation/project-control change only; no customer-facing feature was implemented or released.

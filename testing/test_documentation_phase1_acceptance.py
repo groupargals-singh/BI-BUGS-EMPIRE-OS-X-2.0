@@ -15,7 +15,8 @@ class DocumentationPhase1AcceptanceTests(unittest.TestCase):
 
     def test_registry_includes_acceptance(self):
         self.assertIn("| DEC-BBE-013 |", REGISTRY)
-        self.assertIn("Thirteen owner decisions are recorded", REGISTRY)
+        self.assertIn("Fourteen owner decisions are recorded", REGISTRY)
+        self.assertIn("| DEC-BBE-014 |", REGISTRY)
 
     def test_matrix_is_exactly_100_percent_and_closed(self):
         self.assertIn("| **Total** | **100%** |  | **100.00%** |", MATRIX)
@@ -28,6 +29,7 @@ class DocumentationPhase1AcceptanceTests(unittest.TestCase):
 
     def test_progress_records_m105(self):
         self.assertIn("## M-105 — Documentation Phase 1 owner acceptance and closure", PROGRESS)
+        self.assertIn("## M-106 — Phase 2 owner-approved enquiry schema", PROGRESS)
 
 if __name__ == "__main__":
     unittest.main()

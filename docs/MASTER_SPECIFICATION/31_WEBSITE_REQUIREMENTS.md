@@ -233,7 +233,7 @@ No new business requirements are created from unknown workbook fields. When an o
 
 `RECEIVED` is not `OWNER_APPROVED`; `OWNER_APPROVED` is not `IMPLEMENTED`; implementation is not `TESTED`; test pass is not release or production verification. Do not skip lifecycle states. Keep a requirement in the workbook until its evidence and approval are traceable here.
 
-**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004, geographic selector WREQ-GEO-001, and first-release enquiry-form presence WREQ-CJ-002 (DEC-BBE-007). The rest of the customer journey, form schema/privacy/processing, sitemap and service-specific public content remain open or candidate-only.
+**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 and high-level responsive design direction WREQ-UX-001 (DEC-BBE-014); and the three-area sitemap WREQ-WEB-001 (DEC-BBE-011). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, detailed validation/requiredness, exact copy, portfolio evidence/permissions, service-specific public content and production operation remain gated.
 
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
@@ -417,11 +417,11 @@ These are proposed acceptance criteria, not evidence of implementation or test c
 Run `python scripts/validate_website_requirement_traceability.py` after changing the confirmed-fact register, detailed WREQ records, owner-input workbook or canonical decision registry.
 
 The read-only validator checks:
-- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, `WREQ-CJ-003` and `WREQ-WEB-001`;
+- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, and `WREQ-WEB-001`;
 - duplicate/missing detailed requirement definitions;
-- explicit owner-approved status and acceptance/dependency/lifecycle markers for the three approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
+- explicit owner-approved status and acceptance/dependency/lifecycle markers for the five approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
 - DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
-- the proposed-only boundary for `WREQ-CJ-003`;
+- the proposed-only boundary for historical `WREQ-CJ-003`, the owner-approved six-field-only boundary for `WREQ-CJ-004`, and high-level responsive design-only boundary for `WREQ-UX-001`;
 - OI-01–OI-11 inventory and the current partial/open status split;
 - DEC-BBE-011 / WREQ-WEB-001 sitemap boundary, evidence-backed work-record rule and supplied-address-only scope;
 - requirement references against the canonical Decision Log and Specification 25 registry.
@@ -442,3 +442,31 @@ A PASS means the current repository records are internally consistent. It does n
 **Dependencies:** DEC-BBE-011; DEC-BBE-006; DEC-BBE-007; OI-01, OI-02, OI-05 and OI-08–OI-11 where relevant to public copy, privacy and release.
 **Lifecycle:** `OWNER_APPROVED` — sitemap scope only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 **Explicit non-approval:** This decision does not approve page copy, portfolio items, image rights, privacy notice, form fields or personal-data processing, brand assets, design/accessibility targets, hosting, or production launch.
+
+
+## 29. Owner-approved enquiry field inventory and design direction — 2026-12-27 (DEC-BBE-014)
+
+### 29.1 WREQ-CJ-004 — First-release enquiry form field inventory
+
+- **Requirement ID:** `WREQ-CJ-004`
+- **Title:** Use the owner-approved six-field enquiry form inventory.
+- **Source / approval:** Owner confirmation “Sab sahi h” on 2026-12-27, responding to the six-field proposal; DEC-BBE-014.
+- **Approval:** `OWNER_APPROVED` for field inventory only.
+- **Requirement statement:** The Release-1 Contact form shall present exactly these six field concepts: **Name**, **Mobile number**, **Email address (optional)**, **City/District**, **Pest-control problem**, and **Message**. Email is optional. Requiredness for the other five fields is intentionally unspecified and must not be guessed; approve it before implementation.
+- **Acceptance criteria:** (a) exactly these six field concepts, no unapproved additions; (b) Email is optional; (c) do not infer requiredness for the other five fields; (d) do not add address, photo/file upload, property type, appointment date, payment, account, WhatsApp or tracking; (e) no live personal-data processing until OI-05/OI-06 and applicable security/hosting gates pass.
+- **Dependencies:** DEC-BBE-007, DEC-BBE-009, DEC-BBE-010, DEC-BBE-014; OI-05 privacy/data, OI-06 sole-owner handling, security, hosting, testing and release gates.
+- **Privacy/security impact:** These fields may contain personal information. Purpose/lawful basis, notice/consent, minimization, storage/delivery processor, encryption, access/audit, abuse protection, rights handling and failure behavior remain to be approved and tested. Sole destination remains `bibugspest24@gmail.com`; only the project owner may access/handle enquiries. This does not authorize live email integration.
+- **Lifecycle:** `OWNER_APPROVED` — field inventory only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** No personal-data collection/transmission/storage, submission endpoint/provider, acknowledgement/response-time promise or production operation is approved.
+
+## 30. WREQ-UX-001 — Modern, professional, responsive visual direction
+
+- **Requirement ID:** `WREQ-UX-001`
+- **Title:** Use a modern, professional, mobile-first responsive visual direction for Release 1.
+- **Source / approval:** Owner confirmation “Sab sahi h” on 2026-12-27; DEC-BBE-014.
+- **Approval:** `OWNER_APPROVED` for high-level visual direction only.
+- **Requirement statement:** Contact, Address and Previous Work / Work Record shall follow a modern, professional, mobile-first responsive design direction. Preserve semantic HTML, labelled controls, keyboard operation, visible focus and readable contrast. WCAG 2.2 AA remains an engineering target, not a conformance claim.
+- **Acceptance criteria:** (a) responsive layout without horizontal overflow at mobile and larger sizes; (b) readable typography/spacing; (c) labelled controls and visible focus; (d) keyboard navigation; (e) measure contrast/accessibility during testing; (f) do not invent logo, brand palette, certification, imagery or marketing claims.
+- **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014; UI/UX, accessibility, browser and release testing.
+- **Lifecycle:** `OWNER_APPROVED` — visual direction only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** No logo, brand palette, font, language set, final copy, imagery or WCAG conformance is approved by this high-level direction.

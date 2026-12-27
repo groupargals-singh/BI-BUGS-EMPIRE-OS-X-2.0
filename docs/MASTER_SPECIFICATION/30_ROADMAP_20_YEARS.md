@@ -227,3 +227,6 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 
 
 **M-105 status:** Documentation Phase 1 is CLOSED at 100% after explicit owner acceptance. Phase 2 Requirements & Business Discovery is the next active phase; this does not authorize premature product coding or production release.
+
+
+**M-106 Phase 2 update — 2026-12-27:** Requirements & Business Discovery is active. DEC-BBE-014 / WREQ-CJ-004 / WREQ-UX-001 capture the owner-approved enquiry field inventory and modern/professional/mobile-first responsive direction. Privacy/data handling, exact requiredness/validation, secure processing, final content/evidence, detailed design, hosting and operations remain open gates. Product coding remains gated by applicable requirements and architecture/security approval.

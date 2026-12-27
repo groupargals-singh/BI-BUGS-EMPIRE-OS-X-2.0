@@ -63,9 +63,9 @@ WB = """# Workbook
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
-LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 12))
+LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 15))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
-    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 12)
+    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 15)
 )
 
 
@@ -80,6 +80,30 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
         self.temp.cleanup()
 
     def write(self, req, wb, log=LOG, reg=REG):
+        if "WREQ-CJ-004" not in req:
+            req += """
+## 29. Owner-approved enquiry fields
+**Requirement ID:** `WREQ-CJ-004`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-014
+**Acceptance criteria:** Name; Mobile number; Email address (optional); City/District; Pest-control problem; Message.
+Requiredness for the other five fields is intentionally unspecified.
+No personal-data collection/transmission/storage is authorized.
+Destination bibugspest24@gmail.com.
+No address, photo/file upload, appointment date, payment, WhatsApp or tracking fields.
+**Dependencies:** DEC-BBE-014.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 30. Responsive design
+**Requirement ID:** `WREQ-UX-001`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-014
+**Requirement statement:** modern, professional, mobile-first responsive design.
+**Acceptance criteria:** keyboard; visible focus; readable contrast; WCAG 2.2 AA.
+Do not invent logo or brand assets.
+**Dependencies:** DEC-BBE-014.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+"""
         for path, content in zip(self.paths, (req, wb, log, reg)):
             path.write_text(content, encoding="utf-8")
 

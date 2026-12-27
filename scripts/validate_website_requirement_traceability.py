@@ -30,12 +30,12 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     expected_facts = {f"WREQ-C-{n:03d}" for n in range(1, 5)}
     if set(facts) != expected_facts or len(facts) != len(set(facts)):
         errors.append("confirmed-fact IDs must be exactly WREQ-C-001 through WREQ-C-004, without duplicates")
-    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-WEB-001"}
+    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001"}
     if set(defined) != expected_detailed:
         errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
 
     approved = []
-    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-WEB-001"):
+    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001"):
         block = defined.get(rid, "")
         for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
             if marker not in block:
@@ -80,6 +80,21 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     proposal = defined.get("WREQ-CJ-003", "")
     if "PROPOSED" not in proposal or "OWNER_APPROVED" in proposal:
         errors.append("WREQ-CJ-003 must remain proposed and not owner-approved")
+
+    approved_form = defined.get("WREQ-CJ-004", "")
+    for marker in ("DEC-BBE-014", "Name", "Mobile number", "Email address (optional)", "City/District", "Pest-control problem", "Message", "Requiredness for the other five fields is intentionally unspecified", "No personal-data collection/transmission/storage", "bibugspest24@gmail.com"):
+        if marker not in approved_form:
+            errors.append(f"WREQ-CJ-004 missing owner-approved field/privacy boundary: {marker}")
+    if "OWNER_APPROVED" not in approved_form:
+        errors.append("WREQ-CJ-004 must record owner approval of the field inventory")
+    for marker in ("address", "photo/file upload", "appointment date", "payment", "WhatsApp", "tracking"):
+        if marker.lower() not in approved_form.lower():
+            errors.append(f"WREQ-CJ-004 missing exclusion: {marker}")
+
+    design = defined.get("WREQ-UX-001", "")
+    for marker in ("DEC-BBE-014", "modern, professional, mobile-first responsive", "keyboard", "visible focus", "readable contrast", "WCAG 2.2 AA", "do not invent logo", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+        if marker.lower() not in design.lower():
+            errors.append(f"WREQ-UX-001 missing design boundary: {marker}")
 
     log_ids = set(re.findall(r"^##\s+(DEC-BBE-\d{3})\s+—", log, re.M))
     reg_ids = set(re.findall(r"^\|\s*(DEC-BBE-\d{3})\s*\|", reg, re.M))
