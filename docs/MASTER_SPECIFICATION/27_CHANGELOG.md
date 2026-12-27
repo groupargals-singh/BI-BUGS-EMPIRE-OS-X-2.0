@@ -438,3 +438,10 @@ These entries describe source-control changes only. They do not claim a released
 - Added future synthetic-data security test matrix in Testing Specification 18 Section 89.5.
 - Linked Workbook Section 27, Owner Approval Packet Section 14 and cross-document audit.
 - No provider, endpoint, live processing, privacy/legal approval or production release selected or authorized.
+
+
+## 62. Owner-only enquiry lifecycle proposal (2026-12-27, M-113)
+
+- Documented a candidate manual owner-only enquiry lifecycle consistent with DEC-BBE-009.
+- Added conceptual stages, handling boundaries, privacy/security preconditions and a future synthetic test plan.
+- No new owner decision, additional recipient, staff workflow, CRM, portal, database, automation or live processing authorized.

@@ -533,3 +533,8 @@ DEC-BBE-015 is canonical and owner-approved. WREQ-CJ-005 is OWNER_APPROVED for r
 ## M-112 security threat-model reconciliation — 2026-12-27
 
 Specification 15 Section 90.2, Testing Specification 18 Section 89.5, Workbook Section 27 and Owner Approval Packet Section 14 now share the same boundary: threat-model proposal only, no endpoint/provider selected, no live customer data, no legal/privacy approval and no production authorization. Requiredness references DEC-BBE-015; privacy and data-flow approval remains WREQ-DATA-001 and OI-05/OI-06. The security test plan uses synthetic data and requires evidence for applicable controls before future activation.
+
+
+## M-113 owner-only workflow reconciliation — 2026-12-27
+
+The owner-only manual handling workflow is recorded as a proposal in Workbook Section 28 and Owner Approval Packet Section 15, with a future test plan in Testing Specification 18 Section 89.6. It derives from DEC-BBE-009 and does not create a new owner decision. No new staff, recipient, CRM, portal, database, status interface, automated acknowledgement, SLA, escalation or live processing is approved.

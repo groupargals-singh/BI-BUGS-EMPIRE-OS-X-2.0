@@ -494,3 +494,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
 - **Scope:** Threat model and future security acceptance/test plan; all controls remain unimplemented and live data processing remains blocked.
 - **Approval:** Proposal only; no provider, processor, endpoint or production operation authorized.
+
+
+## 62. Documentation revision — owner-only enquiry workflow proposal (2026-12-27, M-113)
+
+- **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
+- **Scope:** Proposed manual owner-only handling lifecycle and future test plan.
+- **Approval:** Not owner-approved as an operational procedure; no workflow implementation or live processing.

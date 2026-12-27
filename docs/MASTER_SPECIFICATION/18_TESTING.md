@@ -1115,3 +1115,20 @@ This is a proposed test plan only. No live enquiry endpoint, provider, mailbox i
 | Accessibility and UX | Labels, keyboard, visible focus, field-level error announcements, mobile responsive layout | Manual and automated accessibility results against approved target |
 
 A test is mandatory only if applicable to the final approved architecture; applicability must be documented rather than silently skipped. A threat-model checklist is not proof that controls are deployed or operating.
+
+
+## 89.6 Owner-only enquiry lifecycle test plan — M-113 (2026-12-27)
+
+This is a future test plan only; no live workflow is implemented or authorized.
+
+| Test | Expected safety property | Evidence |
+|---|---|---|
+| Sole destination | Only the owner-approved company email is configured; no alternate recipient or staff access | Configuration review and negative recipient test |
+| Provider vs mailbox receipt | Provider acceptance is not reported as owner receipt | Synthetic end-to-end receipt evidence |
+| Send failure / unknown result | Failed or uncertain delivery is not shown as success | Failure injection and UI/API result tests |
+| Duplicate message | No automatic discard or merge without an approved rule | Duplicate/retry tests |
+| Unauthorized access | No non-owner account or public visitor can access enquiries | Access-control negative tests and mailbox review |
+| No unapproved automation | No auto acknowledgement, reminder, SLA, CRM, status UI or channel integration appears | Feature/configuration review |
+| Retention / rights | DEC-BBE-010 safeguards and customer-rights route are respected | Approved procedure and synthetic workflow tests |
+
+Use synthetic data only. These tests become applicable only after owner approval of the workflow and completion of privacy/security gates.

@@ -146,3 +146,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **M-112 update — 2026-12-27:** Documented the enquiry threat model, trust boundaries, STRIDE threats, required mitigations and release-blocking evidence. Added a synthetic-data security test plan. This does not authorize live customer-data processing or production release.
+
+
+**M-113 update — 2026-12-27:** Documented a proposed manual owner-only enquiry lifecycle, operational boundaries and future synthetic test plan. No operational workflow or live processing is authorized.

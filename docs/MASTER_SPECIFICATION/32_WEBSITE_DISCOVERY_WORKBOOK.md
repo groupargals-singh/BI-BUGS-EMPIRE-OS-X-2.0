@@ -748,3 +748,12 @@ Specification 15 Section 90.2 records the assets, trust boundaries, threat actor
 **No implied approval:** No endpoint, provider, processor, database, mailbox integration, security control deployment, privacy notice, lawful basis, consent wording, live data collection or production release is approved by this threat model.
 
 **Owner/security evidence still required:** approved purpose and data flow; qualified privacy/legal review; provider/processor and data-region approval; mailbox MFA/recovery/access review; server-side schema and abuse controls; injection/XSS/CSRF/authorization/secret tests as applicable; leakage scans; synthetic end-to-end delivery/failure tests; rights/retention/backup/incident procedures; accessibility and explicit production-release approval.
+
+
+## 28. Owner-only enquiry handling lifecycle proposal — M-113 (2026-12-27)
+
+**Status:** PROPOSAL FOR OWNER REVIEW — NOT AN APPROVED OPERATIONAL PROCEDURE OR SOFTWARE WORKFLOW.
+
+The candidate manual workflow, conceptual lifecycle, handling boundaries and preconditions are documented in Specification 36 Section 15. DEC-BBE-009 remains controlling: the project owner is the sole authorized enquiry handler and bibugspest24@gmail.com is the sole designated destination.
+
+**No implied approval:** No staff recipient, shared inbox, CRM, portal, database, status UI, automatic acknowledgement, response-time promise, escalation rule, automated reminder or live processing is approved. The proposed lifecycle labels are conceptual only. WREQ-DATA-001 and the security/privacy gates remain mandatory before any real data is collected or transmitted.

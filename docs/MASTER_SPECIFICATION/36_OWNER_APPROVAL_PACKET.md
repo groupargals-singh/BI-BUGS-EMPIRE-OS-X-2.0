@@ -187,3 +187,12 @@ Specification 15 Section 90.2 and Testing Specification 18 Section 89.5 document
 **Owner-approved fact:** DEC-BBE-015 sets requiredness only: Name, Mobile number and Pest-control problem required; Email, City/District and Message optional.
 
 **Still not approved:** purpose/lawful basis, privacy notice/consent, provider/processor, data region, storage/delivery architecture, security control implementation, real-data processing or production release. The threat model is a proposal, not a legal opinion or evidence of deployed controls. No live customer data may be used for testing.
+
+
+## 15. Owner-only enquiry handling lifecycle — M-113 proposal (2026-12-27)
+
+**Status:** PROPOSED FOR OWNER REVIEW — NO NEW OWNER DECISION RECORDED.
+
+DEC-BBE-009 already establishes the project owner as the sole authorized enquiry handler and bibugspest24@gmail.com as the sole destination. The candidate manual flow is: disabled until all gates pass → provider accepted → mailbox receipt verified → owner review → owner response or awaiting visitor → owner closed. These are conceptual stages, not software statuses or an approved procedure.
+
+No additional staff, CRM, owner portal, database, automated acknowledgement, response-time promise, escalation, reminder or alternate recipient is proposed. Provider acceptance must not be described as mailbox receipt. No real enquiry data may be collected until WREQ-DATA-001, qualified privacy/legal review, provider/mailbox security and synthetic end-to-end tests pass. DEC-BBE-010 retention preference remains controlling and subject to legal/customer rights and safeguards.

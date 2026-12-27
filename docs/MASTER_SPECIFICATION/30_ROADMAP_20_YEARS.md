@@ -241,3 +241,6 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 
 
 **M-112 Phase 2 / Security update — 2026-12-27:** A STRIDE-oriented enquiry threat model and future synthetic-data security test plan are documented in Specifications 15 and 18. These are proposals only; no live processing, provider selection or production security-control implementation is approved.
+
+
+**M-113 Phase 2 update — 2026-12-27:** Documented a proposed manual owner-only enquiry lifecycle and future test plan. DEC-BBE-009 remains the authority boundary; no new staff, recipient, CRM, portal, automation or live data workflow is approved.
