@@ -481,3 +481,9 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - **Scope:** WREQ-UX-002 describes proposed information hierarchy, responsive layout and route alternatives.
 - **Decision state:** Not owner-approved; route model, language and visual details remain open.
 - **Verification:** Full suite 103/103; strict project validators PASS; see M-110 and the exact source commit.
+
+
+## 60. Documentation revision — owner-approved enquiry requiredness (2026-12-27, M-111)
+
+- **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
+- **Scope:** DEC-BBE-015 and owner-approved WREQ-CJ-005 requiredness; detailed validation and privacy processing remain gated.

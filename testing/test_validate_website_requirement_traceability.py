@@ -63,9 +63,9 @@ WB = """# Workbook
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
-LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 15))
+LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 16))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
-    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 15)
+    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 16)
 )
 
 
@@ -131,14 +131,15 @@ No personal-data collection/transmission until review and approval.
 """
         if "WREQ-CJ-005" not in req:
             req += """
-## 36. Proposed requiredness
+## 36. Owner-approved requiredness
 **Requirement ID:** `WREQ-CJ-005`
-**Status:** `PROPOSED — NOT OWNER APPROVED`
-**Proposal:** Name REQUIRED; Mobile number REQUIRED; Email OPTIONAL; City/District OPTIONAL; Pest-control problem REQUIRED; Message OPTIONAL.
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-015
+**Owner-approved requiredness:** Name REQUIRED; Mobile number REQUIRED; Email OPTIONAL; City/District OPTIONAL; Pest-control problem REQUIRED; Message OPTIONAL.
 No live collection/transmission until privacy review and approval.
-**Acceptance criteria:** exactly six fields; requiredness only after owner approval.
-**Dependencies:** OI-04; OI-05; WREQ-CJ-004; WREQ-DATA-001.
-**Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Acceptance criteria:** exactly six fields; requiredness matches DEC-BBE-015.
+**Dependencies:** DEC-BBE-015; OI-04; OI-05; WREQ-CJ-004; WREQ-DATA-001.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 """
         if "**Requirement ID:** `WREQ-UX-002`" not in req:
             req += """
@@ -157,7 +158,7 @@ No live collection/transmission until privacy review and approval.
 **Approval:** `OWNER_APPROVED`
 **Source:** DEC-BBE-014
 **Acceptance criteria:** Name; Mobile number; Email address (optional); City/District; Pest-control problem; Message.
-Requiredness for the other five fields is intentionally unspecified.
+At the time DEC-BBE-014 was recorded, requiredness for the other five fields was intentionally unspecified; DEC-BBE-015 later sets that requiredness explicitly.
 No personal-data collection/transmission/storage is authorized.
 Destination bibugspest24@gmail.com.
 No address, photo/file upload, appointment date, payment, WhatsApp or tracking fields.
@@ -294,14 +295,14 @@ Do not invent logo or brand assets.
             self.run_validator()
 
 
-    def test_field_requiredness_proposal_cannot_be_silently_approved(self):
+    def test_owner_approved_field_requiredness_cannot_drift(self):
         valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
         self.write(valid, WB)
         content = self.paths[0].read_text()
-        before, target = content.split("## 36. Proposed requiredness", 1)
-        target = target.replace("PROPOSED — NOT OWNER APPROVED", "OWNER_APPROVED", 1)
-        self.paths[0].write_text(before + "## 36. Proposed requiredness" + target, encoding="utf-8")
-        with self.assertRaisesRegex(ValueError, "WREQ-CJ-005 must remain proposed"):
+        before, target = content.split("## 36. Owner-approved requiredness", 1)
+        target = target.replace("Name REQUIRED", "Name OPTIONAL", 1)
+        self.paths[0].write_text(before + "## 36. Owner-approved requiredness" + target, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-CJ-005 missing owner-approved requiredness boundary"):
             self.run_validator()
 
     def test_layout_proposal_cannot_be_silently_approved(self):

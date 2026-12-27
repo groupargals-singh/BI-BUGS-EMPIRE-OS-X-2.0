@@ -137,7 +137,7 @@ The Project Owner explicitly accepted the complete Documentation Phase 1 package
 
 ## 10. Phase 2 owner-approved enquiry schema and responsive design direction — DEC-BBE-014
 
-On 2026-12-27 the owner accepted the proposed six-field enquiry inventory and high-level design direction. The canonical decision is DEC-BBE-014; the traceable requirements are WREQ-CJ-004 (Name, Mobile number, optional Email, City/District, Pest-control problem, Message) and WREQ-UX-001 (modern, professional, mobile-first responsive direction). Requiredness of the five non-email fields is not specified. The owner-only enquiry handler and sole destination remain governed by DEC-BBE-009. No live customer-data collection/transmission/storage, email integration, privacy/legal approval, or production release is authorized. Purpose/lawful basis, privacy notice/consent, secure data flow, validation, abuse/failure controls, rights handling and end-to-end tests remain mandatory gates.
+On 2026-12-27 the owner accepted the proposed six-field enquiry inventory and high-level design direction. The canonical decision is DEC-BBE-014; the traceable requirements are WREQ-CJ-004 (Name, Mobile number, optional Email, City/District, Pest-control problem, Message) and WREQ-UX-001 (modern, professional, mobile-first responsive direction). DEC-BBE-015 subsequently approves Name, Mobile number and Pest-control problem as required; City/District and Message as optional. Email remains optional. Detailed validation and privacy/processing remain gated. The owner-only enquiry handler and sole destination remain governed by DEC-BBE-009. No live customer-data collection/transmission/storage, email integration, privacy/legal approval, or production release is authorized. Purpose/lawful basis, privacy notice/consent, secure data flow, validation, abuse/failure controls, rights handling and end-to-end tests remain mandatory gates.
 
 
 
@@ -172,8 +172,8 @@ The decision-ready data-flow options and risk controls are recorded in Specifica
 
 
 
-## 13. Enquiry field requiredness decision — M-109 proposal (2026-12-27)
+## 13. Enquiry field requiredness — DEC-BBE-015 (2026-12-27)
 
-**Owner decision still required:** DEC-BBE-014 approves the six field concepts only; it deliberately does not determine requiredness for five fields. WREQ-CJ-005 proposes the following conservative default for owner review: Name required; Mobile number required; Email optional (already approved); City/District optional; Pest-control problem required; Message optional. It also proposes visitor-written text for the pest problem rather than an unapproved service dropdown, and no OTP/SMS/WhatsApp or external CAPTCHA provider.
+**Owner decision: ACCEPTED — FIELD REQUIREDNESS ONLY.** The owner explicitly answered “Ha” to the M-109 proposal. WREQ-CJ-005 records: Name REQUIRED; Mobile number REQUIRED; Email OPTIONAL; City/District OPTIONAL; Pest-control problem REQUIRED; Message OPTIONAL. Detailed maximum lengths, accepted phone formats, input controls and error wording remain open.
 
-The proposal is not approved and cannot be used to implement live form processing. Exact validation lengths, accepted phone formats, free-text/controlled input choices and error wording remain open. WREQ-DATA-001 privacy/security preconditions still block all real customer-data collection/transmission/storage.
+This approval does not authorize live form processing. WREQ-DATA-001 privacy/security preconditions still block all real customer-data collection/transmission/storage. No provider, processor, legal basis, notice/consent, storage or email integration is approved.

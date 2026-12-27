@@ -10,9 +10,12 @@ class EnquirySchemaRequirementsTests(unittest.TestCase):
   section=REQ.split("## 29. Owner-approved enquiry field inventory",1)[1]
   for field in ("Name","Mobile number","Email address","City/District","Pest-control problem","Message"): self.assertIn(field,section)
   self.assertIn("Email is optional",section)
- def test_other_requiredness_not_inferred(self):
-  self.assertIn("Requiredness for the other five fields is intentionally unspecified",REQ)
-  self.assertIn("NOT SPECIFIED — do not infer",WORKBOOK)
+ def test_owner_approved_requiredness_and_privacy_gate(self):
+  self.assertIn("DEC-BBE-015",DECISIONS)
+  section=REQ.split("## 36. WREQ-CJ-005",1)[1]
+  for field in ("Name REQUIRED","Mobile number REQUIRED","Email OPTIONAL","City/District OPTIONAL","Pest-control problem REQUIRED","Message OPTIONAL"): self.assertIn(field,section)
+  self.assertIn("No live collection/transmission",section)
+  self.assertIn("REQUIRED — owner-approved by DEC-BBE-015",WORKBOOK)
  def test_live_processing_remains_blocked(self):
   section=REQ.split("## 29. Owner-approved enquiry field inventory",1)[1]
   self.assertIn("No personal-data collection/transmission/storage",section)

@@ -140,3 +140,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 **M-109 update — 2026-12-27:** Added WREQ-CJ-005 with suggested requiredness and validation behavior for the six enquiry fields. Email remains optional; the other five remain unapproved until the owner explicitly decides.
 
 **M-110 update — 2026-12-27:** Added WREQ-UX-002 with a proposed low-fidelity hierarchy for the three approved areas. Separate pages vs one page with anchors and launch languages remain undecided; no new page or feature is approved.
+
+
+**M-111 update — 2026-12-27:** DEC-BBE-015 records the owner's approval of enquiry field requiredness. Name, Mobile number and Pest-control problem are required; Email, City/District and Message are optional. Detailed validation and all privacy/security processing gates remain open; no live data processing or form implementation is authorized.

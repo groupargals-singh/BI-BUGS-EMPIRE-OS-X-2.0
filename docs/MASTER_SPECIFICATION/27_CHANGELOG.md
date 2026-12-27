@@ -423,3 +423,10 @@ These entries describe source-control changes only. They do not claim a released
 - Added WREQ-UX-002 and a low-fidelity hierarchy for Contact, Address and Previous Work.
 - Compared three-page navigation with one-page anchor sections; no route model or language selected.
 - Recorded mobile/desktop layout boundaries and prohibited unapproved pages, widgets and claims; validator guards proposal-only status.
+
+
+## 60. Owner-approved enquiry requiredness (2026-12-27, M-111)
+
+- Added DEC-BBE-015 from the owner's explicit “Ha”.
+- Promoted WREQ-CJ-005 to owner-approved requiredness only: Name/Mobile/Pest-control problem required; Email/City-District/Message optional.
+- No live data processing or product implementation.

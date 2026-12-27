@@ -263,6 +263,8 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Next phase gate:** Requirements & Business Discovery may begin using the accepted baseline. Product coding remains prohibited until its applicable detailed requirements and architecture/security gates are approved; production release requires separate explicit approval.
 
 
+
+
 ## DEC-BBE-014 — Approve first-release enquiry field inventory and responsive visual direction
 
 - **Status:** ACCEPTED — FIELD INVENTORY AND DESIGN DIRECTION ONLY
@@ -275,3 +277,18 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Consequences, risks, and alternatives rejected:** Do not add address, photos/uploads, property type, appointment date, payment, account, WhatsApp, tracking or other fields/features without a new owner decision. This approval does not authorize collecting, transmitting, storing or emailing real customer data. Before live processing, separately approve and verify purpose/lawful basis, privacy notice/consent, minimization, validation/abuse controls, secure storage/delivery, encryption/access controls, auditability, backup/recovery, rights handling, error/failure behavior and end-to-end tests. DEC-BBE-009 remains controlling: only the owner handles enquiries and `bibugspest24@gmail.com` is the sole designated destination. DEC-BBE-010 remains controlling for long-term retention subject to law, customer rights and safeguards.
 - **Related requirements, features, modules, commits, and tests:** WREQ-CJ-004 and WREQ-UX-001 in Specification 31; Specification 32 OI-04/OI-05/OI-06/OI-08; DEC-BBE-007, DEC-BBE-009, DEC-BBE-010 and DEC-BBE-012; enquiry-field requirement regression tests. No live form processing or product implementation is claimed.
 - **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision. Re-review before implementation if privacy/security review shows a field is unnecessary or unsafe.
+- **Subsequent decision note:** DEC-BBE-015 later approves the requiredness matrix only. The original six-field inventory, exclusions and no-live-processing boundary remain unchanged.
+
+
+## DEC-BBE-015 — Approve enquiry field requiredness
+
+- **Status:** ACCEPTED — FIELD REQUIREDNESS ONLY
+- **Date:** 2026-12-27
+- **Owner / approver:** Project Owner (explicit “Ha” in response to M-109 approval question).
+- **Context and constraints:** DEC-BBE-014 approved six field concepts but left five requiredness choices unspecified.
+- **Options considered:** Leave requiredness open, or accept the proposed matrix while retaining privacy/security gates.
+- **Evidence, assumptions, and uncertainty:** The owner's “Ha” directly approves: Name required; Mobile number required; Email optional; City/District optional; Pest-control problem required; Message optional. It does not approve exact lengths, phone formats, lawful basis, notice/consent, processor, storage, delivery or live processing.
+- **Decision and rationale:** The six-field inventory is unchanged. Name, Mobile number and Pest-control problem are REQUIRED. Email, City/District and Message are OPTIONAL.
+- **Consequences, risks, and alternatives rejected:** Requiredness approval only. No live collection, transmission, storage, email integration or production operation. WREQ-DATA-001 gates remain mandatory. No extra fields, OTP, SMS, WhatsApp, attachments, third-party CAPTCHA, analytics or tracking. DEC-BBE-009 remains controlling: sole owner handler and bibugspest24@gmail.com sole destination.
+- **Related requirements, features, modules, commits, and tests:** WREQ-CJ-004/WREQ-CJ-005; Specifications 31, 32 and 36; decision registry and traceability tests. No product implementation claimed.
+- **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision; review detailed validation before implementation.

@@ -301,7 +301,7 @@ Select and approve the required customer action; do not assume that all are need
 
 | Capability | Owner decision | Status | Notes |
 |---|---|---|---|
-| General contact enquiry | Website enquiry form in addition to phone/email contact | OWNER APPROVED — FORM PRESENCE ONLY (DEC-BBE-007) | Exact fields, requiredness, purpose, validation, submission destination and workflow remain pending OI-05/OI-06. |
+| General contact enquiry | Website enquiry form in addition to phone/email contact | OWNER APPROVED — FORM PRESENCE ONLY (DEC-BBE-007) | Field inventory and requiredness are owner-approved; detailed validation, privacy, secure processing and handling workflow remain gated under OI-05/OI-06. |
 | Service-specific enquiry |  | UNKNOWN |  |
 | Request a quote/callback |  | UNKNOWN |  |
 | Direct appointment booking |  | UNKNOWN |  |
@@ -409,7 +409,7 @@ The new-build route is an owner decision. It does not prove that no external sit
 
 The workbook was reviewed against Specification 31, DEC-BBE-001/002, UI/UX, Security, Testing, registries, Release Process, and the current repository baseline. The source route is resolved: **NEW WEBSITE BUILD**. All other blank/UNKNOWN entries remain open; a source-gate PASS does not close them.
 
-The following input groups remain unapproved: (1) company display identity, logo and brand assets; (2) exact approved pest-control service catalogue and publishable claims; (3) service geography and public contact channels; (4) first-release customer action and any form fields; (5) privacy/consent/retention; (6) staff roles and enquiry handling; (7) sitemap and page-level content; (8) language, design and accessibility targets; (9) domain/DNS/hosting/budget/data-region; and (10) monitoring, backup, incident, release and acceptance ownership.
+The following details were unapproved at the time of this historical intake snapshot; current approved decisions and open gates are tracked in Sections 16, 21 and 25: (1) company display identity, logo and brand assets; (2) exact approved pest-control service catalogue and publishable claims; (3) service geography and public contact channels; (4) first-release customer action and any form fields; (5) privacy/consent/retention; (6) staff roles and enquiry handling; (7) sitemap and page-level content; (8) language, design and accessibility targets; (9) domain/DNS/hosting/budget/data-region; and (10) monitoring, backup, incident, release and acceptance ownership.
 
 Owner answers must be recorded with source/evidence and approval date. `OWNER_INPUT_RECEIVED` is not the same as `APPROVED`. Do not request passwords, private keys, API tokens, payment credentials, or recovery codes. Unknowns must not be converted into default assumptions to force completion.
 
@@ -425,8 +425,8 @@ This section is the concise working register for completing the open business de
 | OI-01 | Public company identity and brand | Exact display/legal wording, approved logo/assets, colours, typography, language, writing tone | WREQ for approved identity/brand/content rules only | PARTIALLY RESOLVED — legal/business identity source-confirmed by WREQ-C-001; public display wording and brand inputs remain OPEN |
 | OI-02 | Service catalogue and claims | Comprehensive candidate taxonomy requested; confirm BI-BUGS delivery capability, partner/referral status, exclusions, coverage, treatment descriptions, claims, licences/certifications/safety wording | WREQ for each individually verified and owner-approved service/content/claim | PARTIALLY RESOLVED — owner directed broad catalogue inclusion; individual service availability and publishable claims remain OPEN |
 | OI-03 | Service coverage and contact | Selector scope approved; owner selected the Chambal, Gwalior, Bhopal and Indore divisions and all districts in those divisions (21 districts total), plus Rajasthan districts Jaipur, Jaisalmer and Dholpur, and Uttar Pradesh district Agra. Other Indian and international locations remain inactive. Morena head-office address supplied: Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001. No map pin/coordinates supplied. Public phones and email supplied. Business hours/emergency policy still unknown. | WREQ for selector, owner-declared coverage display, public phone/email and supplied head-office address text | PARTIALLY RESOLVED — owner-selected geography, public phone/email and head-office address text are recorded. DEC-BBE-011 defers the separate location selector / Service Areas page from release 1; retain WREQ-GEO-001 as approved future scope only. Map pin/coordinates, hours, emergency policy and any future per-service coverage confirmation remain OPEN |
-| OI-04 | Customer journey | First-release customer action; whether enquiry, callback, appointment, payment, account or channel handoff is in scope | WREQ for the owner-selected first-release customer action | PARTIALLY RESOLVED — form presence approved by DEC-BBE-007; six field concepts approved by DEC-BBE-014 / WREQ-CJ-004 (Email optional; other requiredness unspecified). Processing, validation, acknowledgement and failure behavior remain open; callback, booking, payment, account and channel handoff are not approved |
-| OI-05 | Customer data and privacy | Exact minimum fields, purpose, notice/consent, retention/deletion, access roles, exports and incident handling for the approved enquiry form | WREQ for approved data-purpose/privacy/retention controls | PARTIALLY RESOLVED — DEC-BBE-010 records long-term retention preference; DEC-BBE-014 approves only the six field concepts. Purpose/lawful basis, privacy notice/consent, minimization, security, processor, review/archive, rights handling and secure processing remain OPEN; real-data collection remains blocked |
+| OI-04 | Customer journey | First-release customer action; whether enquiry, callback, appointment, payment, account or channel handoff is in scope | WREQ for the owner-selected first-release customer action | PARTIALLY RESOLVED — form presence approved by DEC-BBE-007; six field concepts approved by DEC-BBE-014 / WREQ-CJ-004; requiredness approved by DEC-BBE-015 / WREQ-CJ-005 (Name/Mobile/Pest-control problem required; Email/City-District/Message optional). Detailed validation, processing, acknowledgement and failure behavior remain open; callback, booking, payment, account and channel handoff are not approved |
+| OI-05 | Customer data and privacy | Exact minimum fields, purpose, notice/consent, retention/deletion, access roles, exports and incident handling for the approved enquiry form | WREQ for approved data-purpose/privacy/retention controls | PARTIALLY RESOLVED — DEC-BBE-010 records long-term retention preference; DEC-BBE-014 approves the six field concepts and DEC-BBE-015 approves field requiredness only. Purpose/lawful basis, privacy notice/consent, minimization, security, processor, review/archive, rights handling and secure processing remain OPEN; real-data collection remains blocked |
 | OI-06 | Enquiry ownership and operations | Who receives/views enquiries, authorization, assignment, status transitions, response/escalation, audit history and account lifecycle | WREQ for approved enquiry authority and workflow | PARTIALLY RESOLVED — DEC-BBE-009 confirms the project owner is sole owner/founder and sole authorized enquiry handler; official company email bibugspest24@gmail.com is the sole designated destination. No other staff access or recipient. Detailed status/audit workflow and secure delivery remain subject to OI-05 and implementation gates |
 | OI-07 | Sitemap and content | Approved pages, page owner, source material, calls-to-action and legal notices | WREQ for approved sitemap/page/content requirements | PARTIALLY RESOLVED — DEC-BBE-011 limits release 1 to Contact, supplied address and evidence-backed Previous Work / Work Record; exact copy, portfolio evidence/permissions and legal notices remain OPEN |
 | OI-08 | Design and accessibility | Approved visual references, mobile requirements, languages, accessibility target and acceptance method | WREQ-UX-001 for high-level visual direction; detailed design criteria remain gated | OPEN — HIGH-LEVEL DIRECTION APPROVED BY DEC-BBE-014; brand assets, languages, detailed design and measured accessibility criteria remain OWNER INPUT REQUIRED |
@@ -607,16 +607,16 @@ The owner accepted the proposed six-field inventory and high-level design direct
 
 | Form field | Owner-approved concept | Requiredness | Data/processing status |
 |---|---|---|---|
-| 1 | Name | NOT SPECIFIED — do not infer | Personal-data processing not approved |
-| 2 | Mobile number | NOT SPECIFIED — do not infer | Personal-data processing not approved |
+| 1 | Name | REQUIRED — owner-approved by DEC-BBE-015 | Personal-data processing not approved |
+| 2 | Mobile number | REQUIRED — owner-approved by DEC-BBE-015 | Personal-data processing not approved |
 | 3 | Email address | OPTIONAL — owner-approved | Personal-data processing not approved |
-| 4 | City/District | NOT SPECIFIED — do not infer | Location/personal-data processing not approved |
-| 5 | Pest-control problem | NOT SPECIFIED — do not infer | Processing not approved |
-| 6 | Message | NOT SPECIFIED — do not infer | Free text may contain unnecessary personal data; processing not approved |
+| 4 | City/District | OPTIONAL — owner-approved by DEC-BBE-015 | Location/personal-data processing not approved |
+| 5 | Pest-control problem | REQUIRED — owner-approved by DEC-BBE-015 | Processing not approved |
+| 6 | Message | OPTIONAL — owner-approved by DEC-BBE-015 | Free text may contain unnecessary personal data; processing not approved |
 
 **Approved presentation direction:** Modern, professional, mobile-first and responsive. Preserve labelled controls, keyboard operation, visible focus, readable contrast and WCAG 2.2 AA as a target to be measured, not a compliance claim.
 
-**Still blocked / unresolved:** Requiredness of five fields; validation and length limits; purpose/lawful basis; privacy notice and consent; data minimization; storage/submission provider; secure email delivery; encryption, access control and audit; anti-spam/rate limiting; acknowledgement and error handling; backup/recovery; rights handling; retention implementation; legal review; end-to-end tests. The only designated destination remains `bibugspest24@gmail.com`, with the project owner as sole authorized handler under DEC-BBE-009. No live email integration is approved.
+**Still blocked / unresolved:** Detailed validation and length limits; purpose/lawful basis; privacy notice and consent; data minimization; storage/submission provider; secure email delivery; encryption, access control and audit; anti-spam/rate limiting; acknowledgement and error handling; backup/recovery; rights handling; retention implementation; legal review; end-to-end tests. The only designated destination remains `bibugspest24@gmail.com`, with the project owner as sole authorized handler under DEC-BBE-009. No live email integration is approved.
 
 **Explicit exclusions:** No attachments/photos, postal address, property type, preferred date/booking, payment, customer account, WhatsApp, analytics, advertising trackers or additional fields. A new owner decision is required before adding them.
 
@@ -646,7 +646,7 @@ These requirements derive from DEC-BBE-009, -011 and -012. They do not create ne
 ### Proposed purpose and boundaries
 
 - Candidate purpose: respond to and manage the visitor's pest-control enquiry only. Owner and qualified legal/privacy review are required before adopting this wording.
-- Six owner-approved field concepts remain the maximum candidate set under DEC-BBE-014. Email is optional; requiredness of the other five fields remains unspecified.
+- Six owner-approved field concepts remain the maximum candidate set under DEC-BBE-014. DEC-BBE-015 approves Name, Mobile number and Pest-control problem as required; Email, City/District and Message are optional. Detailed validation and all processing gates remain open.
 - No marketing, unrelated reuse, advertising, analytics, profiling, sale, geolocation, government identifiers, exact street address, attachments, payment details, account credentials or deliberate collection of health/sensitive data.
 - No data collection/transmission is permitted until the complete OI-05/OI-06 gate is approved and implemented/tested.
 
@@ -687,24 +687,24 @@ These requirements derive from DEC-BBE-009, -011 and -012. They do not create ne
 
 
 
-## 25. Enquiry requiredness and validation proposal — M-109 (2026-12-27)
+## 25. Owner-approved enquiry requiredness and validation boundary — M-109 / DEC-BBE-015 (2026-12-27)
 
-**Status:** PROPOSAL FOR OWNER REVIEW — NOT APPROVED.
+**Status:** FIELD REQUIREDNESS OWNER-APPROVED; detailed validation and processing remain open.
 
-| Field | Suggested requiredness | Suggested input behavior | Still needs owner decision |
+| Field | Owner-approved requiredness | Suggested input behavior (not approved) | Still needs owner/engineering decision |
 |---|---|---|---|
-| Name | Required | Plain text; allow Unicode; no identity document | Requiredness and max length |
-| Mobile number | Required | Text input; allow common formatting and optional country prefix; no OTP | Accepted number formats and requiredness |
-| Email address | Optional — already approved | Syntax validation only; no verification email | Max length only |
-| City/District | Optional | Plain text; no exact address or selector in Release 1 | Requiredness; text vs future controlled list |
-| Pest-control problem | Required (suggested) | Visitor-written text; no invented service dropdown | Requiredness; free text vs controlled options |
-| Message | Optional (suggested) | Additional notes; no attachments | Requiredness and max length |
+| Name | REQUIRED — owner-approved | Plain text; allow Unicode; no identity document | Maximum length and detailed validation |
+| Mobile number | REQUIRED — owner-approved | Text input; allow common formatting and optional country prefix; no OTP | Accepted number formats and server-side validation |
+| Email address | OPTIONAL — owner-approved | Syntax validation only; no verification email | Maximum length and server-side validation |
+| City/District | OPTIONAL — owner-approved | Plain text proposal; no exact address or selector in Release 1 | Confirm free text vs future controlled list; maximum length |
+| Pest-control problem | REQUIRED — owner-approved | Visitor-written text proposal; no invented service dropdown | Confirm free text vs controlled options; maximum length |
+| Message | OPTIONAL — owner-approved | Additional notes; no attachments | Maximum length and validation |
 
 **Suggested technical rules:** trim surrounding whitespace; validate on server; allow legitimate Unicode names/place names; avoid narrow ASCII-only patterns; reject unsafe control characters/markup; encode output; provide accessible field errors; never log full message bodies. Final maximum lengths and phone-format policy remain unselected. No OTP, SMS, WhatsApp, third-party CAPTCHA, analytics, tracking or attachments are included in this proposal.
 
 **Privacy gate:** This proposal does not authorize processing. WREQ-DATA-001 remains PROPOSED; no field may collect/transmit live customer data until purpose/lawful basis, notice/consent, provider/processor, retention/rights and security tests are approved.
 
-**Owner action needed to close OI-04:** Approve or change the suggested requiredness for Name, Mobile number, City/District, Pest-control problem and Message. Email is already optional. No response is assumed; all five remain unspecified until explicit approval.
+**Owner action completed — DEC-BBE-015:** Name, Mobile number and Pest-control problem are REQUIRED; City/District and Message are OPTIONAL. Email remains OPTIONAL under DEC-BBE-014. Detailed limits, phone formats, error behavior, privacy and processing remain open.
 
 
 

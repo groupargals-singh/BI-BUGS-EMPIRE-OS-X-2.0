@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 from pathlib import Path
+T = chr(96)
 
 ROOT = Path(__file__).resolve().parents[1]
 REQ = ROOT / "docs/MASTER_SPECIFICATION/31_WEBSITE_REQUIREMENTS.md"
@@ -35,7 +36,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
 
     approved = []
-    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001"):
+    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-CJ-005"):
         block = defined.get(rid, "")
         for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
             if marker not in block:
@@ -89,11 +90,11 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         errors.append("WREQ-DATA-001 must remain proposed and not owner-approved")
 
     validation_proposal = defined.get("WREQ-CJ-005", "")
-    for marker in ("PROPOSED", "NOT OWNER APPROVED", "Name REQUIRED", "Mobile number REQUIRED", "Email OPTIONAL", "City/District OPTIONAL", "Pest-control problem REQUIRED", "Message OPTIONAL", "No live collection/transmission", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+    for marker in ("DEC-BBE-015", "**Approval:** "+T+"OWNER_APPROVED"+T, "Name REQUIRED", "Mobile number REQUIRED", "Email OPTIONAL", "City/District OPTIONAL", "Pest-control problem REQUIRED", "Message OPTIONAL", "No live collection/transmission", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
         if marker.lower() not in validation_proposal.lower():
-            errors.append(f"WREQ-CJ-005 missing proposed field-validation boundary: {marker}")
-    if "OWNER_APPROVED" in validation_proposal:
-        errors.append("WREQ-CJ-005 must remain proposed and not owner-approved")
+            errors.append(f"WREQ-CJ-005 missing owner-approved requiredness boundary: {marker}")
+    if "PROPOSED" in validation_proposal or "NOT OWNER APPROVED" in validation_proposal:
+        errors.append("WREQ-CJ-005 requiredness must remain owner-approved; only detailed validation is proposed")
 
     layout_proposal = defined.get("WREQ-UX-002", "")
     for marker in ("PROPOSED", "NOT OWNER APPROVED", "Contact", "Address", "Previous Work", "separate page routes", "anchor-linked sections", "launch language", "map", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
@@ -103,7 +104,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         errors.append("WREQ-UX-002 must remain proposed and not owner-approved")
 
     approved_form = defined.get("WREQ-CJ-004", "")
-    for marker in ("DEC-BBE-014", "Name", "Mobile number", "Email address (optional)", "City/District", "Pest-control problem", "Message", "Requiredness for the other five fields is intentionally unspecified", "No personal-data collection/transmission/storage", "bibugspest24@gmail.com"):
+    for marker in ("DEC-BBE-014", "Name", "Mobile number", "Email address (optional)", "City/District", "Pest-control problem", "Message", "At the time DEC-BBE-014 was recorded", "DEC-BBE-015 later sets that requiredness explicitly", "No personal-data collection/transmission/storage", "bibugspest24@gmail.com"):
         if marker not in approved_form:
             errors.append(f"WREQ-CJ-004 missing owner-approved field/privacy boundary: {marker}")
     if "OWNER_APPROVED" not in approved_form:
@@ -141,6 +142,8 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     reg_ids = set(re.findall(r"^\|\s*(DEC-BBE-\d{3})\s*\|", reg, re.M))
     if log_ids != reg_ids:
         errors.append("canonical decision log and decision registry IDs do not match")
+    if "DEC-BBE-015" not in log_ids:
+        errors.append("DEC-BBE-015 owner approval is missing")
     refs = set(re.findall(r"DEC-BBE-\d{3}", " ".join(defined.values())))
     if refs - log_ids:
         errors.append(f"requirement refers to missing decisions: {sorted(refs-log_ids)}")
@@ -179,8 +182,8 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         "owner_approved_detailed_requirements": sorted(approved),
         "owner_approved_requirement_count": len(approved),
         "historical_proposal_count": 1,
-        "current_proposal_count": 3,
-        "proposed_requirement": ["WREQ-CJ-003", "WREQ-DATA-001", "WREQ-CJ-005", "WREQ-UX-002"],
+        "current_proposal_count": 2,
+        "proposed_requirement": ["WREQ-CJ-003", "WREQ-DATA-001", "WREQ-UX-002"],
         "owner_input_groups": len(oi_ids),
         "open_owner_input_groups": 6,
         "decision_ids": sorted(log_ids),
