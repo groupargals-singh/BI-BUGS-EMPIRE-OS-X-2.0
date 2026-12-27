@@ -134,15 +134,15 @@ Do not mark Section 6.2 complete based on a source-gate PASS, a repository commi
 
 ## 7. Progress accounting
 
-The Documentation Phase estimate is **98% provisional** after M-104. DEC-BBE-012 records the owner's acceptance of conservative defaults for all eleven OI groups; unresolved detail is explicitly deferred rather than left without a disposition. Future selector licensing/crosswalk, product-specific implementation evidence and explicit package acceptance remain separate gates:
+The Documentation Phase estimate is **99% provisional** after M-104. DEC-BBE-012 records the owner's acceptance of conservative defaults for all eleven OI groups; unresolved detail is explicitly deferred rather than left without a disposition. Future selector licensing/crosswalk, product-specific implementation evidence and explicit package acceptance remain separate gates:
 
 | Workstream | Weight | Completion | Weighted contribution |
 |---|---:|---:|---:|
 | Numbered and supporting document semantic review | 40% | 100% | 40% |
-| Cross-document consistency and requirement traceability | 25% | 96% | 24% |
+| Cross-document consistency and requirement traceability | 25% | 100% | 25% |
 | Owner requirements and business-input disposition capture | 25% | 100% | 25% |
 | Final verification and explicit package acceptance | 10% | 90% | 9% |
-| **Total** | **100%** |  | **98.00%** |
+| **Total** | **100%** |  | **99.00%** |
 
 These are provisional workstream estimates, not a mechanical document count. DEC-BBE-012 now closes the owner-disposition capture task: all OI-01–OI-11 groups have an accepted conservative Release-1 default or an explicit deferral. This does not close the detailed evidence gates. The public identity remains plain text only; service capability/coverage and claims remain unverified; supplied contact/address do not imply hours, emergency response or service coverage; form presence does not authorize live personal-data processing; sole-owner handling does not prove secure email delivery; Previous Work remains empty/withheld until genuine evidence and permission exist; WCAG 2.2 AA is a target pending testing; static-first/HTTPS is an architecture preference, not a hosting purchase; and monitoring, backup/recovery and rollback must be implemented and tested before launch. Specification 32 Section 19 remains historical proposal; the accepted baseline is in Section 21 and Specification 36 Section 8. The India/International selector and its 577-row source-exception/licensing work remain future scope, with no inferred assignments or public redistribution permission. Historical M-100/M-103 percentages remain dated snapshots and are superseded by the current M-104 rubric above. Explicit Documentation Phase 1 package acceptance remains a separate owner gate.
 
@@ -263,4 +263,4 @@ The complete current verification set was rerun after M-096. The full project su
 
 DEC-BBE-012 records the owner's explicit acceptance of the eleven conservative Release-1 defaults presented in the owner approval packet, with unresolved detail deferred for later updates. Specification 32 Section 21 and Specification 36 Section 8 map every accepted disposition and its boundary. Owner-input disposition capture is therefore 100%: every OI-01–OI-11 group has an accepted current baseline or an explicit deferral. This does not mean all detailed privacy, service, content, design, hosting or operational requirements are fully specified; those remain hard gates before the affected feature or release.
 
-The weighted rubric is now semantic review 100% (40 points), cross-document consistency/traceability 96% (24 points), owner-input disposition capture 100% (25 points), and final verification/package acceptance 90% (9 points), totaling **98.00% provisional**. The remaining two weighted points are not fabricated away: cross-document final reconciliation and explicit package acceptance remain pending. No product coding before Documentation Phase 1 acceptance; no live personal-data processing, purchase, DNS/hosting change or production release is authorized.
+The weighted rubric is now semantic review 100% (40 points), cross-document consistency/traceability 100% (25 points), owner-input disposition capture 100% (25 points), and final verification/package acceptance 90% (9 points), totaling **99.00% provisional**. The only remaining weighted point is the explicit owner acceptance of the final Documentation Phase 1 package; no technical or cross-document validation failure remains in the current checked scope. No product coding before Documentation Phase 1 acceptance; no live personal-data processing, purchase, DNS/hosting change or production release is authorized.

@@ -380,5 +380,5 @@ These entries describe source-control changes only. They do not claim a released
 - Recorded DEC-BBE-012: owner accepts all eleven conservative Release-1 default dispositions and authorizes later updates through traceable decisions.
 - Updated Specification 32 Section 21 and Specification 36 Section 8 with the accepted baseline, measurable Release-1 acceptance criteria and explicit deferrals.
 - Reconciled Decision Registry, Documentation Completion Matrix, project progress, roadmap and cross-document audit.
-- Owner-input disposition capture is 100%; Documentation estimate is 98.00% provisional. Explicit package acceptance remains pending.
+- Owner-input disposition capture and current cross-document reconciliation are 100%; Documentation estimate is 99.00% provisional. Explicit package acceptance remains pending.
 - No product coding, live personal-data processing, purchases, DNS/hosting changes, or production release authorized.
