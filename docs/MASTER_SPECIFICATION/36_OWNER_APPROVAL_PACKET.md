@@ -196,3 +196,12 @@ Specification 15 Section 90.2 and Testing Specification 18 Section 89.5 document
 DEC-BBE-009 already establishes the project owner as the sole authorized enquiry handler and bibugspest24@gmail.com as the sole destination. The candidate manual flow is: disabled until all gates pass → provider accepted → mailbox receipt verified → owner review → owner response or awaiting visitor → owner closed. These are conceptual stages, not software statuses or an approved procedure.
 
 No additional staff, CRM, owner portal, database, automated acknowledgement, response-time promise, escalation, reminder or alternate recipient is proposed. Provider acceptance must not be described as mailbox receipt. No real enquiry data may be collected until WREQ-DATA-001, qualified privacy/legal review, provider/mailbox security and synthetic end-to-end tests pass. DEC-BBE-010 retention preference remains controlling and subject to legal/customer rights and safeguards.
+
+
+## 16. Release-1 public copy options — M-114 (2026-12-27)
+
+**Status:** DRAFT FOR OWNER REVIEW — NOT APPROVED OR PUBLISHED.
+
+Specification 32 Section 29 records English and Hindi draft options for Contact, Address and Previous Work. No language is selected or approved; the existence of two drafts does not imply a bilingual website. The drafts use the exact owner-supplied business identity, phone numbers, email and postal address. Previous Work uses only an evidence-gated empty-state message.
+
+**Approval still required:** Launch language(s), exact headings/body/CTA, final address presentation and Previous Work empty-state wording. No unverified services, claims, hours, guarantees, pricing, testimonials, map pins, service coverage or live form behavior may be added.

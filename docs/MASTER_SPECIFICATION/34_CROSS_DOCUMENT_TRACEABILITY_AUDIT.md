@@ -538,3 +538,8 @@ Specification 15 Section 90.2, Testing Specification 18 Section 89.5, Workbook S
 ## M-113 owner-only workflow reconciliation — 2026-12-27
 
 The owner-only manual handling workflow is recorded as a proposal in Workbook Section 28 and Owner Approval Packet Section 15, with a future test plan in Testing Specification 18 Section 89.6. It derives from DEC-BBE-009 and does not create a new owner decision. No new staff, recipient, CRM, portal, database, status interface, automated acknowledgement, SLA, escalation or live processing is approved.
+
+
+## M-114 public copy draft reconciliation — 2026-12-27
+
+English and Hindi Release-1 copy options are recorded in Workbook Section 29 and Owner Approval Packet Section 16. They remain unapproved drafts; neither language is selected. All content remains constrained to Contact, supplied Address and evidence-gated Previous Work. No service claim, map, hours, guarantee, testimonial, portfolio entry or live enquiry processing is introduced.

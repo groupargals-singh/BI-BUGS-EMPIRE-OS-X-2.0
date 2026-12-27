@@ -501,3 +501,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
 - **Scope:** Proposed manual owner-only handling lifecycle and future test plan.
 - **Approval:** Not owner-approved as an operational procedure; no workflow implementation or live processing.
+
+
+## 63. Documentation revision — Release-1 public copy drafts (2026-12-27, M-114)
+
+- **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
+- **Scope:** English/Hindi copy alternatives for three approved areas; no language selected.
+- **Approval:** Draft only; not approved or published.

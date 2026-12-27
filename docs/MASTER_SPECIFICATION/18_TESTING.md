@@ -1132,3 +1132,16 @@ This is a future test plan only; no live workflow is implemented or authorized.
 | Retention / rights | DEC-BBE-010 safeguards and customer-rights route are respected | Approved procedure and synthetic workflow tests |
 
 Use synthetic data only. These tests become applicable only after owner approval of the workflow and completion of privacy/security gates.
+
+
+## 89.7 Release-1 copy integrity tests — M-114 (2026-12-27)
+
+Before publication, verify that approved copy:
+- matches the exact supplied identity, two phone numbers, company email and address;
+- contains no unsupported service, coverage, certification, guarantee, 24/7, emergency, pricing, testimonial or response-time claim;
+- does not imply the enquiry form is operational while WREQ-DATA-001 remains blocked;
+- does not invent Previous Work records or customer evidence;
+- uses only the owner-approved launch language(s) and final copy;
+- remains keyboard-readable, semantically structured and responsive in the rendered site.
+
+Draft-copy checks are repository integrity tests only; publication requires explicit owner approval and rendered-page review.

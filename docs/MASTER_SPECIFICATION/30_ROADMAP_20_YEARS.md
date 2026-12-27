@@ -244,3 +244,6 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 
 
 **M-113 Phase 2 update — 2026-12-27:** Documented a proposed manual owner-only enquiry lifecycle and future test plan. DEC-BBE-009 remains the authority boundary; no new staff, recipient, CRM, portal, automation or live data workflow is approved.
+
+
+**M-114 Phase 2 / UI copy update — 2026-12-27:** Drafted English and Hindi alternatives for Contact, Address and Previous Work. Language and final copy remain owner decisions; no unverified claims or publication authority is implied.

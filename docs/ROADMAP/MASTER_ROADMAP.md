@@ -149,3 +149,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **M-113 update — 2026-12-27:** Documented a proposed manual owner-only enquiry lifecycle, operational boundaries and future synthetic test plan. No operational workflow or live processing is authorized.
+
+
+**M-114 update — 2026-12-27:** Added restrained English and Hindi copy drafts for the three approved Release-1 areas. Neither language is selected or approved; publication remains blocked pending owner copy approval.

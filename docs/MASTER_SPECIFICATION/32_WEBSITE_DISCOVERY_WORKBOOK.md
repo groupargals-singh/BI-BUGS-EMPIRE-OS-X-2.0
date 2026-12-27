@@ -757,3 +757,66 @@ Specification 15 Section 90.2 records the assets, trust boundaries, threat actor
 The candidate manual workflow, conceptual lifecycle, handling boundaries and preconditions are documented in Specification 36 Section 15. DEC-BBE-009 remains controlling: the project owner is the sole authorized enquiry handler and bibugspest24@gmail.com is the sole designated destination.
 
 **No implied approval:** No staff recipient, shared inbox, CRM, portal, database, status UI, automatic acknowledgement, response-time promise, escalation rule, automated reminder or live processing is approved. The proposed lifecycle labels are conceptual only. WREQ-DATA-001 and the security/privacy gates remain mandatory before any real data is collected or transmitted.
+
+
+## 29. Release-1 public copy drafts — M-114 (2026-12-27)
+
+**Status:** DRAFT COPY OPTIONS — NOT OWNER-APPROVED, NOT PUBLISHED; NO LAUNCH LANGUAGE SELECTED.
+
+Specification 36 Section 16 contains restrained English and Hindi alternatives for the three approved areas only. Both are drafts, not a decision that the site must be bilingual. They use only owner-supplied identity, contact and address facts; the Previous Work area remains empty/withheld until genuine evidence and publication permission exist.
+
+**No implied approval:** No service claim, availability/coverage, operating hours, emergency promise, response-time, certification, guarantee, pricing, testimonial, portfolio example, map pin or live enquiry processing is added. Exact language, CTA and final copy remain owner decisions.
+
+
+### 29.1 English public-copy option
+
+**Business identity**
+BI-BUGS Pest Control Services Pvt Ltd
+
+**Contact**
+Heading: Contact
+
+Body: For an enquiry, contact BI-BUGS Pest Control Services using the phone numbers or email below.
+
+Phone: 7049967806
+Phone: 7869120139
+Email: bibugspest24@gmail.com
+
+**Address**
+Heading: Head Office
+
+Body: Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001.
+
+**Previous Work / Work Record**
+Proposed empty-state copy: Verified work records will be shown here only after they have been reviewed and approved for publication.
+
+### 29.2 Hindi public-copy option
+
+**व्यावसायिक पहचान**
+BI-BUGS Pest Control Services Pvt Ltd
+
+**संपर्क**
+शीर्षक: संपर्क करें
+
+विवरण: पूछताछ के लिए नीचे दिए गए फोन नंबर या ईमेल के माध्यम से BI-BUGS Pest Control Services से संपर्क करें।
+
+फोन: 7049967806
+फोन: 7869120139
+ईमेल: bibugspest24@gmail.com
+
+**पता**
+शीर्षक: मुख्य कार्यालय
+
+विवरण: Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001.
+
+**पूर्व कार्य / कार्य रिकॉर्ड**
+प्रस्तावित खाली-अवस्था संदेश: सत्यापित कार्य रिकॉर्ड की समीक्षा और प्रकाशन की अनुमति मिलने के बाद ही उन्हें यहाँ दिखाया जाएगा।
+
+### 29.3 Publication and content safety rules
+
+- Do not add claims such as “India's No. 1”, “trusted”, “certified”, “guaranteed”, “24/7”, “emergency response”, years of experience, customer counts, success rates, prices, discounts or testimonials without evidence and separate owner approval.
+- Do not imply the enquiry form is live. Its presence is approved, but real-data processing remains blocked by WREQ-DATA-001 and the M-112 security gates.
+- Do not create sample portfolio entries. Keep Previous Work empty or withheld until genuine completed-work evidence and publication permission exist.
+- Do not add service catalogue, service-area claims, map pin, opening hours, response-time promise, booking/payment, WhatsApp, customer account or staff contact.
+- Preserve the exact supplied phone numbers, email and address. Do not translate or normalize the address or legal/display identity.
+- Final language choice, terminology, CTA, punctuation, capitalization and exact public copy remain owner decisions.

@@ -445,3 +445,10 @@ These entries describe source-control changes only. They do not claim a released
 - Documented a candidate manual owner-only enquiry lifecycle consistent with DEC-BBE-009.
 - Added conceptual stages, handling boundaries, privacy/security preconditions and a future synthetic test plan.
 - No new owner decision, additional recipient, staff workflow, CRM, portal, database, automation or live processing authorized.
+
+
+## 63. Release-1 public copy drafts (2026-12-27, M-114)
+
+- Added English and Hindi draft alternatives for Contact, Address and Previous Work only.
+- Preserved exact supplied identity/contact/address facts and evidence-gated empty portfolio state.
+- No language selection, final copy approval, unsupported business claims or publication authorization.
