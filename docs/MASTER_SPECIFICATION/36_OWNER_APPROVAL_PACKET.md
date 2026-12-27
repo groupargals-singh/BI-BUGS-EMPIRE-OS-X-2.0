@@ -1,11 +1,11 @@
 # BI-BUGS EMPIRE OS-X 2.0 — OWNER APPROVAL PACKET
 
 **Document ID:** BBEOSX-OWNER-APPROVAL-36
-**Packet state:** DECISION-READY DRAFT — NOT OWNER-APPROVED EXCEPT WHERE A CANONICAL DECISION IS CITED
+**Packet state:** OWNER-ACCEPTED RELEASE-1 DEFAULT DISPOSITIONS (DEC-BBE-012); DEFERRED DETAIL / PACKAGE ACCEPTANCE REMAIN OPEN
 **Prepared:** 2026-12-27
 **Authority:** Canonical Decision Log, Specifications 31–35, and the project owner
 **Purpose:** Consolidate only the remaining owner decisions and evidence gates so the project can close Documentation Phase 1 without repeatedly reopening already-settled matters.
-**Specification status:** DRAFT FOR REVIEW — DECISION-READY OWNER INPUT PACKET; OWNER ACCEPTANCE PENDING
+**Specification status:** OWNER-ACCEPTED DEFAULT BASELINE — DEFERRED DETAIL AND FINAL PACKAGE ACCEPTANCE PENDING
 **Implementation status:** NOT APPLICABLE — DOCUMENTATION / GOVERNANCE ARTIFACT ONLY
 **Testing status:** DOCUMENTATION INTEGRITY AND PROJECT TESTS — SEE M-101 VERIFICATION
 **Production status:** NOT APPLICABLE — NOT A PRODUCT RELEASE ARTIFACT
@@ -22,7 +22,7 @@ For each item, the owner may:
 - **DEFER** — record the item as future scope and keep it out of the current release.
 - **NOT APPLICABLE** — record the reason and evidence.
 
-A general instruction to continue work is not approval of every proposed business, privacy, design, legal, hosting, or operational choice. Any approval must be captured as an atomic DEC-BBE decision and, where it creates a product requirement, a WREQ record.
+DEC-BBE-012 records the owner's explicit acceptance of the eleven conservative Release-1 defaults presented for review, with unresolved detail deferred. This approval is limited to the exact baseline and boundaries recorded in DEC-BBE-012; it does not approve personal-data processing, legal conclusions, external purchases, DNS/hosting actions, implementation of gated workflows, or production release.
 
 ## 2. Decisions already made — do not ask again
 
@@ -38,9 +38,9 @@ A general instruction to continue work is not approval of every proposed busines
 | DEC-BBE-010 | Customer enquiry records are intended to be retained long-term, with no automatic time-based deletion. | Permission to collect data before privacy/security controls; it does not override law or customer rights. |
 | DEC-BBE-011 / WREQ-WEB-001 | Release 1 is limited to Contact (including enquiry-form presence), supplied Address, and evidence-backed Previous Work / Work Record. | Page copy, portfolio evidence/permissions, form processing, or launch approval. |
 
-## 3. Remaining owner decisions — proposed conservative defaults
+## 3. Owner-accepted default dispositions and deferred detail — DEC-BBE-012
 
-The defaults below are recommendations only. None is approved unless the owner explicitly accepts it.
+The defaults below were accepted by the owner as the current Release-1 baseline under DEC-BBE-012. Their deferred details and hard approval boundaries remain controlling.
 
 | OI | Exact unresolved decision | Conservative proposed default | Evidence / approval needed | Current effect |
 |---|---|---|---|---|
@@ -103,4 +103,28 @@ Documentation package acceptance does not mean the website is implemented, teste
 - Keep historical proposals and superseded decisions visible as history, clearly marked as such.
 - Re-run decision registry, website requirement traceability, lifecycle, Markdown integrity and full test-suite checks after every accepted change.
 
-**Current disposition:** DEC-BBE-001–011 remain the controlling recorded decisions. This packet organizes the remaining work but does not close OI-01–OI-11, source-term gates, or owner package acceptance. Documentation remains **81% provisional** until evidence and explicit acceptance justify a change.
+**Current disposition (M-104):** DEC-BBE-012 supplements DEC-BBE-001–011 and records owner acceptance of the eleven conservative Release-1 default dispositions. All OI-01–OI-11 groups now have an explicit accepted disposition; unresolved detail is deliberately deferred to the relevant later requirements, privacy/security, design, hosting, operations and release gates. Future selector licensing/crosswalk gates remain deferred. Explicit Documentation Phase 1 package acceptance remains a separate owner gate. The owner has not authorized live personal-data processing, purchases, DNS/hosting changes, product coding before documentation acceptance, or production release.
+
+
+## 8. Owner-accepted baseline and deferred-detail map — DEC-BBE-012
+
+The owner accepted the eleven conservative defaults in this packet as the current Release-1 baseline. The exact decisions and boundaries are canonical in `docs/DECISIONS/DECISION_LOG.md` under DEC-BBE-012 and are mapped in Specification 32 Section 21. No additional approval is inferred.
+
+The accepted baseline is: plain-text public identity only; no Release-1 Services page or unverified service claims; supplied phone/email/address only; enquiry-form presence but no live personal-data processing before privacy/security approval and tests; sole-owner enquiry handling and sole company-email destination; genuine permission-backed Previous Work only (otherwise empty/withheld); responsive mobile-first semantic design with WCAG 2.2 AA as a target, not a compliance claim; static-first/HTTPS preference without purchases or DNS changes; owner-controlled release with tested monitoring, backup/recovery and rollback; and the measurable criteria below.
+
+### Release-1 acceptance criteria (documentation baseline)
+
+- Public scope is exactly Contact (including enquiry-form presence), supplied Address, and Previous Work / Work Record.
+- Contact presentation uses only the two owner-supplied phone numbers and `bibugspest24@gmail.com`; no unapproved recipient or response-time promise.
+- Address presentation uses only the exact owner-supplied Morena text; no inferred map pin, coordinates, opening hours or service coverage.
+- No public Services page, unverified service claims, fabricated credentials, testimonials, statistics or customer/job records.
+- Previous Work is populated only from genuine owner-provided evidence with publication rights/permissions; otherwise it is empty or withheld.
+- Enquiry form is not represented as operational and does not collect/transmit live personal data until approved fields, purpose, privacy/legal review, secure storage/delivery, access, abuse controls, retention/rights handling, failure behavior and end-to-end tests are complete.
+- Layout is responsive/mobile-first, semantic and keyboard-operable with visible focus, labelled controls and readable contrast; WCAG 2.2 AA target is verified by recorded tests before any conformance statement.
+- No paid purchase, DNS change, external processor, hosting commitment or production deployment without separate owner approval.
+- Monitoring, incident handling, backup/restore and rollback are documented and tested before production release.
+- Documentation package acceptance and production release are separate explicit approvals.
+
+### Still deferred — not blockers to recording the accepted baseline
+
+Exact form schema/privacy notice/lawful basis/consent and live processing; per-service capability/coverage/claims; final brand assets, visual tokens and language; portfolio evidence/permissions; domain/DNS/hosting provider/budget/data region; operational contacts and implementation evidence; future selector dataset licences and crosswalk resolution. These remain hard gates before the corresponding feature or release is undertaken.

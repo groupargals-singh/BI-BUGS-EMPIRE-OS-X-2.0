@@ -576,3 +576,26 @@ Before production: approve service content and per-service coverage; approve pub
 ### 20. Requirement traceability validator — 2026-12-26
 
 The read-only control `scripts/validate_website_requirement_traceability.py` checks the WREQ definition inventory, approved-versus-proposed boundary, OI-01–OI-11 register completeness/status, and requirement-to-decision references. Its tests are in `testing/test_validate_website_requirement_traceability.py`. A PASS is a repository-integrity result only; it does not approve the open workbook decisions or authorize personal-data processing.
+
+
+## 21. Owner-accepted Release 1 defaults — 2026-12-27 (DEC-BBE-012)
+
+The project owner instructed: “Pahle ise dalo bad me jab lagega ham update kar dege abhi ye pura karo.” This accepts the eleven conservative defaults presented for OI-01–OI-11 as the current Release-1 baseline. The canonical record is DEC-BBE-012. Future changes must be recorded as dated amendments/new decisions; historical decisions are not overwritten.
+
+| OI | Accepted current disposition | Deferred detail / hard boundary |
+|---|---|---|
+| OI-01 Identity/brand | Display `BI-BUGS Pest Control Services Pvt Ltd` as plain text only. | Logo, colours, fonts, imagery, final visual identity and exact public copy remain deferred; no invented credentials or claims. |
+| OI-02 Services/claims | No public Services page or unverified service claims in Release 1; 113 candidates remain internal/future reference. | Per-service capability, delivery model, coverage, compliance and publishable claims require later evidence and owner approval; DEC-BBE-008 exclusion remains absolute. |
+| OI-03 Contact/geography | Display only supplied phone/email and the supplied Morena address text. | No map pin, coordinates, hours, emergency promise, selector or blanket service coverage in Release 1. |
+| OI-04 Enquiry journey | Form presence remains required alongside phone/email. | No live personal-data collection/transmission until fields, purpose, privacy and secure workflow are approved and tested; no booking/payment/callback promise. |
+| OI-05 Privacy/data | No analytics/advertising trackers or unnecessary cookies; no live customer-data processing before review. DEC-BBE-010 retention preference remains bounded by law/customer rights/security. | Fields, lawful basis, notice/consent, processors, access, rights, backup and secure deletion remain mandatory later gates. |
+| OI-06 Operations | Sole owner handles enquiries; sole designated destination remains `bibugspest24@gmail.com`. | No other staff, recipient or live delivery claim; secure delivery, abuse/failure handling and end-to-end tests remain required. |
+| OI-07 Content/portfolio | Release 1 remains Contact, Address and Previous Work; empty/withheld portfolio is acceptable. | Only genuine completed jobs with evidence and publication permission may be shown; exact copy/legal notices remain deferred. |
+| OI-08 Design/accessibility | Responsive mobile-first, semantic HTML, keyboard operability, visible focus, labelled controls and readable contrast. WCAG 2.2 AA is the target. | Brand assets, final visual direction, launch languages and measured conformance remain pending; do not claim compliance before testing. |
+| OI-09 Technical/hosting | Static-first/minimal-dependency architecture where suitable; HTTPS required. | No domain/hosting purchase, DNS change, external processor, budget commitment or production customer-data storage without separate approval. |
+| OI-10 Operations/release | Owner remains business decision authority; documented monitoring, incident route, backup/recovery and rollback required before launch. | Operational implementation, named support contact, tests and release evidence remain later gates. |
+| OI-11 Acceptance | Apply the Release-1 acceptance criteria in Specification 36 Section 8; documentation acceptance and production release are separate. | Explicit package acceptance and separate production-release approval remain pending; no automatic launch authorization. |
+
+**Status interpretation:** The owner has now dispositioned all eleven groups by accepting the conservative default or explicitly deferring unresolved detail. This closes the decision/disposition-capture task; it does not mean every detailed business, legal, privacy, hosting or operational question is fully specified. The requirement traceability register may continue to show six groups with unresolved details, because those are intentionally deferred gates rather than unrecorded owner questions.
+
+**No-coding / no-release rule:** No new product coding before Documentation Phase 1 acceptance. No real customer personal-data collection/transmission, public service-availability claim, portfolio publication, purchase, DNS change, hosting commitment or production release without the separate evidence and approval gates above.

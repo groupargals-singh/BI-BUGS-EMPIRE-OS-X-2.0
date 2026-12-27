@@ -432,3 +432,11 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Scope: lifecycle range, owner-input current state, retention-proposal supersession, cross-document audit and roadmap sequence.
 - Verification: Full project unit suite PASS (82/82); lifecycle audit PASS (36/36 specifications, zero metadata issues); decision registry PASS (11/11); website requirement traceability PASS (11 owner-input groups, six with unresolved items); Markdown integrity PASS (66 files, 11 local links, 56 fence markers); new-build source gate PASS; service catalogue PASS (113/113); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); archived LGD ULB reference PASS (5,050 master rows, 35,416 coverage rows, 5,136 ULB/district pairs; exceptions retained); Python compileall PASS; frontend JavaScript syntax PASS; git diff --check PASS. No software artifact or deployment created.
 - Software release: NONE. Owner package acceptance: PENDING.
+
+
+## 53. Documentation-only milestone M-104 — 2026-12-27
+
+- Added canonical owner decision DEC-BBE-012 for the accepted conservative Release-1 baseline.
+- Updated owner-input dispositions, acceptance criteria and deferred gates across Specifications 25, 32, 34 and 36, the completion matrix, project progress and roadmap.
+- Verification: full suite 82/82; lifecycle 36/36; decision registry 12/12; website requirement traceability 11 groups / six deferred-detail groups; Markdown integrity 66 files / 11 links / 56 fence markers; source/service/location/ULB validators PASS; compileall, frontend JavaScript syntax and diff checks PASS. Exact commit and push state are recorded by Git after completion.
+- Software release: NONE. Product implementation: NOT STARTED under the no-coding-before-documentation-acceptance rule. Production: NOT VERIFIED.

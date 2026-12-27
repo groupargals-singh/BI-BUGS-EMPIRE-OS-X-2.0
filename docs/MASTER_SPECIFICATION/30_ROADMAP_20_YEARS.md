@@ -205,12 +205,12 @@ The roadmap is subordinate to DEC-BBE-001 and DEC-BBE-002. Its delivery subject 
 
 ### Mandatory sequence for current delivery
 
-1. Finish and obtain owner acceptance of the documentation package.
-2. Complete owner-led website requirements discovery: services and factual content, sitemap/pages, brand assets, languages, public contact path, customer enquiry/booking decision, privacy/data handling, staff follow-up, and operational ownership.
-3. Approve the customer journey and measurable acceptance criteria.
-4. Approve the simplest suitable UI, data, backend/API, security, hosting, and release architecture.
-5. Implement one end-to-end BI-BUGS customer journey and verify it before adding optional modules.
-6. Expand only when evidence shows a business need and the owner accepts the scope, cost, risk, and support burden.
+1. Complete final cross-document reconciliation and obtain explicit owner acceptance of the documentation package.
+2. Use DEC-BBE-012 / Specification 32 Section 21 / Specification 36 Section 8 as the accepted conservative Release-1 baseline; update it later only through a traceable owner decision.
+3. Close deferred detailed gates before their features: service evidence/claims, form fields/privacy/security, portfolio permissions, final brand/language, hosting/budget, operations and release readiness.
+4. Approve the simplest suitable UI, data, backend/API, security, hosting and release architecture from the approved requirements.
+5. Implement one end-to-end BI-BUGS customer journey only after Documentation Phase 1 acceptance, then verify it before optional modules.
+6. Expand only when evidence shows a business need and the owner accepts the scope, cost, risk and support burden.
 
 ### Optional capabilities are not roadmap commitments
 
@@ -221,3 +221,6 @@ AI/automation, CRM, inventory, online payments, customer accounts, booking/sched
 Review the near-term roadmap at each major milestone and the strategic horizon at least annually or when a material assumption changes. For every horizon, retain the goal, evidence, dependencies, risks, measurable exit criteria, owner, approval status, and review trigger. If those fields are unknown, label them pending. Do not invent a 20-year calendar, budget, staffing plan, or guaranteed technology choice.
 
 **Review result:** Strategic sequence and BI-BUGS scope boundaries clarified. The 20-year horizon remains a planning framework only; owner approval, budgets, capacity, detailed delivery dates, and future feature commitments remain pending.
+
+
+**M-104 current baseline:** DEC-BBE-012 owner-accepts conservative defaults for OI-01–OI-11; unresolved details are deliberately deferred. Documentation estimate is 98% provisional; explicit package acceptance and final reconciliation remain before product coding.
