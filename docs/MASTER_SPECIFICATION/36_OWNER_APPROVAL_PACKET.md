@@ -157,3 +157,15 @@ The following matrix converts the already accepted DEC-BBE-009, -011 and -012 ba
 **Scope guard:** Only Contact, supplied Address and Previous Work / Work Record are in Release 1. The work-record area may intentionally remain empty. No service catalogue, location selector, staff portal, booking, payment, account, WhatsApp, analytics, advertising tracker or external processor is implied.
 
 **Acceptance lifecycle:** Requirements are owner-approved definitions only. Implementation, test execution against the actual website, privacy/legal clearance, operational readiness and production release remain separate gates. Do not mark any row implemented or released based on this matrix.
+
+
+
+## 12. Enquiry privacy and processing architecture — M-108 proposal (2026-12-27)
+
+**Decision state:** PROPOSED ONLY; no processing approval or new owner decision.
+
+The decision-ready data-flow options and risk controls are recorded in Specification 31 WREQ-DATA-001, Specification 32 Section 24, and Security Specification 15 Section 90.1. The options are: (A) first-party HTTPS endpoint to an owner-approved company mail provider without an application database; (B) application database plus an owner-only access interface; or (C) an external form processor. Option A is the provisional discovery recommendation only, not an owner selection. No provider, processor, data region, storage model, lawful basis, privacy notice, consent wording or delivery integration is approved.
+
+**Hard gate:** No live personal-data collection/transmission/storage until owner and qualified privacy/legal review of purpose, lawful basis, notice/consent, field requiredness, provider/processor terms, data region, mailbox security, retention/rights, incident handling and end-to-end failure/delivery tests is complete. DEC-BBE-010's long-term retention preference remains bounded by law, customer rights, minimization, security and review. No fixed retention period is invented.
+
+**Required evidence before processing:** approved data-flow diagram; provider and processor review; owner-only access/MFA/recovery evidence; privacy notice and rights route; retention/archive/backup plan; security test results using synthetic data; end-to-end mailbox receipt and outage/failure test; explicit owner approval of the final processing design. Until then WREQ-DATA-001 remains PROPOSED and the form remains non-operational.

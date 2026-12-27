@@ -405,3 +405,9 @@ These entries describe source-control changes only. They do not claim a released
 - Added Release-1 content/evidence acceptance matrix to Specification 36.
 - Extended requirement traceability validator and negative regression tests.
 - No scope expansion, customer-data processing or product implementation.
+
+## 57. Unreleased documentation — enquiry privacy/data-flow proposal (2026-12-27, M-108)
+
+- Added WREQ-DATA-001 as a proposal only, with three processing architecture options and a provisional low-footprint recommendation for review.
+- Documented field minimization, provider/processor unknowns, delivery semantics, retention boundaries, privacy/legal gates and synthetic-data test requirements.
+- Updated Security Specification 15 and Owner Approval Packet; no provider, processing purpose, legal basis or live data collection was approved.

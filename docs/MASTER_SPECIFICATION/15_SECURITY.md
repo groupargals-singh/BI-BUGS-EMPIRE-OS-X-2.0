@@ -1328,3 +1328,25 @@ Before any real enquiry data is accepted:
 10. Do not claim legal compliance or security certification based solely on this checklist.
 
 Specification 32 Section 19 contains a historical minimum-field / 90-day post-closure retention proposal. The 90-day retention proposal is withdrawn and superseded by DEC-BBE-010, which records the owner's preference for long-term preservation without automatic time-based deletion, subject to applicable law, customer rights, data minimization, security, access controls, review/archive, correction/export/restriction/deletion rights, backups and incident handling. No exact field schema, lawful basis, notice/consent wording, processor, secure delivery workflow or production data processing is approved by that preference. Section 89.3 remains a mandatory data/privacy gate before any real enquiry data is accepted.
+
+
+
+## 90.1 Enquiry privacy/data-flow options — M-108 (2026-12-27)
+
+**Status:** Discovery proposal only; not owner-approved and not a legal opinion. See WREQ-DATA-001 in Specification 31 and OI-05/OI-06 in Specification 32.
+
+The current owner-approved form inventory contains six field concepts, with Email optional and other requiredness unresolved. This does not authorize processing. The following options are documented for review only:
+
+- **Option A — first-party HTTPS endpoint to approved company email, no application database:** candidate low-footprint approach. The approved mail provider remains a processor and may retain messages, metadata and backups; provider identity, contract/terms, region, encryption, access, retention and failure semantics are unknown. No provider is selected.
+- **Option B — application database plus owner-only access interface:** not selected; requires a new authenticated owner interface, database, access controls, audit, backup/restore, retention/rights handling and larger attack surface. Not included in the approved three-area sitemap.
+- **Option C — external form processor:** not selected; requires explicit provider/processor approval, contractual and transfer review, data-region and subprocessor review.
+
+**Provisional discovery recommendation:** evaluate Option A first because the approved Release-1 scope has one owner recipient and no staff portal. This is not an owner selection or authorization. If it cannot meet privacy, rights, retention, reliability and security requirements, stop and return with a documented comparison; do not silently choose B or C.
+
+**Minimum data handling principles:** use only the six approved field concepts; do not infer requiredness; no marketing/analytics/profiling/advertising or unrelated reuse; no extra identifiers, exact address, uploads or sensitive-data prompts; keep personal data out of URLs, browser storage, analytics, logs, public errors, source control and test fixtures; use synthetic test data; do not log full message bodies; no extra recipient or processor.
+
+**Delivery correctness:** a provider acceptance response is not proof that the owner received the message. End-to-end mailbox receipt, duplicate/retry behavior, outage handling, user-visible failure, and no-false-success behavior must be tested. No silent discard or unverified success state is permitted.
+
+**Retention:** DEC-BBE-010 remains controlling. Long-term retention preference does not waive applicable law, customer rights, minimization, security, access controls, review/archive, correction/export/restriction/deletion rights, backups or incident handling. No fixed retention period is set by this proposal.
+
+**Blocking conditions:** no collection/transmission until purpose and lawful basis are assessed, privacy notice/consent is approved as applicable, provider/processor and data region are reviewed, mailbox owner-only access/MFA/recovery are checked, rights/retention/incident handling are defined, and security/privacy/end-to-end tests pass. This section does not certify compliance.

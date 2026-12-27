@@ -418,10 +418,10 @@ Run `python scripts/validate_website_requirement_traceability.py` after changing
 
 The read-only validator checks:
 - confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, and `WREQ-WEB-001`;
-- duplicate/missing ten detailed requirement definitions;
+- duplicate/missing eleven detailed requirement definitions;
 - explicit owner-approved status and acceptance/dependency/lifecycle markers for the nine approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
 - DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
-- the proposed-only boundary for historical `WREQ-CJ-003`, the owner-approved six-field-only boundary for `WREQ-CJ-004`, and high-level responsive design-only boundary for `WREQ-UX-001`;
+- proposed-only boundaries for historical `WREQ-CJ-003` and current privacy/data-flow proposal `WREQ-DATA-001`; the owner-approved six-field-only boundary for `WREQ-CJ-004`; and high-level responsive design-only boundary for `WREQ-UX-001`;
 - OI-01–OI-11 inventory and the current partial/open status split;
 - DEC-BBE-011 / WREQ-WEB-001 sitemap boundary; WREQ-ID-001 identity, WREQ-CNT-001 contact, WREQ-ADDR-001 address and WREQ-WORK-001 evidence/permission gates;
 - requirement references against the canonical Decision Log and Specification 25 registry.
@@ -514,3 +514,25 @@ A PASS means the current repository records are internally consistent. It does n
 - **Dependencies:** DEC-BBE-011, DEC-BBE-012; OI-07; evidence custody, rights/privacy review and release approval.
 - **Lifecycle:** `OWNER_APPROVED` — publication gate only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 - **Explicit non-approval:** No customer, project, photo, result, testimonial or case study is currently authorized for publication by this requirement.
+
+
+
+## 35. WREQ-DATA-001 — Proposed enquiry privacy and secure-processing gate (NOT OWNER APPROVED)
+
+- **Requirement ID:** `WREQ-DATA-001`
+- **Title:** Prevent live enquiry personal-data processing until a complete, reviewed data-flow design is approved.
+- **Status:** `PROPOSED — OWNER / QUALIFIED PRIVACY REVIEW REQUIRED`; not an accepted processing specification.
+- **Source:** DEC-BBE-009, DEC-BBE-010, DEC-BBE-012, DEC-BBE-014; Security Specification 15 Sections 89.3 and 90.
+- **Proposal only:** Treat the six approved form field concepts as the maximum candidate schema. Email remains optional; requiredness of the other five fields is not specified. Proposed purpose is limited to responding to the visitor's requested pest-control enquiry. This purpose wording itself requires owner and qualified legal/privacy review before use.
+- **Proposed exclusions:** No marketing, newsletter, advertising, analytics, profiling, sale, unrelated reuse, geolocation, third-party sharing, government ID, exact street address, photographs/files, payment details, account credentials or health/sensitive-data request. No extra field is authorized.
+- **Candidate architecture A — server-side email delivery without an application database:** Browser submits over HTTPS to a first-party server endpoint; server validates allowlisted fields and size, applies abuse controls, then sends the enquiry to the sole designated company email through an owner-approved mail provider. Avoid retaining a second application database copy. This is a proposal only; provider, processor terms, data region, mail security, delivery semantics and owner approval are unresolved. The mail provider still processes personal data and may retain message/metadata/backups.
+- **Alternative B — application database plus owner-only access interface:** Not selected; adds persistent data, account/authentication, access-control, backup, deletion and attack-surface obligations. Requires separate owner approval and is not implied by the current three-area sitemap.
+- **Alternative C — external form processor:** Not selected; adds a third-party processor, data-sharing and transfer/security review. Requires explicit provider and owner approval.
+- **Proposed controls:** HTTPS; strict server-side allowlist/validation; request-size cap; rate limiting and abuse controls; output encoding; CSRF protection where applicable; no personal data in URLs, browser storage, analytics, public error messages, debug logs or source control; no full message-body logging; secrets outside repository; least-privilege access; provider-side MFA and recovery review; encrypted transmission and provider-supported at-rest protection; documented incident and service-failure handling; synthetic-data testing only.
+- **Email delivery semantics:** A success response may be shown only after the approved delivery service has durably accepted the message for processing. Do not claim inbox delivery or owner receipt based solely on an SMTP/API acceptance response. End-to-end owner-mailbox receipt and failure/retry behavior must be tested. Never silently discard an enquiry or report success after a failed/unknown send.
+- **Retention and rights:** Preserve DEC-BBE-010 exactly: owner preference is long-term retention without automatic time-based deletion, bounded by applicable law, customer rights, data minimization, security, access controls, review/archive, correction/export/restriction/deletion rights, backups and incident handling. No fixed retention period, deletion exemption or backup-expiry rule is approved here. Mailbox/provider retention and backup behavior must be reviewed before launch.
+- **Mandatory preconditions:** Owner-approved purpose and field requiredness; qualified privacy/legal assessment of applicable jurisdiction and lawful basis; approved privacy notice and consent approach where required; named/approved mail provider and processor terms; data-region/transfer review where applicable; owner-only mailbox access/MFA/recovery review; retention/archive/rights/incident procedure; secure implementation; abuse/failure controls; and successful end-to-end, privacy, security and accessibility tests.
+- **Acceptance criteria if later approved:** (a) no data is collected before all preconditions pass; (b) only approved fields/purpose are processed; (c) no unapproved recipient/provider; (d) no personal data in prohibited locations; (e) delivery success/failure matches tested provider semantics; (f) owner-only access is demonstrated; (g) retention and rights procedures are evidenced; (h) test data is synthetic; (i) legal compliance is not claimed without qualified review and evidence.
+- **Dependencies:** DEC-BBE-009, -010, -012, -014; OI-05/OI-06/OI-09/OI-10/OI-11; Security 15 Sections 89.3/89.4/90; Testing 18; Release Process 29.
+- **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** No purpose, lawful basis, privacy wording, consent text, provider, processor, data region, storage model, email integration or live submission is approved by this proposal. No personal-data collection/transmission/storage or production operation is authorized.

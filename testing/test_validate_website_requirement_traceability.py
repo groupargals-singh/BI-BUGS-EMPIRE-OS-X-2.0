@@ -118,6 +118,17 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
 **Dependencies:** DEC-BBE-011; DEC-BBE-012; OI-07.
 **Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 """
+        if "WREQ-DATA-001" not in req:
+            req += """
+## 35. Privacy proposal
+**Requirement ID:** `WREQ-DATA-001`
+**Status:** `PROPOSED — NOT OWNER APPROVED`
+**Proposal:** No purpose, lawful basis, privacy wording, provider or processor is approved.
+No personal-data collection/transmission until review and approval.
+**Acceptance criteria:** no data before approvals.
+**Dependencies:** OI-05; DEC-BBE-010.
+**Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+"""
         if "WREQ-CJ-004" not in req:
             req += """
 ## 29. Owner-approved enquiry fields
@@ -251,6 +262,14 @@ Do not invent logo or brand assets.
         self.write(valid, WB)
         self.paths[0].write_text(self.paths[0].read_text().replace("do not invent", "approved logo"), encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "WREQ-ID-001 missing identity boundary"):
+            self.run_validator()
+
+
+    def test_privacy_processing_proposal_cannot_be_silently_approved(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        self.write(valid, WB)
+        self.paths[0].write_text(self.paths[0].read_text().replace("PROPOSED — NOT OWNER APPROVED", "OWNER_APPROVED"), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-DATA-001 must remain proposed"):
             self.run_validator()
 
 

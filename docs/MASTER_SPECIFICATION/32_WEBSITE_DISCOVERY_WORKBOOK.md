@@ -636,3 +636,51 @@ The accepted conservative defaults in DEC-BBE-012 have been converted into separ
 | WREQ-WORK-001 | Evidence and permission gate; empty/withheld by default | Every shown item traces to owner evidence and publication permission | Fabricated examples, customer details/media without permission |
 
 These requirements derive from DEC-BBE-009, -011 and -012. They do not create new owner decisions or authorize implementation, personal-data processing, hosting, purchases or production release. The source decisions remain controlling if wording is revised later.
+
+
+
+## 24. Enquiry privacy/data-flow discovery proposal — M-108 (2026-12-27)
+
+**Status:** PROPOSAL ONLY — NOT OWNER APPROVED; not a privacy policy or legal opinion.
+
+### Proposed purpose and boundaries
+
+- Candidate purpose: respond to and manage the visitor's pest-control enquiry only. Owner and qualified legal/privacy review are required before adopting this wording.
+- Six owner-approved field concepts remain the maximum candidate set under DEC-BBE-014. Email is optional; requiredness of the other five fields remains unspecified.
+- No marketing, unrelated reuse, advertising, analytics, profiling, sale, geolocation, government identifiers, exact street address, attachments, payment details, account credentials or deliberate collection of health/sensitive data.
+- No data collection/transmission is permitted until the complete OI-05/OI-06 gate is approved and implemented/tested.
+
+### Candidate data-flow options (none selected)
+
+| Option | Candidate flow | Benefits | Additional risks / approvals |
+|---|---|---|---|
+| A — first-party endpoint to approved company email, no application DB | Browser → HTTPS endpoint → server validation/abuse controls → approved mail provider → bibugspest24@gmail.com | Lowest application data footprint; no new owner portal | Mail provider still processes/retains data; provider/processor, terms, region, encryption, mailbox security, logs, retries and end-to-end receipt must be reviewed; no provider is selected |
+| B — application database plus owner-only access | Browser → HTTPS endpoint → validation → encrypted database → owner-only authenticated interface; optional notification | Structured records and auditable workflow | Adds database, authentication, recovery, backup, deletion/rights, admin interface and larger attack surface; owner portal is not in approved R1 sitemap; separate decision required |
+| C — external form processor | Browser → third-party form service → company email | May reduce custom backend work | Adds processor, data sharing, transfer, retention and contractual review; no third-party processor is approved |
+
+**Working recommendation for review only:** evaluate Option A first because Release 1 is intentionally limited and the owner wants a single company-email destination. This is not an owner selection; no provider or integration is authorized. If Option A cannot meet security, rights, retention or reliability requirements, do not silently switch to B/C — return with a documented comparison for approval.
+
+### Proposed data inventory and risk
+
+| Field concept | Data category | Minimization / handling note |
+|---|---|---|
+| Name | Identifying data | No title, surname or identity document unless separately justified and approved |
+| Mobile number | Contact data | Use only for the requested enquiry; no SMS/WhatsApp or marketing without separate approval |
+| Email (optional) | Contact data | Optional as explicitly approved; do not require it |
+| City/District | Coarse location | Do not infer GPS, precise address or service coverage |
+| Pest-control problem | Free-text service context | May reveal unnecessary personal/sensitive details; provide a caution only after copy approval; do not request health details |
+| Message | Free text | May contain incidental personal data; limit length after owner approval; redact from logs and test fixtures |
+
+### Proposed controls and unresolved evidence
+
+1. Define and approve purpose, lawful basis and privacy notice/consent approach after qualified review of applicable law and jurisdiction.
+2. Identify the provider/processor, data region, transfer terms, retention behavior, security controls and subcontractors; currently UNKNOWN.
+3. Confirm the official mailbox provider, owner-only access, MFA, recovery, forwarding rules and backup/retention behavior; currently UNKNOWN.
+4. Use HTTPS, server-side allowlist validation, request-size limits, rate limiting, abuse controls and safe error messages.
+5. Keep personal data out of URLs, browser storage, analytics, logs, source control and public error output; no full message-body logging.
+6. Decide delivery success semantics; test provider acceptance versus actual owner mailbox receipt, duplicates, retries, outage and failed-send behavior.
+7. Record rights request, correction/export/restriction/deletion and incident-handling routes before processing begins.
+8. Preserve DEC-BBE-010 long-term retention preference only within applicable law, customer rights, minimization, security, review/archive and backup controls. Do not invent a fixed deletion period.
+9. Use synthetic test data only; do not use real customer data in development/testing.
+
+**Gate status:** OI-05 and OI-06 remain PARTIALLY RESOLVED with live processing BLOCKED. WREQ-DATA-001 in Specification 31 records this proposal as PROPOSED. No personal-data processing or email integration is authorized.
