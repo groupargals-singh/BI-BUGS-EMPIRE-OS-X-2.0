@@ -95,7 +95,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 
 ### 6.1 Internal documentation package readiness
 
-- [x] Applicable Specifications 00–35 have a documented semantic-review result.
+- [x] Applicable Specifications 00–36 have a documented semantic-review result.
 - [x] Known cross-document findings F-01–F-12 have a current disposition or explicit blocker.
 - [x] Scope, assumptions, dependencies, lifecycle metadata and evidence boundaries are recorded across the reviewed specifications.
 - [x] Internal links and navigation pass the current Markdown integrity audit.
@@ -187,7 +187,7 @@ The 2026-12-08 ULB master and statewise coverage archives have been checksum-ver
 
 ## 12. Current-state reconciliation — Milestone 81 (2026-12-26)
 
-The active owner-input state is OI-00 RESOLVED; OI-01, OI-02 and OI-03 PARTIALLY RESOLVED; OI-04 PARTIALLY RESOLVED (first-release enquiry-form presence approved); OI-05–OI-11 OPEN. The India/International selector scope and the 25 owner-selected districts are already captured as owner-approved selection inputs. This is not approval of per-service operating coverage. The current project summary, cross-document audit, roadmap and revision ledgers have been reconciled to this state. Historical milestone wording is retained as history.
+The canonical current owner-input state is OI-00 RESOLVED; OI-01–OI-07 PARTIALLY RESOLVED within the narrow boundaries recorded in the decision log and discovery workbook; OI-08–OI-11 OPEN. DEC-BBE-011 / WREQ-WEB-001 limit release 1 to Contact (including enquiry-form presence), supplied Address and evidence-backed Previous Work / Work Record. The India/International selector scope and 25 selected districts remain future-scope reference inputs only; they do not establish per-service operating coverage and the selector is deferred from release 1. DEC-BBE-010 records a long-term retention preference, not approval of fields, legal basis, notices, processors or live data processing. Historical milestone wording is retained as history.
 
 The Documentation estimate is 74% provisional: semantic review 100% (40-point contribution), cross-document consistency/traceability 84% (21-point contribution), owner requirements/business-input capture 20% (5-point contribution), and final verification/explicit package acceptance 50% (5-point contribution). Owner decisions and explicit package acceptance remain outstanding.
 
@@ -248,3 +248,12 @@ The complete current verification set was rerun after M-096. The full project su
 **F-05 correction:** DEC-BBE-002 already resolves the new-build route. The remaining F-05 gate is owner-approved first-release requirements followed by justified registry, implementation, test and release evidence.
 
 **Status at M-097 was 78% provisional:** M-100 subsequently reconciles the superseded proposals, adds WREQ-WEB-001 and selector-deferral regression enforcement, and adds Markdown integrity verification. The current estimate is 81% provisional; privacy, content, design, hosting, source/licensing and package-acceptance gates remain open. The internal package is verified for owner review; it is not owner-accepted and no new product coding is authorized before the documentation gate is accepted.
+
+## 17. Residual current-state reconciliation — M-103 (2026-12-27)
+
+- Updated lifecycle scope to Specifications 01–36 and semantic-review coverage to 00–36.
+- Corrected current owner-input state to OI-00 resolved, OI-01–OI-07 partially resolved within their exact decision boundaries, and OI-08–OI-11 open.
+- Reconciled the superseded 90-day retention proposal with DEC-BBE-010; the long-term preference does not approve live data processing or an exact schema.
+- Aligned current audit, security and roadmap wording to the three-area release-1 scope.
+- Verification: full suite 82/82; lifecycle 36/36; decision registry 11/11; requirement traceability 11 groups / six unresolved; Markdown integrity 66 files / 11 links / 56 fence markers; source, service, location-register, location-catalogue and LGD ULB validators PASS; compileall, frontend JavaScript syntax and `git diff --check` PASS.
+- Documentation remains 81% provisional; owner acceptance and remaining OI/source/acceptance gates remain pending. No product coding or release authorized.

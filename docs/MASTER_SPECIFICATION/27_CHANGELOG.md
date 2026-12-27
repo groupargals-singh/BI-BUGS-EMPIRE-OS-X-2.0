@@ -366,3 +366,10 @@ These entries describe source-control changes only. They do not claim a released
 - Replaced stale broad first-release gates with the approved Contact / Address / Previous Work scope and the exact remaining content, privacy, design, hosting, operations and acceptance gates.
 - Kept F-02 and F-05 open until approved requirements and real implementation/test/release evidence exist; F-04 remains a monitored scope-control risk.
 - No owner decision, product requirement, product implementation, customer-data processing or production release was created.
+
+## 52. Residual current-state and supersession reconciliation — 2026-12-27 (M-103)
+
+- Corrected Specification 33 lifecycle audit scope to 01–36 and aligned the matrix semantic-review range to 00–36.
+- Reconciled the current owner-input state, security retention wording, cross-document audit and ordered roadmap to DEC-BBE-007–011 / WREQ-WEB-001.
+- Preserved dated historical milestone records; no owner approvals, new requirements, product implementation or release were created.
+- Verification: Full project unit suite PASS (82/82); lifecycle audit PASS (36/36 specifications, zero metadata issues); decision registry PASS (11/11); website requirement traceability PASS (11 owner-input groups, six with unresolved items); Markdown integrity PASS (66 files, 11 local links, 56 fence markers); new-build source gate PASS; service catalogue PASS (113/113); owner location register PASS (25/25); location catalogue PASS (36 States/UTs, 770 districts, 248 UN M49 country/areas, 549,031 populated places); archived LGD ULB reference PASS (5,050 master rows, 35,416 coverage rows, 5,136 ULB/district pairs; exceptions retained); Python compileall PASS; frontend JavaScript syntax PASS; git diff --check PASS. Documentation remains 81% provisional; owner package acceptance remains pending.
