@@ -1335,7 +1335,7 @@ Specification 32 Section 19 contains a historical minimum-field / 90-day post-cl
 
 **Status:** Discovery proposal only; not owner-approved and not a legal opinion. See WREQ-DATA-001 in Specification 31 and OI-05/OI-06 in Specification 32.
 
-The current owner-approved form inventory contains six field concepts, with Email optional and other requiredness unresolved. This does not authorize processing. The following options are documented for review only:
+The current owner-approved form inventory contains six field concepts. DEC-BBE-015 approves Name, Mobile number and Pest-control problem as required; Email, City/District and Message are optional. This does not authorize processing. The following options are documented for review only:
 
 - **Option A — first-party HTTPS endpoint to approved company email, no application database:** candidate low-footprint approach. The approved mail provider remains a processor and may retain messages, metadata and backups; provider identity, contract/terms, region, encryption, access, retention and failure semantics are unknown. No provider is selected.
 - **Option B — application database plus owner-only access interface:** not selected; requires a new authenticated owner interface, database, access controls, audit, backup/restore, retention/rights handling and larger attack surface. Not included in the approved three-area sitemap.
@@ -1350,3 +1350,74 @@ The current owner-approved form inventory contains six field concepts, with Emai
 **Retention:** DEC-BBE-010 remains controlling. Long-term retention preference does not waive applicable law, customer rights, minimization, security, access controls, review/archive, correction/export/restriction/deletion rights, backups or incident handling. No fixed retention period is set by this proposal.
 
 **Blocking conditions:** no collection/transmission until purpose and lawful basis are assessed, privacy notice/consent is approved as applicable, provider/processor and data region are reviewed, mailbox owner-only access/MFA/recovery are checked, rights/retention/incident handling are defined, and security/privacy/end-to-end tests pass. This section does not certify compliance.
+
+
+## 90.2 Enquiry threat model and security acceptance checklist — M-112 (2026-12-27)
+
+**Status:** DOCUMENTED THREAT-MODEL PROPOSAL — NOT AN IMPLEMENTATION, PRIVACY APPROVAL, PROVIDER SELECTION OR PRODUCTION AUTHORIZATION.
+
+**Scope boundary:** This threat model covers only the six owner-approved enquiry field concepts and the candidate first-party endpoint-to-company-email flow described in WREQ-DATA-001. DEC-BBE-015 sets requiredness: Name, Mobile number and Pest-control problem required; Email, City/District and Message optional. The form is not authorized to collect or transmit real data. Option A remains a discovery candidate, not an owner-selected architecture. Options B/C remain unselected.
+
+### 90.2.1 Assets and trust boundaries
+
+**Potentially sensitive assets if a future flow is approved:**
+- Enquiry field values: name, mobile number, optional email, optional City/District, pest-control problem and optional message.
+- Company mailbox contents, account credentials, recovery methods, forwarding rules and access sessions.
+- Endpoint configuration, provider credentials/API keys, encryption material and deployment secrets.
+- Delivery metadata, abuse/rate-limit records, security logs, backups and incident evidence.
+
+**Trust boundaries to review before implementation:**
+1. Visitor-controlled browser and network → public HTTPS endpoint.
+2. Public endpoint / application runtime → approved mail provider.
+3. Mail provider and its subprocessors / processing region → company mailbox.
+4. Owner-controlled mailbox account → owner devices and sessions.
+5. Application/provider telemetry, security logs and backups → authorized administrators and retention controls.
+
+A control at one boundary does not prove the next boundary is secure. Provider acceptance is not proof of mailbox receipt.
+
+### 90.2.2 Threat actors and abuse assumptions
+
+Consider anonymous malicious visitors, automated bots/spammers, legitimate visitors submitting malformed or excessive content, compromised hosting/provider credentials, compromised mailbox sessions, malicious or misconfigured subprocessors, and accidental exposure by an authorized administrator. The owner remains the sole authorized enquiry handler under DEC-BBE-009; this does not itself prove mailbox security or access configuration.
+
+### 90.2.3 STRIDE-oriented threat register
+
+| Threat class | Example threat / impact | Required mitigation before real-data processing | Evidence required |
+|---|---|---|---|
+| Spoofing | A sender supplies another person's name/number or impersonates a customer; mailbox/provider credentials are stolen | Treat submitted identity as unverified; do not claim identity verification; protect provider and mailbox accounts with MFA, recovery review and least privilege; no OTP/SMS unless separately approved | Synthetic impersonation tests; mailbox MFA/recovery review; provider account/access review |
+| Tampering | Client changes required fields, sends unexpected fields, markup, oversized values or altered requests | Server-side allowlist and requiredness enforcement; bounded input lengths; safe parsing; output encoding; content-type checks; CSRF protection where cookie/session context applies; parameterized database operations only if a database is later approved | Negative schema tests; injection/XSS tests; CSRF tests where applicable; code/configuration review |
+| Repudiation | Enquiry or delivery failure cannot be reconstructed; false claim that owner received a message | Define truthful delivery states; record minimal security/delivery metadata only where approved; avoid message-body duplication in logs; preserve incident evidence under approved retention/rights rules | Synthetic delivery, duplicate, retry and failure tests; audit/log review; mailbox receipt evidence |
+| Information disclosure | Personal data leaks through URLs, browser storage, frontend bundles, analytics, logs, Git, public errors, backups or unauthorized mailbox access | No personal data in URLs, local/session storage, analytics, public errors, source control or debug logs; redact logs; protect secrets outside repository; restrict mailbox and backups; review provider region/subprocessors/retention | Repository/secret scan; browser/network inspection with synthetic data; log redaction test; access and backup review |
+| Denial of service | Bots flood endpoint; oversized payloads, repeated submissions or provider outage exhaust resources or lose enquiries | Request/body-size limits; content-type enforcement; rate limiting and abuse monitoring; safe duplicate/retry behavior; capacity and outage handling; no unapproved third-party CAPTCHA | Load/rate/size tests; outage and recovery tests; no-false-success verification |
+| Elevation of privilege | Public user reaches privileged endpoint; compromised application/provider identity gains wider access | No public admin surface; least-privilege service identity; separate secrets; secure deployment and patching; owner-only mailbox access; privileged access review; no staff portal without a separate decision | Authorization-negative tests; secret-scan evidence; dependency/security review; owner-account access review |
+
+### 90.2.4 Required controls and unresolved dependencies
+
+- **Application boundary:** enforce the six-field allowlist and DEC-BBE-015 requiredness on the server; reject unexpected keys and payload types; use conservative size/length bounds only after they are selected and documented.
+- **Browser boundary:** client validation is usability only; never trust it as the security control. Do not persist enquiry values in browser storage or include them in URLs, analytics or client telemetry.
+- **Transport and provider:** HTTPS/TLS; select no provider until the owner approves provider identity, processor terms, data region, subprocessors, encryption, retention, incident terms and failure semantics.
+- **Mailbox:** verify owner-only access, MFA, recovery channels, forwarding/delegation, active sessions and device security before use. No other staff recipient or mailbox is authorized.
+- **Logging:** never log full enquiry bodies, credentials, tokens or unnecessary personal data. Define minimal metadata, access, retention and incident-evidence handling before implementation.
+- **Abuse and availability:** define rate limits, request limits, duplicate handling, retry policy, outage behavior and user-visible failure. Do not silently drop an enquiry or claim success when delivery is unknown.
+- **Privacy and legal:** purpose, lawful basis, notice/consent, data minimization, rights route, retention/archive and provider processing require owner and qualified privacy/legal review. This threat model is not a legal opinion or compliance certification.
+- **Testing:** synthetic data only until all gates pass. No production customer data may be used for development, test fixtures or demonstrations.
+
+### 90.2.5 Release-blocking security acceptance checklist
+
+A future implementation remains BLOCKED until every applicable item is evidenced and separately approved:
+
+1. Owner-approved purpose and final data-flow diagram.
+2. Qualified privacy/legal assessment; approved notice/consent approach as applicable.
+3. Approved provider/processor, subprocessors, data region, contractual terms and retention behavior.
+4. Owner-only mailbox MFA, recovery, forwarding, session and device-security review.
+5. Server-side six-field allowlist and requiredness tests matching DEC-BBE-015.
+6. Request-size, content-type, rate-limit, abuse and duplicate/retry controls tested.
+7. Injection, XSS, CSRF (where applicable), authorization and secret-exposure tests.
+8. Evidence that personal data is absent from URLs, browser storage, analytics, frontend bundles, logs and source control.
+9. End-to-end synthetic enquiry test proving provider acceptance, actual owner-mailbox receipt, and truthful failure behavior.
+10. Retention, rights, backup, incident and recovery procedures approved and tested.
+11. Accessibility and responsive tests for labels, errors, focus, keyboard use and mobile layouts.
+12. Explicit owner approval of the final implementation and separate production-release authorization.
+
+**Residual risk / decision rule:** Unknown provider behavior, unknown legal basis, unresolved mailbox security, untested delivery or missing privacy/rights process are release blockers, not risks to accept by default. If a control cannot be demonstrated, do not enable real-data collection. Return with an evidence-backed alternative for owner decision.
+
+**Lifecycle:** PROPOSED SECURITY BASELINE; NOT IMPLEMENTED, NOT TESTED AGAINST LIVE SERVICES, NOT APPROVED FOR PRODUCTION.

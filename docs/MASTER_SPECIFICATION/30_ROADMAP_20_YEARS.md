@@ -238,3 +238,6 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 **M-109 historical Phase 2 update — 2026-12-27:** WREQ-CJ-005 initially proposed field requiredness and validation. DEC-BBE-015 subsequently approved requiredness only; detailed validation remains open and no form processing is authorized.
 
 **M-110 Phase 2/3 update — 2026-12-27:** WREQ-UX-002 records a proposed low-fidelity page hierarchy and responsive composition. Navigation route model, launch languages, final copy and visual tokens remain unapproved.
+
+
+**M-112 Phase 2 / Security update — 2026-12-27:** A STRIDE-oriented enquiry threat model and future synthetic-data security test plan are documented in Specifications 15 and 18. These are proposals only; no live processing, provider selection or production security-control implementation is approved.

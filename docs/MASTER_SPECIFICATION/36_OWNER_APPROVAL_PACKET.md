@@ -177,3 +177,13 @@ The decision-ready data-flow options and risk controls are recorded in Specifica
 **Owner decision: ACCEPTED — FIELD REQUIREDNESS ONLY.** The owner explicitly answered “Ha” to the M-109 proposal. WREQ-CJ-005 records: Name REQUIRED; Mobile number REQUIRED; Email OPTIONAL; City/District OPTIONAL; Pest-control problem REQUIRED; Message OPTIONAL. Detailed maximum lengths, accepted phone formats, input controls and error wording remain open.
 
 This approval does not authorize live form processing. WREQ-DATA-001 privacy/security preconditions still block all real customer-data collection/transmission/storage. No provider, processor, legal basis, notice/consent, storage or email integration is approved.
+
+## 14. Enquiry threat model and security evidence — M-112 (2026-12-27)
+
+**Status:** PROPOSED SECURITY BASELINE — NO NEW OWNER DECISION REQUESTED AT THIS STAGE.
+
+Specification 15 Section 90.2 and Testing Specification 18 Section 89.5 document a threat model and a future verification plan for the six approved enquiry fields. The model covers spoofing, tampering, repudiation, information disclosure, denial of service and elevation of privilege. It preserves the owner-only enquiry handling and sole company-email destination.
+
+**Owner-approved fact:** DEC-BBE-015 sets requiredness only: Name, Mobile number and Pest-control problem required; Email, City/District and Message optional.
+
+**Still not approved:** purpose/lawful basis, privacy notice/consent, provider/processor, data region, storage/delivery architecture, security control implementation, real-data processing or production release. The threat model is a proposal, not a legal opinion or evidence of deployed controls. No live customer data may be used for testing.

@@ -528,3 +528,8 @@ DEC-BBE-012 records the owner's explicit acceptance of all eleven conservative R
 ## M-111 reconciliation — enquiry requiredness (2026-12-27)
 
 DEC-BBE-015 is canonical and owner-approved. WREQ-CJ-005 is OWNER_APPROVED for requiredness only; detailed validation remains unapproved. Specification 31, workbook Section 25, owner packet Section 13, registry, progress tracker, roadmap and master index now agree. Historical M-109 proposal text is retained as history and explicitly superseded only for requiredness. No live processing or implementation approval is inferred.
+
+
+## M-112 security threat-model reconciliation — 2026-12-27
+
+Specification 15 Section 90.2, Testing Specification 18 Section 89.5, Workbook Section 27 and Owner Approval Packet Section 14 now share the same boundary: threat-model proposal only, no endpoint/provider selected, no live customer data, no legal/privacy approval and no production authorization. Requiredness references DEC-BBE-015; privacy and data-flow approval remains WREQ-DATA-001 and OI-05/OI-06. The security test plan uses synthetic data and requires evidence for applicable controls before future activation.

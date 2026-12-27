@@ -430,3 +430,11 @@ These entries describe source-control changes only. They do not claim a released
 - Added DEC-BBE-015 from the owner's explicit “Ha”.
 - Promoted WREQ-CJ-005 to owner-approved requiredness only: Name/Mobile/Pest-control problem required; Email/City-District/Message optional.
 - No live data processing or product implementation.
+
+
+## 61. Enquiry threat model and security acceptance plan (2026-12-27, M-112)
+
+- Added a STRIDE-oriented threat register, assets/trust boundaries, mitigations and release-blocking evidence in Security Specification 15 Section 90.2.
+- Added future synthetic-data security test matrix in Testing Specification 18 Section 89.5.
+- Linked Workbook Section 27, Owner Approval Packet Section 14 and cross-document audit.
+- No provider, endpoint, live processing, privacy/legal approval or production release selected or authorized.

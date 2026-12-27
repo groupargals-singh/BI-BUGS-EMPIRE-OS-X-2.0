@@ -735,3 +735,16 @@ These requirements derive from DEC-BBE-009, -011 and -012. They do not create ne
 - Accessibility target remains WCAG 2.2 AA, not a compliance claim; test actual rendered pages.
 
 **Owner decision still needed:** separate pages vs one page with three sections; language(s); final navigation labels/copy; any approved brand assets/palette. WREQ-UX-002 records the proposed layout without approving these choices.
+
+
+## 27. Enquiry security threat model and release-blocking evidence — M-112 (2026-12-27)
+
+**Status:** PROPOSED SECURITY BASELINE — NOT IMPLEMENTED OR APPROVED FOR LIVE PROCESSING.
+
+Specification 15 Section 90.2 records the assets, trust boundaries, threat actors, STRIDE-oriented threat register, mitigations and release-blocking evidence for a future enquiry flow. The corresponding future security test plan is in Testing Specification 18 Section 89.5. It is constrained by DEC-BBE-009 (sole owner handler and sole company-email destination), DEC-BBE-015 (owner-approved field requiredness), WREQ-DATA-001 (privacy/data-flow proposal only) and the current three-area Release-1 scope.
+
+**Threat classes covered:** spoofing, tampering, repudiation, information disclosure, denial of service and elevation of privilege.
+
+**No implied approval:** No endpoint, provider, processor, database, mailbox integration, security control deployment, privacy notice, lawful basis, consent wording, live data collection or production release is approved by this threat model.
+
+**Owner/security evidence still required:** approved purpose and data flow; qualified privacy/legal review; provider/processor and data-region approval; mailbox MFA/recovery/access review; server-side schema and abuse controls; injection/XSS/CSRF/authorization/secret tests as applicable; leakage scans; synthetic end-to-end delivery/failure tests; rights/retention/backup/incident procedures; accessibility and explicit production-release approval.

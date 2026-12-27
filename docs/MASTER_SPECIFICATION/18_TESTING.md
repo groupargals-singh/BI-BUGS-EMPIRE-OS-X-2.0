@@ -1097,3 +1097,21 @@ At the 2026-11-19 documentation review baseline, `python -m unittest discover -s
 The project owner approves business acceptance criteria and release authorization. The implementation owner maintains automated tests; the security/privacy reviewer evaluates relevant risk; and the release owner verifies the required evidence. Named people/roles must be assigned in the delivery plan before a production release; this specification does not invent current assignments.
 
 **Review result:** Testing architecture reviewed for BI-BUGS scope. Test types for unapproved/absent subsystems remain conditional. Product acceptance criteria and production test execution remain pending requirements, implementation, and owner approval.
+
+
+## 89.5 Enquiry threat-model test plan — M-112 (2026-12-27)
+
+This is a proposed test plan only. No live enquiry endpoint, provider, mailbox integration or real-data test is authorized. Use synthetic data exclusively until the privacy/security and owner-release gates pass.
+
+| Test area | Required cases before future activation | Pass evidence |
+|---|---|---|
+| Schema and tampering | Exact six-key allowlist; DEC-BBE-015 requiredness; missing/empty required values; unexpected keys; wrong types; malformed encodings; excessive lengths | Server-side unit/contract test results and code review |
+| Injection and output safety | HTML/script payloads, reflected/stored XSS paths, injection payloads; database injection only if a DB is later approved | Automated security tests plus output-encoding/parameterization review |
+| Request integrity | Content-type mismatch, oversized body, malformed JSON/form body, CSRF when cookies/sessions create that risk | Negative integration tests and configuration evidence |
+| Abuse and availability | Repeated submissions, burst traffic, rate-limit bypass attempts, duplicate/retry behavior, provider timeout/outage | Load/rate-limit tests, outage simulation, recovery record |
+| Authorization and secrets | Public caller cannot reach admin functions; secrets absent from repo/frontend/logs; owner-only mailbox permissions | Authorization-negative tests, secret scan, mailbox access review |
+| Privacy leakage | No personal data in URL, browser storage, analytics, frontend bundles, public errors, debug logs or test fixtures | Browser/network inspection, repository scan, redacted-log review using synthetic values |
+| Delivery correctness | Provider acceptance vs actual mailbox receipt; unknown/failed send; retry and duplicate semantics; no false success | End-to-end synthetic test and timestamped owner-mailbox receipt evidence |
+| Accessibility and UX | Labels, keyboard, visible focus, field-level error announcements, mobile responsive layout | Manual and automated accessibility results against approved target |
+
+A test is mandatory only if applicable to the final approved architecture; applicability must be documented rather than silently skipped. A threat-model checklist is not proof that controls are deployed or operating.

@@ -487,3 +487,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 
 - **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
 - **Scope:** DEC-BBE-015 and owner-approved WREQ-CJ-005 requiredness; detailed validation and privacy processing remain gated.
+
+
+## 61. Documentation revision — enquiry threat model (2026-12-27, M-112)
+
+- **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
+- **Scope:** Threat model and future security acceptance/test plan; all controls remain unimplemented and live data processing remains blocked.
+- **Approval:** Proposal only; no provider, processor, endpoint or production operation authorized.
