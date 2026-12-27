@@ -2,7 +2,7 @@
 
 **Document type:** Auxiliary documentation control artifact (not a numbered Master Specification)
 **Status:** INTERNAL DOCUMENTATION PACKAGE READY FOR OWNER REVIEW; OWNER INPUTS / ACCEPTANCE PENDING
-**Last reviewed:** 2026-12-26
+**Last reviewed:** 2026-12-27
 **Authority:** `00_MASTER_INDEX.md`, `02_ENGINEERING_CONSTITUTION.md`, accepted decisions DEC-BBE-001 and DEC-BBE-002.
 
 ## 1. Purpose and completion rule
@@ -62,6 +62,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | 33 | Lifecycle Status Standard | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 55) | Owner acceptance; strict audit validates metadata only, not semantic approval |
 | 34 | Cross-Document Traceability Audit | REVIEWED — FINDING DISPOSITIONS AND INTERNAL/OWNER GATES RECONCILED (Milestones 62–67) | F-02 remains requirements-gated; F-05 remains blocked by owner inputs and implementation; F-04/F-07–F-11 are monitor items; owner disposition/acceptance pending |
 | 35 | Location Catalogue and Coverage Governance | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 76–85) | All known exceptions are consolidated in a 577-row evidence-based review register (74 ULB type, 29 ULB name, 72 archive-only, 70 OGD-only, 31 matched-name differences, 17 OGD district codes absent from LGD, 19 same-code district variants, 265 GeoNames admin2 groups); all remain unassigned pending authoritative evidence. Dataset-specific redistribution terms, per-service coverage and owner acceptance remain open |
+| 36 | Owner Approval Packet | REVIEWED — DECISION-READY DRAFT (M-101) | Consolidates the eleven owner-input groups and approved decisions without promoting proposed defaults; owner dispositions and explicit package acceptance remain pending |
 | 99 | Project Progress Tracker | REVIEWED — CURRENT SNAPSHOT RECONCILED (Milestones 61–64) | Maintain current snapshot and dated milestone history; update only from verified evidence |
 
 ## 4. Cross-document and registry completion gates
@@ -78,7 +79,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | Architecture choice | Static/modular/backend/database choices justified by approved requirements | NOT FINALISED; do not preselect unnecessarily |
 | UI/UX | Sitemap, page intent, responsive/accessibility acceptance criteria | Three-area sitemap approved by DEC-BBE-011; page copy, brand direction, launch language, visual tokens and accessibility target/method still require owner input |
 | Release readiness documentation | Domain/hosting owner, release roles, security/privacy evidence, rollback/recovery plan | OWNER INPUT REQUIRED |
-| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-100 current full project suite PASS (81/81); Markdown integrity PASS (65 files, 10 local links, 56 fence markers); decision registry PASS (11/11); website requirement traceability PASS (11 owner-input groups, six with unresolved items); lifecycle 35/35 with zero metadata issues; new-build source gate PASS; service catalogue 113/113; owner location register 25/25; location catalogue PASS; archived ULB reference PASS; official OGD urban build, district audit, GeoNames exact/fuzzy inventories and 577-row exception-register builder PASS; Python compileall, frontend JavaScript syntax and Git diff checks PASS. Re-run after any package-content change |
+| Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-101 current full project suite PASS (82/82); Markdown integrity PASS (66 files, 11 local links, 56 fence markers); decision registry PASS (11/11); website requirement traceability PASS (11 owner-input groups, six with unresolved items); lifecycle 36/36 with zero metadata issues; new-build source gate PASS; service catalogue 113/113; owner location register 25/25; location catalogue PASS; archived ULB reference PASS; official OGD urban build, district audit, GeoNames exact/fuzzy inventories and 577-row exception-register builder PASS; Python compileall, frontend JavaScript syntax and Git diff checks PASS. Re-run after any package-content change |
 | Owner acceptance | Explicit approval of the documentation package and remaining decisions | PENDING |
 
 ## 5. Required completion sequence
@@ -133,7 +134,7 @@ Do not mark Section 6.2 complete based on a source-gate PASS, a repository commi
 
 ## 7. Progress accounting
 
-The Documentation Phase estimate is now **81% provisional** under the explicit workstream rubric below. M-100 reconciles superseded proposals, records the approved sitemap and selector deferral, adds regression controls, and completes a fresh 81-test / strict-validator / Markdown-integrity verification pass; owner-input, source-licensing and package-acceptance gates remain open:
+The Documentation Phase estimate remains **81% provisional** under the explicit workstream rubric below. M-100 reconciles superseded proposals and adds approved sitemap/selector-deferral regression controls; M-101 consolidates remaining owner decisions and acceptance evidence in Specification 36 without promoting proposed defaults. Owner-input, source-licensing (for future selector use), and package-acceptance gates remain open:
 
 | Workstream | Weight | Completion | Weighted contribution |
 |---|---:|---:|---:|
@@ -159,6 +160,7 @@ The overall project estimate remains **10% provisional**. The static frontend sh
 | `docs/STANDARDS/*` | REVIEWED — SUPPORTING STANDARDS | Stack selection and folder/ID creation remain requirements-gated |
 | `docs/ROADMAP.md`, `docs/ROADMAP/MASTER_ROADMAP.md`, `docs/ROADMAP/PHASES.md` | REVIEWED — SUPPORTING ROADMAPS | Owner acceptance and requirements remain pending; no-coding-before-acceptance retained |
 | Root architecture summaries (`docs/MASTER_BLUEPRINT.md`, `SYSTEM_ARCHITECTURE.md`, `DATABASE_ARCHITECTURE.md`, `API_ARCHITECTURE.md`, `AI_CORE.md`, `SECURITY.md`, `CHANGELOG.md`, `VERSION_HISTORY.md`) | REVIEWED — SUPPORTING POINTERS / SUMMARIES | Canonical links and current implementation boundaries recorded; no independent authority or release claims |
+| `36_OWNER_APPROVAL_PACKET.md` | REVIEWED — DECISION-READY DRAFT (M-101) | Owner must explicitly approve/edit/defer/not-applicable each remaining item; the packet itself creates no decision or WREQ |
 
 Supporting documents do not become separate product requirements. Canonical specifications and accepted decisions remain authoritative.
 

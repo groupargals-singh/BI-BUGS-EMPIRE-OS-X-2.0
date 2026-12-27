@@ -1,0 +1,106 @@
+# BI-BUGS EMPIRE OS-X 2.0 — OWNER APPROVAL PACKET
+
+**Document ID:** BBEOSX-OWNER-APPROVAL-36
+**Packet state:** DECISION-READY DRAFT — NOT OWNER-APPROVED EXCEPT WHERE A CANONICAL DECISION IS CITED
+**Prepared:** 2026-12-27
+**Authority:** Canonical Decision Log, Specifications 31–35, and the project owner
+**Purpose:** Consolidate only the remaining owner decisions and evidence gates so the project can close Documentation Phase 1 without repeatedly reopening already-settled matters.
+**Specification status:** DRAFT FOR REVIEW — DECISION-READY OWNER INPUT PACKET; OWNER ACCEPTANCE PENDING
+**Implementation status:** NOT APPLICABLE — DOCUMENTATION / GOVERNANCE ARTIFACT ONLY
+**Testing status:** DOCUMENTATION INTEGRITY AND PROJECT TESTS — SEE M-101 VERIFICATION
+**Production status:** NOT APPLICABLE — NOT A PRODUCT RELEASE ARTIFACT
+
+---
+
+## 1. How to use this packet
+
+This packet is a review aid. It does not create approvals, legal conclusions, service claims, or production authorization.
+
+For each item, the owner may:
+- **APPROVE AS WRITTEN** — only the exact proposed scope in that row becomes approved.
+- **EDIT** — provide replacement wording or values; the edited version remains unapproved until confirmed.
+- **DEFER** — record the item as future scope and keep it out of the current release.
+- **NOT APPLICABLE** — record the reason and evidence.
+
+A general instruction to continue work is not approval of every proposed business, privacy, design, legal, hosting, or operational choice. Any approval must be captured as an atomic DEC-BBE decision and, where it creates a product requirement, a WREQ record.
+
+## 2. Decisions already made — do not ask again
+
+| Decision | Current authoritative state | What it does not approve |
+|---|---|---|
+| DEC-BBE-002 | Build a new official BI-BUGS website from scratch. | Domain, DNS, hosting, budget, or production publication. |
+| DEC-BBE-003 / WREQ-GEO-001 | India States/UTs and cities plus a separate International/World country selector are approved as a future capability. | Release-1 implementation, service availability, or geographic coverage. |
+| DEC-BBE-004 / DEC-BBE-005 | Owner-declared initial areas and selected districts are recorded in the controlled register. | Per-service operational coverage. |
+| DEC-BBE-006 | Supplied Morena address text is recorded. | Coordinates, map pin, opening hours, or emergency response claims. |
+| DEC-BBE-007 / WREQ-CJ-002 | Enquiry-form presence is required in the first official release alongside phone/email contact. | Fields, personal-data processing, privacy notice, submission workflow, or operational status. |
+| DEC-BBE-008 | Fertilizer/khad-bhandar shops, stores, godowns and fertilizer-stock treatments/inspection/fumigation are excluded. | Availability or publication of any other candidate service. |
+| DEC-BBE-009 | The project owner is the sole owner/founder and sole authorized enquiry handler; the sole designated enquiry destination is bibugspest24@gmail.com. | A third-party processor, alternate recipient, staff access, or a tested secure delivery path. |
+| DEC-BBE-010 | Customer enquiry records are intended to be retained long-term, with no automatic time-based deletion. | Permission to collect data before privacy/security controls; it does not override law or customer rights. |
+| DEC-BBE-011 / WREQ-WEB-001 | Release 1 is limited to Contact (including enquiry-form presence), supplied Address, and evidence-backed Previous Work / Work Record. | Page copy, portfolio evidence/permissions, form processing, or launch approval. |
+
+## 3. Remaining owner decisions — proposed conservative defaults
+
+The defaults below are recommendations only. None is approved unless the owner explicitly accepts it.
+
+| OI | Exact unresolved decision | Conservative proposed default | Evidence / approval needed | Current effect |
+|---|---|---|---|---|
+| OI-01 Identity and brand | Exact public display name, logo, colours, fonts, languages and tone. | Use the source-confirmed legal/business identity as plain text only after exact display wording is confirmed. Use no invented logo, badge, certification, guarantee, statistic or brand claim. | Owner-approved display wording and supplied/authorized brand assets. | Keep brand-sensitive copy/assets unpublished. |
+| OI-02 Services and claims | Whether any of the 113 candidate services are actually offered, by which delivery model, and with what evidence/coverage. | No Services page in release 1. Keep all 113 candidates internal and blocked; preserve DEC-BBE-008 exclusions. | Per-service capability, delivery model, provider evidence, compliance/safety review, coverage and public wording, approved individually. | No service availability claims. |
+| OI-03 Contact and geography | Final public presentation of supplied contact channels/address; hours/emergency policy; future selector activation and per-service coverage. | Release 1 displays only owner-supplied phone/email/address text after copy confirmation. No map, hours, emergency promise, selector or service-area claim. | Owner approval of exact display text; operational evidence for any hours/emergency/coverage claim. | No location selector in release 1; selector data remains future scope. |
+| OI-04 Enquiry journey | Exact form fields, requiredness, validation, acknowledgement, abuse controls and failure behavior. | Keep the approved form presence, but do not collect/transmit live personal data. Use the smallest field set only after OI-05 approval. No booking, payment, account, WhatsApp or callback promise. | Owner-approved field-by-field schema and testable workflow. | Form remains NOT IMPLEMENTED / NOT TESTED / NOT RELEASED. |
+| OI-05 Privacy and customer data | Purpose, lawful basis, notice, consent if applicable, minimum fields, processors, access, rights handling, retention exceptions, backup and incident process. | No analytics/advertising trackers or unnecessary cookies. No personal-data collection until a qualified privacy review and secure processing design are complete. Retention follows DEC-BBE-010 only within legal/customer-rights safeguards. | Approved privacy notice and data-flow/retention/access/security review; applicable legal review. | Live enquiry processing remains blocked. |
+| OI-06 Enquiry operations | Secure delivery and failure/retry/audit process for the sole owner recipient. | Preserve sole-owner authority and sole designated email. Do not add staff, personal email or another recipient. Do not claim email delivery until tested end-to-end. | Owner approval of delivery mechanism and tested access, failure, abuse and recovery controls. | No operational enquiry workflow. |
+| OI-07 Content and portfolio | Exact copy for the three approved areas; which completed jobs may be shown; customer consent and media rights. | Publish no portfolio entry until the owner supplies genuine work evidence and confirms publication permission. If none is approved, keep the work-record area empty or withhold it. | Genuine work records, dates/details as appropriate, media rights and customer permission where identifiable. | No invented case studies, customers, photos, outcomes or testimonials. |
+| OI-08 Design and accessibility | Visual direction, mobile/browser support, launch languages, accessibility target and test method. | Responsive mobile-first layout; semantic HTML; keyboard operability; visible focus; labelled controls; readable contrast; no custom brand assets until supplied. Treat WCAG 2.2 AA as a proposed target, not a conformance claim. Do not assume Hindi/English launch copy until confirmed. | Owner approval of visual/language direction and target; documented accessibility/browser test results. | Design remains draft; no compliance claim. |
+| OI-09 Technical and hosting | Domain/DNS control, hosting provider, budget, data region, framework constraints and third-party integrations. | Static-first, minimal-dependency architecture where suitable; HTTPS required; no paid purchase, domain/DNS change, external processor or production customer-data storage without approval. | Owner confirms domain control, provider, budget, region constraints and permitted integrations. | No hosting purchase, DNS change or production deployment. |
+| OI-10 Operations and release | Named operational contact, monitoring, backups/restore, incident route, release approver and rollback authority. | The owner remains the business decision authority; no production release until an explicit release checklist, monitoring/incident route, recovery and rollback responsibility are recorded and tested. | Owner confirms named roles/contact route and accepts operational readiness evidence. | Production status remains NOT VERIFIED / NOT RELEASED. |
+| OI-11 Acceptance and package sign-off | Objective documentation and release acceptance criteria; explicit package acceptance. | Require approved scope/copy, accurate contact/address, genuine portfolio evidence or intentional empty state, privacy/security clearance before any live form processing, accessibility/browser tests, no unapproved claims, and a documented rollback/release decision. | Owner accepts the criteria and then explicitly accepts the documentation package; release approval is separate. | Documentation gate remains pending until recorded acceptance. |
+
+## 4. Source-data and licensing gates — future selector scope
+
+The India/International selector is not part of release 1 under DEC-BBE-011. Therefore, unresolved geographic reference-data licensing and crosswalk exceptions do not justify publishing a selector or block the three-area page structure itself.
+
+They remain mandatory before a future release may publicly redistribute or depend on the affected datasets:
+- Capture the resource-specific licence metadata or written publisher confirmation for the official OGD LGD Local Bodies resource.
+- Confirm public-use terms for the direct LGD hierarchy snapshot.
+- Confirm redistribution rights for the third-party ULB archive; otherwise do not redistribute it.
+- Retain GeoNames CC BY 4.0 attribution and verify the required attribution wording.
+- Check applicable UN M49 reuse terms before making a licence conclusion.
+- Resolve the 577-row source exception register and 119,416 place records without an LGD district code only with authoritative evidence; do not infer assignments.
+- Keep all geographic selections distinct from per-service operational coverage.
+
+Internal reference use, public redistribution and customer-facing selector publication are separate permissions. No public dataset publication is authorized by this packet.
+
+## 5. Release-1 scope freeze
+
+The only approved public areas are:
+
+1. **Contact** — owner-approved contact channels and the presence of an enquiry form. The form remains non-operational until privacy, security, hosting and end-to-end tests pass.
+2. **Address** — the exact owner-supplied Morena address text; no inferred map pin, coordinates, hours or coverage.
+3. **Previous Work / Work Record** — genuine, owner-supplied, publication-authorized completed-work evidence only. An empty/withheld state is acceptable until evidence exists.
+
+Explicitly outside release 1: separate Home, About, Services, Service Areas/location selector, FAQ/pest-information, staff portal, customer account, booking, payments, WhatsApp, live chat, public pricing, testimonials/reviews, and unverified service or coverage claims. Additions require a new owner decision and traceable requirement.
+
+## 6. Documentation completion gates
+
+Documentation Phase 1 must not be marked 100% until all applicable items below have evidence:
+
+- [ ] Remaining OI-01–OI-11 decisions are approved, edited, deferred or marked not applicable with an explicit owner disposition.
+- [ ] Every approved product decision has an atomic WREQ record, acceptance criteria, dependencies, risk/privacy impact and traceability.
+- [ ] All relevant cross-document findings have a documented disposition; no unresolved contradiction is hidden.
+- [ ] Dataset-specific source terms are captured for any dataset intended for public use; future-scope gates may remain explicitly deferred from release 1.
+- [ ] The complete documentation verification suite passes against the final revision.
+- [ ] The project owner explicitly accepts the documentation package in a dated, traceable decision.
+- [ ] The no-product-coding-before-documentation-acceptance rule is preserved until that acceptance is recorded.
+
+Documentation package acceptance does not mean the website is implemented, tested, hosted or released. Product release requires its own approved requirements and implementation evidence.
+
+## 7. Change control and status
+
+- This packet is a decision aid, not a decision log.
+- Do not edit canonical decision statuses merely because a proposed default appears reasonable.
+- Record owner answers in the canonical Decision Log first; then update the workbook, requirements, traceability audit, matrix and roadmap.
+- Keep historical proposals and superseded decisions visible as history, clearly marked as such.
+- Re-run decision registry, website requirement traceability, lifecycle, Markdown integrity and full test-suite checks after every accepted change.
+
+**Current disposition:** DEC-BBE-001–011 remain the controlling recorded decisions. This packet organizes the remaining work but does not close OI-01–OI-11, source-term gates, or owner package acceptance. Documentation remains **81% provisional** until evidence and explicit acceptance justify a change.

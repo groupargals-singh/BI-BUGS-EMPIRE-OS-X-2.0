@@ -454,6 +454,12 @@ Records verified consistency checks, traceability gaps, scope-control risks, imp
 
 Defines the India and International selector scopes, owner-selected active districts, imported reference datasets (LGD 36 States/UTs and 770 districts; UN M49 248 country/areas; GeoNames 549,031 populated places), source/attribution boundaries, and separation from per-service availability.
 
+## 36 — OWNER APPROVAL PACKET
+
+`36_OWNER_APPROVAL_PACKET.md`
+
+Consolidates DEC-BBE-001–011 as already-settled decisions, the remaining OI-01–OI-11 owner choices, conservative proposed defaults, release-1 scope freeze, future selector licensing/data gates, and evidence required for Documentation Phase 1 acceptance. This is a decision aid only; proposed defaults are not approvals.
+
 ## PROJECT-CONTROL VALIDATORS
 
 - `scripts/validate_decision_registry.py` — canonical decision-log/registry integrity.

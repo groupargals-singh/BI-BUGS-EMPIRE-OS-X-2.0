@@ -9,6 +9,10 @@ class LifecycleHeaderTests(unittest.TestCase):
         names = {path.name for path in numbered_specs()}
         self.assertIn("35_LOCATION_CATALOGUE_AND_COVERAGE_GOVERNANCE.md", names)
 
+    def test_numbered_specification_36_is_in_audit_scope(self):
+        names = {path.name for path in numbered_specs()}
+        self.assertIn("36_OWNER_APPROVAL_PACKET.md", names)
+
     def test_canonical_fields_are_read(self):
         header = """# Example
 **Specification status:** DRAFT FOR REVIEW

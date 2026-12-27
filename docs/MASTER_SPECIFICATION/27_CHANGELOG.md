@@ -352,3 +352,10 @@ These entries describe source-control changes only. They do not claim a released
 - 2026-12-27: Reconciled DEC-BBE-011 into the canonical decision-registry table and updated the Master Index, completion matrix and progress tracker to reflect eleven owner decisions and the limited first-release scope. Re-ran 74 unit tests and current strict validators; documentation/project-control only, not a software release. See M-099.
 
 - 2026-12-27: Added owner-approved WREQ-WEB-001 for the Contact / Address / Previous Work first-release sitemap, superseded conflicting historical sitemap and 90-day retention proposals, deferred the separate location selector from release 1, and extended requirement traceability regression checks. Added a Markdown relative-link/fence integrity validator with five tests. See M-100. Documentation-only; no product implementation or release.
+
+## 50. Owner approval packet and remaining-gate consolidation — 2026-12-27 (M-101)
+
+- Added Specification 36, consolidating DEC-BBE-001–011, the remaining OI-01–OI-11 decisions, conservative proposed defaults, the three-area release-1 scope freeze, and the evidence required for explicit Documentation Phase 1 acceptance.
+- Clarified that selector licensing/crosswalk exceptions are future-scope gates because DEC-BBE-011 defers the selector from release 1; no source licence or public redistribution permission is inferred.
+- Updated the Master Index, Documentation Completion Matrix, project progress and roadmap. The packet does not create approvals or close owner-input gates; the documentation estimate remains 81% provisional.
+- Documentation-only; no product implementation, customer-data processing, hosting or production release.
