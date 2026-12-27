@@ -3,7 +3,7 @@
 # WEBSITE DISCOVERY AND OWNER INPUT WORKBOOK
 
 **Specification ID:** BBEOSX-MS-32
-**Specification status:** DRAFT — OWNER INPUT IN PROGRESS; SOURCE DECISION RESOLVED
+**Specification status:** OWNER-ACCEPTED RELEASE-1 DEFAULT BASELINE — DETAILED REQUIREMENTS DEFERRED
 **Implementation status:** PARTIAL — static frontend foundation exists; customer/business workflows are not implemented
 **Testing status:** SOURCE-GATE AND SERVICE-CATALOGUE STRICT VALIDATION PASS; frontend/project-control test evidence recorded in `99_PROJECT_PROGRESS.md`
 **Production status:** NOT VERIFIED

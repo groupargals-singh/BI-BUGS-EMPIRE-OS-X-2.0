@@ -23,7 +23,7 @@ class OwnerAcceptedReleaseDefaultsTests(unittest.TestCase):
         self.assertIn("No real customer personal-data collection/transmission", WORKBOOK)
 
     def test_package_acceptance_and_production_release_are_separate(self):
-        self.assertIn("Explicit Documentation Phase 1 package acceptance remains a separate owner gate", PACKET)
+        self.assertIn("DEC-BBE-013 records the owner's explicit acceptance of the complete Documentation Phase 1 package", PACKET)
         self.assertIn("production release", PACKET.lower())
 
 

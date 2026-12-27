@@ -205,7 +205,7 @@ The roadmap is subordinate to DEC-BBE-001 and DEC-BBE-002. Its delivery subject 
 
 ### Mandatory sequence for current delivery
 
-1. Complete final cross-document reconciliation and obtain explicit owner acceptance of the documentation package.
+1. **COMPLETE — Documentation Phase 1 accepted and closed at 100% under DEC-BBE-013.**
 2. Use DEC-BBE-012 / Specification 32 Section 21 / Specification 36 Section 8 as the accepted conservative Release-1 baseline; update it later only through a traceable owner decision.
 3. Close deferred detailed gates before their features: service evidence/claims, form fields/privacy/security, portfolio permissions, final brand/language, hosting/budget, operations and release readiness.
 4. Approve the simplest suitable UI, data, backend/API, security, hosting and release architecture from the approved requirements.
@@ -223,4 +223,7 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 **Review result:** Strategic sequence and BI-BUGS scope boundaries clarified. The 20-year horizon remains a planning framework only; owner approval, budgets, capacity, detailed delivery dates, and future feature commitments remain pending.
 
 
-**M-104 current baseline:** DEC-BBE-012 owner-accepts conservative defaults for OI-01–OI-11; unresolved details are deliberately deferred. Documentation estimate is 98% provisional; explicit package acceptance and final reconciliation remain before product coding.
+**M-105 current baseline:** DEC-BBE-012 records owner acceptance of conservative defaults for OI-01–OI-11; DEC-BBE-013 records explicit acceptance and closure of Documentation Phase 1 at 100%. Deferred details remain hard gates before their affected feature or production release.
+
+
+**M-105 status:** Documentation Phase 1 is CLOSED at 100% after explicit owner acceptance. Phase 2 Requirements & Business Discovery is the next active phase; this does not authorize premature product coding or production release.

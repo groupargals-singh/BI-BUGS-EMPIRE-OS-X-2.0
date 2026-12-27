@@ -246,3 +246,18 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Consequences, risks, and alternatives rejected:** The three-area sitemap in DEC-BBE-011 remains controlling. Enquiry form presence is not live processing. The supplied contact/address text does not imply opening hours, emergency response or service coverage. The empty/withheld portfolio state is valid. The owner may update any baseline item later through a new dated decision or superseding amendment; history must be preserved. Documentation may now reconcile all eleven owner-input groups as explicitly dispositioned, while deferred details remain visible as future gates.
 - **Related requirements, features, modules, commits, and tests:** DEC-BBE-007–011; WREQ-CJ-002 and WREQ-WEB-001; Specifications 31, 32, 34, 36; decision registry and website requirement traceability validators. Documentation/governance decision only; no product implementation is claimed.
 - **Reversal conditions / review date:** Owner may revise this baseline at any time through an explicit subsequent instruction; privacy, security, legal, purchasing and production controls remain mandatory regardless of revision.
+
+
+## DEC-BBE-013 — Formal acceptance of BI-BUGS Documentation Phase 1 package
+
+- **Status:** ACCEPTED — DOCUMENTATION PHASE 1 PACKAGE
+- **Date:** 2026-12-27
+- **Owner / approver:** Project Owner (explicit response in the current ChatGPT conversation: “Ha”, directly answering whether the current Documentation Phase 1 package is formally accepted).
+- **Context and constraints:** The owner approval packet, conservative Release-1 baseline DEC-BBE-012, documented requirements, cross-document reconciliation and verification evidence were presented for final package acceptance. The owner explicitly accepted the package.
+- **Options considered:** (1) Leave Documentation Phase 1 pending; (2) accept the complete documented Phase 1 package with all recorded boundaries and deferred gates preserved.
+- **Evidence, assumptions, and uncertainty:** The owner's affirmative response accepts the current documented Phase 1 package as presented, including its stated boundaries, deferred detail and separate production-release gates. Repository verification evidence is recorded in M-105.
+- **Decision and rationale:** Option 2 is ACCEPTED. Documentation Phase 1 is formally ACCEPTED and CLOSED at 100% for the documentation deliverable. The accepted baseline is DEC-BBE-001–013, including DEC-BBE-012. The acceptance is limited to the documentation package and the scope/evidence recorded in the repository.
+- **Consequences, risks, and alternatives rejected:** This acceptance does not mean the website or any product feature is implemented, tested end-to-end, hosted or released. It does not authorize live personal-data collection/transmission, third-party processors, service availability claims, portfolio publication without evidence/permission, purchases, DNS changes, hosting commitments, or production deployment. All deferred requirements and security/privacy/legal/operational gates remain mandatory before their affected work or release.
+- **Related requirements, features, modules, commits, and tests:** DEC-BBE-001–012; Specifications 25, 31, 32, 34, 36; M-105 progress and verification records; `testing/test_documentation_phase1_acceptance.py`.
+- **Reversal conditions / review date:** Owner may amend the baseline through a subsequent dated decision; preserve this acceptance and its history.
+- **Next phase gate:** Requirements & Business Discovery may begin using the accepted baseline. Product coding remains prohibited until its applicable detailed requirements and architecture/security gates are approved; production release requires separate explicit approval.
