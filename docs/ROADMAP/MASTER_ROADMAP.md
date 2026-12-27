@@ -138,3 +138,5 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 **M-108 update — 2026-12-27:** Prepared a proposed enquiry privacy/data-flow design with three architecture options, a low-footprint option for owner review, and explicit legal/provider/security blockers. WREQ-DATA-001 remains PROPOSED; no personal-data processing is authorized.
 
 **M-109 update — 2026-12-27:** Added WREQ-CJ-005 with suggested requiredness and validation behavior for the six enquiry fields. Email remains optional; the other five remain unapproved until the owner explicitly decides.
+
+**M-110 update — 2026-12-27:** Added WREQ-UX-002 with a proposed low-fidelity hierarchy for the three approved areas. Separate pages vs one page with anchors and launch languages remain undecided; no new page or feature is approved.

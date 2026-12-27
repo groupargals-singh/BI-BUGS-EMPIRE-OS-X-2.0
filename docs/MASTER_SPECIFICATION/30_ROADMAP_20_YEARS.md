@@ -236,3 +236,5 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 **M-108 Phase 2 update — 2026-12-27:** WREQ-DATA-001 records a proposed privacy/data-flow architecture and three options for review. OI-05/OI-06 remain partially resolved; no processing purpose, lawful basis, notice/consent, provider or live collection is approved.
 
 **M-109 Phase 2 update — 2026-12-27:** WREQ-CJ-005 presents proposed field requiredness and validation for owner review. It does not supersede DEC-BBE-014 or authorize form implementation.
+
+**M-110 Phase 2/3 update — 2026-12-27:** WREQ-UX-002 records a proposed low-fidelity page hierarchy and responsive composition. Navigation route model, launch languages, final copy and visual tokens remain unapproved.

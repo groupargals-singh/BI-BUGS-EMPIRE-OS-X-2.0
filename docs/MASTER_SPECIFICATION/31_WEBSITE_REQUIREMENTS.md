@@ -417,11 +417,11 @@ These are proposed acceptance criteria, not evidence of implementation or test c
 Run `python scripts/validate_website_requirement_traceability.py` after changing the confirmed-fact register, detailed WREQ records, owner-input workbook or canonical decision registry.
 
 The read-only validator checks:
-- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, proposed `WREQ-CJ-005` and `WREQ-DATA-001`, and `WREQ-WEB-001`;
-- duplicate/missing twelve detailed requirement definitions;
+- confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, proposed `WREQ-CJ-005`, `WREQ-DATA-001` and `WREQ-UX-002`, and `WREQ-WEB-001`;
+- duplicate/missing thirteen detailed requirement definitions;
 - explicit owner-approved status and acceptance/dependency/lifecycle markers for the nine approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
 - DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
-- proposed-only boundaries for historical `WREQ-CJ-003`, current privacy/data-flow proposal `WREQ-DATA-001`, and requiredness/validation proposal `WREQ-CJ-005`; the owner-approved six-field-only boundary for `WREQ-CJ-004`; and high-level responsive design-only boundary for `WREQ-UX-001`;
+- proposed-only boundaries for historical `WREQ-CJ-003`, current privacy/data-flow proposal `WREQ-DATA-001`, and requiredness/validation proposal `WREQ-CJ-005`; the owner-approved six-field-only boundary for `WREQ-CJ-004`; and high-level responsive design-only boundary for `WREQ-UX-001`, plus proposed information-architecture boundary for `WREQ-UX-002`;
 - OI-01–OI-11 inventory and the current partial/open status split;
 - DEC-BBE-011 / WREQ-WEB-001 sitemap boundary; WREQ-ID-001 identity, WREQ-CNT-001 contact, WREQ-ADDR-001 address and WREQ-WORK-001 evidence/permission gates;
 - requirement references against the canonical Decision Log and Specification 25 registry.
@@ -554,3 +554,21 @@ A PASS means the current repository records are internally consistent. It does n
 - **Dependencies:** DEC-BBE-014; OI-04/OI-05/OI-06; WREQ-CJ-004; WREQ-DATA-001; Security 15; Testing 18.
 - **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 - **Explicit non-approval:** Do not treat the suggested requiredness, input type, validation rule, length limit, phone format or error wording as owner-approved.
+
+
+
+## 37. WREQ-UX-002 — Proposed Release-1 information architecture and page layout (NOT OWNER APPROVED)
+
+- **Requirement ID:** `WREQ-UX-002`
+- **Title:** Proposed navigation and low-fidelity layout for the three approved Release-1 areas.
+- **Status:** `PROPOSED — OWNER REVIEW REQUIRED`.
+- **Source:** DEC-BBE-011 approves three areas (Contact, Address, Previous Work / Work Record); DEC-BBE-012 and DEC-BBE-014 establish conservative content and high-level responsive direction. They do not decide whether the areas are separate pages or sections.
+- **Recommended layout for review:** A compact header with plain-text business identity and three navigation destinations; Contact first, supplied Address second, Previous Work / Work Record third; minimal footer. On wide screens, Contact may use a two-column composition (contact channels and enquiry form); on small screens, stack content vertically. Address remains text-only. Work Record remains empty/withheld until evidence and permissions are approved.
+- **Alternative:** One single page with three anchor-linked sections instead of separate page routes. No choice is made between these alternatives by this proposal.
+- **Explicit exclusions:** No hero marketing claim, service catalogue, service-area selector, map, fabricated portfolio cards, staff login, booking/payment, customer account, chat/WhatsApp, external widgets, analytics or advertising tracker.
+- **Visual direction:** Modern, professional and mobile-first as already accepted at high level. Use a restrained, accessible neutral presentation as a temporary design exercise only; no final brand palette, logo, font family, imagery or visual identity is approved.
+- **Language:** Do not assume Hindi-only, English-only or bilingual publication. Launch language(s), translated copy and translation review remain owner decisions.
+- **Acceptance criteria if approved:** (a) only the three approved areas are navigable; (b) navigation labels match the owner-approved copy; (c) Contact is usable on mobile and desktop; (d) Address is exact text without map/coverage inference; (e) Previous Work remains empty/withheld absent approved evidence; (f) no unapproved feature or marketing content appears; (g) keyboard, focus, labels, contrast and responsive tests pass.
+- **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014; WREQ-WEB-001, WREQ-UX-001, WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001, WREQ-WORK-001; OI-07/OI-08.
+- **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** No single-page vs multi-page choice, navigation labels, final copy, languages, palette, logo, imagery or visual tokens are approved by this proposal.

@@ -140,6 +140,16 @@ No live collection/transmission until privacy review and approval.
 **Dependencies:** OI-04; OI-05; WREQ-CJ-004; WREQ-DATA-001.
 **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 """
+        if "**Requirement ID:** `WREQ-UX-002`" not in req:
+            req += """
+## 37. Layout proposal
+**Requirement ID:** `WREQ-UX-002`
+**Status:** `PROPOSED — NOT OWNER APPROVED`
+**Proposal:** Contact, Address and Previous Work; choose separate page routes or anchor-linked sections; launch language unresolved; no map.
+**Acceptance criteria:** only three areas; responsive layout.
+**Dependencies:** OI-07; OI-08; DEC-BBE-011.
+**Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+"""
         if "**Requirement ID:** `WREQ-CJ-004`" not in req:
             req += """
 ## 29. Owner-approved enquiry fields
@@ -292,6 +302,16 @@ Do not invent logo or brand assets.
         target = target.replace("PROPOSED — NOT OWNER APPROVED", "OWNER_APPROVED", 1)
         self.paths[0].write_text(before + "## 36. Proposed requiredness" + target, encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "WREQ-CJ-005 must remain proposed"):
+            self.run_validator()
+
+    def test_layout_proposal_cannot_be_silently_approved(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        self.write(valid, WB)
+        content = self.paths[0].read_text()
+        before, target = content.split("## 37. Layout proposal", 1)
+        target = target.replace("PROPOSED — NOT OWNER APPROVED", "OWNER_APPROVED", 1)
+        self.paths[0].write_text(before + "## 37. Layout proposal" + target, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-UX-002 must remain proposed"):
             self.run_validator()
 
 

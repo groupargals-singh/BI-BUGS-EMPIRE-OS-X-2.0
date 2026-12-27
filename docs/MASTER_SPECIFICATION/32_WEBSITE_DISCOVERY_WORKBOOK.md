@@ -705,3 +705,33 @@ These requirements derive from DEC-BBE-009, -011 and -012. They do not create ne
 **Privacy gate:** This proposal does not authorize processing. WREQ-DATA-001 remains PROPOSED; no field may collect/transmit live customer data until purpose/lawful basis, notice/consent, provider/processor, retention/rights and security tests are approved.
 
 **Owner action needed to close OI-04:** Approve or change the suggested requiredness for Name, Mobile number, City/District, Pest-control problem and Message. Email is already optional. No response is assumed; all five remain unspecified until explicit approval.
+
+
+
+## 26. Release-1 low-fidelity information architecture proposal — M-110 (2026-12-27)
+
+**Status:** PROPOSAL FOR OWNER REVIEW — NOT APPROVED.
+
+### Proposed hierarchy
+
+1. Header: exact plain-text business identity; three navigation destinations only.
+2. Contact: supplied phone/email values, followed by the six-field enquiry form only after privacy/security processing gates pass.
+3. Address: exact supplied Morena head-office address; no map, coordinates or service-coverage claim.
+4. Previous Work / Work Record: genuine approved records only; otherwise empty or withheld.
+5. Minimal footer: no extra marketing claims or unsupported operating-hours promise.
+
+### Layout recommendation (not selected)
+
+- Wide viewport: compact header/navigation; Contact content can use two columns for contact channels and form.
+- Small viewport: single-column stacked layout, readable spacing and no horizontal overflow.
+- Address is text-first; Work Record does not use fabricated sample cards.
+- Navigation may use either three separate page routes or one page with three anchor-linked sections. The owner-approved sitemap names three areas but does not yet select the route model. This proposal recommends evaluating the simpler three-anchor single-page model first; owner approval is still required.
+
+### Design and content boundaries
+
+- Modern, professional, mobile-first is the approved high-level direction. Any neutral palette, typography, spacing scale or component style used in a prototype remains temporary until owner approval.
+- No logo, hero slogan, service list, map, service-area selector, reviews, testimonials, awards, guarantees, booking, payment, account, staff portal, chat, WhatsApp, external widgets, analytics or advertising trackers.
+- Launch languages are not selected. Hindi-only, English-only and bilingual are all unresolved; translated content requires review.
+- Accessibility target remains WCAG 2.2 AA, not a compliance claim; test actual rendered pages.
+
+**Owner decision still needed:** separate pages vs one page with three sections; language(s); final navigation labels/copy; any approved brand assets/palette. WREQ-UX-002 records the proposed layout without approving these choices.

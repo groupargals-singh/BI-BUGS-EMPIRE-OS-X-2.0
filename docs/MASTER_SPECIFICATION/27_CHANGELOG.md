@@ -417,3 +417,9 @@ These entries describe source-control changes only. They do not claim a released
 - Added WREQ-CJ-005 with proposed requiredness and validation guidance for the six owner-approved field concepts.
 - Added an owner-review matrix and kept all five unspecified field requiredness choices unapproved.
 - Extended traceability validation and regression tests to prevent silent approval; no form processing or implementation.
+
+## 59. Unreleased documentation — Release-1 information architecture proposal (2026-12-27, M-110)
+
+- Added WREQ-UX-002 and a low-fidelity hierarchy for Contact, Address and Previous Work.
+- Compared three-page navigation with one-page anchor sections; no route model or language selected.
+- Recorded mobile/desktop layout boundaries and prohibited unapproved pages, widgets and claims; validator guards proposal-only status.

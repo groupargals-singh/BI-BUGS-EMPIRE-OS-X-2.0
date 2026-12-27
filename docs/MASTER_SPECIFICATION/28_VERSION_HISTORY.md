@@ -474,4 +474,10 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - **Status:** DOCUMENTATION PROPOSAL — NOT A SOFTWARE RELEASE.
 - **Scope:** WREQ-CJ-005 proposes requiredness and validation defaults for owner review.
 - **Decision state:** Not owner-approved; exact field requiredness and processing remain blocked.
-- **Verification:** Full suite 102/102; strict project validators PASS; see M-109 and the exact source commit.
+
+## 59. Documentation revision — Release-1 information architecture proposal (2026-12-27, M-110)
+
+- **Status:** DOCUMENTATION PROPOSAL — NOT A SOFTWARE RELEASE.
+- **Scope:** WREQ-UX-002 describes proposed information hierarchy, responsive layout and route alternatives.
+- **Decision state:** Not owner-approved; route model, language and visual details remain open.
+- **Verification:** Full suite 103/103; strict project validators PASS; see M-110 and the exact source commit.
