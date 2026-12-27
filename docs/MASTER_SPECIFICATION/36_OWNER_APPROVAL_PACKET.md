@@ -138,3 +138,22 @@ The Project Owner explicitly accepted the complete Documentation Phase 1 package
 ## 10. Phase 2 owner-approved enquiry schema and responsive design direction — DEC-BBE-014
 
 On 2026-12-27 the owner accepted the proposed six-field enquiry inventory and high-level design direction. The canonical decision is DEC-BBE-014; the traceable requirements are WREQ-CJ-004 (Name, Mobile number, optional Email, City/District, Pest-control problem, Message) and WREQ-UX-001 (modern, professional, mobile-first responsive direction). Requiredness of the five non-email fields is not specified. The owner-only enquiry handler and sole destination remain governed by DEC-BBE-009. No live customer-data collection/transmission/storage, email integration, privacy/legal approval, or production release is authorized. Purpose/lawful basis, privacy notice/consent, secure data flow, validation, abuse/failure controls, rights handling and end-to-end tests remain mandatory gates.
+
+
+
+## 11. Release-1 atomic content and evidence acceptance matrix — M-107 (2026-12-27)
+
+The following matrix converts the already accepted DEC-BBE-009, -011 and -012 baseline into testable content boundaries. It does not create new owner decisions or claim implementation.
+
+| Requirement | Pass condition | Required retained evidence | Fail/block condition |
+|---|---|---|---|
+| WREQ-ID-001 | Exact plain-text identity only | Rendered-page text check; asset inventory | Different legal name, unapproved logo/credential/claim |
+| WREQ-CNT-001 | Exactly the supplied two phone numbers and sole company email; owner-only handling | Rendered text and link-target check; recipient/access configuration review before processing | Added recipient/number, incorrect value, unsupported hours/emergency/response promise |
+| WREQ-ADDR-001 | Exact supplied Morena head-office text only | Rendered text comparison | Invented map pin, coordinates, hours, branch or service coverage |
+| WREQ-WORK-001 | Every displayed record has owner-provided evidence and explicit publication permission; otherwise empty/withheld | Per-item evidence reference and permission record, reviewed before publication | Any fabricated/unsupported item or identifiable customer media without permission |
+| WREQ-CJ-004 | Exactly six approved field concepts; email optional; other requiredness not guessed | Form inventory and requirement trace | Extra fields, inferred requiredness, or live data processing before privacy/security gates |
+| WREQ-UX-001 | Modern/professional/mobile-first responsive structure; semantic and keyboard-accessible controls | Viewport/browser matrix, keyboard test, contrast measurements and accessibility report | Horizontal overflow, unlabeled controls, missing focus or untested contrast |
+
+**Scope guard:** Only Contact, supplied Address and Previous Work / Work Record are in Release 1. The work-record area may intentionally remain empty. No service catalogue, location selector, staff portal, booking, payment, account, WhatsApp, analytics, advertising tracker or external processor is implied.
+
+**Acceptance lifecycle:** Requirements are owner-approved definitions only. Implementation, test execution against the actual website, privacy/legal clearance, operational readiness and production release remain separate gates. Do not mark any row implemented or released based on this matrix.

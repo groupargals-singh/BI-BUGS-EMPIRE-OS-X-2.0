@@ -453,6 +453,12 @@ No software release is declared by these commits. Recheck Git history, remote ta
 ## 55. Documentation revision — Phase 2 enquiry requirements baseline (2026-12-27, M-106)
 
 - **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
-- **Scope:** DEC-BBE-014, WREQ-CJ-003 and WREQ-UX-001 record the owner-approved field inventory and responsive design direction.
+- **Scope:** DEC-BBE-014, WREQ-CJ-004 and WREQ-UX-001 record the owner-approved field inventory and responsive design direction.
 - **Implementation/deployment:** No form code, data processing, software artifact or deployment is claimed.
-- **Verification:** See M-106 and the exact source commit.
+
+## 56. Documentation revision — atomic Release-1 content requirements (2026-12-27, M-107)
+
+- **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
+- **Scope:** Added atomic content requirements WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001, with traceability and regression checks.
+- **Implementation/deployment:** No website code, customer-data processing or deployment is claimed.
+- **Verification:** Full suite 100/100; strict project validators PASS; see M-107 and the exact source commit.

@@ -30,12 +30,12 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     expected_facts = {f"WREQ-C-{n:03d}" for n in range(1, 5)}
     if set(facts) != expected_facts or len(facts) != len(set(facts)):
         errors.append("confirmed-fact IDs must be exactly WREQ-C-001 through WREQ-C-004, without duplicates")
-    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001"}
+    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001"}
     if set(defined) != expected_detailed:
         errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
 
     approved = []
-    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001"):
+    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001"):
         block = defined.get(rid, "")
         for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
             if marker not in block:
@@ -96,6 +96,26 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         if marker.lower() not in design.lower():
             errors.append(f"WREQ-UX-001 missing design boundary: {marker}")
 
+    identity = defined.get("WREQ-ID-001", "")
+    for marker in ("DEC-BBE-012", "BI-BUGS Pest Control Services Pvt Ltd", "plain text", "do not invent", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+        if marker.lower() not in identity.lower():
+            errors.append(f"WREQ-ID-001 missing identity boundary: {marker}")
+
+    contact = defined.get("WREQ-CNT-001", "")
+    for marker in ("DEC-BBE-009", "DEC-BBE-012", "7049967806", "7869120139", "bibugspest24@gmail.com", "sole authorized enquiry handler", "no response-time", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+        if marker.lower() not in contact.lower():
+            errors.append(f"WREQ-CNT-001 missing contact boundary: {marker}")
+
+    address = defined.get("WREQ-ADDR-001", "")
+    for marker in ("DEC-BBE-011", "DEC-BBE-012", "Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001", "no map pin", "not a claim of service coverage", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+        if marker.lower() not in address.lower():
+            errors.append(f"WREQ-ADDR-001 missing address boundary: {marker}")
+
+    work = defined.get("WREQ-WORK-001", "")
+    for marker in ("DEC-BBE-011", "DEC-BBE-012", "genuine completed", "owner-provided evidence", "explicit publication approval", "empty or withheld", "no sample/fabricated", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+        if marker.lower() not in work.lower():
+            errors.append(f"WREQ-WORK-001 missing portfolio evidence boundary: {marker}")
+
     log_ids = set(re.findall(r"^##\s+(DEC-BBE-\d{3})\s+—", log, re.M))
     reg_ids = set(re.findall(r"^\|\s*(DEC-BBE-\d{3})\s*\|", reg, re.M))
     if log_ids != reg_ids:
@@ -136,6 +156,8 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         "confirmed_facts": sorted(facts),
         "detailed_requirements": sorted(defined),
         "owner_approved_detailed_requirements": sorted(approved),
+        "owner_approved_requirement_count": len(approved),
+        "historical_proposal_count": 1,
         "proposed_requirement": ["WREQ-CJ-003"],
         "owner_input_groups": len(oi_ids),
         "open_owner_input_groups": 6,

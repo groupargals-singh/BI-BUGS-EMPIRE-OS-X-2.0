@@ -132,3 +132,5 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **Phase transition — 2026-12-27 (M-106):** Documentation Phase 1 is formally closed under DEC-BBE-013. Phase 2 Requirements & Business Discovery is active. Owner-approved form field inventory and high-level responsive design direction are captured as DEC-BBE-014, WREQ-CJ-004 and WREQ-UX-001. Requiredness beyond optional Email and live personal-data processing remain unresolved/gated.
+
+**M-107 update — 2026-12-27:** Converted accepted Release-1 defaults into WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. Added a content/evidence acceptance matrix and validator regression coverage. This improves requirement traceability only; product implementation and release gates remain unchanged.

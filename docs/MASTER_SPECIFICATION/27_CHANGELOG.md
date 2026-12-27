@@ -395,6 +395,13 @@ These entries describe source-control changes only. They do not claim a released
 ## 55. Unreleased documentation — Phase 2 enquiry requirements baseline (2026-12-27, M-106)
 
 - Added DEC-BBE-014 for the owner-approved six-field enquiry inventory and modern/professional/mobile-first responsive direction.
-- Added WREQ-CJ-003 and WREQ-UX-001; Email is optional and other requiredness remains unspecified.
+- Added owner-approved WREQ-CJ-004 and WREQ-UX-001; Email is optional and other requiredness remains unspecified.
 - Clarified that live customer-data processing, privacy/consent, secure delivery, storage, integrations and production release remain blocked.
 - Documentation/project-control change only; no customer-facing feature was implemented or released.
+
+## 56. Unreleased documentation — atomic Release-1 content requirements (2026-12-27, M-107)
+
+- Added WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 from accepted owner decisions.
+- Added Release-1 content/evidence acceptance matrix to Specification 36.
+- Extended requirement traceability validator and negative regression tests.
+- No scope expansion, customer-data processing or product implementation.

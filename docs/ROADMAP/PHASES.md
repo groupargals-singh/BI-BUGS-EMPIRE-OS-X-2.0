@@ -5,7 +5,7 @@
 Canonical strategy: `../MASTER_SPECIFICATION/30_ROADMAP_20_YEARS.md`; current progress: `../MASTER_SPECIFICATION/99_PROJECT_PROGRESS.md`; Documentation Phase 1 gate: `../MASTER_SPECIFICATION/DOCUMENTATION_COMPLETION_MATRIX.md`.
 
 1. **Phase A — Documentation and owner baseline:** COMPLETE — formally accepted and closed at 100% under DEC-BBE-013 on 2026-12-27.
-2. **Phase B — Requirements & Business Discovery (ACTIVE):** convert approved owner inputs into atomic, testable requirements; finish privacy/data, content/evidence, detailed design, hosting, operations and acceptance criteria. M-106 records WREQ-CJ-003 and WREQ-UX-001; unresolved gates remain visible.
+2. **Phase B — Requirements & Business Discovery (ACTIVE):** convert approved owner inputs into atomic, testable requirements; finish privacy/data, content/evidence, detailed design, hosting, operations and acceptance criteria. M-106 records WREQ-CJ-004 and WREQ-UX-001; M-107 records atomic identity/contact/address/work-record requirements WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. Privacy, detailed form validation, portfolio evidence, hosting and operations remain open gates.
 3. **Phase C — UI/UX and architecture design:** finalize the approved three-area experience, responsive/accessibility specifications, threat model and minimum architecture after requirements are stable.
 4. **Phase D — Website vertical slice:** after applicable requirements and architecture/security gates are approved, implement one end-to-end visitor-to-enquiry journey.
 5. **Phase E — Quality hardening:** regression, security, privacy, accessibility, recovery, performance and compatibility checks.

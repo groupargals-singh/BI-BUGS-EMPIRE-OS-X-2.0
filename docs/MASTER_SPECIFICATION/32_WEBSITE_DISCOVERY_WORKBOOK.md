@@ -621,3 +621,18 @@ The owner accepted the proposed six-field inventory and high-level design direct
 **Explicit exclusions:** No attachments/photos, postal address, property type, preferred date/booking, payment, customer account, WhatsApp, analytics, advertising trackers or additional fields. A new owner decision is required before adding them.
 
 **Phase-2 status:** Field inventory and high-level design direction are approved and converted into WREQ-CJ-004 and WREQ-UX-001. Processing/data-protection workflow and detailed design remain open; no product implementation is claimed.
+
+
+
+## 23. Atomic Release-1 content requirements — M-107 (2026-12-27)
+
+The accepted conservative defaults in DEC-BBE-012 have been converted into separately testable requirement records without expanding the owner's approved scope:
+
+| Requirement | Owner-approved boundary | Release-1 acceptance evidence | Explicit non-approval |
+|---|---|---|---|
+| WREQ-ID-001 | Exact plain-text identity only | Rendered text equals `BI-BUGS Pest Control Services Pvt Ltd`; no unapproved brand/credential assets | Logo, palette, tagline, claims |
+| WREQ-CNT-001 | Two supplied phone numbers and sole company email | Exact text/links; no extra recipient or promise | WhatsApp, hours, emergency SLA, alternate recipient |
+| WREQ-ADDR-001 | Supplied Morena head-office text only | Exact address rendering; no inferred coordinates or coverage | Map pin, hours, branch/service-area claim |
+| WREQ-WORK-001 | Evidence and permission gate; empty/withheld by default | Every shown item traces to owner evidence and publication permission | Fabricated examples, customer details/media without permission |
+
+These requirements derive from DEC-BBE-009, -011 and -012. They do not create new owner decisions or authorize implementation, personal-data processing, hosting, purchases or production release. The source decisions remain controlling if wording is revised later.

@@ -230,3 +230,5 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 
 
 **M-106 Phase 2 update — 2026-12-27:** Requirements & Business Discovery is active. DEC-BBE-014 / WREQ-CJ-004 / WREQ-UX-001 capture the owner-approved enquiry field inventory and modern/professional/mobile-first responsive direction. Privacy/data handling, exact requiredness/validation, secure processing, final content/evidence, detailed design, hosting and operations remain open gates. Product coding remains gated by applicable requirements and architecture/security approval.
+
+**M-107 Phase 2 update — 2026-12-27:** WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 decompose the accepted identity/contact/address/portfolio baseline into testable content gates. No new decision, product code or production authority is created.

@@ -80,6 +80,44 @@ class WebsiteRequirementTraceabilityTests(unittest.TestCase):
         self.temp.cleanup()
 
     def write(self, req, wb, log=LOG, reg=REG):
+        if "WREQ-ID-001" not in req:
+            req += """
+## 31. Identity
+**Requirement ID:** `WREQ-ID-001`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-012
+**Requirement statement:** Display BI-BUGS Pest Control Services Pvt Ltd as plain text.
+**Acceptance criteria:** exact identity; plain text; do not invent logo or claims.
+**Dependencies:** DEC-BBE-012; OI-01.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 32. Contact
+**Requirement ID:** `WREQ-CNT-001`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-009 and DEC-BBE-012
+**Requirement statement:** Display 7049967806, 7869120139 and bibugspest24@gmail.com; sole authorized enquiry handler is owner.
+**Acceptance criteria:** exact supplied values; no response-time promise.
+**Dependencies:** DEC-BBE-009; DEC-BBE-012; OI-03, OI-04, OI-06.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 33. Address
+**Requirement ID:** `WREQ-ADDR-001`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-011 and DEC-BBE-012
+**Requirement statement:** Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001.
+**Acceptance criteria:** exact supplied text; no map pin; not a claim of service coverage.
+**Dependencies:** DEC-BBE-011; DEC-BBE-012; OI-03.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 34. Work Record
+**Requirement ID:** `WREQ-WORK-001`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-011 and DEC-BBE-012
+**Requirement statement:** genuine completed work only, backed by owner-provided evidence and explicit publication approval; otherwise empty or withheld.
+**Acceptance criteria:** no sample/fabricated entries; empty or withheld when no evidence.
+**Dependencies:** DEC-BBE-011; DEC-BBE-012; OI-07.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+"""
         if "WREQ-CJ-004" not in req:
             req += """
 ## 29. Owner-approved enquiry fields
@@ -185,6 +223,36 @@ Do not invent logo or brand assets.
                    requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement(), altered)
         with self.assertRaisesRegex(ValueError, "OI-05 must remain open"):
             self.run_validator()
+
+    def test_public_contact_requirement_is_exact_and_owner_only(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        self.write(valid, WB)
+        self.assertEqual(self.run_validator()["status"], "PASS")
+        self.paths[0].write_text(self.paths[0].read_text().replace("7049967806", "9999999999"), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-CNT-001 missing contact boundary"):
+            self.run_validator()
+
+    def test_address_requirement_rejects_inferred_map_or_coverage(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        self.write(valid, WB)
+        self.paths[0].write_text(self.paths[0].read_text().replace("no map pin", "map pin is approved"), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-ADDR-001 missing address boundary"):
+            self.run_validator()
+
+    def test_work_record_requires_evidence_and_empty_state(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        self.write(valid, WB)
+        self.paths[0].write_text(self.paths[0].read_text().replace("owner-provided evidence", "unverified example"), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-WORK-001 missing portfolio evidence boundary"):
+            self.run_validator()
+
+    def test_identity_must_not_gain_unapproved_brand_claims(self):
+        valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
+        self.write(valid, WB)
+        self.paths[0].write_text(self.paths[0].read_text().replace("do not invent", "approved logo"), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "WREQ-ID-001 missing identity boundary"):
+            self.run_validator()
+
 
 if __name__ == "__main__":
     unittest.main()

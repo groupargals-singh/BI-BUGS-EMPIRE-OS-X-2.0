@@ -233,7 +233,7 @@ No new business requirements are created from unknown workbook fields. When an o
 
 `RECEIVED` is not `OWNER_APPROVED`; `OWNER_APPROVED` is not `IMPLEMENTED`; implementation is not `TESTED`; test pass is not release or production verification. Do not skip lifecycle states. Keep a requirement in the workbook until its evidence and approval are traceable here.
 
-**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 and high-level responsive design direction WREQ-UX-001 (DEC-BBE-014); and the three-area sitemap WREQ-WEB-001 (DEC-BBE-011). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, detailed validation/requiredness, exact copy, portfolio evidence/permissions, service-specific public content and production operation remain gated.
+**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 and high-level responsive design direction WREQ-UX-001 (DEC-BBE-014); three-area sitemap WREQ-WEB-001 (DEC-BBE-011); and atomic Release-1 content/evidence boundaries WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 (DEC-BBE-009, -011 and -012). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, detailed validation/requiredness, exact copy, portfolio evidence/permissions, service-specific public content and production operation remain gated.
 
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
@@ -418,12 +418,12 @@ Run `python scripts/validate_website_requirement_traceability.py` after changing
 
 The read-only validator checks:
 - confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, and `WREQ-WEB-001`;
-- duplicate/missing detailed requirement definitions;
-- explicit owner-approved status and acceptance/dependency/lifecycle markers for the five approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
+- duplicate/missing ten detailed requirement definitions;
+- explicit owner-approved status and acceptance/dependency/lifecycle markers for the nine approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
 - DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
 - the proposed-only boundary for historical `WREQ-CJ-003`, the owner-approved six-field-only boundary for `WREQ-CJ-004`, and high-level responsive design-only boundary for `WREQ-UX-001`;
 - OI-01–OI-11 inventory and the current partial/open status split;
-- DEC-BBE-011 / WREQ-WEB-001 sitemap boundary, evidence-backed work-record rule and supplied-address-only scope;
+- DEC-BBE-011 / WREQ-WEB-001 sitemap boundary; WREQ-ID-001 identity, WREQ-CNT-001 contact, WREQ-ADDR-001 address and WREQ-WORK-001 evidence/permission gates;
 - requirement references against the canonical Decision Log and Specification 25 registry.
 
 A PASS means the current repository records are internally consistent. It does not verify the truth of business facts, grant approval, close owner inputs, populate feature/module/API/database registries, or demonstrate product implementation. The validator intentionally does not create `WREQ-*` entries from unapproved proposals.
@@ -470,3 +470,47 @@ A PASS means the current repository records are internally consistent. It does n
 - **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014; UI/UX, accessibility, browser and release testing.
 - **Lifecycle:** `OWNER_APPROVED` — visual direction only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 - **Explicit non-approval:** No logo, brand palette, font, language set, final copy, imagery or WCAG conformance is approved by this high-level direction.
+
+## 31. WREQ-ID-001 — Approved plain-text public identity
+- **Requirement ID:** `WREQ-ID-001`
+- **Title:** Display only the owner-approved business identity as plain text in Release 1.
+- **Source / approval:** DEC-BBE-012, item 1; owner-accepted Release-1 default baseline, 2026-12-27.
+- **Approval:** `OWNER_APPROVED` for the plain-text identity boundary only.
+- **Requirement statement:** Where the business identity is displayed in Release 1, use exactly `BI-BUGS Pest Control Services Pvt Ltd` as plain text. Do not invent or imply a logo, certification, badge, guarantee, statistic, award or other brand credential.
+- **Acceptance criteria:** (a) displayed identity text matches exactly; (b) no unapproved logo, certification, badge, guarantee, statistic or credential is rendered; (c) identity text is not altered into a different legal name; (d) any later supplied brand asset requires separate owner approval and evidence.
+- **Dependencies:** DEC-BBE-001, DEC-BBE-012; OI-01; content review and release gate.
+- **Lifecycle:** `OWNER_APPROVED` — content boundary only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** No logo, palette, font, tagline, marketing claim or alternate legal/display name is approved.
+
+## 32. WREQ-CNT-001 — Exact owner-supplied public contact channels
+- **Requirement ID:** `WREQ-CNT-001`
+- **Title:** Display only the two owner-supplied phone numbers and official company email.
+- **Source / approval:** DEC-BBE-012, items 3 and 6; DEC-BBE-009; owner-accepted Release-1 default baseline, 2026-12-27.
+- **Approval:** `OWNER_APPROVED` for these public contact values and sole enquiry destination only.
+- **Requirement statement:** Release 1 Contact shall display phone numbers `7049967806` and `7869120139`, and email `bibugspest24@gmail.com`. The email is the sole designated enquiry destination and the project owner is the sole authorized enquiry handler.
+- **Acceptance criteria:** (a) both phone values appear exactly as supplied; (b) the email appears exactly as supplied; (c) no additional number, recipient, staff account or personal email is introduced; (d) phone/email links, if implemented, resolve only to the corresponding supplied values; (e) no response-time, 24/7, emergency or availability promise is added; (f) no WhatsApp, messaging integration, tracking or third-party forwarding is implied.
+- **Dependencies:** DEC-BBE-009, DEC-BBE-012; OI-03, OI-04, OI-06; privacy/security and release gates for any form processing.
+- **Lifecycle:** `OWNER_APPROVED` — contact-content boundary only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** This requirement does not approve opening hours, emergency response, callback commitments, messaging integration or live form delivery.
+
+## 33. WREQ-ADDR-001 — Exact supplied Morena head-office address
+- **Requirement ID:** `WREQ-ADDR-001`
+- **Title:** Display only the owner-supplied head-office address text.
+- **Source / approval:** DEC-BBE-011 and DEC-BBE-012, item 4; owner-supplied address dated 2026-11-23.
+- **Approval:** `OWNER_APPROVED` for the supplied address text only.
+- **Requirement statement:** Release 1 Address shall display: `Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001`.
+- **Acceptance criteria:** (a) the displayed address matches the supplied wording; (b) no street number, coordinates, map pin, geocoded marker, opening hours, branch or service coverage is inferred; (c) no map/navigation link is added unless the owner supplies or confirms exact location data; (d) address is identified as the head-office address, not a claim of service coverage.
+- **Dependencies:** DEC-BBE-011, DEC-BBE-012; OI-03; public-content and release review.
+- **Lifecycle:** `OWNER_APPROVED` — address-content boundary only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** No map pin, precise coordinates, opening hours, branch network or service-area claim is approved.
+
+## 34. WREQ-WORK-001 — Evidence-gated Previous Work / Work Record
+- **Requirement ID:** `WREQ-WORK-001`
+- **Title:** Keep Previous Work empty or withheld until genuine records and publication permissions are approved.
+- **Source / approval:** DEC-BBE-011 and DEC-BBE-012, item 7; owner-accepted Release-1 default baseline, 2026-12-27.
+- **Approval:** `OWNER_APPROVED` for the evidence-and-permission publication gate and empty/withheld default.
+- **Requirement statement:** The Previous Work / Work Record area may show only genuine completed BI-BUGS jobs supported by owner-provided evidence and explicit publication approval. Until such records are approved, the area shall remain empty or be withheld; no sample/fabricated portfolio content is allowed.
+- **Acceptance criteria:** (a) every displayed record has a traceable owner-provided source; (b) job identity/details/date/location/outcome are not invented; (c) identifiable customer details and media are published only with documented permission; (d) unsupported testimonial, rating, result, metric or image is absent; (e) when no approved record exists, an empty/withheld state is used without placeholder examples that could be mistaken for real jobs.
+- **Dependencies:** DEC-BBE-011, DEC-BBE-012; OI-07; evidence custody, rights/privacy review and release approval.
+- **Lifecycle:** `OWNER_APPROVED` — publication gate only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Explicit non-approval:** No customer, project, photo, result, testimonial or case study is currently authorized for publication by this requirement.
