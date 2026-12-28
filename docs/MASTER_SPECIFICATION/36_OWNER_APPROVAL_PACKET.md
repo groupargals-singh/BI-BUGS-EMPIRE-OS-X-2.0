@@ -223,3 +223,12 @@ Specification 32 Section 31 provides proposed field limits and validation behavi
 **Privacy boundary:** A candidate enquiry-response purpose statement is provided for review only. It is not a legal basis or approved privacy notice. Qualified review must determine applicable law, lawful basis, notice/consent requirements, provider/processor and data region, rights route, retention/backup behavior and incident process. DEC-BBE-010's long-term retention preference remains subject to law, rights, minimization and security. No live customer-data processing is authorized.
 
 **Owner decisions not inferred:** exact field limits and phone formats; final error wording/languages; provider/processor/data region; final privacy notice and legal basis; mailbox MFA/recovery; abuse thresholds; retention/rights procedure; operational failure handling. No external CAPTCHA, OTP, SMS, WhatsApp, tracking, analytics, attachments or extra fields are added. No form implementation or production release is approved.
+## 19. Phase 2 exit-gate review — M-117 (2026-12-28)
+
+**Outcome: NOT READY FOR PHASE 2 CLOSURE.** Specification 32 Section 32 maps all OI-01–OI-11 to current approved scope, deferred items and objective closure evidence. The owner-approved conservative Release-1 defaults are retained; they do not constitute privacy/legal processing approval, provider selection, final copy/language choice, hosting purchase or production authorization.
+
+**Owner decisions still needed:** (1) choose launch language and final copy/layout direction; (2) approve or revise M-116 proposed validation limits and phone handling; (3) choose an allowed secure enquiry delivery/provider and data-region approach after privacy review; (4) confirm domain/hosting/budget and operational responsibilities; (5) approve M-115 acceptance matrix. Portfolio evidence and permissions are required only if Previous Work entries are to be published; an empty/withheld state remains acceptable.
+
+**Qualified review/evidence required:** privacy purpose/lawful basis, notice, rights handling and data-flow review; mailbox/provider security; end-to-end delivery, failure/recovery and abuse tests. These cannot be truthfully closed by drafting alone. No live customer data processing is authorized.
+
+**Exit distinction:** Phase 2 completion means Release-1 requirements and their exclusions are sufficiently approved and testable. It does not mean the product is coded, hosted, legally certified or production released. See Specification 32 Section 32 for the full OI-01–OI-11 disposition table.\n

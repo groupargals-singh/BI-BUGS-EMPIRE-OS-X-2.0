@@ -462,3 +462,10 @@ These entries describe source-control changes only. They do not claim a released
 - Added proposed field-level limits and validation/interaction rules consistent with DEC-BBE-015 requiredness.
 - Added privacy notice review checklist, provider/mailbox/security evidence and delivery-state boundaries.
 - Added synthetic-only future tests; all numeric values and processing decisions remain unapproved.
+
+## 66. Phase 2 exit-gate reconciliation — M-117 (2026-12-28)
+
+- Added an evidence-based OI-01–OI-11 Phase 2 exit register in Specification 32 Section 32.
+- Added owner action summary in Specification 36 Section 19 and regression-control checklist in Testing Specification 18 Section 89.10.
+- Reconciled Phase roadmap and cross-document audit.
+- Outcome: Phase 2 remains active and is not ready for closure; owner and qualified-review gates are explicit. No product coding, live data processing, provider selection, purchase, DNS change or production release authorized.\n
