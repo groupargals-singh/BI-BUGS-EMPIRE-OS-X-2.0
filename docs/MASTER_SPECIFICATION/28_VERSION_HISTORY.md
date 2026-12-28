@@ -577,3 +577,7 @@ Added a detailed email-delivery state machine and retry/failure-recovery proposa
 
 
 **M-130 — 2026-12-28:** Phase 2 requirements baseline expanded with the M-130 validation contract, 20 synthetic cases and corrected downstream-gate classification. Ready for final owner acceptance; not yet formally closed. No product implementation, legal conclusion, provider selection or production authorization is claimed.
+
+## M-131 — Phase 2 requirements baseline owner acceptance (2026-12-28)
+
+Recorded DEC-BBE-018 and formally closed Phase 2 at 100%. This is a requirements/discovery milestone, not an application software release, deployment or production version.

@@ -307,3 +307,15 @@ The complete Phase 2 requirements baseline is consolidated in Specification 31 S
 **What this acceptance means:** the business/requirements discovery baseline is accepted as the basis for Phase 3 design and subsequent architecture work. It does not approve exact final public copy, legal/privacy wording, any provider/processor, data region, mailbox/DNS configuration, physical database, live personal-data processing, customer import, geolocation activation, hosting purchase, Admin credentials or production deployment. Each remains a separate downstream approval gate.
 
 **Formal phase closure:** the owner must explicitly accept the complete Phase 2 requirements baseline. This is distinct from DEC-BBE-013, which closed Documentation Phase 1, and does not replace later implementation or production approvals.
+
+## 32. DEC-BBE-018 — Owner acceptance of the complete Phase 2 baseline (2026-12-28)
+
+**Owner response:** “Ha complete Karo”, in direct response to the M-130 acceptance question.
+
+**Accepted baseline:** The complete M-130 requirements baseline, as documented in Specifications 31 Sections 43–44 and 37 Section 7, is accepted as the authoritative basis for Phase 3 UI/UX design and later gated work.
+
+**Phase outcome:** Phase 2 Requirements & Business Discovery is 100% COMPLETE and CLOSED under DEC-BBE-018 / M-131.
+
+**Scope of acceptance:** This closes requirements/discovery only. Phase 3 still needs design and editorial decisions, including final bilingual copy, visual system, navigation/language-control behavior, responsive interaction details and accessibility evidence.
+
+**Explicit exclusions:** No live personal-data collection, transmission or storage; no customer-data import; no geolocation activation; no map/email/provider selection; no Admin credentials or authentication deployment; no physical database; no hosting purchase, DNS changes, production deployment or public launch is authorized by this decision. Applicable privacy/legal, security, data-source/licensing, provider, operational and production gates remain mandatory.

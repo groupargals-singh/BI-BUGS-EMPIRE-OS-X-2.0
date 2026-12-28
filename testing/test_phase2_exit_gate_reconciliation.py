@@ -16,9 +16,10 @@ class Phase2ExitGateReconciliationTests(unittest.TestCase):
         for group in range(1, 12):
             self.assertIn(f"OI-{group:02d}", self.section)
 
-    def test_phase_two_is_not_falsely_closed(self):
-        self.assertIn("READY FOR OWNER ACCEPTANCE", self.section)
-        self.assertIn("PHASE 2 — REQUIREMENTS & BUSINESS DISCOVERY (READY FOR OWNER ACCEPTANCE)", PROGRESS)
+    def test_phase_two_is_formally_closed_after_owner_acceptance(self):
+        self.assertIn("Historical M-117 outcome — superseded by M-130", self.section)
+        self.assertIn("PHASE 3 — UI/UX & PRODUCT DESIGN (ACTIVE; PHASE 2 CLOSED AT 100%", PROGRESS)
+        self.assertIn("Phase 2 Requirements & Business Discovery 100% (CLOSED)", PROGRESS)
 
     def test_privacy_and_live_data_gates_remain(self):
         for phrase in ("qualified privacy/legal review", "No live customer data may be collected or transmitted"):

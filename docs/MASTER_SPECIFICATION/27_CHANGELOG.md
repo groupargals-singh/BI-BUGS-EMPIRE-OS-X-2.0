@@ -546,3 +546,10 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 
 
 **M-130 — 2026-12-28:** Added a deterministic Release-1 field validation contract, 20 synthetic boundary/negative cases, bilingual accessible error-state requirements, and a requirements-discovery vs downstream release-gate map. Corrected Specification 37 so provider procurement, qualified legal review, mailbox configuration, physical database, runtime security and production drills remain mandatory downstream gates but do not falsely hold Phase 2 discovery open once specified. Formal Phase 2 closure remains subject to explicit owner acceptance; no processing or provider approval is inferred.
+
+## M-131 — Record owner acceptance and close Phase 2 (2026-12-28)
+
+- Recorded DEC-BBE-018 in the canonical decision log and decision registry.
+- Recorded the owner's explicit acceptance of the M-130 requirements baseline in the Owner Approval Packet and cross-document traceability audit.
+- Marked Phase 2 Requirements & Business Discovery 100% COMPLETE / CLOSED and transitioned the active workstream to Phase 3 UI/UX and Product Design.
+- Preserved all downstream privacy/legal, provider, source/licensing, runtime-security, data, operations and production approval gates; no live processing or release authority inferred.

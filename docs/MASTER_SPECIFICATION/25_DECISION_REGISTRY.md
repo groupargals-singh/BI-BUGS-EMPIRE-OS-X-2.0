@@ -159,7 +159,7 @@ This document does not claim that a decision-registry service or automated appro
 
 Seventeen owner decisions are recorded in the canonical decision log. DEC-BBE-004 is a partial-input decision; DEC-BBE-006 approves address text only; DEC-BBE-007 approves form presence only; DEC-BBE-008 excludes fertilizer/khad-bhandar premises and stock from the service catalogue. These limits are part of each decision and must not be broadened by implementation or summaries. This is a bounded repository inventory, not a claim that no verbal or external business decisions exist. Any additional owner decision must be captured in the canonical log with the complete schema before it is treated as binding.
 
-**Review result:** Schema and all seventeen canonical decision-log entries are reconciled. Read-only registry validation is recorded in M-106. DEC-BBE-013 accepts the Documentation Phase 1 package; DEC-BBE-014 approves the field inventory and design direction; DEC-BBE-015 approves requiredness only; DEC-BBE-016 approves bilingual Hindi/English Release-1 language scope only. Neither authorizes live processing or production release.
+**Review result:** Schema and all eighteen canonical decision-log entries are reconciled. Read-only registry validation is recorded in M-106. DEC-BBE-013 accepts the Documentation Phase 1 package; DEC-BBE-014 approves the field inventory and design direction; DEC-BBE-015 approves requiredness only; DEC-BBE-016 approves bilingual Hindi/English Release-1 language scope only. Neither authorizes live processing or production release.
 
 
 **M-104 decision update:** DEC-BBE-012 records the owner acceptance of the eleven conservative Release-1 defaults and the explicit deferral boundaries. This is a disposition record, not implementation, legal approval, live enquiry-processing authorization or production release.
@@ -167,3 +167,7 @@ Seventeen owner decisions are recorded in the canonical decision log. DEC-BBE-00
 **M-105 decision update:** DEC-BBE-013 records the owner's explicit acceptance of the Documentation Phase 1 package. The acceptance closes the documentation deliverable only; implementation and production-release gates remain separate.
 
 **M-106 historical update:** At that milestone, DEC-BBE-014 recorded the six field concepts (Email optional; other requiredness still awaiting a decision) and responsive design direction. DEC-BBE-015 subsequently approves requiredness. Personal-data processing, privacy wording, secure delivery and production release remain blocked pending separate review and verification.
+
+| DEC-BBE-018 | Formal acceptance and closure of Phase 2 requirements baseline | ACCEPTED — PHASE 2 CLOSED | ../DECISIONS/DECISION_LOG.md; Specification 36 Section 32; M-131 | Accepts M-130 as basis for Phase 3 and closes requirements discovery; does not approve live processing, providers, purchases, hosting/DNS or production release |
+
+**M-131 decision update:** DEC-BBE-018 records the owner's explicit acceptance of the complete M-130 requirements baseline. The canonical inventory now contains eighteen owner decisions, DEC-BBE-001–018. Phase 2 is formally CLOSED at 100%; all downstream legal/privacy, provider, source/licensing, runtime-security, hosting and production gates remain in force.

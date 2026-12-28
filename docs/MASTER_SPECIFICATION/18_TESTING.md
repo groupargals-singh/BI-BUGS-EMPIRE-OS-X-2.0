@@ -1251,3 +1251,8 @@ Documentation/project-control regression must verify that Specification 37 conta
 ## 89.23 M-130 Phase 2 completion-baseline regression
 
 Verify Specification 31 Section 43 contains all 20 unique N-01–N-20 synthetic cases, preserves DEC-BBE-017 Name/mobile/Email/Message rules, retains DEC-BBE-015 requiredness, and does not promote the proposed Email 254-character limit, 16 KiB request limit or 5-per-10-minute abuse threshold to owner-approved production policy. Confirm conditional “Other detail” remains disabled absent approval. Verify Specification 31 Section 44 and Specification 37 Section 7 separate Phase 2 discovery outputs from later legal/provider/integration/runtime/production gates. Owner acceptance remains required for formal Phase 2 closure. No live customer data, provider, geolocation, mailbox, production endpoint or credentials may be used.
+
+
+## 89.24 M-131 owner acceptance and Phase 2 closure regression
+
+Verify DEC-BBE-018 is a complete canonical decision-log record and matching registry row; the owner's explicit acceptance of M-130 is traceable in Specification 36 Section 32; Specification 34 and both roadmaps record the Phase 2 to Phase 3 transition; and the current progress snapshot marks Phase 2 100% CLOSED with Phase 3 active. Preserve the acceptance boundary: no live personal-data collection/transmission/storage, customer import, geolocation activation, provider procurement, credentials, purchases, hosting/DNS changes or production release are authorized. Run the complete repository test suite and all ten project validators. These are documentation/project-control checks only, not product runtime or production evidence.
