@@ -272,3 +272,5 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 **M-126 Phase 2/3 update — 2026-12-28:** Recommended bilingual copy and a three-section Contact/Address/Previous Work layout are ready for review. Exact wording, one-page layout and language-control behavior remain unapproved.
 
 **M-127 Phase 5 foundation update — 2026-12-28:** Added a proposed owner-only Customer/Enquiry logical model and data registry identifiers. Phase 5 remains design-only; no physical database or migrations are implemented.
+
+**M-128 Phase 2/4 update — 2026-12-28:** Documented enquiry delivery semantics, idempotency, unknown-outcome handling and provider/mailbox security gates. Implementation remains blocked.

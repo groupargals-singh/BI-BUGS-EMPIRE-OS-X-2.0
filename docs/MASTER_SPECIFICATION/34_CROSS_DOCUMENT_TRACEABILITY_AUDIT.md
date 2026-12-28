@@ -600,3 +600,7 @@ DEC-BBE-016 controls the Hindi/English language scope. Specification 32 Section 
 ## 50. M-127 — Owner-only Customer/Enquiry data model traceability
 
 WREQ-ADM-001 and WREQ-SEC-001 map to Specification 09 Section 89 and proposed DATA-0001–DATA-0012 in Specification 23 Section 20. The model separates Enquiry and Customer, requires owner-confirmed linking, owner-only bounded lookup and minimal audit metadata, and preserves WREQ-DATA-001 privacy/source/provider gates. The registry's verified physical database inventory remains empty. Testing Specification 18 Section 89.20 checks proposal boundaries only.
+
+## 51. M-128 — Enquiry delivery state and recovery traceability
+
+WREQ-DATA-001 maps to Security Specification 15 Section 92 and Testing Specification 18 Section 89.21. Delivery states distinguish provider acceptance from recipient infrastructure delivery and owner reading; ambiguous outcomes cannot be blindly retried; PII deduplication, silent discard, durable queues and browser persistence are excluded absent further approval. Provider/processor, privacy, mailbox, sender-domain, retention and end-to-end evidence gates remain open.

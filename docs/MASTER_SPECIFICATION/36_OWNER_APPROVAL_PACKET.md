@@ -287,3 +287,7 @@ The official LGD Ward report is interactive and CAPTCHA-protected. An NAPIX Ward
 ## 28. M-127 — Customer database conceptual model review boundary
 
 Specification 09 Section 89 and Database Registry Section 20 propose DATA-0001–DATA-0012 as logical entities only. Enquiry and Customer are separate; no automatic conversion, import or fuzzy merge is allowed. Customer lookup is owner-only, server-side and bounded. Search-index leakage, encryption/key management, customer source/lawful basis, provider/data region, MFA/recovery, retention and backup/RPO/RTO remain open. The actual application database inventory remains empty; no schema, migration or live record store has been created.
+
+## 29. M-128 — Enquiry delivery and recovery proposal review
+
+Security Specification 15 Section 92 proposes truthful delivery states, idempotency and retry boundaries, provider/mailbox failure recovery and minimal metadata. No provider, data region, delivery API, idempotency guarantee, bounce-event contract or mailbox configuration is selected. Provider acceptance is not owner receipt. Ambiguous outcomes must not be blindly retried. No live personal-data collection/transmission, durable queue, DNS change or production activation is authorized. The owner-supplied phone numbers remain the safe public fallback.

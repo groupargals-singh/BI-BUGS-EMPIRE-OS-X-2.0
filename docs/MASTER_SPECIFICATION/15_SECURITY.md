@@ -1490,3 +1490,81 @@ All tests use synthetic fixtures and isolated environments. Positive tests must 
 7. **Activation gate:** explicit owner approval before any live personal-data processing or production activation.
 
 No database vendor, map/geocoding vendor, cloud region, authentication library, MFA method, password-reset channel, customer schema, retention period or lawful basis is selected here. No live location request, customer import, real enquiry storage, Admin Panel, email delivery or production feature is implemented or authorized.
+
+## 92. M-128 — Enquiry delivery state machine, email boundary and failure recovery proposal (2026-12-28)
+
+**Status:** DETAILED DESIGN PROPOSAL — NOT OWNER-APPROVED FOR PROCESSING; NO EMAIL PROVIDER SELECTED; NO LIVE FORM, ENDPOINT OR MAIL INTEGRATION IMPLEMENTED.
+
+### 92.1 Scope and fixed boundaries
+
+This proposal applies only to the six enquiry field concepts and their DEC-BBE-015 requiredness, to the sole company destination bibugspest24@gmail.com, and to the owner-only handling rule under DEC-BBE-009. It does not authorize a new recipient, staff account, CRM, marketing, analytics, auto-response, SMS/OTP, WhatsApp, attachments, payment, customer account or public Admin Panel route. The owner-only Admin Panel direction under DEC-BBE-017 remains a separate capability; this delivery proposal does not replace its authentication and customer-record gates.
+
+Candidate Option A (first-party HTTPS endpoint to an owner-approved mail provider without an application database) remains the lowest-footprint option to evaluate, not a selected architecture. A provider still processes enquiry personal data. Option B (database plus owner-only interface) and Option C (external form processor) remain unselected. No provider, processor terms, data region, transport/API, service identity, mailbox configuration or contract is selected here.
+
+### 92.2 Trust-boundary sequence
+
+1. Visitor browser collects only the owner-approved enquiry fields after all activation gates pass.
+2. First-party HTTPS endpoint accepts a bounded request and applies server-side allowlist, requiredness, validation, content-type and abuse controls.
+3. Application creates a non-PII correlation/submission identifier and a stable idempotency key for this one deliberate submission attempt.
+4. Endpoint submits the message to the approved provider using server-side credentials held outside source control and frontend code.
+5. Provider response is classified as definitive accepted, definitive rejected, or unknown/indeterminate.
+6. Provider's delivery event, where available and contractually understood, may establish a provider-defined delivery state to the recipient mail system. It does not prove that the owner read or even saw the message in the inbox.
+7. The owner accesses the sole designated mailbox using independently reviewed owner-only account security. The mailbox is the operational handling surface unless a separately approved Admin Panel workflow explicitly provides another route.
+
+No personal-data payload may be copied to browser storage, URLs, analytics, ordinary logs, traces, test fixtures or Git. Correlation IDs and provider message IDs must not encode personal data.
+
+### 92.3 Delivery state machine and truthful user messaging
+
+| Internal state | Meaning | Permitted user-facing interpretation |
+|---|---|---|
+| VALIDATION_REJECTED | Request failed server-side validation or abuse control | Explain fields or temporary access issue; do not claim submission |
+| NOT_SENT | Provider call was not initiated | Submission was not sent; provide safe retry/call alternative |
+| PROVIDER_ACCEPTED | Provider durably accepted the message for processing and returned a reference | "Your enquiry was accepted for delivery" — not "received/read by owner" |
+| PROVIDER_REJECTED | Provider definitively rejected the request | Submission was not accepted; show retry-later/contact alternative |
+| DELIVERY_UNKNOWN | Timeout, connection loss or ambiguous response means outcome cannot be established | "We could not confirm submission. Please contact us by phone; avoid repeatedly resubmitting." Do not claim success or definite failure |
+| PROVIDER_DELIVERED | Provider's documented event confirms delivery to recipient mail infrastructure | Internal delivery evidence only; never claim owner has read it |
+| BOUNCED_OR_FAILED | Provider reports definitive later delivery failure | Internal failure state; owner alert/recovery must be defined and tested before activation |
+
+Do not use a generic green success state for an unknown result. A successful provider API/SMTP acceptance is not proof of inbox receipt, owner visibility or response. Never promise a response time. Final bilingual UI wording is still subject to editorial approval.
+
+### 92.4 Idempotency, retries and duplicate protection
+
+- Generate a cryptographically unpredictable idempotency token per deliberate form submission; bind it to a short-lived, non-PII request context and never place it in a URL or expose provider credentials.
+- Reuse the same key only when retrying the same logical submission. A new user submission gets a new key.
+- Prefer a provider API with documented idempotency semantics and queryable message/reference status. Do not assume SMTP provides idempotency.
+- For a definitive transient rejection, retry only within provider-documented bounds and only when the same key is guaranteed not to create a duplicate. Retry timing/count must follow the selected provider's documented limits; do not invent numbers.
+- For DELIVERY_UNKNOWN, do not automatically retry unless provider idempotency or status reconciliation proves the retry safe. If safety cannot be proven, stop automatic retry and provide the phone fallback.
+- Never deduplicate different submissions by matching name, phone, email or message content. Do not silently discard an enquiry as a duplicate.
+- Without a durable idempotency/status mechanism, Option A cannot claim exactly-once delivery. Document at-least-once/unknown behavior and obtain owner acceptance of the residual duplicate/loss risk before activation.
+
+### 92.5 Failure, outage and recovery handling
+
+| Failure point | Required behavior | Evidence before activation |
+|---|---|---|
+| Client offline / request not sent | Preserve entered values only in the active page memory; do not persist them to browser storage; explain no request was confirmed | Browser offline test |
+| Invalid/oversized request | Reject before provider call; return safe field-level or generic error without echoing PII | Synthetic negative schema/size tests |
+| Rate limit / abuse block | Reject safely; avoid exposing internal thresholds or account details | Burst and bypass tests |
+| Provider definitive rejection | Do not show accepted; record minimal non-PII failure metadata where approved | Provider rejection simulation |
+| Provider timeout / connection loss | Mark outcome unknown; no blind retry; reconcile by idempotency key/provider reference if supported | Ambiguous timeout test |
+| Provider outage | Keep form unavailable or show honest temporary failure; no local PII queue unless separately approved | Outage and recovery exercise |
+| Provider accepted but delayed/bounced | Do not claim owner receipt; monitor provider status only if supported; define owner alert/recovery path | Synthetic delivery event and bounce test |
+| Mailbox unavailable / compromised | Suspend intake if owner cannot securely receive enquiries; follow incident process; do not redirect to an unapproved recipient | Mailbox access and suspension drill |
+| Deployment/configuration failure | Fail closed; no debug payloads or credentials in public errors; rollback to known safe state | Configuration/rollback test |
+
+The fallback must always include the owner-supplied phone channels (7049967806 and 7869120139) without inventing a service-hour or response promise. A public error must not disclose provider credentials, internal topology or customer data.
+
+### 92.6 Minimal metadata and observability
+
+Only after privacy review, consider recording: non-PII correlation ID, provider message/reference ID, state, timestamps, bounded error category/code, retry count and deployment version. Do not record name, mobile, email, locality, pest-problem text, message body, raw request, full provider payload, session token or secret in ordinary logs/traces. Provider IDs and diagnostic metadata must be access-controlled and reviewed for whether they can be linked back to personal data.
+
+No durable application queue, outbox, dead-letter queue or replay store is included in Option A. Such a queue would persist enquiry content and create additional data-retention, encryption, access, deletion and backup obligations; it requires a separately approved database-backed design and cannot be silently added as a reliability workaround.
+
+### 92.7 Provider and mailbox review checklist
+
+Before provider selection, compare documented API/SMTP behavior, idempotency, message-status lookup, delivery/bounce events, data region and transfers, subprocessors, retention and backups, encryption, access controls, MFA/recovery, incident notification, export/deletion support, rate limits, availability and contractual terms. Review sender-domain authentication and anti-spoofing configuration (SPF, DKIM, DMARC) as applicable to the actual domain/provider; do not claim these records exist or are configured until DNS evidence is checked. Verify that the sole recipient mailbox is controlled by the owner, has MFA/recovery reviewed, no unapproved forwarding/delegation, and secure sessions/devices.
+
+### 92.8 Activation gates and non-approval
+
+All of the following remain mandatory: owner-approved purpose and final data flow; qualified privacy/legal assessment and approved notice/consent as applicable; named provider/processor, data-region and subprocessor review; owner mailbox access/MFA/recovery review; final request limits and abuse thresholds; idempotency and unknown-outcome semantics demonstrated; provider-to-mailbox receipt and bounce/failure tests; incident, rights, retention and recovery procedures; accessibility and bilingual UI review; secret and log-redaction scans; explicit owner approval of the final processing design; and separate production-release authorization.
+
+Until these gates pass, no personal data may be collected or transmitted. This design does not authorize implementation, provider purchase, DNS changes, email delivery, live form activation or a claim of legal/security compliance.

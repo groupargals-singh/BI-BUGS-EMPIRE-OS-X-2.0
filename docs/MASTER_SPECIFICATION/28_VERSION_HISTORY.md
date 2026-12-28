@@ -567,3 +567,7 @@ Added reconciled bilingual Release-1 copy and a three-section layout proposal. L
 ## 76. M-127 — Customer/Enquiry data model proposal (2026-12-28)
 
 Added the BI-BUGS-specific logical data model and proposed registry identifiers. Physical schema, migrations and live data processing remain blocked by privacy, source, provider and security decisions.
+
+## 77. M-128 — Enquiry delivery and recovery proposal (2026-12-28)
+
+Added a detailed email-delivery state machine and retry/failure-recovery proposal. No provider selection, live email integration or real-data processing is authorized.

@@ -653,3 +653,7 @@ A PASS means the current repository records are internally consistent. It does n
 - **Acceptance criteria:** Each required control maps to a threat and test; negative authorization, session, injection, abuse, secret and recovery tests pass before release; residual risks are reviewed; no security certification claim is made without evidence.
 - **Dependencies:** DEC-BBE-017; Security 15; Testing 18; WREQ-ADM-001; WREQ-DATA-001.
 - **Lifecycle:** Design requirement accepted; controls not implemented, not tested and not released. `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+### M-128 delivery semantics addendum — proposal only
+
+A future implementation must distinguish server validation rejection, not-sent, provider accepted, provider rejected, delivery unknown, provider-reported delivered and bounced/failed states. Provider acceptance must never be described as owner inbox receipt or owner reading. For an ambiguous timeout, automatic retry is prohibited unless documented provider idempotency or status reconciliation proves that a duplicate cannot be created. No PII-based deduplication, silent discard, durable queue or local browser persistence is permitted by this proposal. A durable queue would require a separately approved persistent-data architecture. The only fallback contact channels remain the two owner-supplied phone numbers. This addendum does not select a provider or authorize live processing.

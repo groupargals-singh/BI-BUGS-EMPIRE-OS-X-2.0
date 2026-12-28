@@ -1159,3 +1159,9 @@ Specification 09 Section 89 defines a proposed logical model separating Enquiry,
 The critical rule is that an Enquiry does not automatically become a Customer. Previous-customer lookup is owner-only, server-side, bounded and paginated. Mobile exact search may use a keyed HMAC index after key-management review; name/address matching is proposed as bounded application-layer matching for an initially low-volume dataset. No plaintext PII search index, automatic fuzzy merge, customer import or free-text notes store is approved.
 
 Physical schema creation is blocked by WREQ-DATA-001 privacy/legal review, customer source/lawful basis, provider/data-region, MFA/recovery, retention/backup/RPO/RTO and search-leakage decisions. No live database or customer processing is implemented.
+
+## 41. M-128 — Enquiry delivery and failure-recovery decision record
+
+Security Specification 15 Section 92 defines a proposed state machine distinguishing validation rejection, not sent, provider accepted, provider rejected, delivery unknown, provider-reported delivered and bounced/failed. Provider acceptance is not proof of owner receipt or reading. An ambiguous timeout must not trigger automatic retry unless documented idempotency or provider status reconciliation proves retry safety. No PII-based deduplication, silent discard, durable queue or browser storage is proposed.
+
+Option A remains a candidate, not an owner selection. Provider identity, processor terms, region, API semantics, idempotency, bounce events, mailbox security and sender-domain DNS authentication remain unverified. The only fallback contacts are the two owner-supplied phone numbers. See WREQ-DATA-001 and Testing Specification 18 Section 89.21. No live collection/transmission is authorized.

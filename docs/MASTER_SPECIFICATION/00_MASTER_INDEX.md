@@ -646,3 +646,5 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 **M-126 bilingual copy/IA proposal (2026-12-28):** Specification 32 Section 39 reconciles English/Hindi copy for the three approved public areas and proposes a simple one-page layout. DEC-BBE-016 language scope is already approved; exact wording, layout and switcher/default behavior remain for review.
 
 **M-127 database architecture proposal (2026-12-28):** Specification 09 Section 89 and Database Registry Section 20 define proposed owner-only Customer/Enquiry logical entities DATA-0001–DATA-0012. No physical database/schema/migration exists; privacy, source, provider, key management and lifecycle gates remain open.
+
+**M-128 enquiry delivery proposal (2026-12-28):** Security Specification 15 Section 92 defines a proposed delivery state machine, idempotency/retry safety, outage recovery and provider/mailbox gates. No provider or live processing is approved.

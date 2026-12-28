@@ -534,3 +534,9 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Added a privacy-minimized conceptual model separating Enquiry, Customer, Interaction, OwnerAccount/Session, delivery metadata, location reference and audit entities.
 - Reserved proposed DATA-0001–DATA-0012 registry IDs without claiming physical tables or a populated database.
 - Defined owner-only bounded lookup, no automatic enquiry promotion/merge, encryption and search leakage boundaries; preserved privacy/provider/lifecycle gates.
+
+## 77. M-128 — Specify enquiry delivery state and recovery boundaries (2026-12-28)
+
+- Defined truthful states for validation rejection, not sent, provider accepted/rejected, unknown outcome, provider-reported delivery and bounce/failure.
+- Added idempotency and retry rules, ambiguous-timeout handling, provider/mailbox outage recovery and minimal non-PII observability.
+- Preserved provider, privacy/legal, mailbox, sender-domain and production approval gates; added synthetic-only regression cases.

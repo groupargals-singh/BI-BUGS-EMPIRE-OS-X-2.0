@@ -1225,3 +1225,19 @@ Verify that the recommended Release-1 content contains exactly Contact, Address 
 ## 89.20 M-127 proposed Customer/Enquiry logical data model regression
 
 Verify that the proposal separates Enquiry from Customer and does not automatically promote or merge records; keeps exactly one owner account and owner-only server-side lookup; identifies DATA-0001–DATA-0012 as proposed rather than physical tables; excludes unapproved booking/payment/staff/public accounts; protects PII with field-level encryption/key separation and no PII in logs; treats HMAC mobile lookup and application-layer name/address search as proposals with leakage review; preserves source/lawful-basis, rights, retention, backup and recovery gates; and explicitly claims no physical database/migration or live processing. Use documentation checks and synthetic test concepts only.
+
+## 89.21 M-128 enquiry delivery state and failure-recovery regression
+
+Use synthetic payloads and a provider simulator only. Verify:
+1. Validation rejection and not-sent never show submission success.
+2. Provider acceptance is represented as accepted-for-delivery only, never owner receipt/read.
+3. Provider rejection shows a safe failure and no false success.
+4. Timeout/ambiguous response becomes DELIVERY_UNKNOWN; no automatic retry without documented idempotency/status proof.
+5. Same logical submission reuses one idempotency key; a new deliberate submission receives a new key.
+6. PII-based deduplication, silent discard and blind retries are absent.
+7. Provider-reported delivery is not equated with owner reading; bounce/failure is represented separately.
+8. Outage and mailbox-compromise scenarios fail closed and use only the two approved phone fallbacks.
+9. Logs contain only approved non-PII metadata; no form payload, contact fields, message body, token or secret.
+10. No durable queue/outbox/dead-letter store or browser local/session storage is introduced without a separately approved design.
+11. No unapproved recipient, provider, auto-response, SLA, SMS, WhatsApp, analytics or CAPTCHA is introduced.
+12. All tests are synthetic and no live email or personal-data processing is performed.

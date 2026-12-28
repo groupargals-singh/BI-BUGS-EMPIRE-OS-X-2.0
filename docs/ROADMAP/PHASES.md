@@ -37,3 +37,5 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 **M-126 Phase 3 update — 2026-12-28:** Drafted equivalent Hindi/English copy and a proposed three-section responsive layout. Exact copy, navigation and language-control behavior remain owner-review items.
 
 **M-127 Phase 5 update — 2026-12-28:** Logical Customer/Enquiry entities are proposed and traceable; database vendor, lawful basis, source, key management and lifecycle decisions remain open before physical schema work.
+
+**M-128 Phase 4 update — 2026-12-28:** Delivery state, retry safety and failure recovery are specified as a proposal. No runtime email service or live-data path is implemented.
