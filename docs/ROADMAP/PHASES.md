@@ -12,3 +12,4 @@ Canonical strategy: `../MASTER_SPECIFICATION/30_ROADMAP_20_YEARS.md`; current pr
 6. **Phase F — Release readiness:** reproducible artifact, explicit owner approval, hosting/domain, monitoring, rollback, incident contact and support plan.
 
 Exit each phase only on evidence-backed criteria. Planned work, folders, documents, and passing project-control tests are not proof of product delivery.
+**M-115 Phase B update — 2026-12-28:** A proposed measurable Release-1 acceptance matrix is documented in Specification 32 Section 30 and Testing Specification 18 Section 89.8. Owner sign-off and product/runtime evidence remain required before Phase B exit or product release.

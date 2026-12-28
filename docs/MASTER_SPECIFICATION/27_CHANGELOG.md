@@ -452,3 +452,8 @@ These entries describe source-control changes only. They do not claim a released
 - Added English and Hindi draft alternatives for Contact, Address and Previous Work only.
 - Preserved exact supplied identity/contact/address facts and evidence-gated empty portfolio state.
 - No language selection, final copy approval, unsupported business claims or publication authorization.
+## 64. Release-1 measurable acceptance and verification matrix (2026-12-28, M-115)
+
+- Added measurable acceptance criteria and evidence rules for the three approved Release-1 areas and enquiry form gates.
+- Added final verification plan covering content, privacy/data flow, validation/failure, accessibility, responsive/browser, security, portfolio and operations.
+- Kept thresholds and unresolved owner/legal/provider decisions explicit; no implementation or production approval.

@@ -619,3 +619,4 @@ The current controlling delivery scope remains DEC-BBE-001 and DEC-BBE-002. Spec
 
 
 Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `bibugspest24@gmail.com` as the sole designated enquiry destination; DEC-BBE-010 records the owner preference for long-term enquiry retention without automatic time-based deletion, subject to legal/customer-rights and security safeguards. See `25_DECISION_REGISTRY.md`, `31_WEBSITE_REQUIREMENTS.md`, and `32_WEBSITE_DISCOVERY_WORKBOOK.md`.
+**M-115 current acceptance control:** Release-1 measurable acceptance criteria are in Specification 32 Section 30; the owner-review packet is Specification 36 Section 17; the execution plan is Testing Specification 18 Section 89.8. These are proposed gates, not product or production evidence.

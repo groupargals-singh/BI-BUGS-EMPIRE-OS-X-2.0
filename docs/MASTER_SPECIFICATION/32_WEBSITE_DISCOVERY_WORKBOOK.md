@@ -820,3 +820,46 @@ BI-BUGS Pest Control Services Pvt Ltd
 - Do not add service catalogue, service-area claims, map pin, opening hours, response-time promise, booking/payment, WhatsApp, customer account or staff contact.
 - Preserve the exact supplied phone numbers, email and address. Do not translate or normalize the address or legal/display identity.
 - Final language choice, terminology, CTA, punctuation, capitalization and exact public copy remain owner decisions.
+## 30. Release-1 measurable acceptance checklist and verification matrix — M-115 (2026-12-28)
+
+**Status:** DRAFT ACCEPTANCE BASELINE — measurable criteria documented; owner sign-off and all product evidence remain pending. This section does not authorize implementation, live enquiry processing, publication or production release.
+
+### 30.1 Scope and evidence rules
+
+The Release-1 acceptance scope is limited by DEC-BBE-011 to: (1) Contact, including the presence of the six-field enquiry form; (2) the exact supplied Morena address; and (3) Previous Work / Work Record, which may remain empty/withheld. DEC-BBE-015 controls field requiredness. All checks below must be evidenced against the actual build before release; a document or source-code assertion alone is insufficient where rendered or runtime behavior is specified.
+
+| ID | Acceptance criterion | Pass evidence | Block / fail condition |
+|---|---|---|---|
+| ACC-CNT-01 | Contact displays exactly the two supplied phone numbers and `bibugspest24@gmail.com`; phone/email links, if present, resolve to those exact values | Rendered-page capture plus automated text/href assertions | Missing, altered or extra contact destination; invented hours or response promise |
+| ACC-FRM-01 | Form presence only until privacy/security gates pass; six concepts exactly: Name, Mobile number, Email, City/District, Pest-control problem, Message | Rendered form inventory and field-name assertion | Extra field, omitted field, or form implies live submission while gated |
+| ACC-FRM-02 | Requiredness exactly follows DEC-BBE-015: Name, Mobile number, Pest-control problem required; Email, City/District, Message optional | DOM/accessibility-tree inspection and synthetic client/server validation after implementation approval | Any requiredness mismatch or client-only validation where server processing is later approved |
+| ACC-FRM-03 | No real customer data is collected, transmitted, stored or logged before WREQ-DATA-001 and security/legal gates are approved | Network inspection, endpoint/configuration inventory, synthetic-only test evidence | Any live endpoint, provider, database or third-party processor without approval |
+| ACC-ADDR-01 | Address text exactly matches the owner-supplied address; no inferred coordinates, map pin, hours, branch or service coverage | Rendered text comparison | Any altered address or unsupported geographic/business claim |
+| ACC-WORK-01 | Every public work item has genuine completed-job evidence and explicit publication permission; absent evidence means empty/withheld state | Per-item evidence and permission record, owner review record, rendered content check | Fabricated/example item, unsupported outcome, or identifiable media without permission |
+| ACC-COPY-01 | Only explicitly owner-approved language and final copy are published | Dated copy approval reference and rendered text diff | English/Hindi draft treated as selected without approval |
+| ACC-SCOPE-01 | Public release contains only the three DEC-BBE-011 areas and approved content | Route/DOM/content inventory | Unapproved Services, Service Areas, FAQ, staff portal, booking, payment, account, WhatsApp, analytics or other page/function |
+| ACC-MOB-01 | At agreed mobile, tablet and desktop viewports there is no unintended horizontal overflow; all content and controls remain usable | Recorded viewport matrix, screenshots and automated overflow checks | Clipped content, overlapping controls, unreadable layout or blocked keyboard access |
+| ACC-A11Y-01 | Semantic headings/landmarks, programmatic labels, keyboard operation, visible focus, meaningful link names and accessible error association are verified; WCAG 2.2 AA remains a target, not a compliance claim | Automated scan plus manual keyboard/screen-reader/contrast review and documented findings | Critical/serious barriers unresolved or conformance claimed without evidence |
+| ACC-SEC-01 | Applicable threat-model controls and negative tests pass using synthetic data; secrets and personal data are absent from public bundles/logs | Security review, secret scan, synthetic test report, redacted log/network review | Unresolved critical/high issue, unauthorized access, leakage or false success |
+| ACC-COMP-01 | Agreed supported browser/device matrix passes all applicable checks | Versioned browser/device run log and defect disposition | Unsupported or untested target represented as verified |
+| ACC-OPS-01 | Before production: hosting/domain authority, HTTPS, backup/recovery, monitoring, incident ownership and rollback are documented and tested | Approved runbook, recovery/rollback evidence, owner release record | Purchase/DNS change without approval, missing recovery evidence, or no explicit release approval |
+
+### 30.2 Mandatory gate sequence
+
+1. Owner approves exact launch language, final copy, layout/navigation and the acceptance matrix.
+2. Owner and qualified privacy/legal review approve purpose, lawful basis, notice/consent, rights route and retention safeguards.
+3. Owner approves data-flow/provider/processor/data-region and mailbox-security design; DEC-BBE-009 sole-owner handling and sole destination remain intact.
+4. Engineering records approved detailed validation limits, abuse/failure behavior and architecture; security review confirms applicable controls.
+5. Product implementation is completed; synthetic-data tests, rendered accessibility/responsive checks, browser matrix and security tests pass.
+6. Genuine Previous Work evidence and publication permissions are reviewed, or the area remains empty/withheld.
+7. Hosting/operations, backup, monitoring, incident and rollback evidence are complete; owner explicitly authorizes production release.
+
+A gate may be marked NOT APPLICABLE only with a recorded architecture-based rationale and reviewer evidence. “Not tested”, “not applicable” and “blocked” are distinct states. No test may use real visitor data before the processing gate passes.
+
+### 30.3 Explicitly unresolved thresholds and decisions
+
+Do not invent numeric performance budgets, supported browser versions, device list, uptime/response SLA, recovery-point/recovery-time targets, form input maximum lengths, phone-number acceptance rules, rate limits, retention period, legal basis or provider-specific delivery guarantees. Record proposed values for owner/reviewer approval before the affected implementation or release test. Provider acceptance must never be conflated with actual mailbox receipt.
+
+### 30.4 Release decision record
+
+The release decision must identify the exact commit/artifact, test report, unresolved defects and accepted risks, privacy/security approvals, portfolio evidence status, operational readiness, rollback reference and explicit owner authorization. A passing repository test suite or GitHub push is not a release decision.

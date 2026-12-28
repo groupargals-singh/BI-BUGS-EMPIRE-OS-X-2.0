@@ -205,3 +205,12 @@ No additional staff, CRM, owner portal, database, automated acknowledgement, res
 Specification 32 Section 29 records English and Hindi draft options for Contact, Address and Previous Work. No language is selected or approved; the existence of two drafts does not imply a bilingual website. The drafts use the exact owner-supplied business identity, phone numbers, email and postal address. Previous Work uses only an evidence-gated empty-state message.
 
 **Approval still required:** Launch language(s), exact headings/body/CTA, final address presentation and Previous Work empty-state wording. No unverified services, claims, hours, guarantees, pricing, testimonials, map pins, service coverage or live form behavior may be added.
+## 17. Release-1 acceptance checklist and verification matrix — M-115 (2026-12-28)
+
+**Status:** PROPOSED FOR OWNER REVIEW — NOT APPROVED AS FINAL RELEASE CRITERIA.
+
+Specification 32 Section 30 provides measurable acceptance criteria for Contact/form presence, exact Address, evidence-gated Previous Work, scope, mobile responsiveness, accessibility, security, browser compatibility and operational readiness. The matrix requires rendered/runtime evidence where applicable and keeps documentation tests separate from product acceptance.
+
+**Owner decisions still required:** approve the final acceptance matrix and exact copy/language/layout; agree supported browsers/devices and performance targets; approve privacy purpose/lawful basis, notice/consent and rights handling after qualified review; select and approve any provider/processor/data region; approve detailed validation and operational/security controls; approve hosting and release responsibilities. Do not infer answers from this packet.
+
+**Hard release gates:** no live enquiry data processing until WREQ-DATA-001 and the M-112 security gates pass; no Previous Work entry without genuine evidence and publication permission; no extra public area or unsupported claim; no hosting purchase/DNS change without approval; no production release without tested backup/recovery/rollback and explicit owner authorization. DEC-BBE-009's sole-owner handling and sole company-email destination remain unchanged.

@@ -543,3 +543,8 @@ The owner-only manual handling workflow is recorded as a proposal in Workbook Se
 ## M-114 public copy draft reconciliation — 2026-12-27
 
 English and Hindi Release-1 copy options are recorded in Workbook Section 29 and Owner Approval Packet Section 16. They remain unapproved drafts; neither language is selected. All content remains constrained to Contact, supplied Address and evidence-gated Previous Work. No service claim, map, hours, guarantee, testimonial, portfolio entry or live enquiry processing is introduced.
+## M-115 Release-1 acceptance matrix reconciliation — 2026-12-28
+
+Specification 32 Section 30 now defines measurable Release-1 acceptance criteria and evidence requirements for the only three approved areas, enquiry-form presence/requiredness, privacy/security gates, portfolio evidence, mobile/accessibility, compatibility and operational readiness. Specification 36 Section 17 records the owner-review status; Testing Specification 18 Section 89.8 defines execution evidence and PASS/FAIL/BLOCKED/NOT APPLICABLE handling. DEC-BBE-011/-012 and DEC-BBE-015 remain controlling.
+
+**Status boundary:** The matrix is proposed, not owner-approved. It does not imply implementation, actual test execution, privacy/legal clearance, portfolio publication, provider selection, hosting approval or production release. Unspecified performance, browser/device, SLA, RPO/RTO, rate-limit, input-length and phone-format values remain explicit approval items. No real customer data may be used before WREQ-DATA-001 and applicable security gates pass.

@@ -508,3 +508,8 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
 - **Scope:** English/Hindi copy alternatives for three approved areas; no language selected.
 - **Approval:** Draft only; not approved or published.
+## 64. Documentation revision — Release-1 acceptance matrix (2026-12-28, M-115)
+
+- **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
+- **Scope:** Proposed measurable acceptance criteria, evidence matrix and test execution rules.
+- **Approval:** Owner approval, product implementation, privacy/security clearance and production release remain pending.

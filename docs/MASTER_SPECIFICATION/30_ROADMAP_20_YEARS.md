@@ -247,3 +247,4 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 
 
 **M-114 Phase 2 / UI copy update — 2026-12-27:** Drafted English and Hindi alternatives for Contact, Address and Previous Work. Language and final copy remain owner decisions; no unverified claims or publication authority is implied.
+**M-115 Phase 2 update — 2026-12-28:** Added measurable Release-1 acceptance criteria and a final verification matrix across content/scope, enquiry form, privacy/security, accessibility, responsive/browser compatibility, portfolio evidence and operations. The matrix remains proposed pending owner sign-off; numeric thresholds and provider/legal/operational decisions are not invented. No product implementation or production release is claimed.
