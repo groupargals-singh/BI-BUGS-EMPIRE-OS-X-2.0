@@ -581,3 +581,7 @@ Added a detailed email-delivery state machine and retry/failure-recovery proposa
 ## M-131 — Phase 2 requirements baseline owner acceptance (2026-12-28)
 
 Recorded DEC-BBE-018 and formally closed Phase 2 at 100%. This is a requirements/discovery milestone, not an application software release, deployment or production version.
+
+## 78. M-132 — Release-1 UI/UX interaction blueprint (2026-12-28)
+
+Added Specification 38 as a reviewable Phase 3 design artifact. It translates the accepted requirements into public-page, enquiry-form, bilingual, responsive, accessibility and owner-only Admin interaction proposals while keeping owner decisions and downstream processing/security/release gates explicit. Documentation only; no application runtime or production capability is claimed.

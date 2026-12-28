@@ -17,6 +17,10 @@ class LifecycleHeaderTests(unittest.TestCase):
         names = {path.name for path in numbered_specs()}
         self.assertIn("37_PHASE2_GATE_REGISTER.md", names)
 
+    def test_numbered_specification_38_is_in_audit_scope(self):
+        names = {path.name for path in numbered_specs()}
+        self.assertIn("38_RELEASE1_UI_UX_BLUEPRINT.md", names)
+
     def test_canonical_fields_are_read(self):
         header = """# Example
 **Specification status:** DRAFT FOR REVIEW

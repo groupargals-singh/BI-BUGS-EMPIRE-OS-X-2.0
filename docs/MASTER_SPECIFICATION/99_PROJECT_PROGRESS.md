@@ -2372,3 +2372,19 @@ The owner explicitly selected Hindi and English for Release 1. Added DEC-BBE-016
 
 
 **GitHub confirmation — M-131:** Commit 2ec5f88654bc17f4f39990c60321daa0f75b3468 was pushed to origin/main. Fetch confirmed local HEAD and origin/main were identical; worktree was clean at verification. The tracker-only confirmation update is recorded in the following commit.
+
+## M-132 — Release-1 UI/UX interaction blueprint (2026-12-28)
+
+**Status:** COMPLETE — DESIGN BLUEPRINT DRAFTED; FOCUSED DOCUMENTATION REGRESSION PASS; OWNER REVIEW OF REMAINING DESIGN CHOICES STILL REQUIRED.
+
+**Completed:** Added Specification 38, translating the accepted Release-1 requirements into a reviewable three-area public-site structure; desktop/mobile navigation proposal; Hindi/English language-control behavior proposal; Contact/enquiry form layout, field order and validation states; Business Address presentation; evidence-gated Previous Work empty state; conceptual owner-only Admin sign-in/dashboard/customer-lookup screens; visual-token categories; responsive composition; and an accessibility/interaction acceptance checklist. Added focused regression tests and linked the artifact from the Master Index, Testing Specification, changelog, version history and roadmap.
+
+**Owner choices still open:** one-page/anchor layout; initial language behavior; language preference persistence; exact bilingual copy and problem-choice labels/order; visual direction or supplied brand assets; Previous Work empty-state wording; final mobile/desktop navigation treatment. This milestone records proposals only and does not infer owner acceptance.
+
+**Phase progress:** Phase 0 Governance & Scope 100%; Phase 1 Documentation 100% (CLOSED); Phase 2 Requirements & Business Discovery 100% (CLOSED); Phase 3 UI/UX & Product Design 27% provisional; Phase 4 Engineering Foundation & Security 7% provisional; Phase 5 Database & Data Architecture 5% provisional (conceptual model only); Phase 6 Backend & API 0%; Phase 7 Frontend Website Development 5% (existing static shell only); Phase 8 Business Operations 0%; Phase 9 AI & Automation 0%; Phase 10 Integrations 0%; Phase 11 Mobile Platform 0%; Phase 12 Hardware / IoT / Vision 0%; Phase 13 Testing & QA 0%; Phase 14 Deployment & Production 0%; Phase 15 Operations & Maintenance 0%; Phase 16 Continuous Improvement 0%. Overall project estimate approximately 17% provisional. These are planning/design maturity estimates, not implemented feature completion.
+
+**Verification boundary:** Focused M-132 tests and repository validators are documentation/project-control evidence only. No rendered UI, browser/device matrix, WCAG conformance, Admin authentication, live form, data provider, database, hosting or production release is verified.
+
+**Safety boundary:** No live personal-data collection/transmission/storage, geolocation, map provider, customer-data import, authentication deployment, provider procurement, hosting/DNS changes, purchases or production launch is authorized.
+
+**Next milestone:** M-133 — prepare the owner review/approval packet for the specific Phase 3 design choices; record only the choices the owner explicitly accepts, then advance the visual-system and rendered prototype design gates.

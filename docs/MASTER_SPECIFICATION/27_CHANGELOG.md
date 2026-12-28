@@ -553,3 +553,10 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Recorded the owner's explicit acceptance of the M-130 requirements baseline in the Owner Approval Packet and cross-document traceability audit.
 - Marked Phase 2 Requirements & Business Discovery 100% COMPLETE / CLOSED and transitioned the active workstream to Phase 3 UI/UX and Product Design.
 - Preserved all downstream privacy/legal, provider, source/licensing, runtime-security, data, operations and production approval gates; no live processing or release authority inferred.
+
+## 79. M-132 — Release-1 UI/UX interaction blueprint (2026-12-28)
+
+- Added Specification 38 with the exact three-area public information architecture, bilingual navigation/language-control proposal, responsive page wireframes, enquiry-form field/order/state treatment, address and evidence-gated Previous Work states, and conceptual owner-only Admin screens.
+- Preserved DEC-BBE-016 bilingual scope and DEC-BBE-017 field/location/Admin/security boundaries; explicitly marked unresolved language defaults/persistence, visual identity, exact copy/taxonomy and layout choices for owner review.
+- Recorded Ward-source, map/provider, privacy/legal, authentication, customer-data and production gates; no live personal-data processing or release authority was added.
+- Added focused M-132 documentation regression tests.

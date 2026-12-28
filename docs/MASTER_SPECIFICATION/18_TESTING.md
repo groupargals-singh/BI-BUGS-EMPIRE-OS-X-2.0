@@ -1256,3 +1256,13 @@ Verify Specification 31 Section 43 contains all 20 unique N-01–N-20 synthetic 
 ## 89.24 M-131 owner acceptance and Phase 2 closure regression
 
 Verify DEC-BBE-018 is a complete canonical decision-log record and matching registry row; the owner's explicit acceptance of M-130 is traceable in Specification 36 Section 32; Specification 34 and both roadmaps record the Phase 2 to Phase 3 transition; and the current progress snapshot marks Phase 2 100% CLOSED with Phase 3 active. Preserve the acceptance boundary: no live personal-data collection/transmission/storage, customer import, geolocation activation, provider procurement, credentials, purchases, hosting/DNS changes or production release are authorized. Run the complete repository test suite and all ten project validators. These are documentation/project-control checks only, not product runtime or production evidence.
+
+## 89.23. M-132 Release-1 UI/UX blueprint documentation regression
+
+**Test:** `testing/test_m132_release1_ui_ux_blueprint.py`
+
+**Purpose:** Verify that the Phase 3 interaction blueprint preserves the owner-approved three-area sitemap, Hindi/English scope, DEC-BBE-017 enquiry field rules, incomplete Ward-source boundary, evidence-gated Previous Work, owner-only Admin security boundary, and no-live-processing/no-release restrictions.
+
+**Pass criteria:** All focused assertions pass; the blueprint remains explicitly a proposal where owner choices are unresolved; no claim of rendered accessibility, runtime behavior, implementation or production readiness is introduced.
+
+**Test data:** Repository documentation only; no visitor/customer data, network call, provider or live endpoint.

@@ -656,6 +656,12 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 
 Consolidates current Phase 2 owner/provider/qualified-review and runtime evidence gates, their canonical requirement/decision links, closure evidence, deferrability, safe defaults and release impact. It does not replace the Decision Log or approve processing, providers or production.
 
+## 38 — RELEASE 1 UI/UX INTERACTION BLUEPRINT
+
+`38_RELEASE1_UI_UX_BLUEPRINT.md`
+
+Defines a reviewable three-area public-site interaction blueprint, bilingual form/page states, the owner-only Admin conceptual screens, responsive/accessibility criteria and explicit owner-review choices. Proposals remain unapproved until the owner decides; no live processing or release authority is granted.
+
 
 ## M-130 — Phase 2 completion baseline
 
