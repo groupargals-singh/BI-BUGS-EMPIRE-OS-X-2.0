@@ -845,15 +845,15 @@ Branch:
 
 Latest confirmed milestone commit:
 
-`4a63ff3`
+`516772c0639a9991454425e63ba85f6d68850c96`
 
 Latest confirmed milestone:
 
-M-017 — Testing Architecture
+M-128 — Enquiry delivery state machine and failure recovery
 
 Next milestone:
 
-M-018 — Project Memory Architecture
+M-129 — Resolve remaining Phase 2 owner/provider/privacy gates and reconcile readiness evidence
 
 ---
 
