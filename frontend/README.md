@@ -1,6 +1,6 @@
-# BI-BUGS website frontend — first-build foundation
+# BI-BUGS website frontend — Release 1 static preview
 
-This is a dependency-free, mobile-first static frontend foundation for the new BI-BUGS Pest Control Services Pvt Ltd website.
+A dependency-free, mobile-first public website prototype for BI-BUGS Pest Control Services Pvt Ltd. The current implementation includes the three approved public areas: Contact/enquiry, Business Address, and Previous Work.
 
 ## Run locally
 
@@ -12,18 +12,24 @@ python -m http.server 8080 --directory frontend
 
 Open `http://127.0.0.1:8080` on the development device/browser.
 
-## Current scope
+## Implemented in the static preview
 
-- Responsive landing-page shell and semantic navigation.
-- Mobile navigation with keyboard-accessible button state.
-- Company name only; no unverified service claims or contact information.
-- Explicit placeholders for company profile, service catalogue, and contact/customer journey.
+- Responsive editorial-style design with a custom CSS shield/house illustration; no unapproved logo, certification, ratings, testimonials, service claims, or stock imagery.
+- Hindi and English content switcher; language choice is in-memory only and is not persisted.
+- Accessible mobile navigation, skip link, semantic landmarks, visible keyboard focus, and reduced-motion support.
+- Owner-supplied phone numbers, official email, and Morena business address.
+- Enquiry form interface with the approved field categories and bilingual pest-problem choices, including pipeline/drain/sewer issues.
+- The form is preview-only: client-side validity can be checked, but submission is prevented; no network request, browser storage, email, or customer-data persistence occurs.
+- State and location hierarchy controls remain disabled until authoritative source coverage, Ward data, licensing, privacy, and security gates are met.
+- Previous Work remains an honest empty state until genuine evidence and publication permission are provided.
+- No third-party analytics, maps, geolocation, CAPTCHA, external form service, or payment integration.
 
-## Not approved / not implemented yet
+## Not implemented / not authorized yet
 
 - Public launch, domain, DNS, hosting, or deployment.
-- Official logo, colours, photography, service descriptions, treatment/safety claims, pricing, testimonials, certificates, or coverage areas.
-- Enquiry form, appointment booking, customer accounts, online payment, WhatsApp/call links, analytics, or data collection.
-- Backend/API/database and staff administration.
+- Live enquiry submission, backend/API/database, email provider, customer records, or data retention workflow.
+- Owner Admin authentication/session management and customer lookup runtime.
+- Geolocation, map/geocoding provider, Ward catalogue, or active coverage selector.
+- Public service catalogue, pricing, hours, certifications, work examples, or claims without owner evidence and approval.
 
-Do not replace placeholders with guessed business information. Add customer actions only after owner approval of the journey, data fields, privacy/consent, and handling workflow.
+This is a development preview, not a production website. Do not enter real customer personal information. Live processing must remain disabled until the applicable privacy, legal, security, provider, mailbox, and owner-authorization gates are satisfied and tested.

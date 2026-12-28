@@ -15,35 +15,68 @@ class WebsiteShellTests(unittest.TestCase):
         cls.js = JS.read_text(encoding="utf-8")
 
     def test_semantic_document_and_mobile_viewport(self):
-        self.assertIn('<html lang="en">', self.html)
+        self.assertIn('<html lang="hi">', self.html)
         self.assertIn('name="viewport"', self.html)
         self.assertIn('<main id="main">', self.html)
-        self.assertIn("<header", self.html)
-        self.assertIn("<footer", self.html)
+        self.assertIn('<header', self.html)
+        self.assertIn('<footer', self.html)
+        self.assertIn('href="#contact"', self.html)
+        self.assertIn('href="#address"', self.html)
+        self.assertIn('href="#work"', self.html)
 
-    def test_confirmed_company_identity_is_present(self):
-        self.assertIn("BI-BUGS Pest Control Services Pvt Ltd", self.html)
+    def test_owner_supplied_identity_contact_and_address_are_exact(self):
+        for value in ("BI-BUGS Pest Control Services Pvt Ltd", "7049967806", "7869120139",
+                      "bibugspest24@gmail.com", "Near Railway Station", "Manohar Nagar",
+                      "Tussi Pura", "Morena", "476001"):
+            self.assertIn(value, self.html)
 
-    def test_unapproved_business_facts_are_not_fabricated(self):
-        for forbidden in ("+91", "www.", "@gmail.com", "₹", "100% guaranteed", "ISO certified"):
-            self.assertNotIn(forbidden, self.html)
+    def test_no_unverified_business_claims_or_fabricated_work(self):
+        for forbidden in ("100% guaranteed", "ISO certified", "best in India", "customer rating", "26°30"):
+            self.assertNotIn(forbidden.lower(), self.html.lower())
+        self.assertIn("publication permission", self.html)
+        self.assertIn("Work stories are on the way", self.html)
 
-    def test_no_unapproved_data_collection_or_transaction_controls(self):
-        self.assertNotIn("<form", self.html.lower())
-        self.assertNotIn('type="password"', self.html.lower())
-        self.assertNotIn("payment", self.html.lower())
-        self.assertNotIn("book now", self.html.lower())
+    def test_enquiry_form_is_preview_only_and_has_no_network_or_storage(self):
+        self.assertIn('<form id="enquiry-form"', self.html)
+        self.assertIn("Preview only", self.html)
+        self.assertIn("not sent or saved", self.js)
+        self.assertIn("event.preventDefault()", self.js)
+        self.assertNotIn("fetch(", self.js)
+        self.assertNotIn("XMLHttpRequest", self.js)
+        self.assertNotIn("localStorage", self.js)
+        self.assertNotIn("sessionStorage", self.js)
+        self.assertIn('name="name"', self.html)
+        self.assertIn('name="mobile"', self.html)
+        self.assertIn('name="email"', self.html)
+        self.assertIn('name="problem"', self.html)
+
+    def test_owner_only_destination_and_required_problem_categories(self):
+        self.assertIn("Every enquiry is intended for the business owner", self.html)
+        self.assertIn("Pipeline, drain or sewer pest issue", self.html)
+        self.assertNotIn("khad bhandar", self.html.lower())
+
+    def test_location_selectors_fail_closed_until_source_is_verified(self):
+        self.assertIn('select disabled aria-disabled="true"', self.html)
+        self.assertIn("Location data is being verified", self.html)
+        self.assertNotIn("navigator.geolocation", self.js)
+
+    def test_bilingual_switch_updates_content_without_persisting_preference(self):
+        self.assertIn('data-lang="hi"', self.html)
+        self.assertIn('data-lang="en"', self.html)
+        self.assertIn("element.dataset[selected]", self.js)
+        self.assertNotIn("localStorage", self.js)
+        self.assertNotIn("sessionStorage", self.js)
+
+    def test_mobile_navigation_updates_accessible_state(self):
+        self.assertIn("aria-expanded", self.html)
+        self.assertIn('aria-controls="primary-navigation"', self.html)
+        self.assertIn("setAttribute('aria-expanded'", self.js)
+        self.assertIn("classList.toggle('is-open'", self.js)
 
     def test_responsive_and_reduced_motion_styles_exist(self):
         self.assertIn("@media (max-width: 700px)", self.css)
         self.assertIn("@media (prefers-reduced-motion: reduce)", self.css)
         self.assertIn(":focus-visible", self.css)
-
-    def test_mobile_navigation_updates_accessible_state(self):
-        self.assertIn("aria-expanded", self.html)
-        self.assertIn('aria-controls="primary-navigation"', self.html)
-        self.assertIn('setAttribute("aria-expanded"', self.js)
-        self.assertIn('classList.toggle("is-open"', self.js)
 
 
 if __name__ == "__main__":

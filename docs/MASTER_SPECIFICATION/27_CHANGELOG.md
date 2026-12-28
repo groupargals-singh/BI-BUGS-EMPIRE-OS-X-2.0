@@ -560,3 +560,11 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Preserved DEC-BBE-016 bilingual scope and DEC-BBE-017 field/location/Admin/security boundaries; explicitly marked unresolved language defaults/persistence, visual identity, exact copy/taxonomy and layout choices for owner review.
 - Recorded Ward-source, map/provider, privacy/legal, authentication, customer-data and production gates; no live personal-data processing or release authority was added.
 - Added focused M-132 documentation regression tests.
+
+
+## 80. M-133 — Release-1 public website frontend prototype (2026-12-28)
+
+- Replaced the placeholder landing page with a responsive three-area BI-BUGS public website prototype: Contact/enquiry, Business Address, and evidence-gated Previous Work.
+- Added Hindi/English content switching, accessible mobile navigation, custom CSS visual treatment, owner-supplied contact details, and bilingual pest-problem choices including pipeline/drain/sewer.
+- Kept the enquiry form non-operational, location selectors disabled pending authoritative Ward data, and Previous Work empty pending genuine evidence and publication permission.
+- Added frontend regression coverage; full repository suite passed 247/247. No backend, live data processing, geolocation, Admin authentication, email delivery, hosting, or production release was activated.
