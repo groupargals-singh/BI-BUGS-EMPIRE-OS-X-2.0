@@ -15,7 +15,7 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 **M-115 Phase B update — 2026-12-28:** A proposed measurable Release-1 acceptance matrix is documented in Specification 32 Section 30 and Testing Specification 18 Section 89.8. Owner sign-off and product/runtime evidence remain required before Phase B exit or product release.
 **M-116 Phase B update — 2026-12-28:** Proposed field contract and privacy/security review checklist are documented. The proposal does not close the owner/privacy/provider gates or authorize product processing.
 
-**M-117 Phase B exit-gate review — 2026-12-28:** Specification 32 Section 32 maps OI-01–OI-11 to accepted Release-1 boundaries, deferred scope and closure evidence; Owner Approval Packet Section 19 and Testing Specification 18 Section 89.10 record required owner/reviewer actions and regression rules. Phase B remains ACTIVE and NOT READY FOR CLOSURE. Outstanding gates include final language/copy/layout, M-116 validation approval, qualified privacy/legal review, secure provider/data-region choice, mailbox/end-to-end evidence, M-115 matrix approval, and hosting/operations decisions. M-117 does not authorize live data processing or product coding.\n
+**M-117 Phase B exit-gate review — 2026-12-28:** Specification 32 Section 32 maps OI-01–OI-11 to accepted Release-1 boundaries, deferred scope and closure evidence; Owner Approval Packet Section 19 and Testing Specification 18 Section 89.10 record required owner/reviewer actions and regression rules. Phase B remains ACTIVE and NOT READY FOR CLOSURE. Outstanding gates include final language/copy/layout, remaining M-116 validation details not superseded by DEC-BBE-017, qualified privacy/legal review, secure provider/data-region choice, mailbox/end-to-end evidence, M-115 matrix approval, and hosting/operations decisions. M-117 does not authorize live data processing or product coding.\n
 
 **M-119 Phase 2 update — 2026-12-28:** DEC-BBE-017 and WREQ-CJ-006/WREQ-GEO-002/WREQ-ADM-001/WREQ-SEC-001 capture the owner's amended direction. Phase 2 remains active until exact option taxonomy, authoritative locality coverage/licensing, map provider/data region, customer data source/schema, qualified privacy review, security architecture/evidence and operational gates are resolved.
 
@@ -26,3 +26,6 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 
 
 **M-122 Phase 2 update — 2026-12-28:** Source feasibility for WREQ-GEO-002 is now measured: the pinned OGD LGD Local Bodies data has District, Subistrict and Village coverage records but no Ward records. Phase 2 remains active until source, licensing, privacy and other release gates are addressed; no incomplete selector is to be implemented as complete.
+
+
+**M-123 Phase 2 update — 2026-12-28:** Reconciled owner-approved enquiry validation direction with prior proposals. Remaining normalization, exact error copy, unapproved optional-field/problem-detail limits and privacy/provider gates remain open; no live data processing or product activation is authorized.

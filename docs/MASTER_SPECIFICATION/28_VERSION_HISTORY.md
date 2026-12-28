@@ -546,3 +546,8 @@ Documented a review-ready architecture proposal across security, discovery, test
 ## 71. M-122 — Official LGD hierarchy-level source feasibility audit (2026-12-28)
 
 Added a deterministic source audit, JSON evidence, regression tests and cross-document design consequence. The existing OGD snapshot has no Ward rows and is not a complete canonical four-level hierarchy. No data source or runtime feature was invented or approved.
+
+
+## 72. M-123 — Enquiry validation decision reconciliation (2026-12-28)
+
+Corrected active requirements and test documentation so DEC-BBE-017 supersedes conflicting earlier M-116 values. Remaining validation details and privacy/data-processing gates remain explicit; no runtime feature or legal approval is claimed.

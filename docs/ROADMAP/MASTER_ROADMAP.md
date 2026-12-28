@@ -166,3 +166,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **M-122 update — 2026-12-28:** Completed reproducible official OGD hierarchy-level audit and regression tests. The source contains zero Ward rows; full four-level selector remains blocked pending separate authoritative Ward source and validated Tehsil hierarchy.
+
+
+**M-123 update — 2026-12-28:** Active enquiry validation and synthetic test documentation now follows DEC-BBE-017; stale M-116 values are explicitly superseded. No live enquiry processing is authorized.

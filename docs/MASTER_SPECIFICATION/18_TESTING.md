@@ -1162,23 +1162,25 @@ This matrix is a proposed test plan, not evidence that the website is implemente
 | Operations/release | Verify HTTPS, backup/restore, monitoring, incident route, rollback and exact artifact identity | Runbook and witnessed recovery/rollback record | Missing evidence or absent explicit owner release approval |
 
 **Execution rules:** Use synthetic data only until all privacy/security approvals are complete. Mark each case PASS, FAIL, BLOCKED or NOT APPLICABLE with rationale; never collapse these states. A NOT APPLICABLE decision requires documented architecture rationale and reviewer sign-off. Define and approve numeric performance, compatibility, uptime, RPO/RTO and rate-limit thresholds before testing; this specification intentionally invents none. Production release requires a complete evidence package and explicit owner authorization.
-## 89.9 Detailed enquiry validation and privacy-ready UX test proposal — M-116 (2026-12-28)
+## 89.9 Enquiry validation test plan — M-116 reconciled by M-119/DEC-BBE-017
 
-**Status:** FUTURE TEST PLAN ONLY. No live form processing is approved; use synthetic fixtures and isolated test doubles only.
+**Status:** FUTURE TEST PLAN ONLY. Apply owner-approved rules from DEC-BBE-017; use synthetic fixtures and isolated test doubles only. No live form processing is approved.
 
 | Test | Synthetic test cases | Expected result / evidence |
 |---|---|---|
 | Requiredness | Empty Name, Mobile number and Pest-control problem individually and together; empty optional Email, City/District and Message | Required values rejected; optional blanks accepted; exact DEC-BBE-015 matrix retained |
 | Unicode and normalization | Indian/local-language names, combining marks, hyphen/apostrophe, whitespace, non-Latin locality, formatted phone examples | Legitimate Unicode preserved; only approved whitespace/phone normalization applied; no ASCII-only rejection |
-| Length boundaries | Values at proposed min/max and one character below/above each proposed limit | Limits treated as provisional until owner approval; after approval, both client/server boundaries agree |
-| Phone/email | Candidate 10-digit Indian numbers, +91/91 prefixes, malformed lengths, invalid starts, optional email blank/valid/invalid | Do not treat proposed India-first rule as approved; verify only after owner decision and server-side implementation |
+| Name boundaries | 1, 2, 80 and 81 characters, including valid Unicode and boundary whitespace | Accept 2–80 characters under DEC-BBE-017; reject outside the approved range after agreed normalization |
+| Mobile formats | 10-digit Indian mobile, common +91 prefix, spaces, hyphens, invalid length and invalid starting digit | Apply the owner-approved Indian 10-digit rule; no OTP; document exact normalization and edge-case behavior before implementation |
+| Remaining field limits | Email length, locality component lengths, optional Other detail length | M-116 suggestions remain unapproved; do not enforce as owner rules until approved |
+| Problem choice and Message | Valid/invalid option identifiers; Message at 2,000 and 2,001 characters; optional blank Message | Required selection must be from the approved final taxonomy; Message maximum 2,000 under DEC-BBE-017 |
 | Injection/output | Markup, script-like strings, control characters and hostile text in all text fields | Server rejects/normalizes per approved contract; output safely encoded; no raw values in logs/errors |
 | Error accessibility | Keyboard-only invalid submission, field association, screen-reader announcement, focus order | Errors are programmatically associated, announced and usable without colour-only cues |
 | Failure/delivery | Synthetic provider accepted, rejected, timeout/unknown, duplicate and mailbox-receipt outcomes | No false success; accepted is not equated with mailbox receipt; retries follow approved idempotency policy |
 | Privacy/security | Inspect URL, browser storage, analytics, logs, source, request body, endpoint and provider configuration | No live personal data; no unapproved provider, tracking, secret or prohibited data exposure |
 | Abuse controls | Synthetic bursts, oversized requests, repeated payloads and bot-like submissions | Approved limits safely enforced; no arbitrary threshold or IP-retention policy invented |
 
-Record commit/build, environment, synthetic fixture identifier, test result, reviewer, evidence location and defects. A test cannot pass by assuming the proposed M-116 values are approved. Before execution against a product, owner approval of detailed validation and the WREQ-DATA-001 privacy/security gates are prerequisites.
+Record commit/build, environment, synthetic fixture identifier, test result, reviewer, evidence location and defects. A test must distinguish DEC-BBE-017 owner-approved rules from remaining M-116 proposals. Before execution against a product, the approved processing architecture and WREQ-DATA-001 privacy/security gates are prerequisites.
 ## 89.10 Phase 2 exit-gate reconciliation checks — M-117
 
 Future/ongoing verification must confirm: all OI-01–OI-11 appear exactly once in the exit register; each group has a current disposition and closure evidence; all owner-approved decisions DEC-BBE-009–015 remain controlling; WREQ-DATA-001 remains proposed until privacy/data approval; no live-data processing is implied; deferred service, selector, portfolio and production work cannot be promoted into Release 1; and Phase 2 cannot be marked closed while mandatory owner/qualified-review gates remain unresolved. This is a documentation-control checklist, not evidence that any product or legal/security test has passed.\n## 89.11 Bilingual Release-1 requirements regression checks — M-118
@@ -1202,3 +1204,8 @@ Documentation checks must verify: (1) the location hierarchy is State → Distri
 ## 89.15 M-122 official LGD hierarchy-level coverage audit regression
 
 Run python scripts/audit_lgd_hierarchy_coverage.py and python -m unittest testing.test_audit_lgd_hierarchy_coverage -v. Tests verify the pinned source checksum and 353,197-row count, exact source entity-type counts, zero Ward rows, preservation of Village as a separate type, Madhya Pradesh counts, Full/Partial coverage counts, all 577 exceptions remaining unresolved, and deterministic agreement between generated and committed audit JSON. The audit is read-only and must not modify source data or assign missing hierarchy IDs. These checks establish only source-snapshot contents, not completeness of the national Tehsil/Ward hierarchy, source licence approval, current ground truth or service coverage.
+
+
+## 89.16 M-123 DEC-BBE-017 validation supersession regression
+
+Documentation regression must confirm that Name 2–80, Indian 10-digit mobile with common +91/space/hyphen formatting and no OTP, optional Email syntax validation, optional Message maximum 2,000, required selectable problem choice and bilingual accessible errors are the current owner-approved direction. It must also confirm that M-116 Name 1–100, Mobile 10–16 and free-text problem 3–500 are marked superseded, while Email 254 and locality 100 remain unapproved proposals. The test must preserve DEC-BBE-015 requiredness and the no-live-processing boundary. This is a documentation regression, not runtime validation or privacy/security approval.

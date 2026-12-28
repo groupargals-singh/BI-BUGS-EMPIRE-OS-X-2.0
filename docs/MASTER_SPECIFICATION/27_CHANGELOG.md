@@ -502,3 +502,10 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Measured 3,868 District, 13,429 Subistrict, 335,900 Village and zero Ward rows; recorded Full/Partial coverage and Madhya Pradesh subset.
 - Preserved repeated keys and all 577 unresolved exceptions without inferred hierarchy assignments.
 - Documented that separate authoritative Ward data and validated Tehsil master/crosswalk are needed; no selector/provider or service coverage approved.
+
+
+## 72. M-123 — Reconcile enquiry validation with DEC-BBE-017 (2026-12-28)
+
+- Reconciled M-116 with the later owner-approved Name, mobile, Message, selectable-problem and bilingual-error rules in DEC-BBE-017.
+- Marked conflicting Name 1–100, Mobile 10–16 and free-text problem 3–500 values as superseded; retained Email 254 and locality 100 only as unapproved proposals.
+- Updated owner packet, Phase 2 exit register, traceability, synthetic test plan and regression tests; no live processing approval inferred.
