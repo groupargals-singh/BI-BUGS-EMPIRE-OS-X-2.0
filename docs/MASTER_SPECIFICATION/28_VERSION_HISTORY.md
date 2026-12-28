@@ -571,3 +571,6 @@ Added the BI-BUGS-specific logical data model and proposed registry identifiers.
 ## 77. M-128 — Enquiry delivery and recovery proposal (2026-12-28)
 
 Added a detailed email-delivery state machine and retry/failure-recovery proposal. No provider selection, live email integration or real-data processing is authorized.
+
+
+**M-129 — 2026-12-28:** Phase 2 gate register baseline added as Specification 37. Fifteen gates are mapped to evidence and authority; owner-approved DEC-BBE-009–017 are not reopened. Deferrable capabilities and hard release blockers are distinguished. This is documentation/project-control maturity only; no product runtime or external approval is claimed.

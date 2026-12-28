@@ -1241,3 +1241,8 @@ Use synthetic payloads and a provider simulator only. Verify:
 10. No durable queue/outbox/dead-letter store or browser local/session storage is introduced without a separately approved design.
 11. No unapproved recipient, provider, auto-response, SLA, SMS, WhatsApp, analytics or CAPTCHA is introduced.
 12. All tests are synthetic and no live email or personal-data processing is performed.
+
+
+## 89.22 M-129 Phase 2 gate register regression
+
+Documentation/project-control regression must verify that Specification 37 contains all 15 unique gate IDs; maps owner decisions DEC-BBE-009–017 without reopening them; separates owner, provider/publisher and qualified-review dependencies; identifies safe deferrals and fallbacks; preserves hard blocks for live personal-data processing, Admin activation and production; and keeps Phase 2 explicitly NOT READY FOR EXIT. Tests must reject any claim that passing validators alone closes Phase 2. No live customer data, provider call, geolocation or production endpoint is used in this regression.

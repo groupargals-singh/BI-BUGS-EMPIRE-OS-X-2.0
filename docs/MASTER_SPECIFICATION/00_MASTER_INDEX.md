@@ -436,7 +436,7 @@ Captures owner decisions for website identity, brand assets, approved pest-contr
 
 `33_LIFECYCLE_STATUS_STANDARD.md`
 
-Defines canonical lifecycle dimensions, recognized historical header aliases, safe interpretation rules, and the read-only audit command. Legacy labels remain intact until a reviewed migration is approved; `ACTIVE` never implies owner approval or working software.
+Defines canonical lifecycle dimensions, recognized historical header aliases, safe interpretation rules, and the read-only audit command (current numbered specification range 01–37). Legacy labels remain intact until a reviewed migration is approved; `ACTIVE` never implies owner approval or working software.
 
 ---
 
@@ -648,3 +648,10 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 **M-127 database architecture proposal (2026-12-28):** Specification 09 Section 89 and Database Registry Section 20 define proposed owner-only Customer/Enquiry logical entities DATA-0001–DATA-0012. No physical database/schema/migration exists; privacy, source, provider, key management and lifecycle gates remain open.
 
 **M-128 enquiry delivery proposal (2026-12-28):** Security Specification 15 Section 92 defines a proposed delivery state machine, idempotency/retry safety, outage recovery and provider/mailbox gates. No provider or live processing is approved.
+
+
+## 37 — PHASE 2 GATE REGISTER
+
+`37_PHASE2_GATE_REGISTER.md`
+
+Consolidates current Phase 2 owner/provider/qualified-review and runtime evidence gates, their canonical requirement/decision links, closure evidence, deferrability, safe defaults and release impact. It does not replace the Decision Log or approve processing, providers or production.

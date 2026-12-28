@@ -540,3 +540,6 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Defined truthful states for validation rejection, not sent, provider accepted/rejected, unknown outcome, provider-reported delivery and bounce/failure.
 - Added idempotency and retry rules, ambiguous-timeout handling, provider/mailbox outage recovery and minimal non-PII observability.
 - Preserved provider, privacy/legal, mailbox, sender-domain and production approval gates; added synthetic-only regression cases.
+
+
+**M-129 — 2026-12-28:** Added Specification 37, a consolidated 15-item Phase 2 gate register, with evidence owners, deferrability, safe defaults and release impact. Reconciled workbook, traceability audit, owner packet, testing, master index and roadmap. Added a focused regression test. Existing owner decisions remain settled; Phase 2 remains not ready for exit and no live processing/provider/production approval is inferred.

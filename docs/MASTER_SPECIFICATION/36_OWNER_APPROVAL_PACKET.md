@@ -291,3 +291,10 @@ Specification 09 Section 89 and Database Registry Section 20 propose DATA-0001�
 ## 29. M-128 — Enquiry delivery and recovery proposal review
 
 Security Specification 15 Section 92 proposes truthful delivery states, idempotency and retry boundaries, provider/mailbox failure recovery and minimal metadata. No provider, data region, delivery API, idempotency guarantee, bounce-event contract or mailbox configuration is selected. Provider acceptance is not owner receipt. Ambiguous outcomes must not be blindly retried. No live personal-data collection/transmission, durable queue, DNS change or production activation is authorized. The owner-supplied phone numbers remain the safe public fallback.
+
+
+## 30. M-129 — Consolidated owner/provider/reviewer gate register
+
+Specification 37 now consolidates the remaining 15 gates and identifies exactly which decisions require the owner, which evidence must come from a provider/publisher, which items require qualified privacy/legal/security review, and which capabilities may be deferred safely. This avoids re-asking DEC-BBE-009–017. The owner is not asked to approve technical facts that require external evidence, and the assistant does not claim to approve legal or provider matters.
+
+Owner action is required only where the matrix identifies an actual product/editorial/selection/authorization decision. Provider identity/terms/region/API guarantees and Ward publisher access require external evidence first. Qualified privacy/legal review is required for purpose, lawful basis, notice, rights and processing. No action in this packet authorizes live data processing or production deployment.

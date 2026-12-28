@@ -604,3 +604,10 @@ WREQ-ADM-001 and WREQ-SEC-001 map to Specification 09 Section 89 and proposed DA
 ## 51. M-128 — Enquiry delivery state and recovery traceability
 
 WREQ-DATA-001 maps to Security Specification 15 Section 92 and Testing Specification 18 Section 89.21. Delivery states distinguish provider acceptance from recipient infrastructure delivery and owner reading; ambiguous outcomes cannot be blindly retried; PII deduplication, silent discard, durable queues and browser persistence are excluded absent further approval. Provider/processor, privacy, mailbox, sender-domain, retention and end-to-end evidence gates remain open.
+
+
+## 52. M-129 — Phase 2 gate register and evidence ownership reconciliation (2026-12-28)
+
+Added Specification 37 as a consolidated 15-gate register. Each gate identifies its canonical decision/requirement, objective closure evidence, authorized owner/provider/reviewer dependency, deferrability, safe current default and release impact. This resolves the documentation navigation problem of scattered open-gate summaries; it does not resolve external approvals or runtime evidence.
+
+The register confirms that DEC-BBE-009–017 are settled within their recorded scope and must not be asked again. It also separates features that can safely be deferred (Previous Work entries, location selector/map assistance, customer-history capability) from hard blockers to live form processing/Admin activation/production. Phase 2 remains NOT READY FOR EXIT. No live personal-data processing or provider selection is authorized.

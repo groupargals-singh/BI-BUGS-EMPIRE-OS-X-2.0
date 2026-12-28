@@ -179,3 +179,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 **M-127 update — 2026-12-28:** Documented proposed Customer/Enquiry data separation, owner-only lookup and privacy gates. No database implementation or live customer data is claimed.
 
 **M-128 update — 2026-12-28:** Enquiry delivery and recovery design is documented; provider selection and real-data processing remain blocked pending privacy/security and owner approval.
+
+
+**M-129 — Phase 2 gate consolidation (2026-12-28):** Specification 37 centralizes 15 open gates and identifies their closure evidence, decision authority, safe deferrals and release impacts. This is a documentation-control improvement; Phase 2 remains active and not ready for exit. No live personal-data processing, provider selection or production deployment is authorized.

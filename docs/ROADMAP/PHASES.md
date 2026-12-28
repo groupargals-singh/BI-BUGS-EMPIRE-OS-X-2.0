@@ -39,3 +39,6 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 **M-127 Phase 5 update — 2026-12-28:** Logical Customer/Enquiry entities are proposed and traceable; database vendor, lawful basis, source, key management and lifecycle decisions remain open before physical schema work.
 
 **M-128 Phase 4 update — 2026-12-28:** Delivery state, retry safety and failure recovery are specified as a proposal. No runtime email service or live-data path is implemented.
+
+
+**M-129 Phase B update — 2026-12-28:** Specification 37 consolidates 15 Phase 2 gates, distinguishes owner/provider/qualified-review dependencies and identifies safe deferrals. Settled decisions DEC-BBE-009–017 are not reopened. Phase B remains ACTIVE / NOT READY FOR EXIT; no live data processing or production release is authorized.
