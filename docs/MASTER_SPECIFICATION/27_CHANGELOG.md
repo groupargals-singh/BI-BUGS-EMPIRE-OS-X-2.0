@@ -576,3 +576,12 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Generated versioned exact/fuzzy review outputs: 78 exact unique candidates, 30 high-similarity, 35 possible-similarity and 122 weak/no-match groups.
 - Preserved all 119,416 unmatched GeoNames district fields and all 577 unresolved exception-register entries; no code assignments were made.
 - Added six focused regression tests; website development is paused by owner direction and no frontend files were changed.
+
+
+## 82. M-135 — Correct website execution order and expand Phase 3 design scope (2026-12-29)
+
+- Recorded DEC-BBE-019: website coding is deferred until rules, requirements and design documentation are complete; Phase 3 website documentation/design work remains active.
+- Added the public Services experience alongside Contact/enquiry, Business Address and Previous Work; reconciled the earlier three-area sitemap only to this extent.
+- Established the premium, colourful, graphic-rich, 3D/immersive visual direction while preserving mobile usability, accessibility, reduced-motion and performance fallbacks.
+- Added WREQ-SRV-001 and service-by-service capability/evidence/compliance/coverage/bilingual publication gates; 113 candidate rows remain internal candidates, and fertilizer/khad-bhandar exclusions remain absolute.
+- No frontend code, live personal-data processing, provider procurement, hosting/DNS change or production release is authorized by this documentation milestone.

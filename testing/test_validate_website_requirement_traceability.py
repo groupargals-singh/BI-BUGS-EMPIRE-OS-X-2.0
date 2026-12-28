@@ -27,11 +27,12 @@ def sitemap_requirement(status="OWNER_APPROVED"):
     return """## 28. Approved sitemap
 **Requirement ID:** `WREQ-WEB-001`
 **Approval:** `OWNER_APPROVED`
-**Source:** DEC-BBE-011
-**Requirement statement:** Contact, Address and Previous Work.
+**Source:** DEC-BBE-011 and DEC-BBE-019
+**Historically approved:** Contact, Address and Previous Work. Services was later added by DEC-BBE-019.
+**Requirement statement:** Contact, Address, Previous Work and Services.
 **Evidence:** evidence-backed.
 **Address:** Near Railway Station, Manohar Nagar, Tussi Pura, Morena.
-**Exclusions:** No separate Home, About, Services catalogue, Service Areas.
+**Exclusions:** No unapproved Home, About, Service Areas.
 **Acceptance criteria:** Observable.
 **Dependencies:** DEC-BBE-011.
 **Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
@@ -63,9 +64,9 @@ WB = """# Workbook
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
-LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 18))
+LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 20))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
-    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 18)
+    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 20)
 )
 
 
@@ -213,6 +214,17 @@ Do not invent logo or brand assets.
 **Dependencies:** DEC-BBE-017; WREQ-ADM-001; WREQ-DATA-001.
 **Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 """
+        if "WREQ-SRV-001" not in req:
+            req += """
+## 45. Services experience
+**Requirement ID:** `WREQ-SRV-001`
+**Approval:** `OWNER_APPROVED`
+**Requirement statement:** DEC-BBE-019 Services experience for owner-verified services in Hindi and English.
+**Acceptance criteria:** capability; evidence; safety/compliance; geographic availability; bilingual copy; accessible motion and 3D fallback.
+**Dependencies:** DEC-BBE-019; DEC-BBE-008.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Publication boundary:** 113-row internal candidate catalogue is not public; owner approves each service.
+"""
         for path, content in zip(self.paths, (req, wb, log, reg)):
             path.write_text(content, encoding="utf-8")
 
@@ -231,9 +243,9 @@ Do not invent logo or brand assets.
         with self.assertRaisesRegex(ValueError, "release-1 deferral boundary"):
             self.run_validator()
 
-    def test_approved_sitemap_requires_dec_bbe_011_and_three_area_scope(self):
+    def test_historical_sitemap_requires_dec_bbe_011_and_services_amendment(self):
         valid = REQ + requirement("WREQ-CJ-002", "OWNER_APPROVED") + requirement("WREQ-CJ-003", "PROPOSED") + sitemap_requirement()
-        altered = valid.replace("Contact, Address and Previous Work", "Home, Services and Contact")
+        altered = valid.replace("Contact, Address, Previous Work and Services.", "Contact, Address and Previous Work.").replace("Services was later added by DEC-BBE-019.", "The new experience was later added.")
         self.write(altered, WB)
         with self.assertRaisesRegex(ValueError, "approved-sitemap boundary"):
             self.run_validator()

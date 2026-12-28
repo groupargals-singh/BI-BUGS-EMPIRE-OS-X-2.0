@@ -1203,3 +1203,16 @@ The repository contains a limited static frontend shell with responsive styles, 
 - Performance: prioritize low-bandwidth mobile delivery, compressed licensed imagery, minimal third-party scripts and progressive enhancement.
 
 The historical proposal is retained in Specification 32 Section 19 with explicit supersession notices. DEC-BBE-011 / WREQ-WEB-001 controls the sitemap. This proposal does not authorize a logo, brand asset, public content or production release.
+
+
+# 90. DEC-BBE-019 — PREMIUM IMMERSIVE BI-BUGS WEBSITE DIRECTION
+
+**Status:** OWNER-ACCEPTED DESIGN DIRECTION; detailed visual tokens and individual service publication remain gated.
+
+The BI-BUGS public website shall have a distinctive, premium, modern, colourful and graphic-rich identity. Use purposeful 3D depth, dimensional illustrations, layered visual compositions, smooth motion and immersive interactions where they help customers understand pest problems and available services. The site must remain simple to navigate, mobile-first, readable and fast.
+
+The public experience includes Services, Contact/enquiry, Business Address and Previous Work. Services must present all pest-control services that have been verified and approved by the owner. The internal 113-candidate service catalogue is not itself a publication approval. Every public service entry requires capability, evidence, method/scope, safety/compliance, geographic availability and bilingual-copy review. The DEC-BBE-008 fertilizer/khad-bhandar exclusion remains absolute.
+
+“4D/5D” is not a literal technical specification or performance claim. Choose feasible immersive effects based on user value and verify fallbacks on low-powered/mobile devices. Essential information must work without 3D/WebGL, motion or sound. Respect reduced-motion, keyboard, screen-reader, contrast and reflow requirements. Never allow visual effects to obscure navigation, enquiry controls or factual service limitations.
+
+Website coding is deferred until the applicable rules, requirements, design specifications, service-content controls and documentation verification are complete. This does not pause Phase 3 documentation/design work. It does not authorize live personal-data processing, provider procurement, hosting/DNS changes or production release.

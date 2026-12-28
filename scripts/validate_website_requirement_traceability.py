@@ -31,12 +31,12 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     expected_facts = {f"WREQ-C-{n:03d}" for n in range(1, 5)}
     if set(facts) != expected_facts or len(facts) != len(set(facts)):
         errors.append("confirmed-fact IDs must be exactly WREQ-C-001 through WREQ-C-004, without duplicates")
-    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-DATA-001", "WREQ-CJ-005", "WREQ-UX-002", "WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001"}
+    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-DATA-001", "WREQ-CJ-005", "WREQ-UX-002", "WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001", "WREQ-SRV-001"}
     if set(defined) != expected_detailed:
         errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
 
     approved = []
-    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-CJ-005", "WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001"):
+    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-CJ-005", "WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001", "WREQ-SRV-001"):
         block = defined.get(rid, "")
         for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
             if marker not in block:
@@ -65,18 +65,29 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     sitemap = defined.get("WREQ-WEB-001", "")
     for marker in (
         "DEC-BBE-011",
-        "Contact, Address and Previous Work",
+        "Historically approved",
+        "Contact",
+        "Address",
+        "Previous Work",
+        "DEC-BBE-019",
+        "Services",
         "evidence-backed",
         "Near Railway Station, Manohar Nagar, Tussi Pura, Morena",
-        "No separate Home, About, Services catalogue, Service Areas",
         "NOT IMPLEMENTED",
         "NOT TESTED",
         "NOT RELEASED",
     ):
         if marker not in sitemap:
             errors.append(f"WREQ-WEB-001 missing approved-sitemap boundary: {marker}")
-    if "DEC-BBE-011" not in sitemap:
-        errors.append("WREQ-WEB-001 must reference DEC-BBE-011")
+    if "DEC-BBE-011" not in sitemap or "DEC-BBE-019" not in sitemap:
+        errors.append("WREQ-WEB-001 must retain DEC-BBE-011 history and reference DEC-BBE-019 amendment")
+
+    services = defined.get("WREQ-SRV-001", "")
+    for marker in ("DEC-BBE-019", "Services experience", "owner", "113-row internal candidate catalogue", "capability", "evidence", "safety/compliance", "geographic availability", "bilingual", "DEC-BBE-008", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+        if marker.lower() not in services.lower():
+            errors.append(f"WREQ-SRV-001 missing services/publication boundary: {marker}")
+    if "OWNER_APPROVED" not in services:
+        errors.append("WREQ-SRV-001 must record owner approval of the Services scope direction")
 
     proposal = defined.get("WREQ-CJ-003", "")
     if "PROPOSED" not in proposal or "OWNER_APPROVED" in proposal:
@@ -187,7 +198,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         "owner_approved_requirement_count": len(approved),
         "historical_proposal_count": 1,
         "current_proposal_count": 2,
-        "new_owner_approved_requirements": ["WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001"],
+        "new_owner_approved_requirements": ["WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001", "WREQ-SRV-001"],
         "proposed_requirement": ["WREQ-CJ-003", "WREQ-DATA-001", "WREQ-UX-002"],
         "owner_input_groups": len(oi_ids),
         "open_owner_input_groups": 5,

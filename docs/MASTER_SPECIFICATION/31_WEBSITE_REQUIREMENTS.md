@@ -46,7 +46,7 @@ These facts do not define the website's exact pages, wording, visual design, ser
 
 ## 4. Candidate first customer journey — not yet approved in detail
 
-The following is a historical planning candidate, not the current first-release journey. DEC-BBE-011 / WREQ-WEB-001 now controls the first-release scope: Contact, Address and Previous Work / Work Record only.
+The following is a historical planning candidate. The current public website scope is governed by DEC-BBE-019 / WREQ-SRV-001 together with the retained Contact, Address and Previous Work requirements.
 
 1. A visitor opens the BI-BUGS website.
 2. The visitor reads company and pest-control service information approved by BI-BUGS.
@@ -69,7 +69,7 @@ The following information has not been established by the inspected repository d
 - Target geographic/service coverage and branch details.
 
 ### 5.2 Website information architecture
-- DEC-BBE-011 / WREQ-WEB-001 approves the first-release areas Contact, supplied Address, and evidence-backed Previous Work / Work Record only. Exact page copy, visual design and portfolio evidence remain open.
+- DEC-BBE-011 / WREQ-WEB-001 historically approved Contact, supplied Address and evidence-backed Previous Work. DEC-BBE-019 now adds the public Services experience; only individually verified and owner-approved services may be published.
 - Official company/about content.
 - Comprehensive 113-entry candidate service catalogue is recorded in Specification 32 Section 4 following the owner direction of 2026-11-21. Individual BI-BUGS delivery capability, in-house/partner/referral status, exclusions, service geography, legal permissions, treatment descriptions, safety controls, and publishable claims remain unverified and must be owner-approved before publication.
 - Approved pest information, treatment explanations, FAQs, and safety notices.
@@ -233,7 +233,7 @@ No new business requirements are created from unknown workbook fields. When an o
 
 `RECEIVED` is not `OWNER_APPROVED`; `OWNER_APPROVED` is not `IMPLEMENTED`; implementation is not `TESTED`; test pass is not release or production verification. Do not skip lifecycle states. Keep a requirement in the workbook until its evidence and approval are traceable here.
 
-**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 high-level responsive design direction WREQ-UX-001 (DEC-BBE-014), and bilingual Release-1 scope WREQ-UX-003 (DEC-BBE-016); three-area sitemap WREQ-WEB-001 (DEC-BBE-011); and atomic Release-1 content/evidence boundaries WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 (DEC-BBE-009, -011 and -012). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, residual validation details, exact copy/layout, portfolio evidence/permissions, service-specific public content and production operation remain gated.
+**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 high-level responsive design direction WREQ-UX-001 (DEC-BBE-014), and bilingual Release-1 scope WREQ-UX-003 (DEC-BBE-016); historical three-area sitemap WREQ-WEB-001 (DEC-BBE-011), amended by Services scope WREQ-SRV-001 (DEC-BBE-019); and atomic Release-1 content/evidence boundaries WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 (DEC-BBE-009, -011 and -012). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, residual validation details, exact copy/layout, portfolio evidence/permissions, service-specific public content and production operation remain gated.
 
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
@@ -418,30 +418,30 @@ Run `python scripts/validate_website_requirement_traceability.py` after changing
 
 The read-only validator checks:
 - confirmed-fact IDs `WREQ-C-001` through `WREQ-C-004` and detailed IDs `WREQ-GEO-001`, `WREQ-CJ-002`, historical proposed `WREQ-CJ-003`, owner-approved `WREQ-CJ-004` and `WREQ-UX-001`, proposed `WREQ-CJ-005`, `WREQ-DATA-001` and `WREQ-UX-002`, and `WREQ-WEB-001`;
-- duplicate/missing thirteen detailed requirement definitions;
+- duplicate/missing detailed requirement definitions (current inventory: 19);
 - explicit owner-approved status and acceptance/dependency/lifecycle markers for the nine approved detailed requirements, including NOT IMPLEMENTED / NOT TESTED / NOT RELEASED;
 - DEC-BBE-007 form-presence-only scope, explicit non-approval of fields/schema/processing, and the OI-05/OI-06 privacy and staff-handling dependencies;
 - proposed-only boundaries for historical `WREQ-CJ-003`, current privacy/data-flow proposal `WREQ-DATA-001`, and requiredness/validation proposal `WREQ-CJ-005`; the owner-approved six-field-only boundary for `WREQ-CJ-004`; and high-level responsive design-only boundary for `WREQ-UX-001`, plus proposed information-architecture boundary for `WREQ-UX-002`;
 - OI-01–OI-11 inventory and the current partial/open status split;
-- DEC-BBE-011 / WREQ-WEB-001 sitemap boundary; WREQ-ID-001 identity, WREQ-CNT-001 contact, WREQ-ADDR-001 address and WREQ-WORK-001 evidence/permission gates;
+- DEC-BBE-011 historical sitemap boundary as amended by DEC-BBE-019 / WREQ-SRV-001; WREQ-ID-001 identity, WREQ-CNT-001 contact, WREQ-ADDR-001 address and WREQ-WORK-001 evidence/permission gates;
 - requirement references against the canonical Decision Log and Specification 25 registry.
 
 A PASS means the current repository records are internally consistent. It does not verify the truth of business facts, grant approval, close owner inputs, populate feature/module/API/database registries, or demonstrate product implementation. The validator intentionally does not create `WREQ-*` entries from unapproved proposals.
 
 
-## 28. Owner-approved minimal first-release sitemap — 2026-12-27 (DEC-BBE-011)
+## 28. Historical WREQ-WEB-001 — original minimal sitemap (DEC-BBE-011; amended by DEC-BBE-019)
 
 **Requirement ID:** `WREQ-WEB-001`
-**Title:** Limit the first public website release to Contact, Address and Previous Work / Work Record
-**Source / approval:** Explicit project-owner direction recorded as DEC-BBE-011 in the canonical Decision Log and Specification 25 Decision Registry; 2026-12-27.
-**Approval:** `OWNER_APPROVED` for the three-area first-release information architecture only.
-**Requirement statement:** The first official BI-BUGS website release shall contain only: (1) Contact, including the previously approved enquiry-form presence and owner-approved phone/email contact; (2) the owner-supplied Morena head-office address text; and (3) Previous Work / Work Record, populated only with genuine completed work supported by owner-provided evidence and explicitly approved for publication.
-**Explicit exclusions:** No separate Home, About, Services catalogue, Service Areas, FAQ/pest-information, staff portal, or other marketing pages in release 1 unless the owner changes this decision. Do not infer that the 113 candidate services are offered. Do not invent projects, customers, dates, photographs, outcomes, testimonials, or portfolio metrics. If no approved work evidence is available, keep the work-record area empty or withheld. Do not publish customer-identifying material without documented permission.
+**Title:** Original three-area public sitemap baseline
+**Source / approval:** Explicit project-owner direction recorded as DEC-BBE-011; 2026-12-27.
+**Approval:** `OWNER_APPROVED` historically for Contact, supplied Address and evidence-backed Previous Work. Historically approved scope remains intact; the exclusion of Services was later superseded only by DEC-BBE-019.
+**Requirement statement:** The original public information areas were: (1) Contact, including enquiry-form presence and owner-approved phone/email; (2) supplied Morena head-office address; and (3) Previous Work / Work Record, populated only with genuine completed work supported by owner-provided evidence and explicitly approved for publication. DEC-BBE-019 adds a fourth public experience: Services.
+**Retained exclusions:** No unapproved Home, About, Service Areas, FAQ/pest-information, staff portal or other marketing pages. Do not infer that the 113 candidate services are offered. Do not invent projects, customers, dates, photographs, outcomes, testimonials or portfolio metrics. If no approved work evidence is available, keep the work-record area empty or withheld. Do not publish customer-identifying material without documented permission.
 **Address boundary:** Use only the supplied postal address text: Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001. No map pin, coordinates, opening hours or coverage claims are approved by this requirement.
-**Acceptance criteria:** (a) release-1 navigation/content inventory contains only the three approved areas; (b) Contact retains the form-presence requirement WREQ-CJ-002 and supplied contact channels; (c) Address matches the owner-provided text; (d) work records are evidence-backed and owner-approved or withheld; (e) no superseded proposed page or unsupported claim is presented as approved.
-**Dependencies:** DEC-BBE-011; DEC-BBE-006; DEC-BBE-007; OI-01, OI-02, OI-05 and OI-08–OI-11 where relevant to public copy, privacy and release.
-**Lifecycle:** `OWNER_APPROVED` — sitemap scope only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
-**Explicit non-approval:** This decision does not approve page copy, portfolio items, image rights, privacy notice, form fields or personal-data processing, brand assets, design/accessibility targets, hosting, or production launch.
+**Acceptance criteria:** (a) Contact retains WREQ-CJ-002 and supplied contact channels; (b) Address matches the owner-provided text; (c) work records are evidence-backed and owner-approved or withheld; (d) Services is included only under WREQ-SRV-001 / DEC-BBE-019 and service-specific publication gates.
+**Dependencies:** DEC-BBE-011, DEC-BBE-019; DEC-BBE-006; DEC-BBE-007; OI-01, OI-02, OI-05 and OI-08–OI-11 where relevant.
+**Lifecycle:** `OWNER_APPROVED` — original sitemap baseline; partially superseded for the addition of Services only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Explicit non-approval:** No page copy, portfolio items, image rights, privacy notice, form fields or personal-data processing, brand assets, final design, hosting or production launch is approved by this historical sitemap record.
 
 
 ## 29. Owner-approved enquiry field inventory and design direction — 2026-12-27 (DEC-BBE-014)
@@ -760,3 +760,23 @@ Phase 2 is Requirements & Business Discovery. Its exit question is whether the b
 **Not Phase 2 completion conditions:** actual provider selection or contract, legal conclusion/lawful-basis approval, production mailbox/DNS configuration, physical database creation, live geolocation, real customer import, Admin credentials, hosting purchase, production monitoring/backup drill, deployment or release approval. Those remain mandatory gates in their owning later phases and must not be bypassed.
 
 **Phase 2 status at M-130:** TECHNICAL REQUIREMENTS BASELINE PREPARED FOR FINAL OWNER ACCEPTANCE. The assistant can verify document completeness and consistency; it cannot sign the owner's acceptance or qualified legal/provider evidence on the owner's behalf. No product coding or live personal-data processing is authorized by this status.
+
+
+## 45. WREQ-SRV-001 — Public pest-control Services experience (DEC-BBE-019)
+
+**Requirement ID:** `WREQ-SRV-001`
+**Approval:** `OWNER_APPROVED` for Services experience scope only; individual service entries remain gated.
+**Acceptance criteria:** owner-verified service inventory; each published entry linked to capability/evidence/scope/safety/coverage and bilingual content approval; accessible responsive navigation and 3D fallback; no unsupported claims.
+**Dependencies:** DEC-BBE-019, DEC-BBE-008; Specifications 17, 18, 32, 35 and 38; service catalogue evidence and publication gates.
+**Lifecycle:** `OWNER_APPROVED` — scope direction only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Status:** OWNER-APPROVED SCOPE DIRECTION; detailed service inventory and each public service entry require evidence/owner approval.
+
+**Requirement:** The public website shall include a Services experience that clearly presents the pest-control services BI-BUGS has verified and approved for public representation. Customers shall be able to browse service categories and understand, in plain Hindi and English, the problem addressed, approved work scope/process, important limitations and how to enquire.
+
+**Design expectations:** Distinctive premium visual presentation; purposeful 3D/immersive graphics and motion where useful; responsive category/detail layouts; accessible navigation; clear enquiry actions; optimized media; reduced-motion and non-3D fallbacks. Essential service facts must remain available as text.
+
+**Publication gate:** A candidate service must not be presented as offered until the owner confirms capability and the record includes approved scope/method, evidence, safety/compliance review as applicable, service limitations, geographic availability and bilingual copy. The 113-row internal candidate catalogue is not a public service list. DEC-BBE-008 fertilizer/khad-bhandar premises and fertilizer-stock work remain excluded.
+
+**Acceptance evidence:** (1) owner-approved service inventory; (2) each published service mapped to its evidence and limitations; (3) Hindi/English content review; (4) accessible category/detail navigation; (5) responsive and low-powered-device fallback tests; (6) reduced-motion, keyboard, screen-reader and contrast checks; (7) no unsupported claims or invented portfolio evidence.
+
+**Implementation boundary:** This requirement authorizes documentation and design only until the full documentation gate is closed. It does not authorize coding, live enquiry processing, third-party services, purchases, hosting/DNS changes or production release.

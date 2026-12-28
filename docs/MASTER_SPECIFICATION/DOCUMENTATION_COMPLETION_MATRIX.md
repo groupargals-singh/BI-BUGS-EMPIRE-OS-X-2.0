@@ -2,7 +2,7 @@
 
 **Document type:** Auxiliary documentation control artifact (not a numbered Master Specification)
 **Status:** INTERNAL DOCUMENTATION PACKAGE READY FOR OWNER REVIEW; OWNER INPUTS / ACCEPTANCE PENDING
-**Last reviewed:** 2026-12-27
+**Last reviewed:** 2026-12-29
 **Authority:** `00_MASTER_INDEX.md`, `02_ENGINEERING_CONSTITUTION.md`, accepted decisions DEC-BBE-001 and DEC-BBE-002.
 
 ## 1. Purpose and completion rule
@@ -43,7 +43,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | 14 | Microservices | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 44) | Preserve simplest-architecture default; adoption requires measurable justification |
 | 15 | Security | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 40–41) | Feature-specific threat models await approved requirements; implementation/security testing remain later phases |
 | 16 | DevOps | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 42–43) | Hosting/provider/release roles and deployment details need owner decisions |
-| 17 | UI/UX System | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 51) | Owner approval of sitemap, brand/design tokens, content, accessibility target and approved customer journey |
+| 17 | UI/UX System | PHASE 3 DESIGN DIRECTION EXPANDED (M-135) | Premium 3D/immersive direction recorded; exact visual tokens/assets, service experience, accessible motion/performance fallbacks and rendered acceptance evidence remain to be completed |
 | 18 | Testing Architecture | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 51) | Requirement-linked product acceptance tests and production evidence await approved requirements/implementation |
 | 19 | Project Memory | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 44) | Confirm project-memory boundaries; do not use as customer/staff record store |
 | 20 | Feature Registry | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 53) | No approved product-feature records yet; populate only from accepted website requirements |
@@ -57,12 +57,13 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | 28 | Version History | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 51) | Repository baseline recorded; remote/out-of-repo release history needs owner confirmation |
 | 29 | Release Process | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 42–43) | Actual release roles, hosting, deployment, recovery and production evidence remain open |
 | 30 | 20-Year Roadmap | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 51) | Detailed dates, budgets, staffing, and future optional features remain unapproved |
-| 31 | Website Requirements | REVIEWED — OWNER INPUT REQUIRED (Milestones 55 and 100) | DEC-BBE-011 and WREQ-WEB-001 approve the three-area sitemap only; exact copy, portfolio evidence/permissions, service claims, privacy, design, hosting and release acceptance remain gated |
+| 31 | Website Requirements | PHASE 3 EXPANSION RECORDED (M-135) | WREQ-SRV-001 / DEC-BBE-019 adds Services experience; full owner-verified service inventory, evidence, scope, compliance, coverage, bilingual copy and design acceptance remain to be completed |
 | 32 | Website Discovery Workbook | REVIEWED — OWNER INPUT REQUIRED (Milestones 55 and 100) | OI-07 is partially resolved by DEC-BBE-011; old seven-page and 90-day retention proposals are superseded; exact content, privacy, service, design, hosting and release decisions remain open |
 | 33 | Lifecycle Status Standard | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 55) | Owner acceptance; strict audit validates metadata only, not semantic approval |
-| 34 | Cross-Document Traceability Audit | REVIEWED — FINDING DISPOSITIONS AND INTERNAL/OWNER GATES RECONCILED (Milestones 62–67) | F-02 remains requirements-gated; F-05 remains blocked by owner inputs and implementation; F-04 remains monitored under DEC-BBE-011's three-area scope; F-07–F-11 are monitor items; owner disposition/acceptance pending (M-102) |
+| 34 | Cross-Document Traceability Audit | REVIEWED — FINDING DISPOSITIONS AND INTERNAL/OWNER GATES RECONCILED (Milestones 62–67) | F-02 remains requirements-gated; F-05 remains blocked by owner inputs and implementation; F-04 remains monitored under DEC-BBE-011 as amended by DEC-BBE-019; F-07–F-11 are monitor items; owner disposition/acceptance pending (M-102) |
 | 35 | Location Catalogue and Coverage Governance | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 76–85) | All known exceptions are consolidated in a 577-row evidence-based review register (74 ULB type, 29 ULB name, 72 archive-only, 70 OGD-only, 31 matched-name differences, 17 OGD district codes absent from LGD, 19 same-code district variants, 265 GeoNames admin2 groups); all remain unassigned pending authoritative evidence. Dataset-specific redistribution terms, per-service coverage and owner acceptance remain open |
-| 36 | Owner Approval Packet | REVIEWED — DECISION-READY DRAFT (M-101) | Consolidates DEC-BBE-001–012; eleven conservative default dispositions are owner-accepted under DEC-BBE-012; deferred detail and explicit package acceptance remain pending |
+| 36 | Owner Approval Packet | UPDATED FOR DEC-BBE-019 (M-135) | DEC-BBE-019 adds Services scope and clarifies coding deferral vs active Phase 3 documentation; per-service publication evidence and final design acceptance remain open |
+| 38 | Release 1 UI/UX Blueprint | PHASE 3 DESIGN PROPOSAL — EXPANDED BY M-135 | Four public experiences, premium 3D/immersive direction, bilingual navigation, enquiry/location/Admin states and service publication controls; exact layout, visual tokens, per-service approvals and rendered acceptance remain open |
 | 99 | Project Progress Tracker | REVIEWED — CURRENT SNAPSHOT RECONCILED (Milestones 61–64) | Maintain current snapshot and dated milestone history; update only from verified evidence |
 
 ## 4. Cross-document and registry completion gates
@@ -71,13 +72,13 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 |---|---|---|
 | Authority and scope | Constitution, DEC-BBE-001–012, Blueprint and scope boundaries agree | Reviewed for core scope; final owner acceptance pending |
 | Specification consistency | No unresolved contradiction across applicable specifications | REVIEWED AT DOCUMENT BASELINE — new contradictions must be logged; owner decisions remain separate |
-| Website requirements | Approved sitemap, service/content facts, public contact, geography and customer action | PARTIALLY RESOLVED: DEC-BBE-011 / WREQ-WEB-001 approve only Contact, supplied Address and evidence-backed Previous Work; DEC-BBE-007 approves enquiry-form presence; selector scope and owner-selected areas recorded for future scope only (DEC-BBE-011 defers the selector from release 1); LGD hierarchy (36 States/UTs, 770 districts), UN M49 country/area list (248) and GeoNames populated-place index (549,031) imported/validated; official LGD ULB cross-check, actual service coverage/contact and other website requirements remain OWNER INPUT REQUIRED; 113-row internal future candidate service register (not a release-1 public Services page) records the owner-directed fertilizer/khad-bhandar exclusion under DEC-BBE-008; per-service approval gates remain |
+| Website requirements | Approved sitemap, service/content facts, public contact, geography and customer action | PARTIALLY RESOLVED: DEC-BBE-011 / WREQ-WEB-001 historically approve Contact, supplied Address and evidence-backed Previous Work; DEC-BBE-019 / WREQ-SRV-001 adds the Services experience; DEC-BBE-007 approves enquiry-form presence; selector scope and owner-selected areas recorded for future scope only (DEC-BBE-011 defers the selector from release 1); LGD hierarchy (36 States/UTs, 770 districts), UN M49 country/area list (248) and GeoNames populated-place index (549,031) imported/validated; official LGD ULB cross-check, actual service coverage/contact and other website requirements remain OWNER INPUT REQUIRED; 113-row internal candidate service register (not automatically a public service list) records the owner-directed fertilizer/khad-bhandar exclusion under DEC-BBE-008; per-service approval gates remain |
 | Geographic reference datasets | Source-backed State/UT/district, ULB, ULB coverage, country/area and place-name reference data with licensing, attribution and crosswalk controls | PASS WITH EXPLICIT LIMITATIONS: direct LGD State/UT/district refresh, UN M49/GeoNames, complete official OGD mixed local-body API snapshot, urban ULB extraction, and pinned source-derived ULB archive imported; strict validators and source-derived audits pass. Official OGD urban extraction has 74 type conflicts, 29 name variants, 72 archive-only and 70 OGD-only ULB codes; District coverage audit has 17 codes absent from current LGD and 19 same-code name/State variants. Older source-derived ULB archive retains 12 district codes/92 coverage rows, 29 current districts without a row, 60 coverage-only and 12 master-only codes. GeoNames is not an official city-only register; 48 exact and 72 fuzzy candidates remain unassigned, with 145 groups weak/no-match; 119,416 place records remain without district crosswalk |
 | Privacy and data | Approved data fields, purpose, consent, retention, access and deletion requirements | OWNER INPUT REQUIRED |
 | Operational workflow | Enquiry handling, staff roles, assignment, response and escalation | OWNER INPUT REQUIRED |
 | Registry traceability | Stable IDs linked requirement → feature/module → API/data → test → release | WREQ/OI/decision-reference integrity validator PASS (M-092); product feature/module/API/data/test/release records and end-to-end chain remain gated by approved requirements and implementation |
 | Architecture choice | Static/modular/backend/database choices justified by approved requirements | NOT FINALISED; do not preselect unnecessarily |
-| UI/UX | Sitemap, page intent, responsive/accessibility acceptance criteria | Three-area sitemap approved by DEC-BBE-011; page copy, brand direction, launch language, visual tokens and accessibility target/method still require owner input |
+| UI/UX | Sitemap, page intent, responsive/accessibility acceptance criteria | Four public experiences under DEC-BBE-019; premium immersive visual direction recorded; exact page composition, brand tokens/assets, copy, service-by-service publication approvals, reduced-motion/performance fallback and rendered accessibility evidence remain open |
 | Release readiness documentation | Domain/hosting owner, release roles, security/privacy evidence, rollback/recovery plan | OWNER INPUT REQUIRED |
 | Documentation verification | Strict lifecycle/source/service-catalogue/location gates, requirement/decision validators, full test suite, Markdown/link audit, diff checks | M-101 current full project suite PASS (82/82); Markdown integrity PASS (66 files, 11 local links, 56 fence markers); decision registry PASS (11/11); website requirement traceability PASS (11 owner-input groups, six with unresolved items); lifecycle 36/36 with zero metadata issues; new-build source gate PASS; service catalogue 113/113; owner location register 25/25; location catalogue PASS; archived ULB reference PASS; official OGD urban build, district audit, GeoNames exact/fuzzy inventories and 577-row exception-register builder PASS; Python compileall, frontend JavaScript syntax and Git diff checks PASS. Re-run after any package-content change |
 | Owner acceptance | Explicit approval of the documentation package and remaining decisions | PENDING |
@@ -95,13 +96,13 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 
 ### 6.1 Internal documentation package readiness
 
-- [x] Applicable Specifications 00–36 have a documented semantic-review result.
+- [x] Applicable Specifications 00–38 have a documented semantic-review result.
 - [x] Known cross-document findings F-01–F-12 have a current disposition or explicit blocker.
 - [x] Scope, assumptions, dependencies, lifecycle metadata and evidence boundaries are recorded across the reviewed specifications.
 - [x] Internal links and navigation pass the current Markdown integrity audit.
 - [x] Applicable registries have reviewed schemas and explicit population gates; empty inventories are explained.
 - [x] Website requirements distinguish confirmed facts, candidates, unknowns and owner decisions.
-- [x] No company fact, service, price, claim, contact, integration or workflow has been invented in the requirements baseline.
+- [x] No company fact, service availability, price, claim, contact, integration or workflow has been invented in the requirements baseline; candidate service rows remain unpublished pending owner evidence.
 - [x] Strict lifecycle audit passes with zero metadata issues.
 - [x] Strict website source gate passes.
 - [x] Strict service catalogue gate validates all 113 IDs, checks the fertilizer/khad-bhandar exclusion, and prevents publication without required evidence/approvals.

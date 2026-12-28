@@ -21,9 +21,9 @@ PARTIAL — Release-1 public static frontend prototype implemented (Contact/enqu
 
 NOT VERIFIED — development preview only; no domain, hosting, or deployment evidence.
 
-**Current Priority (2026-12-28):**
+**Current Priority (2026-12-29):**
 
-**Owner direction update (2026-12-28):** Pause all website/frontend development until the owner explicitly restarts it; preserve the existing prototype and files without further website work. Shift execution to non-website BI-BUGS work, beginning with location-reference data reconciliation and then the engineering foundations that can safely be built with synthetic data. The website is paused, not cancelled.
+**Owner direction clarification (2026-12-29; DEC-BBE-019):** Website coding/frontend implementation is deferred until all applicable rules, requirements, Phase 3 design specifications, service-publication controls and documentation verification are complete. Website documentation and design planning MUST continue now; the earlier statement that all website work was paused was incorrect. Preserve the existing prototype without coding changes until the documentation gate is closed. The public scope now includes Services, Contact/enquiry, Business Address and Previous Work, with a premium, colourful, 3D/immersive, accessible and easy-to-use design direction. After the complete documentation package is verified and explicitly accepted, coding may begin under its separate phase gates. Continue M-135 evidence-backed location reconciliation in parallel where it supports the future location feature. The website is paused, not cancelled.
 
 Documentation Phase 1 was formally accepted and closed at 100% under DEC-BBE-013. Phase 2 — Requirements & Business Discovery was formally accepted and CLOSED at 100% under DEC-BBE-018 / M-131; Phase 3 — UI/UX & Product Design is now active. DEC-BBE-014 records owner approval of the six-field enquiry inventory and modern/professional/mobile-first responsive direction; DEC-BBE-015 approves Name/Mobile/Pest-control problem as required and Email/City-District/Message as optional. WREQ-CJ-004 and WREQ-UX-001 capture these decisions. M-107 converts accepted DEC-BBE-009/-011/-012 content defaults into WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. M-108 records WREQ-DATA-001 as a proposed privacy/data-flow design only. M-109 records WREQ-CJ-005; field requiredness is now owner-approved under DEC-BBE-015, while DEC-BBE-017 later approved Name/mobile/message validation direction and selectable problem choices; remaining details and processing remain gated. Six owner-input groups retain deferred details. Privacy purpose/lawful basis, notice/consent, provider/processor, secure data handling, exact copy, portfolio evidence/permissions, hosting and release operations remain gated. No live customer-data processing or production deployment is authorized.
 
@@ -2426,3 +2426,21 @@ The owner explicitly selected Hindi and English for Release 1. Added DEC-BBE-016
 **Verification boundary:** Focused M-134 tests 6/6 PASS. The source GeoNames file remains unchanged at 549,031 records; 119,416 records still have no LGD district code. No exact/fuzzy candidate is assigned. The 577-row consolidated exception register remains unresolved. This milestone refreshes review evidence; it does not close the crosswalk, Ward-source, licence, service-coverage or public-selector gates.
 
 **Next non-website work:** M-135 — complete the internally verifiable location-data reconciliation inventory and validate the District/Sub-District snapshots, while keeping the Ward source, resource licence and source-identity decisions explicitly blocked where authoritative evidence or authorized access is absent. After that, proceed to non-website engineering foundations using synthetic data only.
+
+## M-135 — Owner clarification: documentation first, coding later (2026-12-29)
+
+**Owner direction:** DEC-BBE-019 records that the earlier pause applied to website coding, not to website documentation or Phase 3 design planning. Website coding remains deferred until the applicable rules, requirements, detailed design specifications, service-publication controls and documentation verification are complete and the owner accepts that package.
+
+**Scope changes documented:**
+- Public website scope now includes four experiences: Services, Contact/enquiry, Business Address and Previous Work.
+- Added WREQ-SRV-001 for the public Services experience.
+- Added premium, modern, colourful, graphic-rich, purposeful 3D/immersive design direction, with practical fallbacks; “4D/5D” is not a literal technology claim.
+- Preserved DEC-BBE-008 fertilizer/khad-bhandar exclusion and per-service evidence/capability/compliance/coverage/bilingual-content publication gates.
+- Updated Specifications 17, 25, 27, 31, 34, 36, 37, 38, the canonical decision log, master index, roadmap and completion matrix.
+- Updated decision/requirement integrity validation and Phase 3 regression tests. Existing website prototype was not changed.
+
+**Verification:** Decision registry 19/19 PASS; website requirement traceability PASS (19 detailed WREQ records, 16 owner-approved detailed records, 5 owner-input groups still open); Markdown integrity PASS (68 Markdown files, 11 local links, 58 fence markers); focused Phase 3 blueprint tests PASS (7/7); focused website requirement traceability tests PASS (18/18). Full repository suite PASS (253/253); all 10 project validators PASS; compileall PASS; git diff --check PASS. GitHub commit/push and remote verification remain before M-135 closure.
+
+**Remaining Phase 3 documentation work:** final four-experience information architecture; full 113-candidate service inventory disposition without inventing offerings; per-service owner evidence and bilingual public content; detailed brand tokens/visual composition and asset rights; service detail page/section templates; final navigation/language behavior; accessibility and reduced-motion acceptance; mobile/low-power 3D fallback; performance budgets; content approval matrix; cross-document audit and final owner acceptance. These are documentation/design tasks, not permission to start coding.
+
+**Boundary:** No website code changes, live personal-data processing, provider procurement, hosting/DNS change, customer-data import or production release were made or authorized by M-135.

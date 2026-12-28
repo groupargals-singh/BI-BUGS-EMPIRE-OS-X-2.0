@@ -3,13 +3,13 @@
 # RELEASE 1 UI/UX INTERACTION BLUEPRINT
 
 **Specification ID:** BBEOSX-MS-38
-**Specification status:** PHASE 3 DESIGN PROPOSAL — OWNER REVIEW REQUIRED FOR FINAL DESIGN CHOICES
+**Specification status:** PHASE 3 DESIGN PROPOSAL — DEC-BBE-019 SCOPE / VISUAL DIRECTION ACCEPTED; DETAILED DESIGN REVIEW OPEN
 **Implementation status:** NOT IMPLEMENTED BY THIS DOCUMENT
 **Testing status:** DOCUMENTATION REGRESSION ONLY; NO RENDERED UI OR ACCESSIBILITY AUDIT
 **Production status:** NOT VERIFIED
-**Milestone:** M-132 (2026-12-28)
+**Milestone:** M-132, expanded under M-135 (2026-12-29)
 **Authority:** Master Specification
-**Controlling decisions:** DEC-BBE-009 through DEC-BBE-018, within their explicit scope
+**Controlling decisions:** DEC-BBE-009 through DEC-BBE-019, within their explicit scope
 **Related:** Specifications 17, 18, 25, 31, 32, 34, 36 and 37
 
 ---
@@ -18,12 +18,15 @@
 
 This blueprint converts the accepted Release-1 requirements into a reviewable interaction and page-structure proposal. It is a Phase 3 design artifact, not an owner approval of the remaining choices and not permission to implement live data processing.
 
-The public Release-1 scope remains exactly:
-1. Contact (including the enquiry form interface).
-2. Business Address.
-3. Previous Work / Work Record.
+The public website scope under DEC-BBE-019 includes four primary experiences:
+1. Services — a clear, browsable presentation of owner-verified pest-control services.
+2. Contact (including the enquiry form interface).
+3. Business Address.
+4. Previous Work / Work Record.
 
-The owner-only Admin Panel is an internal capability under DEC-BBE-017. It is not a fourth public website section and must not appear in public navigation.
+This supersedes the earlier three-area sitemap only to add the Services experience. The exact service inventory must be reconciled against the 113-row internal candidate catalogue; candidates are not automatically approved offerings.
+
+The owner-only Admin Panel is an internal capability under DEC-BBE-017. It is not a public website section and must not appear in public navigation.
 
 Hindi and English are both required by DEC-BBE-016. This document does not reopen that decision.
 
@@ -31,14 +34,15 @@ Hindi and English are both required by DEC-BBE-016. This document does not reope
 
 ### 2.1 Public website structure
 
-**Recommended proposal:** a single public page with three clearly separated, addressable sections in this order:
-1. Contact and enquiry
-2. Business address
-3. Previous Work
+**Recommended proposal:** a clear public navigation structure for four experiences. The owner has approved the Services scope direction; exact single-page vs multi-page composition remains a design choice for Phase 3.
+1. Services
+2. Contact and enquiry
+3. Business address
+4. Previous Work
 
-Proposed section anchors: `#contact`, `#address`, and `#previous-work`.
+Proposed anchors/routes must include `#services`, `#contact`, `#address`, and `#previous-work` if a single-page structure is selected.
 
-The existing static shell is only a technical starting point. This proposed one-page structure must not be described as owner-approved until the owner accepts it. No Home, About, Services, Service Areas, FAQ, staff portal, customer portal, booking, payment or other public page is introduced.
+The existing static shell is only a technical starting point. This proposed one-page structure must not be described as owner-approved until the owner accepts it. Do not add unapproved Home, About, Service Areas, FAQ, staff portal, customer portal, booking, payment or other public pages. Services is now expressly included by DEC-BBE-019.
 
 ### 2.2 Public header and navigation wireframe
 
@@ -51,7 +55,7 @@ Desktop proposal:
 
 Mobile proposal:
 - Compact header with the same plain-text identity.
-- A keyboard- and screen-reader-operable menu control for the same three section links.
+- A keyboard- and screen-reader-operable menu control for the same four public experience links.
 - Language control remains discoverable without requiring a wide header.
 - Phone/email actions remain available in the Contact section; avoid crowding the header.
 - No sticky overlay may obscure headings, form controls or keyboard focus.
@@ -165,9 +169,9 @@ Proposed screen sequence:
 
 There is one owner/admin. No staff accounts, roles, public customer lookup, self-registration or password-reset-by-email flow is inferred. Do not display real customer data in prototypes or tests. Do not put credentials, password examples, tokens or customer records in repository files. Login implementation, MFA/recovery, session controls, rate limits and server-side authorization remain security design/implementation gates; a hidden URL or frontend-only password check is not security.
 
-## 7. Visual design system — review proposal, not official branding
+## 7. Visual design system — premium immersive direction; exact brand tokens remain under review
 
-The site should feel professional, calm, trustworthy and easy to use. Avoid fear-based pest imagery, exaggerated claims, visual clutter and decorative elements that compete with the enquiry task.
+The site shall feel distinctive, premium, modern, colourful, graphic-rich, trustworthy and easy to use. Use purposeful 3D depth, dimensional illustrations, layered compositions, smooth transitions and immersive visual storytelling where they improve understanding or engagement. Avoid fear-based pest imagery, exaggerated claims, visual clutter and decorative elements that compete with the enquiry task. This is a design direction, not approval of any specific palette, logo, asset or rendering technology.
 
 Proposed token categories:
 - Semantic colours: primary, secondary, background, surface, text, muted text, border, focus, success, warning and error.
@@ -178,7 +182,7 @@ Proposed token categories:
 - Motion: short, non-essential transitions with reduced-motion support.
 - Icons: consistent, labelled when interactive; never rely on icon alone.
 
-No specific colour palette, logo, font family, icon pack, imagery or brand mark is approved by this document. The historical navy/neutral/green palette remains a proposal only. Prefer a system font stack until owner-approved font assets exist. Use only company-owned or properly licensed images.
+No specific colour palette, logo, font family, icon pack, imagery, brand mark or 3D asset is approved by this document. “4D/5D” is an aspirational description only; do not claim literal capabilities. Select practical effects only after performance, accessibility and device testing. The historical navy/neutral/green palette remains a proposal only. Prefer a system font stack until owner-approved font assets exist. Use only company-owned or properly licensed images.
 
 ## 8. Responsive behavior proposal
 
@@ -209,10 +213,18 @@ A future rendered design review must verify:
 
 WCAG 2.2 AA remains a proposed target from earlier design work, not an owner-confirmed conformance claim and not a certification. Actual conformance requires a rendered implementation and test evidence.
 
-## 10. Owner review decisions still required
+## 10. Services experience and publication controls — DEC-BBE-019
+
+The public Services experience must make the breadth of BI-BUGS pest-control work understandable and easy to browse. The intended design includes a service overview, clear category grouping, a dedicated detail presentation for each approved service, plain-language problem/solution/process information, relevant original or licensed graphics, and a clear Contact/enquiry action. Avoid implying that a problem category is necessarily an available treatment.
+
+The controlled 113-row catalogue is a candidate inventory only. Before a candidate appears as an offered service, record owner confirmation of actual capability, method/scope, evidence, applicable compliance/safety requirements, service limitations, geographic availability and approved bilingual public wording. Exclude all fertilizer/khad-bhandar shop, godown and fertilizer-stock work under DEC-BBE-008. Where approval/evidence is missing, do not publish it as an available service; retain it in the internal review register.
+
+The Services experience must support responsive browsing, keyboard and screen-reader use, meaningful headings, accessible controls, reduced-motion preferences, sufficient contrast, optimized assets and graceful fallback when 3D/WebGL or animation is unavailable. Core service information must remain readable without animation or 3D rendering. Do not use motion that causes discomfort or blocks the enquiry journey.
+
+## 11. Owner review decisions still required
 
 The following items are deliberately presented as review choices, not silently accepted:
-1. Approve or change the proposed single-page, three-anchor public layout.
+1. Choose the final navigation/composition for the four public experiences; the Services scope itself is owner-approved.
 2. Choose the initial language behavior: Hindi default, English default, or neutral/no preselected language.
 3. Choose language preference persistence: current page only or remembered browser preference (subject to privacy review).
 4. Review the exact bilingual public copy and problem-choice labels/order.
@@ -222,15 +234,15 @@ The following items are deliberately presented as review choices, not silently a
 
 The owner may approve items individually or request changes. Approval of this blueprint would not approve live form processing, location-provider use, customer-data import, Admin authentication deployment, hosting, DNS, purchases or public launch.
 
-## 11. Downstream implementation and release gates
+## 12. Downstream implementation and release gates
 
 Before coding a live feature, its detailed requirements and architecture/security review must pass. Before real enquiry processing, the privacy purpose/lawful basis/notice/rights, provider/processor/data region, mailbox controls, sender-domain evidence, security controls, synthetic end-to-end tests and explicit owner processing approval must pass. Before location activation, authoritative State/District/Tehsil/Ward source coverage, licensing, provider/privacy review and owner approval must pass. Before customer lookup, the customer source/lawful basis, data schema, access control, encryption, audit and retention controls must pass. Before public release, rendered accessibility/responsive/browser testing, operational readiness, backup/monitoring/rollback and separate owner release authorization must pass.
 
-## 12. M-132 completion evidence and boundary
+## 13. M-132 / M-135 completion evidence and boundary
 
-M-132 is complete when this blueprint is internally consistent with DEC-BBE-009–018, the three-area public scope, the bilingual requirement, approved form field rules, owner-only Admin boundary, data-source limitations and all downstream safety gates; focused regression tests pass; and the exact changed files are committed and remote-sync verified.
+M-132/M-135 design documentation is complete only when this blueprint is internally consistent with DEC-BBE-009–019, the four-experience public scope, the bilingual requirement, approved form field rules, owner-only Admin boundary, data-source limitations and all downstream safety gates; focused regression tests pass; and the exact changed files are committed and remote-sync verified.
 
-M-132 does **not** mean:
+M-132/M-135 documentation does **not** mean:
 - the website or Admin Panel has been implemented;
 - the visual brand or final copy has been owner-approved;
 - the Ward hierarchy or map provider is ready;

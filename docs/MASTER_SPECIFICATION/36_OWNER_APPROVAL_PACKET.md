@@ -319,3 +319,12 @@ The complete Phase 2 requirements baseline is consolidated in Specification 31 S
 **Scope of acceptance:** This closes requirements/discovery only. Phase 3 still needs design and editorial decisions, including final bilingual copy, visual system, navigation/language-control behavior, responsive interaction details and accessibility evidence.
 
 **Explicit exclusions:** No live personal-data collection, transmission or storage; no customer-data import; no geolocation activation; no map/email/provider selection; no Admin credentials or authentication deployment; no physical database; no hosting purchase, DNS changes, production deployment or public launch is authorized by this decision. Applicable privacy/legal, security, data-source/licensing, provider, operational and production gates remain mandatory.
+
+
+## 33. DEC-BBE-019 — Website scope and immersive design clarification (2026-12-29)
+
+**Status:** ACCEPTED — OWNER-DIRECTED SCOPE / DESIGN DIRECTION.
+
+The owner clarified that website coding is to wait until the website's applicable rules, requirements and design documentation are complete; this does not pause website documentation or Phase 3 design work. The public site must include a Services experience alongside Contact/enquiry, Business Address and Previous Work. The visual direction is distinctive, premium, colourful, graphic-rich, modern, easy to use and mobile-first, with purposeful 3D/immersive effects where useful.
+
+DEC-BBE-019 supersedes DEC-BBE-011's exclusion of Services and DEC-BBE-012's no-public-Services default only to the extent needed to add the Services experience. The 113-row service catalogue remains an internal candidate inventory: each public offering requires owner confirmation of capability, evidence, method/scope, applicable compliance/safety review, geographic availability, limitations and bilingual public wording. DEC-BBE-008 fertilizer/khad-bhandar exclusions remain absolute. “4D/5D” is not a literal technical claim. Accessibility, reduced-motion, performance, mobile fallback and factual accuracy remain mandatory. No website coding, live personal-data processing, provider procurement, hosting/DNS change or production release is authorized until the relevant gates pass.

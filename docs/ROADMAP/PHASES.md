@@ -52,3 +52,6 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 
 
 **M-133 Frontend implementation update — 2026-12-28:** Built the first responsive static Release-1 website prototype with the three approved public areas, Hindi/English switcher, owner contact/address, preview-only enquiry form, and evidence-gated Previous Work. This is actual frontend code, not a design document. Backend, live form processing, Admin authentication, complete Ward data, and production deployment remain unimplemented and gated.
+
+
+**M-135 owner clarification — 2026-12-29:** Website coding is deferred, not Phase 3 documentation/design. DEC-BBE-019 adds a public Services experience and premium 3D/immersive visual direction. Phase 3 must complete service-by-service publication controls, bilingual service presentation, visual design tokens/assets direction, page architecture, motion/accessibility/performance fallbacks and acceptance criteria before coding begins.

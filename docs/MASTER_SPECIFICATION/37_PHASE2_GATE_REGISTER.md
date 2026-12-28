@@ -103,3 +103,8 @@ Provider selection, qualified legal/privacy conclusions, mailbox/DNS evidence, W
 - [ ] All data-source gaps and licensing exceptions are traceable; no hierarchy is invented.
 - [ ] Validators and full suite pass; no unresolved critical contradiction remains.
 - [ ] Owner accepts the Phase 2 baseline (formal closure condition).
+
+
+## 8. Phase 3 scope update — DEC-BBE-019 (2026-12-29)
+
+Phase 2 remains closed under DEC-BBE-018. DEC-BBE-019 is a Phase 3 owner direction: add a public Services experience and use a premium, colourful, 3D/immersive, accessible and easy-to-use visual direction. It also clarifies that website coding is deferred while website documentation/design continues. Phase 3 must complete the service inventory publication matrix, bilingual service content, detailed visual system, responsive/accessible motion rules, page/section architecture and acceptance criteria before coding. Existing legal/privacy/provider/location/licensing/runtime/release gates remain in their owning phases.

@@ -12,11 +12,12 @@ class Release1UiUxBlueprintTests(unittest.TestCase):
         cls.requirements = (SPEC / "31_WEBSITE_REQUIREMENTS.md").read_text(encoding="utf-8")
         cls.decisions = (SPEC / "25_DECISION_REGISTRY.md").read_text(encoding="utf-8")
 
-    def test_public_scope_is_exactly_three_areas(self):
+    def test_public_scope_includes_services_and_three_existing_areas(self):
         for phrase in ("Contact", "Business Address", "Previous Work"):
             self.assertIn(phrase, self.blueprint)
-        self.assertIn("No Home, About, Services", self.blueprint)
-        self.assertIn("not a fourth public website section", self.blueprint)
+        self.assertIn("Services", self.blueprint)
+        self.assertIn("four primary experiences", self.blueprint)
+        self.assertIn("not a public website section", self.blueprint)
 
     def test_bilingual_scope_and_owner_choices_are_not_silently_assumed(self):
         self.assertIn("Hindi and English are both required", self.blueprint)
@@ -51,9 +52,11 @@ class Release1UiUxBlueprintTests(unittest.TestCase):
             self.assertIn(phrase, self.blueprint)
 
     def test_design_proposal_and_accessibility_claim_boundaries(self):
-        self.assertIn("review proposal, not official branding", self.blueprint.lower())
+        self.assertIn("exact brand tokens remain under review", self.blueprint.lower())
         self.assertIn("WCAG 2.2 AA remains a proposed target", self.blueprint)
         self.assertIn("No specific colour palette, logo", self.blueprint)
+        self.assertIn("4D/5D", self.blueprint)
+        self.assertIn("premium, modern, colourful", self.blueprint)
 
 
 if __name__ == "__main__":
