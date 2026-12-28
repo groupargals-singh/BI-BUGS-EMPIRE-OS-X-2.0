@@ -15,7 +15,7 @@ class DocumentationPhase1AcceptanceTests(unittest.TestCase):
 
     def test_registry_includes_acceptance(self):
         self.assertIn("| DEC-BBE-013 |", REGISTRY)
-        self.assertIn("Fifteen owner decisions are recorded", REGISTRY)
+        self.assertIn("Sixteen owner decisions are recorded", REGISTRY)
         self.assertIn("| DEC-BBE-014 |", REGISTRY)
 
     def test_matrix_is_exactly_100_percent_and_closed(self):

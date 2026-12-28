@@ -932,3 +932,11 @@ Owner/reviewer input is still required for final field limits, phone-number form
 **Current outcome:** NOT READY FOR PHASE 2 CLOSURE. M-117 closes the reconciliation/documentation gap, not the remaining owner, qualified-review or evidence gates. The hard blockers are: (1) owner selection of launch language and final copy/layout direction; (2) owner approval or revision of M-116 detailed validation rules; (3) qualified privacy/legal review and approved purpose/lawful basis/notice/data-rights process; (4) owner selection of permitted secure delivery/provider and data-region approach; (5) mailbox/security and end-to-end failure evidence; (6) owner approval of M-115 acceptance matrix; (7) portfolio evidence/permissions if any work item is to be published; (8) owner-confirmed domain/hosting/budget and operational responsibilities before production planning.
 
 **No silent defaults:** This register does not choose a provider, lawful basis, language, domain, budget, service claim, public portfolio item, staff role or production configuration. DEC-BBE-009 through DEC-BBE-015 remain controlling. No live customer data may be collected or transmitted. No product coding is authorized by this reconciliation alone.\n
+
+## 33. Bilingual Release-1 language decision — M-118 (2026-12-28)
+
+**Status:** OWNER APPROVED — DEC-BBE-016.
+
+The owner selected **Hindi and English both** for Release 1. This closes the language-scope selection previously listed under OI-01/OI-08. Contact, Address and Previous Work must have equivalent Hindi and English content, with all owner-supplied facts kept consistent. Both variants require editorial verification before publication.
+
+**Boundary:** This does not approve exact final wording/translation, default language, switcher/navigation behavior, URL structure, layout, legal/privacy text or publication. Do not infer these. WREQ-DATA-001 remains a separate privacy/security gate; no live personal-data processing is authorized.

@@ -469,3 +469,10 @@ These entries describe source-control changes only. They do not claim a released
 - Added owner action summary in Specification 36 Section 19 and regression-control checklist in Testing Specification 18 Section 89.10.
 - Reconciled Phase roadmap and cross-document audit.
 - Outcome: Phase 2 remains active and is not ready for closure; owner and qualified-review gates are explicit. No product coding, live data processing, provider selection, purchase, DNS change or production release authorized.\n
+
+## 67. Bilingual Release-1 language decision — M-118 (2026-12-28)
+
+- Recorded owner-approved DEC-BBE-016 selecting Hindi and English for Release 1.
+- Updated decision registry, requirements, discovery workbook, owner packet, cross-document audit, master index, roadmaps and progress.
+- Both language variants required for Contact, Address and Previous Work; exact copy, default/switcher/navigation behavior and legal/privacy text remain separately gated.
+- No live enquiry processing or production release authorized.

@@ -63,9 +63,9 @@ WB = """# Workbook
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
-LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 16))
+LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 17))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
-    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 16)
+    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 17)
 )
 
 
@@ -174,6 +174,18 @@ No address, photo/file upload, appointment date, payment, WhatsApp or tracking f
 Do not invent logo or brand assets.
 **Dependencies:** DEC-BBE-014.
 **Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+"""
+        if "**Requirement ID:** `WREQ-UX-003`" not in req:
+            req += """
+## 38. Bilingual language scope
+**Requirement ID:** `WREQ-UX-003`
+**Approval:** `OWNER_APPROVED`
+**Source:** DEC-BBE-016
+**Requirement statement:** Hindi and English for Contact, Address and Previous Work.
+**Acceptance criteria:** both languages; equivalent facts; editorial review; keyboard-operable switcher when designed.
+**Dependencies:** DEC-BBE-016; OI-01; OI-08.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+**Open details:** final copy, default language and switcher behavior remain open.
 """
         for path, content in zip(self.paths, (req, wb, log, reg)):
             path.write_text(content, encoding="utf-8")

@@ -524,3 +524,7 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - Reconciled all eleven owner-input groups against approved Release-1 scope, deferred work and evidence-based closure conditions.
 - Phase 2 closure remains blocked by specific owner selections, qualified privacy/legal review, provider/security evidence and acceptance approval.
 - Documentation/project-control update only; no product implementation or production release.\n
+
+## 67. M-118 — Bilingual Release-1 language scope (2026-12-28)
+
+Owner selected Hindi and English for Release 1. DEC-BBE-016 is canonical. Scope selection is complete; final copy/translation and language interaction details remain open. No implementation or production release is claimed.

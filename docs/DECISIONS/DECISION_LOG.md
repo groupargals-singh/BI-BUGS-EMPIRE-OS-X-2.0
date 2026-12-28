@@ -292,3 +292,18 @@ Accepted decisions should not be silently overwritten; supersede them with a lin
 - **Consequences, risks, and alternatives rejected:** Requiredness approval only. No live collection, transmission, storage, email integration or production operation. WREQ-DATA-001 gates remain mandatory. No extra fields, OTP, SMS, WhatsApp, attachments, third-party CAPTCHA, analytics or tracking. DEC-BBE-009 remains controlling: sole owner handler and bibugspest24@gmail.com sole destination.
 - **Related requirements, features, modules, commits, and tests:** WREQ-CJ-004/WREQ-CJ-005; Specifications 31, 32 and 36; decision registry and traceability tests. No product implementation claimed.
 - **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision; review detailed validation before implementation.
+
+
+## DEC-BBE-016 — Select Hindi and English for Release 1 website
+
+- **Status:** ACCEPTED — OWNER-DIRECTED BILINGUAL LANGUAGE SCOPE
+- **Date:** 2026-12-28
+- **Owner / approver:** Project Owner (explicit instruction: “BI-BUGS Release 1 website language decision: हिंदी और English दोनों. इसे owner decision के रूप में दर्ज करके आगे Phase 2 का काम पूरा करो।”)
+- **Context and constraints:** M-114 prepared separate English and Hindi draft copy for the three approved Release-1 areas (Contact, Address and Previous Work). M-117 identified launch-language selection as an open Phase 2 owner input. The owner has now explicitly selected both Hindi and English.
+- **Options considered:** Hindi only; English only; both Hindi and English.
+- **Evidence, assumptions, and uncertainty:** The owner's explicit current instruction selects both languages. This approves bilingual Release-1 language scope; it does not approve every sentence of either draft, translation quality, final headings/CTA, layout/navigation, language-switcher behavior, accessibility testing or publication.
+- **Decision and rationale:** Release 1 shall support both Hindi and English for the approved Contact, Address and Previous Work areas. Both languages must convey equivalent, factually consistent information. The owner-supplied business identity, phone numbers, email and address must remain accurate in both versions. Do not add unapproved services, availability claims, hours, guarantees, pricing, testimonials, map pins or additional pages.
+- **Consequences, risks, and alternatives rejected:** A single-language-only Release 1 is not the selected scope. Both language variants require editorial review before publication. Do not infer a particular default language, language-switcher design, URL structure or translation of legal/privacy text from this decision. Privacy/legal wording remains subject to qualified review and explicit approval. The enquiry form remains non-operational for real personal data until WREQ-DATA-001 and security gates pass.
+- **Related requirements, features, modules, commits, and tests:** Specification 31 WREQ-UX-002 and WREQ-ID-001/WREQ-CNT-001/WREQ-ADDR-001/WREQ-WORK-001; Specification 32 Sections 29 and 32; Specification 36 Sections 16 and 19; DEC-BBE-011, -012 and -014; bilingual copy and decision-registry regression tests.
+- **Reversal conditions / review date:** Change only through a subsequent explicit owner-approved decision; preserve this decision and its history.
+- **Explicit non-approval:** No exact copy, translation, default language, switcher behavior, navigation model, layout, privacy notice, legal basis or production release is approved by language selection alone.

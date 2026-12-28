@@ -554,3 +554,10 @@ Specification 32 Section 31 records a proposed detailed field contract, validati
 ## 39. Phase 2 exit-gate reconciliation — 2026-12-28 (M-117)
 
 Specification 32 Section 32 now maps OI-01–OI-11 to approved Release-1 boundaries, deferred scope and required closure evidence. Specification 36 Section 19 summarizes the owner/reviewer actions still needed; Testing Specification 18 Section 89.10 defines regression checks. Outcome is NOT READY FOR PHASE 2 CLOSURE: language/copy/layout selection, M-116 validation approval, qualified privacy/legal review, secure provider/data-region decision, mailbox/end-to-end evidence, M-115 matrix approval and hosting/operations decisions remain gated. Portfolio evidence is conditional because an empty/withheld Previous Work state is acceptable. This reconciliation does not authorize live data, product coding, purchases, DNS changes or production release.\n
+
+## 40. Bilingual language decision reconciliation — M-118 (2026-12-28)
+
+DEC-BBE-016 records the owner's explicit selection of both Hindi and English for Release 1. This closes the launch-language selection under OI-01/OI-08. The three approved public areas (Contact, Address, Previous Work) require equivalent, factually consistent Hindi and English content. Existing drafts remain unapproved copy until editorial review. Default language, switcher behavior, navigation/URL structure, exact final translations and legal/privacy text remain unresolved. No live data processing or production release is authorized.
+## 41. Bilingual language-scope traceability — M-118 (2026-12-28)
+
+DEC-BBE-016 is the canonical owner decision selecting Hindi and English for Release 1. WREQ-UX-003 is owner-approved for bilingual scope only and requires equivalent factual content across Contact, Address and Previous Work. The M-114 copy alternatives remain draft wording pending editorial review. Language default, switcher behavior, navigation/URL structure, final translations and privacy/legal text remain open. Testing Specification 18 Section 89.11 defines documentation regression checks. No implementation or publication is claimed.\n

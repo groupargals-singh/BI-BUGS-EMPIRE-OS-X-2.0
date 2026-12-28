@@ -2175,3 +2175,13 @@ The project owner explicitly confirmed that they are the sole owner and founder 
 **Phase 2 outcome:** NOT READY FOR CLOSURE. M-117 closes the reconciliation gap only. It does not close owner/reviewer gates, authorize personal-data processing, product coding, provider selection, purchases, DNS changes or production release.
 
 **Phase progress:** Phase 0 100%; Phase 1 100% CLOSED; Phase 2 43% provisional (unchanged; M-117 is a control/reconciliation deliverable and does not satisfy mandatory exit gates); Phase 3 11%; Phase 4 2%; Phase 5 0%; Phase 6 0%; Phase 7 5%; Phases 8–16 0%. Overall project approximately 12% provisional.\n
+
+## M-118 — Owner-approved bilingual Release-1 language scope (2026-12-28)
+
+**Status:** COMPLETE — DEC-BBE-016 RECORDED.
+
+The owner explicitly selected Hindi and English for Release 1. Added DEC-BBE-016 to the canonical decision log; reconciled the decision registry, requirements, discovery workbook, owner packet, cross-document audit, master index, roadmaps, changelog, version history and progress. Both languages are required for Contact, Address and Previous Work with equivalent factual meaning. Exact final copy/translation, default language, switcher/navigation behavior and legal/privacy text remain separate gates.
+
+**Phase 2 impact:** Language-scope selection is closed. Other owner/reviewer gates remain; no live personal-data processing, provider selection, product coding, hosting purchase/DNS change or production release is authorized by this decision.
+
+**Phase progress:** Phase 0 100%; Phase 1 100% CLOSED; Phase 2 44% provisional; Phase 3 12% provisional; Phase 4 2%; Phase 5 0%; Phase 6 0%; Phase 7 5%; Phases 8–16 0%. Overall project approximately 12% provisional. These are planning estimates, not product implementation claims.

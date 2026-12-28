@@ -623,3 +623,5 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 **M-116 enquiry validation proposal:** Specification 32 Section 31 contains proposed field limits, validation/UX and privacy/security preconditions; Owner Approval Packet Section 18 records the review boundary; Testing Specification 18 Section 89.9 defines synthetic-only future tests. Nothing here approves live processing.
 
 **M-117 Phase 2 exit-gate reconciliation (2026-12-28):** Specification 32 Section 32 now maps OI-01–OI-11 to approved Release-1 boundaries, deferred work and evidence needed for Phase 2 closure. Owner Approval Packet Section 19 and Testing Specification 18 Section 89.10 capture the remaining owner/reviewer gates and regression rules. Phase 2 remains active and is not ready to close; see M-117 in Specification 99.\n
+
+**M-118 / DEC-BBE-016:** Release 1 language scope is owner-approved as bilingual (Hindi and English) for Contact, Address and Previous Work. Final copy/translation, default language and switcher/navigation behavior remain separately gated. See Decision Log and Specification 32 Section 33.

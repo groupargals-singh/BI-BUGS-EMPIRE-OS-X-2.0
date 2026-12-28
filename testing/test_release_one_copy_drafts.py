@@ -20,10 +20,13 @@ class ReleaseOneCopyDraftTests(unittest.TestCase):
         ):
             self.assertIn(value, self.section)
 
-    def test_english_and_hindi_are_alternatives_not_a_language_decision(self):
+    def test_english_and_hindi_drafts_precede_later_bilingual_decision(self):
         self.assertIn("English public-copy option", self.section)
         self.assertIn("Hindi public-copy option", self.section)
         self.assertIn("NO LAUNCH LANGUAGE SELECTED", self.section)
+        decision = (ROOT / "docs/DECISIONS/DECISION_LOG.md").read_text(encoding="utf-8")
+        self.assertIn("DEC-BBE-016", decision)
+        self.assertIn("Hindi and English", decision)
 
     def test_no_unverified_claims_or_live_form_promise(self):
         for boundary in (

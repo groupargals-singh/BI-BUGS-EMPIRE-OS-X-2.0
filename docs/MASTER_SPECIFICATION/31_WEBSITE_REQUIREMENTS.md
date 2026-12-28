@@ -233,7 +233,7 @@ No new business requirements are created from unknown workbook fields. When an o
 
 `RECEIVED` is not `OWNER_APPROVED`; `OWNER_APPROVED` is not `IMPLEMENTED`; implementation is not `TESTED`; test pass is not release or production verification. Do not skip lifecycle states. Keep a requirement in the workbook until its evidence and approval are traceable here.
 
-**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 and high-level responsive design direction WREQ-UX-001 (DEC-BBE-014); three-area sitemap WREQ-WEB-001 (DEC-BBE-011); and atomic Release-1 content/evidence boundaries WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 (DEC-BBE-009, -011 and -012). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, detailed validation/requiredness, exact copy, portfolio evidence/permissions, service-specific public content and production operation remain gated.
+**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 high-level responsive design direction WREQ-UX-001 (DEC-BBE-014), and bilingual Release-1 scope WREQ-UX-003 (DEC-BBE-016); three-area sitemap WREQ-WEB-001 (DEC-BBE-011); and atomic Release-1 content/evidence boundaries WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 (DEC-BBE-009, -011 and -012). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, detailed validation/requiredness, exact copy, portfolio evidence/permissions, service-specific public content and production operation remain gated.
 
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
@@ -572,3 +572,16 @@ A PASS means the current repository records are internally consistent. It does n
 - **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014; WREQ-WEB-001, WREQ-UX-001, WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001, WREQ-WORK-001; OI-07/OI-08.
 - **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 - **Explicit non-approval:** No single-page vs multi-page choice, navigation labels, final copy, languages, palette, logo, imagery or visual tokens are approved by this proposal.
+
+
+## 38. WREQ-UX-003 — Bilingual Hindi and English Release-1 content
+
+- **Requirement ID:** `WREQ-UX-003`
+- **Title:** Provide Hindi and English content for all approved Release-1 public areas.
+- **Source / approval:** DEC-BBE-016; explicit owner decision dated 2026-12-28.
+- **Approval:** `OWNER_APPROVED` — bilingual language scope only.
+- **Requirement statement:** The Release-1 Contact, Address and Previous Work areas shall be available in both Hindi and English. The two language variants shall communicate equivalent, factually consistent information and preserve the exact owner-approved business identity, phone numbers, email and address.
+- **Acceptance criteria:** (a) each of the three approved areas has both Hindi and English content; (b) factual claims and contact/address values match across languages; (c) no unsupported service claim, coverage, hours, guarantee, price, testimonial or portfolio record appears in either language; (d) each language variant receives editorial review before publication; (e) language selection and switching are operable by keyboard and assistive technology when interaction behavior is designed; (f) no language default, URL pattern or switcher design is assumed by this requirement.
+- **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014, DEC-BBE-016; WREQ-WEB-001; WREQ-ID-001; WREQ-CNT-001; WREQ-ADDR-001; WREQ-WORK-001; OI-01/OI-08.
+- **Lifecycle:** `OWNER_APPROVED` — bilingual scope only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Open details:** Final copy and translations, editorial approver, default language, switcher behavior, navigation/URL structure, typography and layout remain separate design/content decisions. Legal/privacy wording requires qualified review and separate approval. No live enquiry processing or production release is authorized.
