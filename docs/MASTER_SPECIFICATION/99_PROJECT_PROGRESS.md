@@ -845,15 +845,15 @@ Branch:
 
 Latest confirmed milestone commit:
 
-`516772c0639a9991454425e63ba85f6d68850c96`
+`954694b2c5ce1c6a6ef75f05a81df48f3de52130`
 
 Latest confirmed milestone:
 
-M-128 — Enquiry delivery state machine and failure recovery
+M-129 — Consolidated Phase 2 gate register and readiness reconciliation
 
 Next milestone:
 
-M-129 — Resolve remaining Phase 2 owner/provider/privacy gates and reconcile readiness evidence
+M-130 — Close internally controllable Release-1 validation and problem-taxonomy specification gaps, retaining owner-review status for content choices and synthetic-only testing
 
 ---
 
@@ -2319,7 +2319,7 @@ The owner explicitly selected Hindi and English for Release 1. Added DEC-BBE-016
 
 ## M-129 — Consolidated Phase 2 gate register and readiness reconciliation (2026-12-28)
 
-**Status:** COMPLETE — DOCUMENTATION, REGRESSION, VALIDATORS AND LIFECYCLE AUDIT PASS; GITHUB PUSH PENDING.
+**Status:** COMPLETE — DOCUMENTATION, REGRESSION, VALIDATORS AND LIFECYCLE AUDIT PASS; M-129 COMMIT 954694B PUSHED TO ORIGIN/MAIN AND REMOTE-SYNC VERIFIED.
 
 **Completed:** Added `37_PHASE2_GATE_REGISTER.md` with 15 consolidated gates. Every gate identifies its controlling decision/requirement, objective closure evidence, decision/evidence authority, deferrability, safe default and release impact. Reconciled Specification 32 Section 42, Specification 34 Section 52, Owner Approval Packet Section 30, Testing Specification 18 Section 89.22, Master Index, changelog, version history and both roadmap documents. Added `testing/test_m129_phase2_gate_register.py` with focused assertions; extended the read-only lifecycle audit and regression tests to include Specification 37. DEC-BBE-009–017 are treated as settled and are not reopened. The matrix separates owner decisions from provider/publisher evidence and qualified privacy/legal/security review. It identifies safe deferrals: Previous Work may remain empty; the location selector/map assistance may be withheld with manual entry; customer-history capability may remain unavailable without a live customer store.
 
@@ -2332,3 +2332,6 @@ The owner explicitly selected Hindi and English for Release 1. Added DEC-BBE-016
 **Safety boundary:** No live personal-data collection/transmission/storage, geolocation, map/geocoding call, provider selection, mailbox/DNS change, hosting purchase or production release is authorized.
 
 **Next milestone:** M-130 — Close the internally controllable Release-1 validation and problem-taxonomy specification gaps, retaining owner-review status for content choices and synthetic-only testing.
+
+
+**GitHub confirmation — M-129:** Commit `954694b2c5ce1c6a6ef75f05a81df48f3de52130` was pushed to `origin/main`; a subsequent fetch confirmed local HEAD and origin/main are identical. Post-push full suite PASS (227/227); strict lifecycle audit PASS (37/37, zero metadata issues); Markdown integrity PASS (67 files, 11 local links, 58 fence markers); worktree clean.
