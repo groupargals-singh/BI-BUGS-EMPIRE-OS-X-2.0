@@ -568,3 +568,11 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Added Hindi/English content switching, accessible mobile navigation, custom CSS visual treatment, owner-supplied contact details, and bilingual pest-problem choices including pipeline/drain/sewer.
 - Kept the enquiry form non-operational, location selectors disabled pending authoritative Ward data, and Previous Work empty pending genuine evidence and publication permission.
 - Added frontend regression coverage; full repository suite passed 247/247. No backend, live data processing, geolocation, Admin authentication, email delivery, hosting, or production release was activated.
+
+
+## 81. M-134 — Refresh GeoNames crosswalk review against official OGD Districts (2026-12-28)
+
+- Added a checksum-verified builder using the dedicated 785-row official OGD District snapshot (36 States/UTs), without overwriting the historical 770-district review.
+- Generated versioned exact/fuzzy review outputs: 78 exact unique candidates, 30 high-similarity, 35 possible-similarity and 122 weak/no-match groups.
+- Preserved all 119,416 unmatched GeoNames district fields and all 577 unresolved exception-register entries; no code assignments were made.
+- Added six focused regression tests; website development is paused by owner direction and no frontend files were changed.

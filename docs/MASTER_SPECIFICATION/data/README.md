@@ -1,7 +1,7 @@
 # BI-BUGS Location Reference Data
 
 **Catalogue:** `BBE-LOCATION-REFERENCE-DATA-001`  
-**Snapshots:** direct LGD States/UTs and districts refreshed 2026-12-25; LGD ULB/coverage source reports dated 2026-12-08; UN M49 and GeoNames snapshots retained from 2026-11-22. UTC timestamps and SHA-256 checksums are in the manifests.
+**Snapshots:** direct LGD portal hierarchy refreshed 2026-12-25 (770 districts); dedicated official OGD District/Sub-District resources refreshed 2026-12-28 (785 districts / 7,151 sub-districts); LGD ULB/coverage source reports dated 2026-12-08; UN M49 and GeoNames snapshots retained from 2026-11-22. UTC timestamps and SHA-256 checksums are in the manifests.
 **Purpose:** reference datasets for a future searchable location selector. These files do not enable locations for BI-BUGS service delivery and do not prove service coverage.
 
 ## Files
@@ -17,7 +17,10 @@
 | `UN_M49_COUNTRY_AREA_CATALOGUE.csv` | UN Statistics Division country-or-area names, M49 codes and ISO alpha-2/alpha-3 codes | 248 country/area entries; 247 International entries after India is separated into the domestic selector |
 | `INDIA_POPULATED_PLACES.tsv.gz` | GeoNames India populated-place search index with GeoNames IDs, names, coordinates, feature codes, admin codes, and cautious LGD state/district crosswalk fields | 549,031 active populated-place records |
 | `LOCATION_CROSSWALK_GAP_AUDIT.csv` | Unmatched GeoNames place records grouped into 265 unresolved admin2 review groups | 119,416 place records; no district IDs inferred |
-| `LOCATION_CROSSWALK_CANDIDATES.csv` | Strict exact normalized State/UT + district-name candidate suggestions; suggestions are not assigned mappings | 48 unique candidates; 217 groups without exact candidates; zero ambiguous groups |
+| `LOCATION_CROSSWALK_CANDIDATES.csv` | Historical strict exact-match suggestions against the 770-district direct LGD portal snapshot; suggestions are not assigned mappings | 48 unique candidates; 217 groups without exact candidates; zero ambiguous groups |
+| `LGD_OGD_DISTRICTS_CROSSWALK_REFERENCE_2026-12-28.json` | Versioned 785-district direct OGD reference used for the refreshed GeoNames review | 785 unique district codes; 36 States/UTs; source checksum pinned |
+| `LOCATION_CROSSWALK_CANDIDATES_OGD_2026-12-28.csv` | Exact normalized State/UT + district-name suggestions against the 2026-12-28 OGD District source | 78 unique candidates; 187 groups without exact candidates; zero ambiguous groups |
+| `LOCATION_CROSSWALK_FUZZY_REVIEW_OGD_2026-12-28.csv` | Versioned fuzzy triage against the 785-district OGD reference; candidates remain unassigned | 78 exact; 30 high-similarity; 35 possible; 122 weak/no-match |
 | `LGD_GEOLOCATION_EXCEPTION_REVIEW_REGISTER_2026-12-26.csv` | Consolidated row-level review inventory for ULB, district and GeoNames exceptions; no codes or names automatically assigned | 577 review items across 8 categories |
 | `LOCATION_DATA_SOURCE_MANIFEST.json` | Sources, retrieval timestamp, record counts, source archive checksum, output checksums, license and use boundaries | One manifest |
 
@@ -122,3 +125,15 @@ LGD_ADMIN_HIERARCHY_COVERAGE_AUDIT_2026-12-28.json is a reproducible read-only a
 - Validate using scripts/validate_official_ogd_lgd_admin_hierarchy.py; evidence is LGD_ADMIN_DISTRICT_SUBDISTRICT_AUDIT_2026-12-28.json.
 - All Sub-District row-level last_updated values are 2024-10-07 despite the OGD resource updated_date 2026-12-28; 3,860 local-language subdistrict labels are blank. Do not infer freshness or Hindi names.
 - Ward data is not part of these two snapshots. See Specification 35 Section 17 for the official LGD Ward report and NAPIX access boundary.
+
+
+## M-134 refreshed GeoNames crosswalk review against current OGD Districts (2026-12-28)
+
+The earlier exact/fuzzy candidate files used the 770-district direct LGD portal reference refreshed 2026-12-25. M-125 separately acquired the dedicated official OGD District resource with 785 unique district codes across 36 States/UTs, updated 2026-12-28T03:00:23Z. To prevent the older and newer sources from being silently mixed, M-134 creates a separately versioned crosswalk reference and review outputs:
+
+- `LGD_OGD_DISTRICTS_CROSSWALK_REFERENCE_2026-12-28.json` — source-checksum-pinned normalized reference derived from the 785-row OGD District snapshot.
+- `LOCATION_CROSSWALK_CANDIDATES_OGD_2026-12-28.csv` — 78 unique exact normalized State/name candidates, 187 without exact candidates, zero ambiguous.
+- `LOCATION_CROSSWALK_FUZZY_REVIEW_OGD_2026-12-28.csv` — 78 exact candidates, 30 high-similarity, 35 possible-similarity and 122 weak/no-match groups.
+- Rebuild with `python scripts/build_official_ogd_district_crosswalk_review.py`.
+
+**Critical boundary:** These are review candidates only. No LGD district code is assigned to any GeoNames source row, no existing snapshot is overwritten, and all 119,416 GeoNames place records lacking a district crosswalk remain unassigned. The 577-row consolidated exception register also remains unresolved; M-134 updates only the 265 GeoNames review group's candidate evidence. Independent source-backed verification is still required before changing any canonical mapping.

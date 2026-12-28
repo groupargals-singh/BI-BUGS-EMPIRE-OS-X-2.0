@@ -297,3 +297,20 @@ The NIC NAPIX platform is the official authorized-developer API exchange for gov
 **M-125 boundary:** the District → Sub-District/Tehsil reference chain is now independently acquired and parent-validated. Ward data remains unacquired; Sub-District row-level freshness and missing local-language labels remain review issues. No public selector, geolocation, map provider or BI-BUGS service coverage is approved.
 
 **Source references:** https://www.data.gov.in/resource/local-government-directory-lgd-districts ; https://www.data.gov.in/resource/local-government-directory-lgd-sub-districts ; https://lgdirectory.gov.in/viewWard.do ; https://www.nic.gov.in/service/napix/ ; https://openforge.gov.in/plugins/git/lgd-db-sync-using-napix-api/sync-lgd-python?a=blame&f=README.md&hb=35dd6057b468ca2caf16200fa37b699948a6f23c
+
+
+## 18. M-134 — GeoNames crosswalk review refreshed against dedicated official OGD Districts (2026-12-28)
+
+The earlier exact/fuzzy GeoNames candidate reports used the direct LGD portal hierarchy snapshot containing 770 districts. M-125 separately imported the dedicated OGD District resource, containing 785 unique district codes across 36 States/UTs, with source metadata updated `2026-12-28T03:00:23Z` and SHA-256 `bbbde508d660a15a17cc2387fa8d0d956856555c02d595c5b464ba52698666f6`. M-134 refreshes the candidate evidence against this newer, separately versioned OGD reference without overwriting historical reports.
+
+**Reproducible builder:** `scripts/build_official_ogd_district_crosswalk_review.py`. It verifies the compressed source snapshot against its manifest checksum, rejects blank required identifiers, duplicate district codes/state-district pairs, unexpected row counts and State/UT coverage other than 36, then generates:
+
+- `data/LGD_OGD_DISTRICTS_CROSSWALK_REFERENCE_2026-12-28.json` — normalized review reference derived from the 785-row OGD District snapshot.
+- `data/LOCATION_CROSSWALK_CANDIDATES_OGD_2026-12-28.csv` — 265 GeoNames admin2 groups compared using exact normalized State/UT and district name.
+- `data/LOCATION_CROSSWALK_FUZZY_REVIEW_OGD_2026-12-28.csv` — review-only similarity triage with best candidate and runner-up.
+
+**Updated results:** 78 unique exact normalized State/name candidates; 187 groups with no exact candidate; zero ambiguous exact candidates. Fuzzy triage classifies 30 additional high-similarity groups, 35 possible-similarity groups and 122 weak/no-match groups; the 78 exact candidates are counted separately. The prior 770-district reports remain preserved as historical snapshots.
+
+**No assignment / no false closure:** All 78 exact candidates and 65 fuzzy candidates remain review-only. No candidate is promoted to a canonical mapping. The GeoNames source remains unchanged: 549,031 total place records, 119,416 with blank LGD district code. The 577-row consolidated location exception register remains `UNRESOLVED_REVIEW_ONLY`; M-134 improves evidence freshness for its 265 GeoNames groups but does not resolve the source-identity exceptions, Ward acquisition, licensing, BI-BUGS service coverage or public selector authorization.
+
+**Focused verification:** `testing/test_m134_official_ogd_crosswalk_review.py` checks source checksum/version, 785 unique districts/36 States, complete 265-group coverage, exact/fuzzy counts, review-only statuses, unchanged 119,416 unassigned GeoNames rows and preservation of the historical candidate files.

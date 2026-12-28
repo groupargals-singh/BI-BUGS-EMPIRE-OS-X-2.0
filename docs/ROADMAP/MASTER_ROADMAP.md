@@ -194,3 +194,8 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **Current execution snapshot — 2026-12-28 (M-133):** The first responsive static Release-1 frontend prototype is implemented. It contains Contact/enquiry, Business Address, and Previous Work, bilingual Hindi/English switching, and mobile navigation. The enquiry form is preview-only; live submission, Admin authentication, backend/database, authoritative Ward selector, and production deployment remain unimplemented and gated.
+
+
+## Owner execution direction — 2026-12-28
+
+Website/frontend work is paused at the owner's direction until explicitly restarted. Preserve the current prototype; do not spend further milestones on website polish, browser review or Admin UI. Continue non-website work. M-134 refreshed the 265-group GeoNames district candidate review against the dedicated 785-district OGD snapshot; all mappings remain review-only. Next: M-135 location-data integrity/reconciliation work that can be completed from pinned evidence, then non-website engineering foundations using synthetic data only. Ward source access, public redistribution rights, privacy/legal review, provider selection and production use remain separate gates.

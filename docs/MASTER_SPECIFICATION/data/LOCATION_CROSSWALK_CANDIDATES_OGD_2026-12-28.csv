@@ -1,0 +1,266 @@
+admin1_name,admin2_code,admin2_name,record_count,normalized_state,normalized_admin2,candidate_lgd_district_code,candidate_district_name,candidate_state_name,candidate_status
+Uttar Pradesh,158,District Raebareli,5374,uttar pradesh,raebareli,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,179,District Sultanpur,4415,uttar pradesh,sultanpur,185,Sultanpur,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,173,District Pratapgarh,4236,uttar pradesh,pratapgarh,174,Pratapgarh,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttarakhand,061,Garhwāl,2402,uttarakhand,garhwal,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,568,Shimoga,2340,karnataka,shimoga,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jharkhand,368,Pashchim Singhbhūm,2188,jharkhand,pashchim singhbhum,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,152,Shājahānpur,2003,uttar pradesh,shajahanpur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,563,Uttar Kannada,1982,karnataka,uttar kannada,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,390,Kandhamal,1912,odisha,kandhamal,359,Kandhamal,Odisha,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,201,Etah District,1856,uttar pradesh,etah,138,Etah,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Karnataka,571,Tumkur,1808,karnataka,tumkur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,505,Nagpur Division,1775,maharashtra,nagpur division,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,159,Ferrukhabad,1698,uttar pradesh,ferrukhabad,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,582,Chikkaballapur,1697,karnataka,chikkaballapur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,570,Chikmagalur,1592,karnataka,chikmagalur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,503,Amravati Division,1558,maharashtra,amravati division,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,187,Maharajganj,1515,uttar pradesh,maharajganj,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,196,Chandauli District,1475,uttar pradesh,chandauli,135,Chandauli,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,157,Lucknow District,1450,uttar pradesh,lucknow,162,Lucknow,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Karnataka,577,Mysore,1440,karnataka,mysore,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Bihar,233,Kaimur District,1438,bihar,kaimur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,370,Baragarh,1384,odisha,baragarh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jharkhand,360,Hazārībāg,1347,jharkhand,hazaribag,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,607,Villupuram,1337,tamil nadu,villupuram,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,543,Vizianagaram District,1305,andhra pradesh,vizianagaram,521,Vizianagaram,Andhra Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Andhra Pradesh,551,YSR district,1303,andhra pradesh,ysr,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,584,Ramanagara,1294,karnataka,ramanagara,631,Ramanagara,Karnataka,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,161,District Etawah,1291,uttar pradesh,etawah,139,Etawah,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Odisha,385,Nayagarh District,1199,odisha,nayagarh,367,Nayagarh,Odisha,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Odisha,384,Angul District,1185,odisha,angul,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,550,Nellore,1182,andhra pradesh,nellore,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,170,District Banda,1150,uttar pradesh,banda,128,Banda,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Bihar,204,Pūrba Champāran,1148,bihar,purba champaran,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,507,Gondiya,1142,maharashtra,gondiya,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,122,Bhilwara District,1109,rajasthan,bhilwara,92,Bhilwara,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,132,District Saharanpur,1082,uttar pradesh,saharanpur,177,Saharanpur,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,136,District Rampur,1078,uttar pradesh,rampur,176,Rampur,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,151,District Pilibhit,1070,uttar pradesh,pilibhit,173,Pilibhit,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Karnataka,583,Bangalore Rural,1054,karnataka,bangalore rural,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jammu and Kashmir,006,Rājauri,1051,jammu and kashmir,rajauri,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,174,Kaushambi District,1047,uttar pradesh,kaushambi,158,Kaushambi,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttar Pradesh,165,District Jalaun,1028,uttar pradesh,jalaun,151,Jalaun,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Rajasthan,118,Pali District,1009,rajasthan,pali,111,Pali,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Andhra Pradesh,553,Anantapur,961,andhra pradesh,anantapur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,628,Tirunelveli Kattabo,950,tamil nadu,tirunelveli kattabo,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,572,Bangalore Urban,943,karnataka,bangalore urban,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,156,District Unnao,939,uttar pradesh,unnao,186,Unnao,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Madhya Pradesh,449,Narmadapuram district,931,madhya pradesh,narmadapuram,409,Narmadapuram,Madhya Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Telangana,539,Nalgonda District,909,telangana,nalgonda,514,Nalgonda,Telangana,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Madhya Pradesh,440,Khargone,904,madhya pradesh,khargone,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jharkhand,369,Saraikela,890,jharkhand,saraikela,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,579,Gulbarga,876,karnataka,gulbarga,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Himachal Pradesh,026,Kulu,862,himachal pradesh,kulu,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,103,Jhunjhunu District,852,rajasthan,jhunjhunu,106,Jhunjhunu,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Rajasthan,129,Jhalawar District,812,rajasthan,jhalawar,105,Jhalawar,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Telangana,537,Rangareddi,809,telangana,rangareddi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,729,Kallakurichi district,781,tamil nadu,kallakurichi,729,Kallakurichi,Tamil Nadu,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Chhattisgarh,644,Baloda Bazar,763,chhattisgarh,baloda bazar,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,730,Chengalpattu district,759,tamil nadu,chengalpattu,730,Chengalpattu,Tamil Nadu,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Odisha,371,Jharsuguda District,754,odisha,jharsuguda,357,Jharsuguda,Odisha,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Rajasthan,106,Dhaulpur,751,rajasthan,dhaulpur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,102,Churu District,733,rajasthan,churu,96,Churu,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Odisha,374,Sundargarh,727,odisha,sundargarh,373,Sundargarh,Odisha,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Odisha,391,Baudh,687,odisha,baudh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Madhya Pradesh,466,Khandwa district,680,madhya pradesh,khandwa,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,516,Nashik Division,675,maharashtra,nashik division,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Kerala,593,Palakkad district,649,kerala,palakkad,563,Palakkad,Kerala,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Rajasthan,125,Banswara District,648,rajasthan,banswara,88,Banswara,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Tamil Nadu,731,Ranipet district,637,tamil nadu,ranipet,731,Ranipet,Tamil Nadu,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Karnataka,555,Belgaum,635,karnataka,belgaum,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,515,Aurangabad,634,maharashtra,aurangabad,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,578,Chamrajnagar,632,karnataka,chamrajnagar,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,738,Vijayanagar,624,karnataka,vijayanagar,738,Vijayanagar,Karnataka,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Punjab,043,Firozpur,613,punjab,firozpur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,611,Nilgiris,590,tamil nadu,nilgiris,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Kerala,588,Kāsaragod District,584,kerala,kasaragod,558,Kasaragod,Kerala,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Gujarat,485,Dohad,581,gujarat,dohad,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jammu and Kashmir,002,Badgam,579,jammu and kashmir,badgam,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jammu and Kashmir,008,Bāramūla,571,jammu and kashmir,baramula,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jharkhand,348,Kodarma,563,jharkhand,kodarma,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Kerala,594,Thrissur District,556,kerala,thrissur,566,Thrissur,Kerala,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Tamil Nadu,732,Tirupattur district,544,tamil nadu,tirupattur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,168,District Hamirpur,526,uttar pradesh,hamirpur,149,Hamirpur,Uttar Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Jharkhand,352,Sahibganj,513,jharkhand,sahibganj,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,733,Tenkasi district,511,tamil nadu,tenkasi,733,Tenkasi,Tamil Nadu,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Odisha,373,Debagarh,488,odisha,debagarh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,734,Mayiladuthurai district,480,tamil nadu,mayiladuthurai,735,Mayiladuthurai,Tamil Nadu,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Chhattisgarh,759,Khairgarh Chhuikhadan Gandai,475,chhattisgarh,khairgarh chhuikhadan gandai,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,164,Kānpur,475,uttar pradesh,kanpur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,523,Bid,474,maharashtra,bid,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jammu and Kashmir,005,Punch,469,jammu and kashmir,punch,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jharkhand,350,Deogarh,441,jharkhand,deogarh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,085,Rewari District,421,haryana,rewari,72,Rewari,Haryana,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Karnataka,557,Bijāpur,420,karnataka,bijapur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Punjab,052,Ajitgarh,403,punjab,ajitgarh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Madhya Pradesh,431,Umaria District,401,madhya pradesh,umaria,436,Umaria,Madhya Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Rajasthan,126,Chittaurgarh,399,rajasthan,chittaurgarh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,121,Bundi District,392,rajasthan,bundi,94,Bundi,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+West Bengal,332,Malda District,379,west bengal,malda,316,Malda,West Bengal,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Telangana,538,Mahbūbnagar,368,telangana,mahbubnagar,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Chhattisgarh,734,Gaurella Pendra Marwahi,366,chhattisgarh,gaurella pendra marwahi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,,,359,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,101,Bikaner District,340,rajasthan,bikaner,93,Bikaner,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Gujarat,672,Arvalli,320,gujarat,arvalli,672,Arvalli,Gujarat,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Chhattisgarh,649,Balrampur,315,chhattisgarh,balrampur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+West Bengal,340,Puruliya,296,west bengal,puruliya,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,381,Cuttack,285,odisha,cuttack,350,Cuttack,Odisha,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Maharashtra,525,Osmanabad,278,maharashtra,osmanabad,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jammu and Kashmir,013,Shupiyan,268,jammu and kashmir,shupiyan,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,078,Fatehabad District,260,haryana,fatehabad,61,Fatehabad,Haryana,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Madhya Pradesh,,,251,madhya pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jammu and Kashmir,009,Bandipore,245,jammu and kashmir,bandipore,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,,,242,uttar pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Telangana,686,Hanamkonda,241,telangana,hanamkonda,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,115,Barmer District,230,rajasthan,barmer,90,Barmer,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Rajasthan,112,Nagaur District,229,rajasthan,nagaur,110,Nagaur,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Telangana,540,Warangal Rural,227,telangana,warangal rural,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,556,Bagalkot,221,karnataka,bagalkot,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Punjab,044,Muktsar,217,punjab,muktsar,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,086,Gurugram district,215,haryana,gurugram,62,Gurugram,Haryana,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Maharashtra,520,Raigarh,213,maharashtra,raigarh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,521,Pune Division,187,maharashtra,pune division,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,701,Charki Dadri,178,haryana,charki dadri,701,Charki Dadri,Haryana,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Ladakh,003,Leh,172,ladakh,leh,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,522,Ahmadnagar,171,maharashtra,ahmadnagar,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Gujarat,468,Kutch,167,gujarat,kutch,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+West Bengal,338,Hugli,167,west bengal,hugli,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,088,Faridabad District,164,haryana,faridabad,60,Faridabad,Haryana,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Tamil Nadu,,,154,tamil nadu,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+West Bengal,341,Hāora,153,west bengal,haora,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,111,Sikar District,147,rajasthan,sikar,114,Sikar,Rajasthan,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Chhattisgarh,,,146,chhattisgarh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Bihar,,,136,bihar,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Himachal Pradesh,,,122,himachal pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,,,121,odisha,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Kerala,599,Pattanamtitta,108,kerala,pattanamtitta,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,527,Satara Division,108,maharashtra,satara division,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttarakhand,,,105,uttarakhand,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Himachal Pradesh,025,Lāhul and Spiti,104,himachal pradesh,lahul and spiti,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,097,South West Delhi,100,delhi,south west delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Rajasthan,,,93,rajasthan,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,,,85,maharashtra,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,091,North Delhi,82,delhi,north delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Karnataka,,,80,karnataka,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Gujarat,474,Ahmadābād,78,gujarat,ahmadabad,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jharkhand,,,73,jharkhand,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Puducherry,,,72,puducherry,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+West Bengal,,,70,west bengal,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,096,West Delhi,69,delhi,west delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,,,63,haryana,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jharkhand,357,Purbi Singhbhum,60,jharkhand,purbi singhbhum,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andaman and Nicobar,638,Nicobar,58,andaman and nicobar,nicobar,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+West Bengal,329,Cooch Behar District,55,west bengal,cooch behar,308,Cooch Behar,West Bengal,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Delhi,098,South Delhi,51,delhi,south delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,090,North West Delhi,47,delhi,north west delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andaman and Nicobar,640,South Andaman,46,andaman and nicobar,south andaman,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,747,Konaseema,46,andhra pradesh,konaseema,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Punjab,,,44,punjab,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Chhattisgarh,760,Manendragarh Chirimiri Bharatpur,43,chhattisgarh,manendragarh chirimiri bharatpur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Ladakh,014,,42,ladakh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Ladakh,018,,42,ladakh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,379,Kendrapara,40,odisha,kendrapara,360,Kendrapara,Odisha,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Assam,,,38,assam,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,095,Central Delhi,38,delhi,central delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Chhattisgarh,400,Koriya,37,chhattisgarh,koriya,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,304,Morigaon,36,assam,morigaon,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,317,Karimganj,36,assam,karimganj,293,Karimganj,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+,,,35,,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Dadra and Nagar Haveli and Daman and Diu,496,Dadra & Nagar Haveli,35,dadra and nagar haveli and daman and diu,dadra nagar haveli,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,093,East Delhi,34,delhi,east delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,671,Shahdara,34,delhi,shahdara,671,Shahdara,Delhi,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Odisha,380,Jagatsinghpur,34,odisha,jagatsinghpur,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andaman and Nicobar,,,33,andaman and nicobar,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,315,Dima Hasao District,33,assam,dima hasao,299,Dima Hasao,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+West Bengal,664,Alipurduar,33,west bengal,alipurduar,664,Alipurduar,West Bengal,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Assam,311,Sibsāgar,28,assam,sibsagar,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,092,North East Delhi,27,delhi,north east delhi,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Kerala,,,27,kerala,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,322,Kamrup Metropolitan,26,assam,kamrup metropolitan,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Gujarat,,,26,gujarat,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,705,Biswanath,25,assam,biswanath,705,Biswanath,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Assam,710,West Karbi Anglong,23,assam,west karbi anglong,710,West Karbi Anglong,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Ladakh,,,23,ladakh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Manipur,717,Kamjong,23,manipur,kamjong,717,Kamjong,Manipur,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Mizoram,,,22,mizoram,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Arunachal Pradesh,679,Siang,21,arunachal pradesh,siang,679,Siang,Arunachal Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Assam,709,Hojai,20,assam,hojai,709,Hojai,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Andaman and Nicobar,639,North  & Middle Andaman,18,andaman and nicobar,north middle andaman,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Nagaland,267,Tuensang District,17,nagaland,tuensang,249,Tuensang,Nagaland,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Manipur,712,Kangpokpi,16,manipur,kangpokpi,712,Kangpokpi,Manipur,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Mizoram,282,Kolasib district,16,mizoram,kolasib,263,Kolasib,Mizoram,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Uttarakhand,132,,16,uttarakhand,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Arunachal Pradesh,259,Lohit District,14,arunachal pradesh,lohit,234,Lohit,Arunachal Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Manipur,715,Pherzawl,14,manipur,pherzawl,715,Pherzawl,Manipur,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Assam,739,Bajali,13,assam,bajali,739,Bajali,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Gujarat,489,The Dāngs,13,gujarat,the dangs,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Ladakh,011,,13,ladakh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Meghalaya,,,13,meghalaya,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,708,Charaideo,12,assam,charaideo,708,Charaideo,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Mizoram,288,Saiha,12,mizoram,saiha,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,706,Majuli,11,assam,majuli,706,Majuli,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Chandigarh,,,11,chandigarh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Dadra and Nagar Haveli and Daman and Diu,495,Daman District,11,dadra and nagar haveli and daman and diu,daman,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Jammu and Kashmir,,,11,jammu and kashmir,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Lakshadweep,587,Lakshadweep,10,lakshadweep,lakshadweep,553,Lakshadweep District,Lakshadweep,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Meghalaya,740,Eastern West Khasi Hills,10,meghalaya,eastern west khasi hills,740,Eastern West Khasi Hills,Meghalaya,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Arunachal Pradesh,678,Namsai,9,arunachal pradesh,namsai,678,Namsai,Arunachal Pradesh,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Dadra and Nagar Haveli and Daman and Diu,,,9,dadra and nagar haveli and daman and diu,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Delhi,,,8,delhi,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Goa,,,8,goa,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,052,,8,haryana,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,756,Tamulpur,7,assam,tamulpur,756,Tamulpur,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Haryana,048,,7,haryana,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Punjab,070,,7,punjab,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tripura,,,7,tripura,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,055,,6,haryana,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Manipur,,,6,manipur,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Haryana,102,,5,haryana,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Mizoram,726,Hnahthial,5,mizoram,hnahthial,726,Hnahthial,Mizoram,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Nagaland,,,5,nagaland,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,420,,5,uttar pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,537,,4,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,692,,4,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Arunachal Pradesh,,,4,arunachal pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Manipur,711,Kakching,4,manipur,kakching,711,Kakching,Manipur,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Andhra Pradesh,534,,3,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,684,,3,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,688,,3,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Assam,707,South Salmara Mancachar,3,assam,south salmara mancachar,707,South Salmara Mancachar,Assam,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Sikkim,,,3,sikkim,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,071,,3,uttar pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,535,,2,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,683,,2,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Manipur,713,Jiribam,2,manipur,jiribam,713,Jiribam,Manipur,EXACT_NAME_AND_STATE_UNIQUE_CANDIDATE_NOT_ASSIGNED
+Punjab,055,,2,punjab,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Punjab,069,,2,punjab,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Tamil Nadu,635,,2,tamil nadu,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,074,,2,uttar pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,422,,2,uttar pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttarakhand,032,,2,uttarakhand,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+,197,,1,,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,536,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,539,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,540,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,602,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,681,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,687,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,689,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,690,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,691,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,696,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,699,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Andhra Pradesh,780,,1,andhra pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Himachal Pradesh,038,,1,himachal pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Madhya Pradesh,158,,1,madhya pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Madhya Pradesh,161,,1,madhya pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Madhya Pradesh,167,,1,madhya pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Madhya Pradesh,169,,1,madhya pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Maharashtra,555,,1,maharashtra,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,414,,1,odisha,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,542,,1,odisha,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Odisha,543,,1,odisha,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Puducherry,589,,1,puducherry,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Punjab,072,,1,punjab,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
+Uttar Pradesh,424,,1,uttar pradesh,,,,,NO_EXACT_NAME_AND_STATE_CANDIDATE
