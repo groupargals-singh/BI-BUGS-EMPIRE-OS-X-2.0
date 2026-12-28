@@ -163,3 +163,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **M-121 update — 2026-12-28:** Added detailed location catalogue, customer-record separation and owner-only Admin security architecture proposals with STRIDE-aligned synthetic test requirements. Provider, data, privacy/legal and runtime gates remain open; no live processing is authorized.
+
+
+**M-122 update — 2026-12-28:** Completed reproducible official OGD hierarchy-level audit and regression tests. The source contains zero Ward rows; full four-level selector remains blocked pending separate authoritative Ward source and validated Tehsil hierarchy.

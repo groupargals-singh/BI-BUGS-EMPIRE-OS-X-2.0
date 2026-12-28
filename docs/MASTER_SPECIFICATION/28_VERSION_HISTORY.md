@@ -541,3 +541,8 @@ Added the proposed bilingual selectable problem taxonomy and customer journey ac
 ## 70. M-121 — Location, customer-record and Admin security architecture (2026-12-28)
 
 Documented a review-ready architecture proposal across security, discovery, testing, owner packet and traceability. Provider, data source, lawful basis, account recovery/MFA and implementation remain gated; no runtime capability is claimed.
+
+
+## 71. M-122 — Official LGD hierarchy-level source feasibility audit (2026-12-28)
+
+Added a deterministic source audit, JSON evidence, regression tests and cross-document design consequence. The existing OGD snapshot has no Ward rows and is not a complete canonical four-level hierarchy. No data source or runtime feature was invented or approved.

@@ -632,3 +632,6 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 
 
 **M-121 architecture proposal (2026-12-28):** Specification 15 Section 91 and Specification 32 Section 36 define location hierarchy governance, privacy-minimized customer-record separation and owner-only Admin Panel security. Testing Specification 18 Section 89.14 defines documentation regression checks. No provider, lawful basis, customer source/schema or live processing is approved.
+
+
+**M-122 location source audit (2026-12-28):** Specification 35 Section 16 and the generated hierarchy audit establish that the 353,197-row OGD snapshot contains District/Subistrict/Village coverage rows but zero Ward rows. It cannot alone satisfy the complete four-level location selector; a separate authoritative Ward source and validated Tehsil master/crosswalk remain required.

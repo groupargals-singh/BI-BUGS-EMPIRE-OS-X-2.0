@@ -494,3 +494,11 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Defined separation of enquiry/customer/interaction data, owner-only bounded lookup, minimization and lifecycle gates.
 - Added owner-only authentication, password/session/CSRF/recovery/secrets/audit controls and STRIDE-aligned synthetic test requirements.
 - No provider, lawful basis, customer source/schema, live processing or implementation approved.
+
+
+## 71. M-122 — Audit official OGD hierarchy-level coverage (2026-12-28)
+
+- Added reproducible source checksum/count-verified audit for the 353,197-row official OGD LGD Local Bodies snapshot.
+- Measured 3,868 District, 13,429 Subistrict, 335,900 Village and zero Ward rows; recorded Full/Partial coverage and Madhya Pradesh subset.
+- Preserved repeated keys and all 577 unresolved exceptions without inferred hierarchy assignments.
+- Documented that separate authoritative Ward data and validated Tehsil master/crosswalk are needed; no selector/provider or service coverage approved.

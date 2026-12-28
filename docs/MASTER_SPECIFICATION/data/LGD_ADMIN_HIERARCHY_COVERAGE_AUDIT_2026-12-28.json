@@ -1,0 +1,263 @@
+{
+  "audit_id": "BBE-LGD-ADMIN-HIERARCHY-AUDIT-2026-12-28",
+  "audit_date": "2026-12-28",
+  "source": {
+    "publisher": "Open Government Data Platform India / Ministry of Panchayati Raj",
+    "resource_uuid": "1a6c26ed-d67c-40ea-aa20-d38d35f341a5",
+    "source_updated_date": "2026-12-26T06:03:00Z",
+    "source_total_records": 353197,
+    "observed_rows": 353197,
+    "source_sha256": "154de4394f540b96103cc9a7665f3a89bf59c99b823fefc7abc248e0626cec27",
+    "manifest_sha256": "b264132871976394cc7b88eac87836ea4d6d9bf121cf7ee75b4131c3b0e0d79a",
+    "coverage_date_min": "2024-07-16",
+    "coverage_date_max": "2026-04-21"
+  },
+  "entity_type_row_counts": {
+    "District": 3868,
+    "Subistrict": 13429,
+    "Village": 335900
+  },
+  "coverage_type_row_counts": {
+    "Full": 304348,
+    "Partial": 48849
+  },
+  "hierarchy_levels": {
+    "district": {
+      "source_entity_type": "District",
+      "row_count": 3868,
+      "unique_state_type_entity_codes": 760,
+      "states_with_rows": 35
+    },
+    "subdistrict": {
+      "source_entity_type": "Subistrict",
+      "row_count": 13429,
+      "unique_state_type_entity_codes": 5571,
+      "states_with_rows": 34
+    },
+    "ward": {
+      "source_entity_type": "Ward",
+      "row_count": 0,
+      "unique_state_type_entity_codes": 0,
+      "states_with_rows": 0
+    },
+    "village_or_local_body_coverage": {
+      "source_entity_type": "Village",
+      "row_count": 335900,
+      "unique_state_type_entity_codes": 317539,
+      "states_with_rows": 34
+    }
+  },
+  "madhya_pradesh_entity_type_rows": {
+    "District": 384,
+    "Subistrict": 727,
+    "Village": 28920
+  },
+  "state_entity_type_rows": {
+    "Andaman And Nicobar Islands": {
+      "District": 2,
+      "Subistrict": 10,
+      "Village": 315
+    },
+    "Andhra Pradesh": {
+      "District": 30,
+      "Subistrict": 788,
+      "Village": 15117
+    },
+    "Arunachal Pradesh": {
+      "District": 46,
+      "Subistrict": 51,
+      "Village": 3311
+    },
+    "Assam": {
+      "District": 121,
+      "Subistrict": 257,
+      "Village": 5744
+    },
+    "Bihar": {
+      "District": 173,
+      "Subistrict": 730,
+      "Village": 10070
+    },
+    "Chandigarh": {
+      "Subistrict": 1
+    },
+    "Chhattisgarh": {
+      "District": 89,
+      "Subistrict": 314,
+      "Village": 15824
+    },
+    "Delhi": {
+      "District": 6
+    },
+    "Goa": {
+      "District": 11,
+      "Subistrict": 10,
+      "Village": 254
+    },
+    "Gujarat": {
+      "District": 168,
+      "Subistrict": 416,
+      "Village": 15644
+    },
+    "Haryana": {
+      "District": 78,
+      "Subistrict": 202,
+      "Village": 6890
+    },
+    "Himachal Pradesh": {
+      "District": 39,
+      "Subistrict": 150,
+      "Village": 6032
+    },
+    "Jammu And Kashmir": {
+      "District": 87,
+      "Subistrict": 361,
+      "Village": 5629
+    },
+    "Jharkhand": {
+      "District": 65,
+      "Subistrict": 302,
+      "Village": 4873
+    },
+    "Karnataka": {
+      "District": 189,
+      "Subistrict": 457,
+      "Village": 8973
+    },
+    "Kerala": {
+      "District": 90,
+      "Subistrict": 241,
+      "Village": 1188
+    },
+    "Ladakh": {
+      "District": 4,
+      "Subistrict": 40,
+      "Village": 240
+    },
+    "Lakshadweep": {
+      "District": 1,
+      "Village": 11
+    },
+    "Madhya Pradesh": {
+      "District": 384,
+      "Subistrict": 727,
+      "Village": 28920
+    },
+    "Maharashtra": {
+      "District": 402,
+      "Subistrict": 687,
+      "Village": 29829
+    },
+    "Manipur": {
+      "District": 39,
+      "Subistrict": 34,
+      "Village": 3864
+    },
+    "Meghalaya": {
+      "District": 17,
+      "Subistrict": 2242,
+      "Village": 7029
+    },
+    "Mizoram": {
+      "District": 8,
+      "Subistrict": 25,
+      "Village": 890
+    },
+    "Nagaland": {
+      "District": 46,
+      "Subistrict": 34,
+      "Village": 1324
+    },
+    "Odisha": {
+      "District": 144,
+      "Subistrict": 544,
+      "Village": 10951
+    },
+    "Puducherry": {
+      "District": 4,
+      "Subistrict": 11,
+      "Village": 153
+    },
+    "Punjab": {
+      "District": 131,
+      "Subistrict": 309,
+      "Village": 13641
+    },
+    "Rajasthan": {
+      "District": 245,
+      "Subistrict": 661,
+      "Village": 25645
+    },
+    "Sikkim": {
+      "District": 11,
+      "Subistrict": 6,
+      "Village": 286
+    },
+    "Tamil Nadu": {
+      "District": 300,
+      "Subistrict": 1065,
+      "Village": 16321
+    },
+    "Telangana": {
+      "District": 86,
+      "Subistrict": 684,
+      "Village": 15063
+    },
+    "The Dadra And Nagar Haveli And Daman And Diu": {
+      "District": 5,
+      "Subistrict": 3,
+      "Village": 58
+    },
+    "Tripura": {
+      "District": 25,
+      "Subistrict": 105,
+      "Village": 1598
+    },
+    "Uttar Pradesh": {
+      "District": 568,
+      "Subistrict": 1404,
+      "Village": 66251
+    },
+    "Uttarakhand": {
+      "District": 104,
+      "Subistrict": 209,
+      "Village": 9578
+    },
+    "West Bengal": {
+      "District": 150,
+      "Subistrict": 349,
+      "Village": 4384
+    }
+  },
+  "integrity": {
+    "duplicate_state_type_entity_code_keys": 17252,
+    "keys_with_multiple_entity_names": 49,
+    "blank_entity_code_rows": 0
+  },
+  "exception_register": {
+    "total_rows": 577,
+    "category_counts": {
+      "ARCHIVE_ONLY_ULB_CODE": 72,
+      "GEONAMES_ADMIN2_CROSSWALK": 265,
+      "MATCHED_ULB_NAME_DIFF": 31,
+      "OGD_DISTRICT_CODE_ABSENT": 17,
+      "OGD_DISTRICT_SAME_CODE_VARIANT": 19,
+      "OGD_ONLY_ULB_CODE": 70,
+      "OGD_ULB_NAME_VARIANT": 29,
+      "OGD_ULB_TYPE_VARIANT": 74
+    },
+    "review_status_counts": {
+      "UNRESOLVED_REVIEW_ONLY": 577
+    }
+  },
+  "conclusions": [
+    "The OGD snapshot contains District, Subistrict and Village entityType rows; it contains no Ward entityType rows.",
+    "Subistrict is the source's literal spelling and is normalized only for this audit label; source data is not modified.",
+    "Village coverage records are not Ward records and must not be relabelled as Ward.",
+    "The dataset is a mixed local-body and coverage resource, not a canonical complete State-District-Tehsil-Ward master.",
+    "The snapshot does not prove that every Tehsil is covered or that every association is current; coverageType and date_updated remain source-specific evidence.",
+    "No missing hierarchy ID, Ward, district crosswalk or BI-BUGS service area is inferred or assigned.",
+    "All exception-register rows remain review-only until authoritative evidence supports an individual disposition."
+  ],
+  "release_boundary": "Reference audit only. Not a public location selector, live geocoder, service-coverage assertion, or licence approval."
+}

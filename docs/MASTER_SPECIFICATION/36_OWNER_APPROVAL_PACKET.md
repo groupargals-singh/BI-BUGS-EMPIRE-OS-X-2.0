@@ -265,3 +265,10 @@ The proposed journey keeps Name, Mobile and problem selection required; Email an
 **Status:** REVIEW MATERIAL; not an approval request for live processing or provider selection.
 
 Specification 15 Section 91 and Specification 32 Section 36 define a proposed versioned location catalogue, separate address text/coordinates, user-initiated optional location assistance, enquiry/customer data separation, owner-only bounded lookup, one-owner authentication and STRIDE-aligned synthetic test gates. The design deliberately does not select a map/geocoding provider, database/hosting provider, data region, lawful basis, customer-record source/schema, MFA method, account-recovery channel or retention period. These require evidence and appropriate owner/qualified-review decisions. No live personal data, geolocation, customer import, authentication or production feature is authorized or claimed.
+
+
+## 24. M-122 — Location hierarchy source feasibility finding (no decision requested)
+
+The official OGD LGD Local Bodies snapshot has been audited. It contains District, source-labelled Subistrict, and Village coverage rows, but **zero Ward rows**. It is not a complete canonical State → District → Tehsil → Ward master. Madhya Pradesh has 727 Subistrict rows, but the source alone does not prove complete Tehsil coverage. The full reproducible audit and source checksum are recorded in Specification 35 Section 16 and data/LGD_ADMIN_HIERARCHY_COVERAGE_AUDIT_2026-12-28.json.
+
+The requirement WREQ-GEO-002 remains owner-approved as a direction, but implementation must wait for a separately verified and appropriately licensed Ward source and validated Tehsil hierarchy/crosswalk. No substitute data, provider, public location selector or service coverage is approved by this finding.

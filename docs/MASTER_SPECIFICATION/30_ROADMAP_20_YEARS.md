@@ -258,3 +258,6 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 
 
 **M-121 Phase 2 architecture update — 2026-12-28:** Detailed proposal now covers authoritative versioned State/District/Tehsil/Ward data, optional location assistance, separate enquiry/customer domains, owner-only lookup and secure single-owner Admin Panel. Source/licensing, provider/data region, lawful basis, customer source/schema, recovery/MFA and runtime evidence remain gates. No live processing or product implementation is authorized.
+
+
+**M-122 Phase 2 evidence update — 2026-12-28:** Official OGD source audit confirms District/Subistrict/Village rows but no Ward records. Separate authoritative Ward source and validated Tehsil hierarchy remain necessary before WREQ-GEO-002 can enter implementation. No selector or public coverage claim is authorized.

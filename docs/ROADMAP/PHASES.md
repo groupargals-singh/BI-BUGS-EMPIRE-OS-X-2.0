@@ -23,3 +23,6 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 
 
 **M-121 Phase B update — 2026-12-28:** Specification 15 Section 91 and Specification 32 Section 36 now define location source/version/coverage controls, customer-record separation and owner-only Admin security architecture. Phase B remains active pending source/licence, provider/data-region, lawful-basis/customer-source, recovery/MFA and qualified-review decisions. No live processing or coding is authorized.
+
+
+**M-122 Phase 2 update — 2026-12-28:** Source feasibility for WREQ-GEO-002 is now measured: the pinned OGD LGD Local Bodies data has District, Subistrict and Village coverage records but no Ward records. Phase 2 remains active until source, licensing, privacy and other release gates are addressed; no incomplete selector is to be implemented as complete.

@@ -574,3 +574,8 @@ WREQ-CJ-006 now includes a proposed bilingual single-select primary-problem taxo
 ## 44. M-121 — Location, customer-record and Admin security architecture traceability
 
 WREQ-GEO-002 maps to Specification 15 Section 91.2 and Specification 32 Section 36.1 for source provenance, hierarchy integrity, versioned publication, coverage/licensing, manual fallback and optional location assistance. WREQ-ADM-001 maps to Sections 91.3–91.4 and 36.2–36.3 for enquiry/customer separation, owner-only lookup and authentication/authorization controls. WREQ-SEC-001 maps to Sections 91.4–91.6 and Testing Specification 18 Section 89.14 for STRIDE controls and synthetic positive/negative tests. These sections are architecture proposals only. Source/licence, provider/data region, lawful basis, customer schema/source, recovery/MFA and live security evidence remain gates. No live processing or implementation is claimed.
+
+
+## 45. M-122 — WREQ-GEO-002 source feasibility evidence
+
+WREQ-GEO-002 is traced to Specification 35 Section 16 and the reproducible audit data/LGD_ADMIN_HIERARCHY_COVERAGE_AUDIT_2026-12-28.json. The pinned official OGD source has 3,868 District rows, 13,429 Subistrict rows, 335,900 Village rows and zero Ward rows. This proves the source cannot alone implement a complete four-level selector. Separate authoritative Ward data and validated Tehsil master/crosswalk remain open. No IDs or hierarchy mappings are inferred; the requirement remains approved in direction but gated for implementation. See Specification 18 Section 89.15 for regression evidence.

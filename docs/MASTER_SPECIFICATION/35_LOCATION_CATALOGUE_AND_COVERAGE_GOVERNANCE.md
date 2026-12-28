@@ -102,7 +102,8 @@ The validator checks the 4 selected Madhya Pradesh divisions, their 21 districts
 - [x] International UN M49 country-or-area catalogue imported (248 total; 247 International after India is separated), with M49 and ISO identifiers.
 - [x] Broad India populated-place search index imported from GeoNames (549,031 active records) with CC BY 4.0 attribution and explicit limitations; this is not a city-only official list.
 - [x] A pinned LGD ULB master and district-coverage snapshot imported; 5,050 master records and 35,416 coverage rows reconciled to the current direct LGD district hierarchy with explicit exceptions and checksums.
-- [ ] Direct official OGD/LGD ULB export or documented API independently retrieved and verified; third-party archive provenance/redistribution terms confirmed.
+- [x] Direct official OGD LGD Local Bodies API snapshot independently retrieved (353,197/353,197 rows), checksum-pinned and reconciled by source type.
+- [ ] Third-party archive provenance/redistribution terms confirmed before any public redistribution of archive-derived data.
 - [ ] ULB/municipal coverage cross-checked against the broad populated-place index; unresolved district codes and unmatched ULB records resolved from current official evidence.
 - [ ] All unmatched place-to-district crosswalks reviewed where the application requires a district parent; do not infer missing mappings.
 - [ ] Owner approves final location labels and selector behavior.
@@ -111,7 +112,7 @@ The validator checks the 4 selected Madhya Pradesh divisions, their 21 districts
 
 ## 8. Current lifecycle boundary
 
-The owner-area register, imported reference datasets and validators are documentation/data artifacts. They are not a live selector, geocoder, map, branch locator, routing service, or proof that BI-BUGS provides any specific service in the selected districts. GeoNames is an as-is broad place-name index and must not be represented as official city boundaries. Documentation Phase 1 remains active; no frontend coding is authorized until its acceptance gate is satisfied.
+The owner-area register, imported reference datasets and validators are documentation/data artifacts. They are not a live selector, geocoder, map, branch locator, routing service, or proof that BI-BUGS provides any specific service in the selected districts. GeoNames is an as-is broad place-name index and must not be represented as official city boundaries. Documentation Phase 1 was formally accepted and closed under DEC-BBE-013. Product coding remains gated by applicable Phase 2 detailed requirements and architecture/security approvals.
 
 
 ## 9. Official LGD Urban Local Body source follow-up — 2026-12-25
@@ -239,3 +240,31 @@ This is a source-terms evidence review, not legal advice or permission to publis
 - GeoNames download/terms: https://www.geonames.org/export/
 
 **Disposition:** Source-level licence discovery is documented. Public redistribution approval remains BLOCKED for the OGD resource until resource-specific metadata/confirmation is captured, for direct LGD hierarchy until source permission is confirmed, and for third-party archive until archive terms are confirmed. This does not block continued internal documentation and validation. It does block public dataset hosting/redistribution and public production selector publication from those restricted/uncleared sources.
+
+
+## 16. Official OGD hierarchy-level coverage audit — 2026-12-28 (M-122)
+
+A reproducible read-only audit was run against the complete pinned official OGD LGD Local Bodies API snapshot (353,197 rows; source update timestamp 2026-12-26T06:03:00Z; SHA-256 verified against its manifest). The audit is recorded in data/LGD_ADMIN_HIERARCHY_COVERAGE_AUDIT_2026-12-28.json and can be regenerated with:
+
+```bash
+python scripts/audit_lgd_hierarchy_coverage.py
+```
+
+**Observed source entityType counts:**
+
+| Source entity type | Rows | Interpretation |
+|---|---:|---|
+| District | 3,868 | Repeated district coverage rows; not a one-row-per-district master |
+| Subistrict | 13,429 | Source's literal spelling; candidate tehsil/subdistrict coverage rows, not a verified complete master |
+| Village | 335,900 | Village-level coverage rows; must not be relabelled as Ward |
+| Ward | 0 | No Ward entity type exists in this snapshot |
+
+The dataset includes 304,348 Full and 48,849 Partial coverage rows. Source date_updated values span 2024-07-16 through 2026-04-21; the resource metadata update timestamp is not an assertion that every row was updated then.
+
+**Madhya Pradesh subset:** 384 District rows, 727 Subistrict rows and 28,920 Village rows. This demonstrates that the source contains subdistrict coverage records for Madhya Pradesh, but does not establish complete Tehsil coverage for the State or a complete Ward register for any district.
+
+**Integrity and limits:** The source snapshot has 17,252 repeated (stateCode, entityType, entityCode) keys and 49 keys with multiple entity names; these reflect repeated/variant coverage associations and must not be treated as unique canonical entities without source-specific review. The audit records 577 exception-register rows, all still UNRESOLVED_REVIEW_ONLY. No missing Ward IDs, Tehsil IDs, parent relationships, names or district mappings are inferred. Source records remain unchanged.
+
+**Conclusion:** The official OGD resource is a mixed local-body and coverage dataset, not a complete canonical State → District → Tehsil → Ward hierarchy. It supplies useful District/Subistrict/Village coverage evidence, but does not supply Ward records. A separate authoritative Ward source and a validated Tehsil master/crosswalk are required before implementing the requested full cascading selector. Until then, a public selector must not pretend the four levels are complete; the eventual product needs a clear manual fallback and source-backed availability state.
+
+**Acceptance boundary:** M-122 closes the reproducible source entity-level feasibility audit only. It does not close the 577 exception dispositions, establish complete Tehsil/Ward coverage, resolve redistribution terms for every source, approve a map provider, implement the selector, or assert BI-BUGS service availability.

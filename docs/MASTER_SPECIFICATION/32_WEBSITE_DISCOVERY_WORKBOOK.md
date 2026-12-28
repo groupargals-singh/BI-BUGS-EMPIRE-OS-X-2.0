@@ -1036,3 +1036,12 @@ Missing/ambiguous locality data produces a clear unavailable state and manual fa
 ### 36.5 Decisions intentionally deferred
 
 Authoritative Tehsil/Ward source coverage and redistribution licence; map/geocoding provider and data region; customer-record source and lawful basis; exact customer schema/matching rules; privacy notice and qualified review; account recovery and MFA; hosting/database provider; retention schedule; backup/restore and operational ownership. These are explicit gates, not assumed defaults. No live processing, import, geolocation, provider call, product implementation or release is authorized.
+
+
+## 37. M-122 — Verified feasibility of State/District/Tehsil/Ward location hierarchy
+
+The complete official OGD LGD Local Bodies snapshot was audited using scripts/audit_lgd_hierarchy_coverage.py. It contains 3,868 District rows, 13,429 source-labelled Subistrict rows, 335,900 Village rows and **zero Ward rows**. Madhya Pradesh has 384 District, 727 Subistrict and 28,920 Village rows. There are 304,348 Full and 48,849 Partial coverage rows. Repeated entity keys and name variants are retained in the audit rather than silently normalized into a master.
+
+**Design consequence:** The dataset cannot alone satisfy WREQ-GEO-002's complete State → District → Tehsil → Ward selector. Do not rename Village as Ward, assume Subistrict rows are a complete Tehsil master, or infer missing parent IDs. A separate authoritative Ward source and a validated Tehsil master/crosswalk are required. Until they are sourced, licensed and tested, the location selector remains a gated future feature; manual address entry is the safe fallback. Full audit and source checksum are in data/LGD_ADMIN_HIERARCHY_COVERAGE_AUDIT_2026-12-28.json.
+
+**No new owner approval is inferred:** provider/data region, additional source/licence, final labels, map/geocoding processor and public selector activation remain open. No live location request or public location selector is implemented.
