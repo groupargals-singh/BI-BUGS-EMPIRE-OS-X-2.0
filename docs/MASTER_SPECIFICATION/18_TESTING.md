@@ -1145,23 +1145,23 @@ Before publication, verify that approved copy:
 - remains keyboard-readable, semantically structured and responsive in the rendered site.
 
 Draft-copy checks are repository integrity tests only; publication requires explicit owner approval and rendered-page review.
-## 89.8 Release-1 measurable acceptance and final verification matrix — M-115 (2026-12-28)
+## 89.8 Release-1 acceptance and final verification matrix — M-115, reconciled by M-124/DEC-BBE-017
 
-This matrix is a proposed test plan, not evidence that the website is implemented or tested. Record build/commit, environment, tester, date, test data type, result, defect reference and evidence location for every executed case.
+This is an owner-partially-accepted requirements baseline and future test plan, not evidence that the website is implemented or tested. DEC-BBE-017 controls only the amended acceptance direction and explicit validation rules it records; residual technical thresholds remain open. Record build/commit, environment, tester, date, test data type, result, defect reference and evidence location for every executed case.
 
 | Test group | Minimum execution | Pass evidence | Release blocker |
 |---|---|---|---|
 | Scope/content | Compare rendered routes, headings, contact values, exact address and copy against DEC-BBE-009/-011/-012 and approved copy | Automated assertions plus rendered-page review | Extra page/claim, wrong contact/address, unapproved language |
 | Form structure | Verify six approved field concepts and DEC-BBE-015 requiredness in rendered/accessibility tree | Synthetic form contract report | Missing/extra field or requiredness mismatch |
 | Privacy/data flow | Inspect browser requests, endpoints, storage, logs, provider and processor configuration; no real data before approval | Approved data-flow review and synthetic network evidence | Unapproved processing, third party or data leakage |
-| Validation/failure | After detailed rules are approved, test required/optional, malformed/oversized values, encoding, timeout, provider failure, unknown result, retry and duplicate behavior | Client/server test report and failure-injection evidence | False success, unsafe input, unhandled failure or unapproved rules |
+| Validation/failure | Test DEC-BBE-017 owner-approved Name/mobile/Email/Message/problem-choice rules; separately test residual limits only after approval; test encoding, timeout, provider failure, unknown result, retry and duplicate behavior | Client/server test report and failure-injection evidence | False success, unsafe input, unhandled failure or implementation outside approved rules |
 | Accessibility | Keyboard-only navigation, visible focus, labels, headings/landmarks, error association/announcement, contrast and screen-reader spot checks | Automated scan and manual review record | Critical/serious unresolved barrier; unsupported conformance claim |
 | Responsive/device | Run approved viewport/device matrix; inspect overflow, clipping, touch targets and layout | Screenshots and recorded device/browser results | Any critical usability defect or untested target claimed supported |
 | Security | Execute applicable M-112 threat tests with synthetic data; secret/dependency/configuration review | Security report and resolved finding list | Critical/high unresolved issue, unauthorized access or secret exposure |
 | Portfolio | Verify every item against genuine job evidence and publication permission; test empty state when none approved | Evidence/permission register and rendered review | Fabricated or unauthorized customer/job content |
 | Operations/release | Verify HTTPS, backup/restore, monitoring, incident route, rollback and exact artifact identity | Runbook and witnessed recovery/rollback record | Missing evidence or absent explicit owner release approval |
 
-**Execution rules:** Use synthetic data only until all privacy/security approvals are complete. Mark each case PASS, FAIL, BLOCKED or NOT APPLICABLE with rationale; never collapse these states. A NOT APPLICABLE decision requires documented architecture rationale and reviewer sign-off. Define and approve numeric performance, compatibility, uptime, RPO/RTO and rate-limit thresholds before testing; this specification intentionally invents none. Production release requires a complete evidence package and explicit owner authorization.
+**Execution rules:** Use synthetic data only until all privacy/security approvals are complete. Do not require owner re-approval of the explicit DEC-BBE-017 requirements; test them as approved requirements after implementation authorization. Residual technical thresholds still need approval. Mark each case PASS, FAIL, BLOCKED or NOT APPLICABLE with rationale; never collapse these states. A NOT APPLICABLE decision requires documented architecture rationale and reviewer sign-off. Define and approve numeric performance, compatibility, uptime, RPO/RTO and rate-limit thresholds before testing; this specification intentionally invents none. Production release requires a complete evidence package and explicit owner authorization.
 ## 89.9 Enquiry validation test plan — M-116 reconciled by M-119/DEC-BBE-017
 
 **Status:** FUTURE TEST PLAN ONLY. Apply owner-approved rules from DEC-BBE-017; use synthetic fixtures and isolated test doubles only. No live form processing is approved.

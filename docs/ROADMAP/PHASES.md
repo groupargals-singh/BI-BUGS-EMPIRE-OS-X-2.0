@@ -29,3 +29,5 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 
 
 **M-123 Phase 2 update — 2026-12-28:** Reconciled owner-approved enquiry validation direction with prior proposals. Remaining normalization, exact error copy, unapproved optional-field/problem-detail limits and privacy/provider gates remain open; no live data processing or product activation is authorized.
+
+**M-124 Phase 2 update — 2026-12-28:** OI-11 acceptance direction is partially resolved under DEC-BBE-017; residual thresholds, runtime evidence and separate production approval remain open.

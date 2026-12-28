@@ -31,13 +31,15 @@ class ReleaseOneAcceptanceMatrixTests(unittest.TestCase):
         for value in ("Do not invent numeric performance budgets", "supported browser versions", "recovery-point/recovery-time targets"):
             self.assertIn(value, self.section)
 
-    def test_owner_packet_keeps_matrix_proposed(self):
+    def test_owner_packet_records_partial_acceptance_and_remaining_gates(self):
         section = PACKET.split("## 17. Release-1 acceptance checklist", 1)[1]
-        self.assertIn("NOT APPROVED AS FINAL RELEASE CRITERIA", section)
+        self.assertIn("PARTIALLY OWNER-ACCEPTED REQUIREMENT DIRECTION", section)
+        self.assertIn("DEC-BBE-017", section)
+        self.assertIn("residual technical acceptance thresholds", section)
         self.assertIn("explicit owner authorization", section)
 
     def test_test_plan_distinguishes_blocked_and_not_applicable(self):
-        section = TEST_SPEC.split("## 89.8 Release-1 measurable acceptance", 1)[1]
+        section = TEST_SPEC.split("## 89.8 Release-1 acceptance", 1)[1]
         self.assertIn("PASS, FAIL, BLOCKED or NOT APPLICABLE", section)
         self.assertIn("synthetic data", section)
 

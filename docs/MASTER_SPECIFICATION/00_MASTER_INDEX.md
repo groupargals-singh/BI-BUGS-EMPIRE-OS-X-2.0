@@ -638,3 +638,5 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 
 
 **M-123 validation reconciliation (2026-12-28):** DEC-BBE-017 supersedes conflicting M-116 Name/mobile/problem values. Specification 32 Section 31, Owner Approval Packet Section 25 and Testing Specification 18 Section 89.16 now distinguish owner-approved validation direction from remaining unapproved details; no live enquiry processing is authorized.
+
+**M-124 acceptance-matrix reconciliation (2026-12-28):** Specification 32 Section 30.1A maps M-115 criteria to owner decisions and outstanding evidence. DEC-BBE-017 approval is limited to the amended acceptance direction it explicitly records; residual technical thresholds and all runtime/release evidence remain open.

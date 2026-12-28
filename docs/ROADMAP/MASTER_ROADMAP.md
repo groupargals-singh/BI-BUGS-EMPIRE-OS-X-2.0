@@ -169,3 +169,5 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **M-123 update — 2026-12-28:** Active enquiry validation and synthetic test documentation now follows DEC-BBE-017; stale M-116 values are explicitly superseded. No live enquiry processing is authorized.
+
+**M-124 update — 2026-12-28:** Acceptance criteria now distinguish owner-approved requirements from residual technical thresholds and future runtime evidence. No production release is implied.

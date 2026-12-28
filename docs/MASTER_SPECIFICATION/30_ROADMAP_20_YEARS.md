@@ -264,3 +264,5 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 
 
 **M-123 Phase 2 update — 2026-12-28:** Reconciled the M-116 validation proposal against DEC-BBE-017. Name/mobile/Message and selectable-problem direction is owner-approved; superseded values are historical; residual validation and privacy/provider gates remain open.
+
+**M-124 Phase 2 update — 2026-12-28:** M-115 acceptance criteria are now mapped to owner decisions and evidence gates. DEC-BBE-017 approval is limited to the amended acceptance direction it explicitly records; remaining technical thresholds and runtime evidence remain open.

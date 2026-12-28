@@ -509,3 +509,9 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Reconciled M-116 with the later owner-approved Name, mobile, Message, selectable-problem and bilingual-error rules in DEC-BBE-017.
 - Marked conflicting Name 1–100, Mobile 10–16 and free-text problem 3–500 values as superseded; retained Email 254 and locality 100 only as unapproved proposals.
 - Updated owner packet, Phase 2 exit register, traceability, synthetic test plan and regression tests; no live processing approval inferred.
+
+## 73. M-124 — Reconcile Release-1 acceptance matrix with DEC-BBE-017 (2026-12-28)
+
+- Added criterion-by-criterion owner-decision disposition for M-115 ACC-CNT/FRM/ADDR/WORK/COPY/SCOPE/MOB/A11Y/SEC/COMP/OPS criteria.
+- Recorded the amended acceptance direction as partially owner-accepted only within DEC-BBE-017's explicit scope; retained residual thresholds and runtime evidence gates.
+- Updated owner packet, testing plan, Phase 2 OI-11 status and traceability; no production or processing approval inferred.

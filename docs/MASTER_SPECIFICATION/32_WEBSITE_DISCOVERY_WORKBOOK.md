@@ -822,7 +822,7 @@ BI-BUGS Pest Control Services Pvt Ltd
 - Final language choice, terminology, CTA, punctuation, capitalization and exact public copy remain owner decisions.
 ## 30. Release-1 measurable acceptance checklist and verification matrix — M-115 (2026-12-28)
 
-**Status:** DRAFT ACCEPTANCE BASELINE — measurable criteria documented; owner sign-off and all product evidence remain pending. This section does not authorize implementation, live enquiry processing, publication or production release.
+**Status:** PARTIALLY OWNER-ACCEPTED REQUIREMENT DIRECTION — DEC-BBE-017 accepts the amended Release-1 acceptance direction and the specific validation items it records. The full technical acceptance matrix, unapproved thresholds and all runtime evidence remain open. This does not authorize implementation, live enquiry processing, publication or production release.
 
 ### 30.1 Scope and evidence rules
 
@@ -844,12 +844,32 @@ The Release-1 acceptance scope is limited by DEC-BBE-011 to: (1) Contact, includ
 | ACC-COMP-01 | Agreed supported browser/device matrix passes all applicable checks | Versioned browser/device run log and defect disposition | Unsupported or untested target represented as verified |
 | ACC-OPS-01 | Before production: hosting/domain authority, HTTPS, backup/recovery, monitoring, incident ownership and rollback are documented and tested | Approved runbook, recovery/rollback evidence, owner release record | Purchase/DNS change without approval, missing recovery evidence, or no explicit release approval |
 
+### 30.1A M-124 owner-decision disposition of acceptance criteria
+
+| Acceptance ID | Owner-decision disposition | Evidence still required |
+|---|---|---|
+| ACC-CNT-01 | Supplied contact values are owner-approved under DEC-BBE-012 | Rendered text/link verification in the actual build |
+| ACC-FRM-01 | Form presence and six field concepts are owner-approved under DEC-BBE-007/-014 | Rendered form inventory; live processing remains blocked |
+| ACC-FRM-02 | Requiredness is owner-approved under DEC-BBE-015 | Rendered/accessibility-tree and later synthetic runtime evidence |
+| ACC-FRM-03 | No live processing before privacy/security gates is the controlling boundary | Network/configuration evidence before any activation |
+| ACC-ADDR-01 | Supplied Morena address and postal PIN are owner-approved under DEC-BBE-012/-017 | Rendered exact-text verification; no inferred map pin |
+| ACC-WORK-01 | Genuine evidence/permission requirement and empty/withheld fallback are owner-approved under DEC-BBE-012 | Per-item evidence/permission if an item is ever published |
+| ACC-COPY-01 | Hindi/English language scope is owner-approved under DEC-BBE-016 | Final wording, translations and editorial approval remain open |
+| ACC-SCOPE-01 | Three public areas are owner-approved under DEC-BBE-011 | Actual route/content inventory after implementation |
+| ACC-MOB-01 | Mobile-first responsive direction is owner-approved under DEC-BBE-014/-017 | Viewport/device thresholds and rendered tests remain open |
+| ACC-A11Y-01 | Accessibility is a design requirement; WCAG 2.2 AA is a target, not an achieved or certified state | Defined test matrix, manual/automated evidence and unresolved-barrier review |
+| ACC-SEC-01 | Feature-specific security design direction is owner-approved under DEC-BBE-017 | Implemented controls, synthetic negative tests and security evidence remain open |
+| ACC-COMP-01 | No complete browser/device support matrix is owner-approved | Proposed matrix and compatibility test evidence |
+| ACC-OPS-01 | Owner-controlled release and operational safeguards are required by DEC-BBE-012 | Hosting/operations decisions, tested recovery/rollback and explicit release authorization |
+
+This table separates owner-approved requirement direction from test execution. It does not make every proposed threshold in the original M-115 matrix owner-approved. No website, form, security control or production operation is claimed implemented by this disposition.
+
 ### 30.2 Mandatory gate sequence
 
-1. Owner approves exact launch language, final copy, layout/navigation and the acceptance matrix.
+1. Hindi and English scope is owner-approved under DEC-BBE-016, and the amended acceptance direction is owner-approved only to the extent recorded in DEC-BBE-017. Final copy, layout/navigation and residual technical criteria still require review.
 2. Owner and qualified privacy/legal review approve purpose, lawful basis, notice/consent, rights route and retention safeguards.
 3. Owner approves data-flow/provider/processor/data-region and mailbox-security design; DEC-BBE-009 sole-owner handling and sole destination remain intact.
-4. Engineering records approved detailed validation limits, abuse/failure behavior and architecture; security review confirms applicable controls.
+4. Engineering implements only the validation rules expressly approved in DEC-BBE-017; remaining field/request limits, abuse/failure behavior and architecture require documented review before implementation. Security review confirms applicable controls.
 5. Product implementation is completed; synthetic-data tests, rendered accessibility/responsive checks, browser matrix and security tests pass.
 6. Genuine Previous Work evidence and publication permissions are reviewed, or the area remains empty/withheld.
 7. Hosting/operations, backup, monitoring, incident and rollback evidence are complete; owner explicitly authorizes production release.
@@ -927,11 +947,11 @@ DEC-BBE-017 has since approved Name 2–80 characters, the Indian 10-digit mobil
 | OI-08 Design/accessibility | Mobile-first responsive direction accepted; draft layout and English/Hindi copy options exist | Owner selects language and layout direction; measurable accessibility/browser acceptance remains to be approved and tested | No, owner selection and test evidence required |
 | OI-09 Technical/hosting | Static-first and HTTPS preference recorded; no spend or DNS change authorized | Owner decision on domain control, provider, budget, data region and permitted integrations | No, explicit owner decision required |
 | OI-10 Operations/release | Owner remains business authority; backup/monitoring/incident/rollback gates documented | Named operational contact/roles, tested recovery/rollback and release procedure | No, operational evidence required |
-| OI-11 Acceptance | M-115 measurable acceptance matrix and evidence handling documented | Owner approval of the matrix; product-level execution evidence and separate production approval remain later gates | No, explicit owner approval required |
+| OI-11 Acceptance | M-115 acceptance direction and measurable criteria documented; DEC-BBE-017 approves the amended requirement direction and named validation items | Review residual technical thresholds not covered by DEC-BBE-017; product-level execution evidence and separate production approval remain later gates | Partly; approved direction is closed, residual thresholds/evidence remain open |
 
 **Phase 2 exit rule:** Phase 2 may be marked complete only when every requirement needed to define the approved Release-1 scope is either (a) owner-approved with testable acceptance criteria, or (b) explicitly excluded/deferred with an approved boundary and a named downstream gate; all privacy/data and enquiry-processing requirements must be sufficiently defined to prevent unsafe implementation. Phase 2 closure does not mean the website is implemented, legally cleared, hosted or released.
 
-**Current outcome:** NOT READY FOR PHASE 2 CLOSURE. M-117 closes the reconciliation/documentation gap, not the remaining owner, qualified-review or evidence gates. The hard blockers are: (1) owner selection of launch language and final copy/layout direction; (2) finalization of the remaining M-116 details not superseded by DEC-BBE-017 (normalization, error wording and unapproved optional-field/problem-detail limits); (3) qualified privacy/legal review and approved purpose/lawful basis/notice/data-rights process; (4) owner selection of permitted secure delivery/provider and data-region approach; (5) mailbox/security and end-to-end failure evidence; (6) owner approval of M-115 acceptance matrix; (7) portfolio evidence/permissions if any work item is to be published; (8) owner-confirmed domain/hosting/budget and operational responsibilities before production planning.
+**Current outcome:** NOT READY FOR PHASE 2 CLOSURE. M-117 closes the reconciliation/documentation gap, not the remaining owner, qualified-review or evidence gates. M-119/DEC-BBE-017 subsequently approved the amended acceptance direction; the remaining matrix thresholds and runtime evidence are not thereby approved. The hard blockers are: (1) owner selection of launch language and final copy/layout direction; (2) finalization of the remaining M-116 details not superseded by DEC-BBE-017 (normalization, error wording and unapproved optional-field/problem-detail limits); (3) qualified privacy/legal review and approved purpose/lawful basis/notice/data-rights process; (4) owner selection of permitted secure delivery/provider and data-region approach; (5) mailbox/security and end-to-end failure evidence; (6) review of residual M-115 acceptance criteria and technical thresholds not covered by DEC-BBE-017; (7) portfolio evidence/permissions if any work item is to be published; (8) owner-confirmed domain/hosting/budget and operational responsibilities before production planning.
 
 **No silent defaults:** This register does not choose a provider, lawful basis, language, domain, budget, service claim, public portfolio item, staff role or production configuration. DEC-BBE-009 through DEC-BBE-015 remain controlling. No live customer data may be collected or transmitted. No product coding is authorized by this reconciliation alone.\n
 
