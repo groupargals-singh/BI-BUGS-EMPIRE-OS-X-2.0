@@ -968,3 +968,44 @@ The owner selected **Hindi and English both** for Release 1. This closes the lan
 **Hard boundary:** DEC-BBE-017 changes earlier release scope only where explicitly stated. The public information areas remain Contact, Address and Previous Work; Admin Panel and customer-history lookup are internal owner-only capabilities. No staff account, public lookup, live geolocation, customer-record import/storage, real enquiry submission, email delivery or production operation is authorized until applicable architecture, privacy/legal and security gates are approved and tested. Credentials and personal customer records must never be committed to Git.
 
 **Historical proposal note for Sections 24–31:** The earlier free-text City/District and free-text-only pest-problem suggestions, and the assumption that Release 1 has no Admin Panel, are superseded by DEC-BBE-017 only within its explicit scope. The older text is retained as decision history; WREQ-CJ-006, WREQ-GEO-002, WREQ-ADM-001 and WREQ-SEC-001 are the current controlling requirements.
+
+## 35. M-120 — Bilingual problem-choice taxonomy and Release 1 customer journey (2026-12-28)
+
+**Status:** DOCUMENTATION PROPOSAL COMPLETE; OWNER-APPROVED SELECTABLE-CHOICE DIRECTION RECORDED IN DEC-BBE-017; exact labels/taxonomy remain proposed until final editorial review. No new owner approval is inferred.
+
+### A. Proposed problem choices
+
+The proposed single-select primary-problem list is: Termites / दीमक; Cockroaches / कॉकरोच; Rats or mice / चूहे; Mosquitoes / मच्छर; Bed bugs / खटमल; Ants / चींटियाँ; Flies / मक्खियाँ; Bees or wasps / मधुमक्खी या ततैया; Wood-damaging insects / लकड़ी को नुकसान पहुँचाने वाले कीट; Pipeline, drain or sewer pest issue / पाइपलाइन, नाली या सीवर में कीटों की समस्या; Multiple pest problems / एक से अधिक प्रकार के कीटों की समस्या; Other / अन्य समस्या; Not sure — need help identifying / पता नहीं — पहचानने में सहायता चाहिए.
+
+These are customer-reported problem categories, not a published service catalogue or a promise that BI-BUGS treats every category. The excluded fertilizer/khad-bhandar category is not included. The customer may select one primary issue; “Multiple pest problems” covers more than one. “Other” may reveal a short optional detail input after content/privacy review. The problem choice remains required. Hindi wording needs editorial review for natural local usage before publication.
+
+### B. Proposed customer journey
+
+1. Visitor opens the bilingual Contact area and can access the published phone/email details.
+2. Visitor chooses a language; exact default/switcher behavior remains a UI decision.
+3. Visitor enters required Name and Mobile; optional Email and Message remain optional.
+4. Visitor chooses one required primary pest-problem category from the proposed list.
+5. Visitor may enter locality through State → District → Tehsil → Ward selection. Data coverage and availability must be visible; manual fallback remains available.
+6. Visitor may explicitly request current-location assistance. Browser/device permission is requested only after that action; any suggested address is reviewable/editable; denial/unavailability does not block manual entry.
+7. Visitor reviews all entered details. The interface must not imply successful submission until an approved, tested delivery path exists.
+8. After the privacy, provider, security and operational gates pass, the approved enquiry is delivered only to the owner-controlled destination. The owner reviews it in the approved owner-only workflow.
+9. Returning customer records, if lawfully held and approved, can be searched only by the owner inside the protected Admin Panel. Public visitors cannot search customer records.
+
+### C. Required vs optional status
+
+- Required: Name, Mobile, Pest-control problem selection.
+- Optional: Email, Message.
+- Locality/address and current-location assistance: optional until a separate owner decision sets requiredness; permission must never be compulsory.
+- Do not add OTP, payment, appointment booking, photo upload, public customer accounts, tracking, WhatsApp integration or auto-response without separate approval.
+
+### D. Journey acceptance checks (documentation/design)
+
+- All public content is available in Hindi and English with equivalent meaning.
+- A customer can identify and select a problem without composing a long description.
+- Keyboard and screen-reader users can operate the problem selection and locality controls; focus and errors are visible and associated with fields.
+- Location permission is requested only after user action; denial, timeout or unsupported devices have a manual route.
+- No fake success state is shown while the form is non-operational.
+- No customer record is exposed to the public; Admin Panel is owner-only.
+- No unapproved service, coverage, price, guarantee, response-time or treatment claim appears.
+
+**Open gates:** Final bilingual editorial approval; official tehsil/ward source coverage and licensing; map/geocoding provider and processor/data-region decision; exact address-field requiredness; customer-record source/schema and lawful basis; privacy notice/qualified review; authentication/security design and evidence; approved delivery provider/mailbox security; hosting, budget and operations. M-120 does not authorize coding or live personal-data processing.

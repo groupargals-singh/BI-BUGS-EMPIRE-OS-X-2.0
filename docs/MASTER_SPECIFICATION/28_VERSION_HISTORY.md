@@ -532,3 +532,7 @@ Owner selected Hindi and English for Release 1. DEC-BBE-016 is canonical. Scope 
 ## 68. M-119 — Owner-approved amended Release 1 requirements (2026-12-28)
 
 Recorded DEC-BBE-017 and reconciled the new enquiry, location, owner-only Admin Panel/customer-history and security-design requirements. Exact option taxonomy, locality data coverage/licensing, map provider/coordinates, customer data architecture, privacy review and security implementation remain open. No runtime capability or production release is claimed.
+
+## 69. M-120 — Bilingual problem taxonomy and customer journey (2026-12-28)
+
+Added the proposed bilingual selectable problem taxonomy and customer journey across requirements, discovery workbook, test plan and traceability. Existing owner decisions remain controlling; no additional service or live data-processing approval is inferred.

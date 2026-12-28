@@ -595,10 +595,25 @@ A PASS means the current repository records are internally consistent. It does n
 - **Status:** `OWNER_APPROVED` for the selection-based interaction and the field rules explicitly accepted in DEC-BBE-017; exact problem taxonomy remains `PROPOSED` until documented and reviewed.
 - **Approval:** `OWNER_APPROVED` under DEC-BBE-017 for requirement direction only.
 - **Owner-approved rules:** Name required, 2–80 characters; Indian mobile required, accept 10 digits after normalization and common `+91`, spaces and hyphens; no OTP; Email optional with syntax validation; Message optional, max 2,000 characters; bilingual accessible validation errors. Pest-control problem remains required and must be easy to select from options rather than requiring the visitor to compose a description from scratch.
-- **Still to define:** A concise, non-misleading problem option taxonomy; Hindi/English labels; “Other / अन्य” behavior; whether an optional detail field is needed; exact mobile normalization/error copy; server request-size/rate-limit thresholds. Do not present a candidate service as a confirmed BI-BUGS service or guarantee availability.
+- **Proposed bilingual selectable problem taxonomy (M-120; customer problem labels, NOT a service catalogue):**
+  1. Termites / दीमक की समस्या
+  2. Cockroaches / कॉकरोच की समस्या
+  3. Rats or mice / चूहे की समस्या
+  4. Mosquitoes / मच्छरों की समस्या
+  5. Bed bugs / खटमल की समस्या
+  6. Ants / चींटियों की समस्या
+  7. Flies / मक्खियों की समस्या
+  8. Bees or wasps / मधुमक्खी या ततैया की समस्या
+  9. Wood-damaging insects / लकड़ी को नुकसान पहुँचाने वाले कीट
+  10. Pipeline, drain or sewer pest issue / पाइपलाइन, नाली या सीवर में कीटों की समस्या
+  11. Multiple pest problems / एक से अधिक प्रकार के कीटों की समस्या
+  12. Other / अन्य समस्या
+  13. Not sure — need help identifying / पता नहीं — पहचानने में सहायता चाहिए
+- **Proposed interaction:** Use a simple, keyboard-accessible single-select list/radio group for the primary issue. “Multiple pest problems” covers cases where more than one category is involved. “Other” may reveal a short optional detail field; no extra personal data should be requested. Keep the problem choice required as DEC-BBE-015/017. The bilingual labels must remain factually equivalent. This list describes what a customer may be experiencing; it does not claim that BI-BUGS offers every corresponding treatment or has availability in that customer's area. The excluded fertilizer/khad-bhandar business category is not included.
+- **Still to define:** Whether the owner wants any category added/removed before public release; final Hindi editorial review; whether “Other” detail is needed; exact mobile normalization/error copy; server request-size/rate-limit thresholds. The taxonomy is a documented proposal, not a new service approval. Do not present a candidate service as a confirmed BI-BUGS service or guarantee availability.
 - **Acceptance criteria:** Requiredness matches DEC-BBE-015; approved field limits and phone normalization are enforced server-side; pest problem is selectable; bilingual accessible errors are shown; no live data is processed before WREQ-DATA-001 gates pass.
 - **Dependencies:** DEC-BBE-014, -015, -017; WREQ-DATA-001; security review and testing.
-- **Lifecycle:** Owner-approved interaction direction; taxonomy and implementation not complete; not tested or released. No live data processing authorized.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Lifecycle:** Owner-approved interaction direction; taxonomy and implementation not complete; not tested or released. No live data processing authorized. `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 
 ## 40. WREQ-GEO-002 — Cascading locality selection and permission-based location-assisted address fill
 
@@ -612,7 +627,7 @@ A PASS means the current repository records are internally consistent. It does n
 - **Open gates:** Authoritative tehsil/ward source and coverage audit; source licensing/redistribution; map/geocoding provider, processor terms and data region; permission UX; data minimization/retention; location accuracy and error behavior; privacy notice/legal review; security and accessibility tests.
 - **Acceptance criteria:** Cascading hierarchy reflects verified source data; unavailable ward data is disclosed; location is requested only after user action; manual fallback/correction works; no map pin or coverage is invented; no live geolocation before privacy/security approval.
 - **Dependencies:** DEC-BBE-003, -005, -006, -010, -012, -017; Specification 35; WREQ-DATA-001.
-- **Lifecycle:** Owner-approved capability direction; not implemented, not end-to-end tested, not released. No live geolocation or personal-data processing authorized.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Lifecycle:** Owner-approved capability direction; not implemented, not end-to-end tested, not released. No live geolocation or personal-data processing authorized. `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 
 ## 41. WREQ-ADM-001 — Owner-only Admin Panel and previous-customer lookup
 
@@ -625,7 +640,7 @@ A PASS means the current repository records are internally consistent. It does n
 - **Open gates:** Customer record source and ownership; exact fields and minimum necessary data; matching/duplicate/merge/correction rules; role and account recovery; password hashing and optional MFA; secure session/cookie/CSRF controls; audit logging and access monitoring; backup/recovery; privacy notice, lawful basis, rights and retention review; data-region/hosting; end-to-end security tests.
 - **Acceptance criteria:** Unauthenticated and non-owner access is denied; only owner account is provisioned; customer lookup returns only authorized existing records; credentials and personal records never enter source control; data processing remains blocked until approved.
 - **Dependencies:** DEC-BBE-009, -010, -017; WREQ-DATA-001; Security Specification 15; Database 09; API 10; Testing 18.
-- **Lifecycle:** Owner-approved capability direction; schema/authentication not designed or implemented; not tested or released. No live customer-record storage or processing authorized.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Lifecycle:** Owner-approved capability direction; schema/authentication not designed or implemented; not tested or released. No live customer-record storage or processing authorized. `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 
 ## 42. WREQ-SEC-001 — Feature-specific security architecture and acceptance gates
 
@@ -637,4 +652,4 @@ A PASS means the current repository records are internally consistent. It does n
 - **Acceptance evidence:** Threat-model review, control-to-threat traceability, synthetic-data tests, authorization-negative tests, session/CSRF tests where applicable, injection/output tests, rate-limit tests, secret scan, backup/recovery exercise and documented residual-risk review. No “secure”, “certified” or “compliant” claim without actual evidence and qualified review.
 - **Acceptance criteria:** Each required control maps to a threat and test; negative authorization, session, injection, abuse, secret and recovery tests pass before release; residual risks are reviewed; no security certification claim is made without evidence.
 - **Dependencies:** DEC-BBE-017; Security 15; Testing 18; WREQ-ADM-001; WREQ-DATA-001.
-- **Lifecycle:** Design requirement accepted; controls not implemented, not tested and not released.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+- **Lifecycle:** Design requirement accepted; controls not implemented, not tested and not released. `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.

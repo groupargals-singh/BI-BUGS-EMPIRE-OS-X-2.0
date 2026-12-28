@@ -250,3 +250,11 @@ The owner approved the amended field validation direction (Name 2–80 required;
 **Implementation gates:** Exact problem-option taxonomy; official locality hierarchy coverage/licensing; map/geocoding provider and data region; exact company map coordinates; customer data source/schema/lawful basis/rights/retention; authentication/session/secrets architecture; privacy notice and qualified review; security test evidence. No customer records or credentials in Git. No staff access or public customer lookup. No live personal-data processing, location access, customer-record import, email delivery, hosting or production release is authorized by this decision.
 
 The public Release 1 areas remain Contact, Address and Previous Work. Admin Panel/customer history are internal owner-only capabilities. DEC-BBE-017 supersedes earlier conflicting exclusions only to the extent expressly recorded in the canonical decision log.
+
+## 22. M-120 — Proposed bilingual pest-problem options and customer journey
+
+**Status:** DOCUMENTATION PROPOSAL; no new owner approval requested or inferred.
+
+The proposed selectable customer-problem categories are: termites, cockroaches, rats/mice, mosquitoes, bed bugs, ants, flies, bees/wasps, wood-damaging insects, pipeline/drain/sewer pest issue, multiple pest problems, other, and not sure/need help identifying. Bilingual Hindi/English labels are recorded in Specification 31 WREQ-CJ-006 and Specification 32 Section 35. These describe customer-reported problems only; they are not a promise of treatment availability or a public service catalogue. Fertilizer/khad-bhandar is excluded. A single primary choice is proposed, with “Multiple” as a choice for more than one issue.
+
+The proposed journey keeps Name, Mobile and problem selection required; Email and Message optional; locality/address optional until separately approved; current-location permission optional and user-initiated; manual fallback available; and all previous-customer lookup strictly owner-only. Final bilingual editorial approval and privacy/provider/security/operations gates remain open. No live personal-data processing or production submission is authorized.
