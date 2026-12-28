@@ -1009,3 +1009,30 @@ These are customer-reported problem categories, not a published service catalogu
 - No unapproved service, coverage, price, guarantee, response-time or treatment claim appears.
 
 **Open gates:** Final bilingual editorial approval; official tehsil/ward source coverage and licensing; map/geocoding provider and processor/data-region decision; exact address-field requiredness; customer-record source/schema and lawful basis; privacy notice/qualified review; authentication/security design and evidence; approved delivery provider/mailbox security; hosting, budget and operations. M-120 does not authorize coding or live personal-data processing.
+
+
+## 36. M-121 — Detailed location, customer-data and Admin Panel architecture proposal
+
+**Status:** DESIGN PROPOSAL; owner/provider/legal decisions and implementation gates remain open.
+
+### 36.1 Location data lifecycle
+
+Use a versioned, reviewed State → District → Tehsil → Ward catalogue. Preserve authoritative source IDs and parent links; store source/version/checksum, source update date, import date, language aliases only when verified, coverage status and licensing status. Validate parent-child consistency and report missing/ambiguous rows before release. Publish a catalogue version atomically only after source, licence and coverage review; preserve rollback to the previous approved version. A partial or failed import must not replace approved data. Never infer Ward coverage from the existence of local-body records.
+
+Provide manual address entry whenever a hierarchy level is missing, ambiguous or unavailable. Keep locality text separate from map coordinates. Current location is optional and requested only after the user taps the action and sees its purpose. Provider suggestions are editable and must be confirmed by the user. Denial, timeout, unsupported browser, poor accuracy and provider outage must not block enquiry completion. Do not persist raw coordinates by default; no coordinates in logs, URLs or analytics.
+
+### 36.2 Data-domain separation
+
+Keep Enquiry, Customer and Interaction/History as separate conceptual domains. An enquiry does not automatically become a customer record. Customer lookup by name/mobile/address is owner-only, server-side, bounded and paginated. Do not auto-merge fuzzy matches. Display minimal results and require deliberate selection for details. No record import, scraping, contact-book access or live customer schema is approved. A source, purpose, lawful basis, notice, rights process, field inventory and retention/recovery policy must be reviewed before data is stored or imported.
+
+### 36.3 Admin security
+
+One owner account only; no public signup, staff or shared accounts. User ID/password direction is approved, while provisioning/recovery specifics remain open. Passwords must use salted adaptive hashing (Argon2id preferred; scrypt alternative), never plaintext/reversible storage. MFA is recommended for owner review but is not yet an owner decision. Require server-side authorization for every admin API/object, secure HttpOnly/SameSite cookies, session rotation and expiry, logout/revocation, CSRF protection for cookie-authenticated mutations, login/recovery rate limits, non-enumerating errors, HTTPS, restrictive CSP, parameterized queries and secret-store configuration. Recovery must not rely on an assumed email-only reset. Audit security events without recording credentials, tokens, enquiry content, phone, full address, coordinates or search terms.
+
+### 36.4 Failure behavior and test boundary
+
+Missing/ambiguous locality data produces a clear unavailable state and manual fallback. A failed catalogue import preserves the previous approved version. Location denial/outage never blocks manual entry. Customer search distinguishes no match from ambiguous candidates and never merges automatically. Unauthenticated and non-owner requests are denied at the server. Use synthetic data only; test access control, IDOR, session fixation/expiry, CSRF, login abuse, injection, secret/log leakage, backup/restore, deletion/correction, hierarchy integrity and rollback.
+
+### 36.5 Decisions intentionally deferred
+
+Authoritative Tehsil/Ward source coverage and redistribution licence; map/geocoding provider and data region; customer-record source and lawful basis; exact customer schema/matching rules; privacy notice and qualified review; account recovery and MFA; hosting/database provider; retention schedule; backup/restore and operational ownership. These are explicit gates, not assumed defaults. No live processing, import, geolocation, provider call, product implementation or release is authorized.

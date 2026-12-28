@@ -258,3 +258,10 @@ The public Release 1 areas remain Contact, Address and Previous Work. Admin Pane
 The proposed selectable customer-problem categories are: termites, cockroaches, rats/mice, mosquitoes, bed bugs, ants, flies, bees/wasps, wood-damaging insects, pipeline/drain/sewer pest issue, multiple pest problems, other, and not sure/need help identifying. Bilingual Hindi/English labels are recorded in Specification 31 WREQ-CJ-006 and Specification 32 Section 35. These describe customer-reported problems only; they are not a promise of treatment availability or a public service catalogue. Fertilizer/khad-bhandar is excluded. A single primary choice is proposed, with “Multiple” as a choice for more than one issue.
 
 The proposed journey keeps Name, Mobile and problem selection required; Email and Message optional; locality/address optional until separately approved; current-location permission optional and user-initiated; manual fallback available; and all previous-customer lookup strictly owner-only. Final bilingual editorial approval and privacy/provider/security/operations gates remain open. No live personal-data processing or production submission is authorized.
+
+
+## 23. M-121 — Architecture review boundary (no new owner decision requested)
+
+**Status:** REVIEW MATERIAL; not an approval request for live processing or provider selection.
+
+Specification 15 Section 91 and Specification 32 Section 36 define a proposed versioned location catalogue, separate address text/coordinates, user-initiated optional location assistance, enquiry/customer data separation, owner-only bounded lookup, one-owner authentication and STRIDE-aligned synthetic test gates. The design deliberately does not select a map/geocoding provider, database/hosting provider, data region, lawful basis, customer-record source/schema, MFA method, account-recovery channel or retention period. These require evidence and appropriate owner/qualified-review decisions. No live personal data, geolocation, customer import, authentication or production feature is authorized or claimed.

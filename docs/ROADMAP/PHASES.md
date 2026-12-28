@@ -20,3 +20,6 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 **M-119 Phase 2 update — 2026-12-28:** DEC-BBE-017 and WREQ-CJ-006/WREQ-GEO-002/WREQ-ADM-001/WREQ-SEC-001 capture the owner's amended direction. Phase 2 remains active until exact option taxonomy, authoritative locality coverage/licensing, map provider/data region, customer data source/schema, qualified privacy review, security architecture/evidence and operational gates are resolved.
 
 **M-120 Phase 2 update — 2026-12-28:** Proposed bilingual problem taxonomy and Release 1 customer journey documented. Phase 2 remains open pending final editorial review, authoritative locality coverage/licensing, provider and data-region decision, customer-record/privacy architecture, security evidence, approved delivery path and operations decisions.
+
+
+**M-121 Phase B update — 2026-12-28:** Specification 15 Section 91 and Specification 32 Section 36 now define location source/version/coverage controls, customer-record separation and owner-only Admin security architecture. Phase B remains active pending source/licence, provider/data-region, lawful-basis/customer-source, recovery/MFA and qualified-review decisions. No live processing or coding is authorized.

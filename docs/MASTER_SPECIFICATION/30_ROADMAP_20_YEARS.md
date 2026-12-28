@@ -255,3 +255,6 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 **M-119 Phase 2 update — 2026-12-28:** DEC-BBE-017 accepts the amended enquiry validation and owner-only Admin Panel/customer-history direction, cascading locality selection, optional permission-based map-assisted autofill, complete address/PIN, selectable pest-problem options and security design requirement. Detailed provider, data, privacy, architecture and verification gates remain open; no live processing or production release is authorized.
 
 **M-120 Phase 2 update — 2026-12-28:** Proposed bilingual problem taxonomy and end-to-end Release 1 customer journey documented. Final labels, data/provider/privacy/security/operations gates remain open; no coding or live processing authorized.
+
+
+**M-121 Phase 2 architecture update — 2026-12-28:** Detailed proposal now covers authoritative versioned State/District/Tehsil/Ward data, optional location assistance, separate enquiry/customer domains, owner-only lookup and secure single-owner Admin Panel. Source/licensing, provider/data region, lawful basis, customer source/schema, recovery/MFA and runtime evidence remain gates. No live processing or product implementation is authorized.

@@ -1425,3 +1425,68 @@ A future implementation remains BLOCKED until every applicable item is evidenced
 ## 90.3 DEC-BBE-017 security-direction supersession note (2026-12-28)
 
 DEC-BBE-017 now explicitly approves a protected owner-only Admin Panel and previous-customer lookup as Release 1 capability direction. Earlier M-108/M-112 discovery recommendations that assumed no staff portal or treated an owner-only mailbox as the only privileged surface are historical and must not be used to exclude the newly approved Admin Panel. The sole administrator remains the project owner under DEC-BBE-009. Authentication, password hashing, session/CSRF protections, authorization, customer-data privacy, audit, recovery and security tests are required design gates; none is claimed implemented or certified. No live customer data processing or production operation is authorized until the relevant gates pass.
+
+
+## 91. M-121 — Location, customer-record and owner-admin security architecture (2026-12-28)
+
+**Status:** ARCHITECTURE PROPOSAL COMPLETE FOR REVIEW; no provider, schema, lawful basis, account-recovery method or live processing is approved. This section specifies safe design constraints, not deployed controls.
+
+### 91.1 Trust boundaries and architecture principles
+
+Separate the public website, enquiry intake, owner authentication, owner-only customer-record service, location catalogue, map/geocoding processor and email delivery boundary. Public requests must never reach customer-history search or administrative data endpoints. Enquiry intake and historical customer records are separate logical domains with separate authorization and retention decisions. Use deny-by-default server-side authorization; hiding a link or route is not access control.
+
+Select a provider only after data-region, subprocessor, contract, security, export/deletion, backup and incident terms are reviewed. Keep credentials in a managed secret store or protected deployment environment, never source control, client bundles, fixtures, URLs or logs. Require HTTPS in transit and encryption at rest for any approved persistent personal data; key access and rotation must be separately controlled.
+
+### 91.2 Location hierarchy and location-assisted address
+
+Canonical hierarchy is State → District → Tehsil → Ward. Each selectable record must carry a stable source identifier where the source supplies one, parent identifier, canonical name, language/alias labels where verified, source name, source record/version, effective or source-updated date, import timestamp, review status and licensing/redistribution status. Preserve source identifiers; do not use fuzzy name matching as an authoritative identity. Never silently merge ambiguous records.
+
+Import pipeline proposal: acquire an immutable source snapshot; verify checksum and manifest; validate schema and parent-child integrity; produce coverage counts and missing/ambiguous exception reports; review licensing and source terms; approve a version; publish that version atomically; retain prior version and rollback metadata. A failed or partial import must not replace the last approved catalogue. Mark unavailable hierarchy levels honestly. If Ward data is absent or unverified, show an explicit unavailable state and offer manual text entry; do not fabricate Ward values or imply complete coverage. The existing LGD/OGD local-body snapshot is not proof that every Tehsil/Ward is covered or licensed for public redistribution.
+
+Separate user-entered postal address from coordinates and geocoding output. Address components are editable text; coordinates are optional sensitive location data and must not be inferred from an address or stored by default. The “Use my current location” action must be explicit and user-initiated, preceded by a concise purpose explanation and browser permission request. Do not request background or repeated location access. A provider may return candidate address components, but the user must review and correct them. On denial, timeout, poor accuracy, provider failure or unsupported browser, preserve the manual route. Do not send location to a provider until processor/data-region and privacy gates are approved. Prefer transient in-memory processing; discard raw coordinates after the user confirms address unless a separately approved purpose requires retention. Do not log coordinates or place them in analytics, URLs or error telemetry.
+
+### 91.3 Customer-record separation and lookup
+
+Maintain distinct conceptual entities:
+- **Enquiry:** a visitor's submitted request and only the fields approved for that purpose.
+- **Customer record:** an established business relationship record only when a lawful, documented source and purpose are approved.
+- **Interaction/history item:** a minimal dated business interaction linked to a customer only when necessary and authorized.
+
+Do not automatically promote every enquiry into a long-term customer profile. Do not import contacts, scrape address books, infer customer identity or merge records based only on fuzzy name/address similarity. No customer data import or live schema is authorized by this proposal.
+
+Owner lookup by name, mobile or address must execute server-side after owner authentication and authorization. Normalize phone numbers for matching without discarding the original value where needed for accuracy; exact and normalized match results should be distinguishable. Name/address search should use bounded, paginated results and avoid broad enumeration. Show the minimum fields needed; require deliberate record selection before revealing full details. Ambiguous matches must be shown as ambiguous, never auto-merged. Search terms and result content must not be written to ordinary application logs. Avoid indexing unnecessary sensitive fields; if a lookup index is necessary, protect it like the underlying record and document its purpose.
+
+Before any record is created or imported, document source, purpose, lawful basis, notice, rights handling, field inventory, access, retention, correction, export, restriction and deletion process with qualified review. The owner's long-term-retention preference is not a blanket exemption from minimization, legal duties or customer rights. Backups need a documented expiry/restore process so deleted or corrected data is not silently reintroduced.
+
+### 91.4 Owner-only Admin Panel authentication and authorization
+
+Provision exactly one owner account; no public signup, staff accounts, shared credentials or customer-facing lookup. User ID plus password is the owner-approved direction, but exact account provisioning and recovery remain undecided. Store passwords only as salted, adaptive hashes using Argon2id where supported, otherwise an appropriately configured scrypt implementation; never plaintext, reversible encryption or fast general-purpose hashes. Parameters must be benchmarked on the deployment environment and recorded.
+
+MFA is a recommended additional control for owner review, not a recorded owner decision. Do not assume email-only password reset is safe. Define a recovery process that verifies owner control through a separately reviewed channel, rate-limits attempts, notifies the owner without exposing secrets, revokes existing sessions when appropriate and produces an auditable security event. Recovery must not create a staff or support bypass.
+
+Enforce authorization on every server-side admin request, including APIs and object identifiers. Use secure, HttpOnly, SameSite cookies; rotate session identifiers after login and privilege changes; enforce idle and absolute expiry; invalidate sessions on logout, password reset and suspected compromise. Apply CSRF protection to state-changing cookie-authenticated requests, origin checks where appropriate, and re-authentication for sensitive actions. Rate-limit login and recovery, use progressive delay and safe lockout/abuse controls that resist denial-of-service against the sole owner. Avoid revealing whether a User ID exists. Never store session tokens in localStorage or expose them to JavaScript.
+
+Require HTTPS, restrictive Content Security Policy, output encoding, parameterized database access, server-side input validation, request-size limits and safe error responses. Audit authentication, authorization denials, account/security changes, record access and export/deletion events using timestamp, actor, action, outcome and correlation ID only. Do not log passwords, tokens, full enquiry bodies, search terms, full addresses, phone numbers or coordinates. Protect audit integrity and restrict access.
+
+### 91.5 STRIDE mapping and minimum tests
+
+- Spoofing: password guessing, credential theft and recovery abuse → adaptive hash, rate limits, MFA review, secure recovery; test valid/invalid login and throttling.
+- Tampering: altered IDs, hierarchy payloads and records → server validation, parameterized queries, integrity constraints and versioned imports; test forged parent IDs, invalid hierarchy and unauthorized edits.
+- Repudiation: disputed admin access/change → protected minimal audit events and time synchronization; test audit creation and absence of personal content.
+- Information disclosure: public admin endpoints, search enumeration, logs, backups and provider leakage → server-side authorization, minimization, encryption and redaction; test unauthenticated/non-owner denial and log/URL/storage scans.
+- Denial of service: login floods, large requests and location-provider outage → bounded requests, rate limits, timeouts, circuit/fallback behavior; test synthetic bursts and safe manual fallback.
+- Elevation of privilege: IDOR, session fixation, CSRF and recovery bypass → per-request authorization, session rotation, CSRF controls and recovery review; test cross-record access, stale sessions, forged requests and logout invalidation.
+
+All tests use synthetic fixtures and isolated environments. Positive tests must show an authorized owner can access only permitted synthetic records and valid location choices; negative tests must show unauthenticated/public users cannot access any admin or customer endpoint. Include missing/ambiguous ward, failed catalogue update/rollback, location denial/timeout, provider outage, duplicate customer candidates, pagination bounds, export/deletion/backup restore behavior, secret scanning and log redaction. Passing documentation tests is not proof of runtime security.
+
+### 91.6 Staged readiness gates and non-approval
+
+1. **Source gate:** authoritative Tehsil/Ward coverage, stable identifiers, licence and redistribution rights verified.
+2. **Privacy gate:** purpose, lawful basis, notice, rights, minimization, retention and processor/data-region review completed.
+3. **Data gate:** enquiry/customer separation, source provenance, field schema, matching and lifecycle approved.
+4. **Identity gate:** owner account provisioning, password parameters, MFA decision, recovery, session and authorization design approved.
+5. **Provider gate:** hosting/database/map/geocoding/email provider and subprocessors reviewed and selected by owner.
+6. **Verification gate:** synthetic positive/negative security, privacy, accessibility, backup/restore and failure tests pass with evidence.
+7. **Activation gate:** explicit owner approval before any live personal-data processing or production activation.
+
+No database vendor, map/geocoding vendor, cloud region, authentication library, MFA method, password-reset channel, customer schema, retention period or lawful basis is selected here. No live location request, customer import, real enquiry storage, Admin Panel, email delivery or production feature is implemented or authorized.

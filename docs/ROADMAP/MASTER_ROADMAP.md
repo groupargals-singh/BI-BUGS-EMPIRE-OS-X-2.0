@@ -160,3 +160,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 **M-119 update — 2026-12-28:** Owner-approved DEC-BBE-017 expands Release 1 requirements to include an owner-only protected Admin Panel and previous-customer lookup, cascading State/District/Tehsil/Ward selection, optional permission-based location-assisted address fill, selectable problem choices and feature-specific security design. The public Contact/Address/Previous Work areas and bilingual scope remain. Provider, data, privacy, architecture and runtime evidence gates remain mandatory.
 
 **M-120 update — 2026-12-28:** Documented proposed bilingual problem choices and customer journey, keeping problem categories separate from service claims and preserving owner-only Admin Panel, optional permission-based location assistance and manual fallback.
+
+
+**M-121 update — 2026-12-28:** Added detailed location catalogue, customer-record separation and owner-only Admin security architecture proposals with STRIDE-aligned synthetic test requirements. Provider, data, privacy/legal and runtime gates remain open; no live processing is authorized.

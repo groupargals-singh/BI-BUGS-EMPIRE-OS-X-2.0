@@ -569,3 +569,8 @@ DEC-BBE-017 records the owner's explicit amended Release 1 direction. New detail
 ## 43. M-120 — Bilingual problem taxonomy and customer journey reconciliation
 
 WREQ-CJ-006 now includes a proposed bilingual single-select primary-problem taxonomy and interaction behavior. Specification 32 Section 35 documents the complete proposed Release 1 customer journey and required/optional boundaries. This elaborates the selectable-choice direction already owner-approved in DEC-BBE-017; it does not create a new owner decision or service offering. Location/address remains optional in the form until requiredness is separately approved; current-location access is optional and user-initiated. No live submission success, customer lookup, geolocation, email delivery or service claim is permitted before relevant gates pass.
+
+
+## 44. M-121 — Location, customer-record and Admin security architecture traceability
+
+WREQ-GEO-002 maps to Specification 15 Section 91.2 and Specification 32 Section 36.1 for source provenance, hierarchy integrity, versioned publication, coverage/licensing, manual fallback and optional location assistance. WREQ-ADM-001 maps to Sections 91.3–91.4 and 36.2–36.3 for enquiry/customer separation, owner-only lookup and authentication/authorization controls. WREQ-SEC-001 maps to Sections 91.4–91.6 and Testing Specification 18 Section 89.14 for STRIDE controls and synthetic positive/negative tests. These sections are architecture proposals only. Source/licence, provider/data region, lawful basis, customer schema/source, recovery/MFA and live security evidence remain gates. No live processing or implementation is claimed.

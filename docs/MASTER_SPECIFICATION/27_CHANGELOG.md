@@ -486,3 +486,11 @@ These entries describe source-control changes only. They do not claim a released
 ## 69. M-120 — Bilingual problem taxonomy and customer journey (2026-12-28)
 
 Documented proposed Hindi/English pest-problem choices and the end-to-end Release 1 customer journey, including required/optional field boundaries, permission-based location assistance, manual fallback, owner-only customer history and no false submission-success state. The taxonomy is a problem classifier, not a service offering. No new owner decision, live processing or implementation is claimed.
+
+
+## 70. M-121 — Location, customer-data and Admin security architecture (2026-12-28)
+
+- Added versioned location hierarchy governance, provenance/licensing/coverage checks, atomic catalogue publication, rollback and manual fallback.
+- Defined separation of enquiry/customer/interaction data, owner-only bounded lookup, minimization and lifecycle gates.
+- Added owner-only authentication, password/session/CSRF/recovery/secrets/audit controls and STRIDE-aligned synthetic test requirements.
+- No provider, lawful basis, customer source/schema, live processing or implementation approved.

@@ -536,3 +536,8 @@ Recorded DEC-BBE-017 and reconciled the new enquiry, location, owner-only Admin 
 ## 69. M-120 — Bilingual problem taxonomy and customer journey (2026-12-28)
 
 Added the proposed bilingual selectable problem taxonomy and customer journey across requirements, discovery workbook, test plan and traceability. Existing owner decisions remain controlling; no additional service or live data-processing approval is inferred.
+
+
+## 70. M-121 — Location, customer-record and Admin security architecture (2026-12-28)
+
+Documented a review-ready architecture proposal across security, discovery, testing, owner packet and traceability. Provider, data source, lawful basis, account recovery/MFA and implementation remain gated; no runtime capability is claimed.
