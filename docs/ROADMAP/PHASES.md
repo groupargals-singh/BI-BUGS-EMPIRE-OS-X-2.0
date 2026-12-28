@@ -55,3 +55,6 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 
 
 **M-135 owner clarification — 2026-12-29:** Website coding is deferred, not Phase 3 documentation/design. DEC-BBE-019 adds a public Services experience and premium 3D/immersive visual direction. Phase 3 must complete service-by-service publication controls, bilingual service presentation, visual design tokens/assets direction, page architecture, motion/accessibility/performance fallbacks and acceptance criteria before coding begins.
+
+
+**M-136 Phase 3 update — 2026-12-29:** Added the complete 113-row service publication approval matrix and detailed templates for Services, Contact/enquiry, Business Address and Previous Work. Defined shared navigation, visual/3D asset controls, low-power/mobile fallback and proposed performance/accessibility evidence. All service candidates remain blocked pending owner capability and evidence; website coding remains deferred.

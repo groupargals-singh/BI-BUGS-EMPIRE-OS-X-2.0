@@ -673,3 +673,6 @@ DEC-BBE-018 records owner acceptance of the M-130 Phase 2 requirements baseline.
 
 
 **M-135 owner clarification (2026-12-29):** DEC-BBE-019 supersedes the previous all-website-work pause interpretation. Website coding remains deferred until documentation is complete; Phase 3 design/documentation continues. Public scope includes Services, Contact, Address and Previous Work. WREQ-SRV-001 records Services scope; per-service public claims remain individually gated.
+
+
+**M-136 — Service publication matrix and detailed four-experience design:** `data/SERVICE_PUBLICATION_APPROVAL_MATRIX.csv` contains one review row for each of the 113 candidate services; all remain blocked pending owner capability/evidence, safety/compliance, coverage, limitations and bilingual-content approval. Specification 38 Sections 11–14 define the detailed Services, Contact, Address and Previous Work templates, shared navigation, visual/3D fallbacks, mobile behavior and proposed performance/accessibility evidence.

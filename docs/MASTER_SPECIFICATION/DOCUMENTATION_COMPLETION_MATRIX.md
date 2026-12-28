@@ -43,7 +43,7 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | 14 | Microservices | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 44) | Preserve simplest-architecture default; adoption requires measurable justification |
 | 15 | Security | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 40–41) | Feature-specific threat models await approved requirements; implementation/security testing remain later phases |
 | 16 | DevOps | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 42–43) | Hosting/provider/release roles and deployment details need owner decisions |
-| 17 | UI/UX System | PHASE 3 DESIGN DIRECTION EXPANDED (M-135) | Premium 3D/immersive direction recorded; exact visual tokens/assets, service experience, accessible motion/performance fallbacks and rendered acceptance evidence remain to be completed |
+| 17 | UI/UX System | PHASE 3 DESIGN DIRECTION AND FOUR-EXPERIENCE TEMPLATES DOCUMENTED (M-136) | Final owner selection of palette/assets/navigation/language behavior and rendered accessibility/performance evidence remain open |
 | 18 | Testing Architecture | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 51) | Requirement-linked product acceptance tests and production evidence await approved requirements/implementation |
 | 19 | Project Memory | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 44) | Confirm project-memory boundaries; do not use as customer/staff record store |
 | 20 | Feature Registry | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 53) | No approved product-feature records yet; populate only from accepted website requirements |
@@ -57,14 +57,18 @@ Documentation Phase 1 can reach internal **DOCUMENTATION PACKAGE READY FOR OWNER
 | 28 | Version History | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 51) | Repository baseline recorded; remote/out-of-repo release history needs owner confirmation |
 | 29 | Release Process | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 42–43) | Actual release roles, hosting, deployment, recovery and production evidence remain open |
 | 30 | 20-Year Roadmap | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 51) | Detailed dates, budgets, staffing, and future optional features remain unapproved |
-| 31 | Website Requirements | PHASE 3 EXPANSION RECORDED (M-135) | WREQ-SRV-001 / DEC-BBE-019 adds Services experience; full owner-verified service inventory, evidence, scope, compliance, coverage, bilingual copy and design acceptance remain to be completed |
+| 31 | Website Requirements | FOUR-EXPERIENCE SCOPE RECORDED (M-135); SERVICE PUBLICATION MATRIX ADDED (M-136) | All 113 candidates remain blocked until owner capability/evidence, qualified safety/compliance, coverage, limitations and bilingual public copy are confirmed |
 | 32 | Website Discovery Workbook | REVIEWED — OWNER INPUT REQUIRED (Milestones 55 and 100) | OI-07 is partially resolved by DEC-BBE-011; old seven-page and 90-day retention proposals are superseded; exact content, privacy, service, design, hosting and release decisions remain open |
 | 33 | Lifecycle Status Standard | REVIEWED — OWNER ACCEPTANCE PENDING (Milestone 55) | Owner acceptance; strict audit validates metadata only, not semantic approval |
 | 34 | Cross-Document Traceability Audit | REVIEWED — FINDING DISPOSITIONS AND INTERNAL/OWNER GATES RECONCILED (Milestones 62–67) | F-02 remains requirements-gated; F-05 remains blocked by owner inputs and implementation; F-04 remains monitored under DEC-BBE-011 as amended by DEC-BBE-019; F-07–F-11 are monitor items; owner disposition/acceptance pending (M-102) |
 | 35 | Location Catalogue and Coverage Governance | REVIEWED — OWNER ACCEPTANCE PENDING (Milestones 76–85) | All known exceptions are consolidated in a 577-row evidence-based review register (74 ULB type, 29 ULB name, 72 archive-only, 70 OGD-only, 31 matched-name differences, 17 OGD district codes absent from LGD, 19 same-code district variants, 265 GeoNames admin2 groups); all remain unassigned pending authoritative evidence. Dataset-specific redistribution terms, per-service coverage and owner acceptance remain open |
 | 36 | Owner Approval Packet | UPDATED FOR DEC-BBE-019 (M-135) | DEC-BBE-019 adds Services scope and clarifies coding deferral vs active Phase 3 documentation; per-service publication evidence and final design acceptance remain open |
-| 38 | Release 1 UI/UX Blueprint | PHASE 3 DESIGN PROPOSAL — EXPANDED BY M-135 | Four public experiences, premium 3D/immersive direction, bilingual navigation, enquiry/location/Admin states and service publication controls; exact layout, visual tokens, per-service approvals and rendered acceptance remain open |
+| 38 | Release 1 UI/UX Blueprint | DETAILED FOUR-EXPERIENCE DESIGN PROPOSAL — M-136 | Services, Contact, Address and Previous Work templates; shared navigation; 3D/mobile fallback; proposed performance/accessibility acceptance; final owner design choices and rendered evidence remain open |
 | 99 | Project Progress Tracker | REVIEWED — CURRENT SNAPSHOT RECONCILED (Milestones 61–64) | Maintain current snapshot and dated milestone history; update only from verified evidence |
+
+### M-136 completion update — 2026-12-29
+
+The service publication approval matrix `data/SERVICE_PUBLICATION_APPROVAL_MATRIX.csv` now has exactly 113 unique candidate rows and fields for capability, evidence, method/scope, safety/compliance, coverage, limitations, bilingual public descriptions and owner approval. All rows remain BLOCKED. Specification 38 now details all four public experiences, navigation, visual/3D fallback, mobile/low-power behavior and proposed performance/accessibility evidence. Builder and three focused tests are present. Full suite 256/256, all ten validators, lifecycle 38/38, Markdown integrity and compileall passed. These are documentation controls only; they do not approve service availability or public claims.
 
 ## 4. Cross-document and registry completion gates
 

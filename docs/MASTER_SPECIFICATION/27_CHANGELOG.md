@@ -585,3 +585,10 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Established the premium, colourful, graphic-rich, 3D/immersive visual direction while preserving mobile usability, accessibility, reduced-motion and performance fallbacks.
 - Added WREQ-SRV-001 and service-by-service capability/evidence/compliance/coverage/bilingual publication gates; 113 candidate rows remain internal candidates, and fertilizer/khad-bhandar exclusions remain absolute.
 - No frontend code, live personal-data processing, provider procurement, hosting/DNS change or production release is authorized by this documentation milestone.
+
+
+## M-136 — Service publication matrix and detailed four-experience UI/UX (2026-12-29)
+
+- Generated a deterministic 113-row CSV approval matrix with separate capability/evidence, method/scope, safety/compliance, geographic coverage, limitations, bilingual-copy, owner-approval and publication fields; all 113 candidates remain BLOCKED and public descriptions are not drafted before capability confirmation.
+- Expanded Specification 38 with detailed Services, Contact/enquiry, Business Address and Previous Work templates, shared four-link navigation, asset/licensing rules, visual/3D behavior, low-power fallbacks and proposed performance/accessibility acceptance evidence.
+- Added a reproducible matrix builder and regression tests; no website/frontend code, live processing or public service claim was changed or authorized.

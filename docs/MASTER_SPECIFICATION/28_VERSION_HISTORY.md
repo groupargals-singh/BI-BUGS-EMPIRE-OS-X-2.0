@@ -585,3 +585,8 @@ Recorded DEC-BBE-018 and formally closed Phase 2 at 100%. This is a requirements
 ## 78. M-132 — Release-1 UI/UX interaction blueprint (2026-12-28)
 
 Added Specification 38 as a reviewable Phase 3 design artifact. It translates the accepted requirements into public-page, enquiry-form, bilingual, responsive, accessibility and owner-only Admin interaction proposals while keeping owner decisions and downstream processing/security/release gates explicit. Documentation only; no application runtime or production capability is claimed.
+
+
+## M-136 — Service publication matrix and detailed four-experience design (2026-12-29)
+
+Documentation revision: generated the 113-row service publication approval matrix and expanded the Phase 3 Release-1 UI/UX blueprint. All candidate services remain blocked pending owner/qualified-review evidence. Verification: full suite 256/256; ten validators PASS; lifecycle 38/38; Markdown integrity PASS; compileall and diff checks PASS. GitHub synchronization is recorded in the project progress tracker after remote verification. No website implementation or production release was performed.

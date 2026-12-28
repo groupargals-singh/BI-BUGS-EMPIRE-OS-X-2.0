@@ -1266,3 +1266,8 @@ Verify DEC-BBE-018 is a complete canonical decision-log record and matching regi
 **Pass criteria:** All focused assertions pass; the blueprint remains explicitly a proposal where owner choices are unresolved; no claim of rendered accessibility, runtime behavior, implementation or production readiness is introduced.
 
 **Test data:** Repository documentation only; no visitor/customer data, network call, provider or live endpoint.
+
+
+## M-136 — Service publication matrix regression
+
+Run `python scripts/build_service_publication_matrix.py` to deterministically regenerate `data/SERVICE_PUBLICATION_APPROVAL_MATRIX.csv` from the canonical 113-row candidate catalogue in Specification 32. Run `python -m unittest testing.test_m136_service_publication_matrix -v`. The regression requires exactly WDS-001 through WDS-113, all required review fields, blocked-by-default publication, no invented bilingual descriptions and rejection of missing/duplicate source IDs. PASS verifies matrix structure and safe defaults only; it does not establish BI-BUGS capability, qualified compliance approval, coverage or permission to publish any service.
