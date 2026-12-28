@@ -543,3 +543,6 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 
 
 **M-129 — 2026-12-28:** Added Specification 37, a consolidated 15-item Phase 2 gate register, with evidence owners, deferrability, safe defaults and release impact. Reconciled workbook, traceability audit, owner packet, testing, master index and roadmap. Added a focused regression test. Existing owner decisions remain settled; Phase 2 remains not ready for exit and no live processing/provider/production approval is inferred.
+
+
+**M-130 — 2026-12-28:** Added a deterministic Release-1 field validation contract, 20 synthetic boundary/negative cases, bilingual accessible error-state requirements, and a requirements-discovery vs downstream release-gate map. Corrected Specification 37 so provider procurement, qualified legal review, mailbox configuration, physical database, runtime security and production drills remain mandatory downstream gates but do not falsely hold Phase 2 discovery open once specified. Formal Phase 2 closure remains subject to explicit owner acceptance; no processing or provider approval is inferred.

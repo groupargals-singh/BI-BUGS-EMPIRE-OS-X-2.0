@@ -11,7 +11,7 @@
 
 **Overall Project Status:**
 
-PHASE 2 — REQUIREMENTS & BUSINESS DISCOVERY (ACTIVE)
+PHASE 2 — REQUIREMENTS & BUSINESS DISCOVERY (READY FOR OWNER ACCEPTANCE)
 
 **Implementation Status:**
 
@@ -23,7 +23,7 @@ NOT VERIFIED — development preview only; no domain, hosting, or deployment evi
 
 **Current Priority (2026-12-27):**
 
-Documentation Phase 1 was formally accepted and closed at 100% under DEC-BBE-013. Phase 2 — Requirements & Business Discovery is active. DEC-BBE-014 records owner approval of the six-field enquiry inventory and modern/professional/mobile-first responsive direction; DEC-BBE-015 approves Name/Mobile/Pest-control problem as required and Email/City-District/Message as optional. WREQ-CJ-004 and WREQ-UX-001 capture these decisions. M-107 converts accepted DEC-BBE-009/-011/-012 content defaults into WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. M-108 records WREQ-DATA-001 as a proposed privacy/data-flow design only. M-109 records WREQ-CJ-005; field requiredness is now owner-approved under DEC-BBE-015, while DEC-BBE-017 later approved Name/mobile/message validation direction and selectable problem choices; remaining details and processing remain gated. Six owner-input groups retain deferred details. Privacy purpose/lawful basis, notice/consent, provider/processor, secure data handling, exact copy, portfolio evidence/permissions, hosting and release operations remain gated. No live customer-data processing or production deployment is authorized.
+Documentation Phase 1 was formally accepted and closed at 100% under DEC-BBE-013. Phase 2 — Requirements & Business Discovery is now READY FOR OWNER ACCEPTANCE under M-130. DEC-BBE-014 records owner approval of the six-field enquiry inventory and modern/professional/mobile-first responsive direction; DEC-BBE-015 approves Name/Mobile/Pest-control problem as required and Email/City-District/Message as optional. WREQ-CJ-004 and WREQ-UX-001 capture these decisions. M-107 converts accepted DEC-BBE-009/-011/-012 content defaults into WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. M-108 records WREQ-DATA-001 as a proposed privacy/data-flow design only. M-109 records WREQ-CJ-005; field requiredness is now owner-approved under DEC-BBE-015, while DEC-BBE-017 later approved Name/mobile/message validation direction and selectable problem choices; remaining details and processing remain gated. Six owner-input groups retain deferred details. Privacy purpose/lawful basis, notice/consent, provider/processor, secure data handling, exact copy, portfolio evidence/permissions, hosting and release operations remain gated. No live customer-data processing or production deployment is authorized.
 
 Numbered Specifications 00–37 and supporting documentation have received document-level semantic review. The India/International reference-data snapshot and pinned source-derived LGD ULB/coverage snapshot are imported and validated, with explicit unresolved exceptions; authoritative disposition of the consolidated source exceptions and resource-specific redistribution review remain open; a strict GeoNames/LGD candidate audit now proposes 48 exact name-and-State candidates for review while all 119,416 place records remain unassigned. Owner-input status is now reconciled: OI-00 is resolved; DEC-BBE-012 records owner acceptance of conservative Release-1 default dispositions for all OI-01–OI-11 groups. Public identity is plain text only; no Release-1 Services page or unverified service claims; supplied contact/address only; enquiry form presence but no live personal-data processing before privacy/security approval and tests; sole-owner handling and sole company-email destination; evidence-backed Previous Work only or empty/withheld; mobile-first semantic design with WCAG 2.2 AA as a target; static-first/HTTPS preference without purchase or DNS changes; owner-controlled release with tested monitoring, backup/recovery and rollback; and separate documentation/package and production-release approvals. Remaining privacy/data processing, residual validation details, service evidence, final copy/layout, portfolio permissions, hosting, operations and future selector source/licensing remain deferred gates, not unrecorded decisions. The older broad sitemap and 90-day retention proposals in Specification 32 are explicitly superseded. The full official OGD mixed local-body API snapshot is imported; 577 known ULB/district/GeoNames exceptions are consolidated into a review-only register with no inferred assignments. DEC-BBE-008 explicitly excludes fertilizer/khad-bhandar shops, fertilizer godowns and fertilizer-stock treatments while retaining unrelated warehouse, grain and eligible food-storage candidates. The active work is closing internally controllable traceability/data/documentation tasks. M-100 adds approved sitemap requirement WREQ-WEB-001 and regression checks for DEC-BBE-011, and reconciles superseded sitemap/retention proposals. M-101 adds a consolidated owner-approval packet so unresolved OI-01–OI-11 choices, future selector data/licensing gates, and acceptance evidence are presented once without turning proposals into approvals. M-102 reconciles the cross-document audit's current release gates to DEC-BBE-007–011 and the approved three-area sitemap; M-103 corrects residual lifecycle, retention and owner-input status wording. M-104 records DEC-BBE-012 and the owner-accepted default baseline for all eleven owner-input groups; unresolved details are deliberately deferred with hard gates. Only explicitly approved decisions may become testable requirements. Documentation Phase 1 is CLOSED under DEC-BBE-013. Phase 2 is active; product coding remains gated by applicable detailed requirements and architecture/security approval.
 
@@ -845,7 +845,7 @@ Branch:
 
 Latest confirmed milestone commit:
 
-`954694b2c5ce1c6a6ef75f05a81df48f3de52130`
+`69bf68a` (M-129 tracker confirmation; M-130 verification and push will be recorded in the next commit)
 
 Latest confirmed milestone:
 
@@ -853,7 +853,7 @@ M-129 — Consolidated Phase 2 gate register and readiness reconciliation
 
 Next milestone:
 
-M-130 — Close internally controllable Release-1 validation and problem-taxonomy specification gaps, retaining owner-review status for content choices and synthetic-only testing
+M-130 — Complete Phase 2 requirements baseline and obtain explicit owner acceptance
 
 ---
 
@@ -2335,3 +2335,18 @@ The owner explicitly selected Hindi and English for Release 1. Added DEC-BBE-016
 
 
 **GitHub confirmation — M-129:** Commit `954694b2c5ce1c6a6ef75f05a81df48f3de52130` was pushed to `origin/main`; a subsequent fetch confirmed local HEAD and origin/main are identical. Post-push full suite PASS (227/227); strict lifecycle audit PASS (37/37, zero metadata issues); Markdown integrity PASS (67 files, 11 local links, 58 fence markers); worktree clean.
+
+
+## M-130 — Phase 2 requirements baseline ready for owner acceptance (2026-12-28)
+
+**Status:** TECHNICAL REQUIREMENTS BASELINE READY FOR OWNER ACCEPTANCE; FORMAL PHASE 2 CLOSURE PENDING OWNER ACCEPTANCE.
+
+**Work completed:** Specification 31 Sections 43–44 define the Release-1 field contract, deterministic validation sequence, 20 synthetic negative/boundary cases, bilingual accessible error states and downstream phase map. The contract preserves DEC-BBE-015 requiredness and DEC-BBE-017 Name/mobile/Email/Message rules. Proposed Email 254-character cap, 16 KiB request-body cap and 5 attempts/10-minute rate-limit test value remain proposals, not owner-approved production settings. The conditional “Other detail” field remains disabled until separately accepted. Specification 37 Section 7 corrects the prior over-broad phase gate: privacy/legal review, provider procurement, mailbox/DNS evidence, Ward source access, physical database, authentication implementation, hosting purchase, operational drills and production approval remain mandatory later-phase gates, but do not hold Phase 2 discovery open once the requirements and dependencies are specified. Workbook, traceability audit, owner packet, testing specification, master index, changelog, version history and roadmaps have been reconciled.
+
+**Evidence:** All 18 detailed WREQ IDs are recognized by the requirement traceability validator; 15 owner-approved requirements, two current proposals and one historical proposal are distinguished; OI-00 and OI-01–OI-11 remain traceable with deferred details explicitly recorded. M-130 focused tests 5/5 PASS; combined M-126/M-129/M-130/Phase-2 gate regressions 29/29 PASS; full repository suite 232/232 PASS; all ten project validators PASS; strict lifecycle audit 37/37 specifications with zero metadata issues; Markdown integrity PASS (67 files, 11 local links, 58 fence markers); Python compileall PASS; `git diff --check` PASS. These are requirements/project-control checks only, not product runtime, legal, provider or production evidence.
+
+**Phase progress:** Phase 0 Governance & Scope 100%; Phase 1 Documentation 100% (CLOSED); Phase 2 Requirements & Business Discovery 95% provisional — technical baseline ready, owner acceptance is the final closure condition; Phase 3 UI/UX & Product Design 21% provisional; Phase 4 Engineering Foundation & Security 7% provisional; Phase 5 Database & Data Architecture 5% provisional (conceptual model only); Phase 6 Backend & API 0%; Phase 7 Frontend Website Development 5%; Phase 8 Business Operations Modules 0%; Phase 9 AI & Automation 0%; Phase 10 Integrations & Connected Systems 0%; Phase 11 Mobile Platform 0%; Phase 12 Hardware / IoT / Vision 0%; Phase 13 Testing & Quality Assurance 0%; Phase 14 Deployment & Production 0%; Phase 15 Operations & Maintenance 0%; Phase 16 Continuous Improvement & Expansion 0%. Overall project estimate approximately 16% provisional. These are planning/requirements maturity estimates, not product implementation progress.
+
+**No false completion:** Phase 2 is not marked 100% or CLOSED until the owner explicitly accepts the complete requirements baseline. This acceptance is not legal approval, provider selection, live-processing authorization or production release.
+
+**Next milestone:** M-131 — Record owner acceptance of the Phase 2 requirements baseline and formally close Phase 2; then begin Phase 3 UI/UX design gates.

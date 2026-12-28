@@ -17,8 +17,8 @@ class Phase2ExitGateReconciliationTests(unittest.TestCase):
             self.assertIn(f"OI-{group:02d}", self.section)
 
     def test_phase_two_is_not_falsely_closed(self):
-        self.assertIn("NOT READY FOR PHASE 2 CLOSURE", self.section)
-        self.assertIn("PHASE 2 — REQUIREMENTS & BUSINESS DISCOVERY (ACTIVE)", PROGRESS)
+        self.assertIn("READY FOR OWNER ACCEPTANCE", self.section)
+        self.assertIn("PHASE 2 — REQUIREMENTS & BUSINESS DISCOVERY (READY FOR OWNER ACCEPTANCE)", PROGRESS)
 
     def test_privacy_and_live_data_gates_remain(self):
         for phrase in ("qualified privacy/legal review", "No live customer data may be collected or transmitted"):
@@ -32,12 +32,12 @@ class Phase2ExitGateReconciliationTests(unittest.TestCase):
         self.assertIn("empty/withheld state is acceptable", self.section)
 
     def test_no_unapproved_provider_or_hosting_choice(self):
-        for phrase in ("does not choose a provider", "domain/hosting/budget"):
+        for phrase in ("does not choose a provider", "domain control, provider, budget"):
             self.assertIn(phrase, self.section)
 
     def test_owner_packet_summarizes_actions(self):
         section = PACKET.split("## 19. Phase 2 exit-gate review", 1)[1]
-        self.assertIn("NOT READY FOR PHASE 2 CLOSURE", section)
+        self.assertIn("READY FOR OWNER ACCEPTANCE", section)
         self.assertIn("privacy purpose/lawful basis", section)
 
     def test_testing_spec_records_regression_boundary(self):

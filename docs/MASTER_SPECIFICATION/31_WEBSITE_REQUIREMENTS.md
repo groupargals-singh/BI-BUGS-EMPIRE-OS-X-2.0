@@ -3,9 +3,9 @@
 # BI-BUGS PEST CONTROL WEBSITE REQUIREMENTS BASELINE
 
 **Specification ID:** BBEOSX-MS-31
-**Specification status:** DRAFT FOR REVIEW — REQUIREMENTS INVENTORY INCOMPLETE
+**Specification status:** REQUIREMENTS BASELINE — READY FOR FINAL OWNER ACCEPTANCE (M-130)
 **Implementation status:** PARTIAL — responsive static frontend foundation created; business workflows not implemented
-**Testing status:** FRONTEND FOUNDATION UNIT TESTS PASS — see `testing/test_website_shell.py`
+**Testing status:** FRONTEND FOUNDATION TESTS PASS; REQUIREMENTS BASELINE REGRESSIONS — see project testing specification and `testing/test_m130_phase2_completion_baseline.py`
 **Production status:** NOT VERIFIED — preview only; no deployment evidence
 **Authority:** Master Specification
 **Parent:** `00_MASTER_INDEX.md`
@@ -158,7 +158,7 @@ Before implementation planning is approved, produce:
 - Frontend foundation tests: 6 unit tests PASS; complete project-control test suite: 19 tests PASS.
 - Production: NOT VERIFIED — the frontend is a development preview and is not approved for public launch.
 
-This document is a requirements inventory, not a completed website specification and not evidence of a working website.
+Historical statement from the initial baseline; superseded by M-130 Sections 43–44. The current requirements baseline is ready for final owner acceptance, but it is not evidence of a working website.
 
 
 ## 11. Repository evidence audit — 2026-11-17
@@ -657,3 +657,106 @@ A PASS means the current repository records are internally consistent. It does n
 ### M-128 delivery semantics addendum — proposal only
 
 A future implementation must distinguish server validation rejection, not-sent, provider accepted, provider rejected, delivery unknown, provider-reported delivered and bounced/failed states. Provider acceptance must never be described as owner inbox receipt or owner reading. For an ambiguous timeout, automatic retry is prohibited unless documented provider idempotency or status reconciliation proves that a duplicate cannot be created. No PII-based deduplication, silent discard, durable queue or local browser persistence is permitted by this proposal. A durable queue would require a separately approved persistent-data architecture. The only fallback contact channels remain the two owner-supplied phone numbers. This addendum does not select a provider or authorize live processing.
+
+
+## 43. M-130 — Release-1 functional validation contract and boundary cases
+
+**Status:** REQUIREMENTS BASELINE — technical defaults proposed for owner/engineering review; no personal-data processing approval.
+**Controlling decisions:** DEC-BBE-009, -010, -011, -014, -015, -016 and -017.
+**Purpose:** Convert the owner-approved field direction into a complete, testable, fail-closed validation contract without silently changing approved field requiredness or authorizing a live endpoint.
+
+### 43.1 Canonical field contract
+
+| Field | Required | Contract for design/tests | Approval boundary |
+|---|---|---|---|
+| Name | Yes | Unicode text; 2–80 Unicode code points after trimming leading/trailing whitespace; preserve internal spaces and valid combining marks; reject empty, control characters and markup payloads safely; never ASCII-only validate | Length is owner-approved in DEC-BBE-017; normalization/security mechanics are engineering detail |
+| Mobile | Yes | Accept Indian mobile only; normalize common spaces/hyphens and optional leading +91 to a canonical 10-digit value; reject letters, extensions, multiple country prefixes, non-10-digit values and unsupported international numbers; no OTP | Indian 10-digit and accepted presentation formats/no OTP are owner-approved; canonical storage format is technical detail |
+| Email | No | If blank, accept; if supplied, trim outer whitespace and perform syntax validation; proposed maximum 254 characters pending owner confirmation; no verification email | Optionality and syntax validation owner-approved; 254 limit is a proposal, not an approved business rule |
+| Location | No | State → District → Tehsil → Ward IDs selected only from verified catalogue version; preserve source IDs/version; if hierarchy source unavailable or incomplete, allow manual address entry/correction; do not fabricate a Ward | Capability direction owner-approved; source, licensing, coverage and exact address-field schema remain gates |
+| Pest problem | Yes | Required single primary selection from the bilingual 13-choice proposal in Section 39; “Multiple” and “Not sure” are valid choices; “Other” is a valid choice | Selection direction owner-approved; exact labels and “Other” detail are editorial/design review items |
+| Other detail | Conditional / optional | Proposed only when “Other” is selected; short plain-text detail, proposed maximum 300 characters; no attachments or sensitive details prompt | Additional conditional field is NOT owner-approved; omit until explicitly accepted |
+| Message | No | If supplied, max 2,000 characters; preserve meaningful line breaks; normalize CRLF/CR to LF; reject unsafe control characters; encode on output | Optionality and 2,000 limit owner-approved; normalization mechanics are technical detail |
+
+No field beyond the owner-approved concepts is silently added. The proposed “Other detail” field remains disabled in the baseline until separately accepted. The owner-approved complete address requirement is met through the location/address design; exact address subfields and whether any are required remain a separate explicit design decision. Do not convert location selection into a service-availability promise.
+
+### 43.2 Deterministic normalization and validation order
+
+1. Enforce transport/body byte ceiling before parsing. Proposed JSON/form body ceiling: 16 KiB; reject larger bodies with a generic 413 response and no echo of submitted values.
+2. Reject unsupported content types and malformed encodings. Require UTF-8 for text.
+3. Normalize line endings in Message; trim outer whitespace from Name, Mobile and Email; do not collapse internal Name spaces or rewrite names/localities.
+4. Validate required fields and field lengths against the canonical contract.
+5. Normalize mobile by removing only permitted spaces/hyphens and one optional leading +91; validate exactly 10 digits after normalization. Do not accept arbitrary punctuation or infer a country code.
+6. Validate supplied email syntax; do not claim mailbox existence or perform verification.
+7. Validate the problem choice against the current versioned allowlist. Reject unknown/tampered option IDs; never silently map an unknown choice to “Other”.
+8. Validate location IDs against the exact catalogue version and parent-child relationships. Reject forged/mismatched IDs; allow manual fallback when the source is unavailable.
+9. Apply server-side abuse controls and only then invoke any approved data-flow. Client-side validation is usability support, never the trust boundary.
+10. Return field-specific, bilingual, accessible errors without reflecting submitted values, internal stack traces, provider responses or sensitive identifiers.
+
+### 43.3 Abuse-control proposal (not a live policy)
+
+- Proposed starting point for synthetic load/security tests only: maximum 5 submission attempts per 10-minute window per network source and a short burst ceiling; tune after threat review and deployment topology are known.
+- Do not persist raw IP addresses or create a durable IP history by default. If an implementation requires source-based throttling, document whether the counter is ephemeral, the proxy trust boundary, expiry, bypass resistance and privacy review first.
+- No external CAPTCHA, OTP, SMS, WhatsApp, analytics, fingerprinting, advertising or third-party script is implied.
+- Rate-limit rejection must not reveal whether a customer or phone number exists.
+- Do not claim the proposed threshold is final, owner-approved or production-verified.
+
+### 43.4 Boundary and negative test matrix
+
+| Case | Input / condition | Expected result |
+|---|---|---|
+| N-01 | Name absent or whitespace only | Required-field error; no submission |
+| N-02 | Name length 1 / 2 / 80 / 81 | Reject 1 and 81; accept 2 and 80 when otherwise valid |
+| N-03 | Unicode name with valid combining marks | Accept; preserve normalized text without ASCII transliteration |
+| N-04 | Name contains control characters or markup payload | Safely reject or neutralize according to output-encoding policy; never execute/render markup |
+| N-05 | Mobile 10 digits | Accept canonical 10-digit form |
+| N-06 | Mobile +91 plus spaces/hyphens | Accept and normalize to same canonical 10 digits |
+| N-07 | Mobile 9/11 digits, alphabetic, extension, repeated +91 | Reject |
+| N-08 | Email blank | Accept because optional |
+| N-09 | Email malformed / syntactically valid | Reject malformed; accept syntactically valid; do not verify mailbox |
+| N-10 | Message blank / 2,000 / 2,001 characters | Accept blank and 2,000; reject 2,001 |
+| N-11 | Problem absent / unknown option ID | Reject; do not infer a category |
+| N-12 | “Multiple” / “Not sure” / “Other” selected | Accept known option IDs; do not show Other detail field unless later approved |
+| N-13 | Child location belongs to a different parent | Reject hierarchy mismatch |
+| N-14 | Ward catalogue unavailable or incomplete | Manual address path remains available; never invent Ward |
+| N-15 | Request body exceeds proposed 16 KiB | Reject before parsing; no values echoed or stored |
+| N-16 | Client-side validation bypassed | Server independently enforces the same contract |
+| N-17 | Double tap / repeated submit | UI prevents accidental repeat; server/provider idempotency behavior remains architecture-specific and is not claimed exactly-once |
+| N-18 | Provider timeout / unknown outcome | Never show success; follow M-128 unknown-state rules; no unsafe automatic retry |
+| N-19 | Unauthenticated Admin route / non-owner account | Deny access; no customer details disclosed |
+| N-20 | Search input includes SQL/HTML/script payload | Parameterized query/output encoding; no execution; synthetic negative test |
+
+All cases are synthetic-only until privacy, provider, security and production gates are independently approved. These cases specify expected behavior; they are not evidence that an endpoint or Admin Panel exists.
+
+### 43.5 Form-state and accessibility contract
+
+- States: idle; client validation error; awaiting server response (only after activation approval); server validation error; service unavailable; delivery unknown; provider accepted. No state named “delivered” unless provider evidence justifies that exact claim.
+- Before activation approval, the form may be represented only as a non-operational design; no real-data submit action or false success message.
+- Every control has a persistent programmatic label, visible required/optional text, keyboard operation and an associated error description.
+- Error summary identifies the first invalid field and focus/announcement behavior without losing valid values.
+- Hindi and English error meanings must be equivalent and must not disclose internal validation/security details.
+- Respect reduced-motion settings; never rely on colour alone; maintain visible focus and accessible contrast.
+
+### 43.6 Acceptance boundary
+
+The requirements/validation design is complete when the above contract, 20 synthetic cases, bilingual accessible error-state requirements, M-128 delivery states and fail-closed data boundary are traceable to WREQ-CJ-004/-005/-006, WREQ-DATA-001 and WREQ-SEC-001. Passing this documentation test does not authorize live collection, storage, email transmission, geolocation, customer lookup or production use.
+
+## 44. M-130 — Phase 2 requirements baseline and downstream gate separation
+
+Phase 2 is Requirements & Business Discovery. Its exit question is whether the business needs, owner decisions, exclusions, functional behavior, data concepts, interfaces, non-functional constraints, acceptance criteria, dependencies and unresolved decisions are documented and traceable. It is **not** a requirement that a production provider already be purchased, a lawful basis be invented, or runtime controls be implemented before the requirements phase can close.
+
+| Requirement domain | Phase 2 deliverable | Later gate (not a Phase 2 discovery blocker once specified) |
+|---|---|---|
+| Public identity/contact/address/work record | WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001, WREQ-WORK-001 with factual and evidence rules | Phase 3 editorial approval; Phase 13 content/accessibility verification |
+| Public sitemap and bilingual content | WREQ-WEB-001, WREQ-UX-001/-002/-003, draft bilingual copy and three-area navigation constraints | Phase 3 final layout, exact wording and language-control behavior; owner approval before publication |
+| Enquiry fields and journey | WREQ-CJ-002/-004/-005/-006, DEC-BBE-014/-015/-017 and Section 43 contract | Phase 3 final taxonomy/interaction copy; Phase 4 privacy/security architecture; Phase 6 provider implementation; Phase 13 tests |
+| Privacy/data and delivery | WREQ-DATA-001, minimal data inventory, data-flow alternatives, owner-only destination, M-128 state machine and no-processing boundary | Qualified privacy/legal review, provider/processor/data-region selection, mailbox security and live-processing approval before activation |
+| Location hierarchy/map assistance | WREQ-GEO-002, State→District→Tehsil→Ward requirement, source quality/coverage/licence requirements, manual fallback | Authoritative Ward source and licensing; provider/data-region review; permission UX and security before geolocation activation |
+| Admin/customer lookup | WREQ-ADM-001, owner-only role, lookup keys and conceptual Enquiry/Customer separation | Approved source/lawful basis, physical schema, authentication/recovery/MFA, hosting and synthetic security evidence before activation |
+| Security | WREQ-SEC-001, STRIDE threat coverage, controls and evidence requirements | Phase 4 architecture review and implementation; Phase 13 security testing; no certification claim without independent evidence |
+| Hosting/operations/release | Vendor-neutral requirements: TLS, secrets, monitoring, backup/restore, rollback, incident response, RPO/RTO to be set before deployment | Owner/provider selection, budget/purchase, deployment and operational drills in Phases 14–15 |
+
+**Phase 2 completion evidence:** (1) DEC-BBE-001–017 are reconciled with no re-opened owner decisions; (2) all 18 detailed WREQ IDs are defined and traced; (3) OI-00 and OI-01–OI-11 have an explicit disposition; (4) Release-1 scope and exclusions are unambiguous; (5) user journeys and failure paths are specified; (6) the conceptual data model and source/ownership gaps are explicit; (7) privacy/security/operations requirements and downstream approval gates are named; (8) testable acceptance criteria exist for every in-scope capability; (9) all known source exceptions are recorded without inferred facts; (10) no unexplained critical contradiction remains; and (11) owner accepts this requirements baseline.
+
+**Not Phase 2 completion conditions:** actual provider selection or contract, legal conclusion/lawful-basis approval, production mailbox/DNS configuration, physical database creation, live geolocation, real customer import, Admin credentials, hosting purchase, production monitoring/backup drill, deployment or release approval. Those remain mandatory gates in their owning later phases and must not be bypassed.
+
+**Phase 2 status at M-130:** TECHNICAL REQUIREMENTS BASELINE PREPARED FOR FINAL OWNER ACCEPTANCE. The assistant can verify document completeness and consistency; it cannot sign the owner's acceptance or qualified legal/provider evidence on the owner's behalf. No product coding or live personal-data processing is authorized by this status.

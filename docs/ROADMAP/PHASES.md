@@ -5,7 +5,7 @@
 Canonical strategy: `../MASTER_SPECIFICATION/30_ROADMAP_20_YEARS.md`; current progress: `../MASTER_SPECIFICATION/99_PROJECT_PROGRESS.md`; Documentation Phase 1 gate: `../MASTER_SPECIFICATION/DOCUMENTATION_COMPLETION_MATRIX.md`.
 
 1. **Phase A — Documentation and owner baseline:** COMPLETE — formally accepted and closed at 100% under DEC-BBE-013 on 2026-12-27.
-2. **Phase B — Requirements & Business Discovery (ACTIVE):** convert approved owner inputs into atomic, testable requirements; finish privacy/data, content/evidence, detailed design, hosting, operations and acceptance criteria. M-106 records WREQ-CJ-004 and WREQ-UX-001; M-107 records atomic identity/contact/address/work-record requirements WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. Privacy, detailed form validation, portfolio evidence, hosting and operations remain open gates.
+2. **Phase B — Requirements & Business Discovery (READY FOR OWNER ACCEPTANCE):** convert approved owner inputs into atomic, testable requirements; finish privacy/data, content/evidence, detailed design, hosting, operations and acceptance criteria. M-106 records WREQ-CJ-004 and WREQ-UX-001; M-107 records atomic identity/contact/address/work-record requirements WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001. Privacy, detailed form validation, portfolio evidence, hosting and operations remain open gates.
 3. **Phase C — UI/UX and architecture design:** finalize the approved three-area experience, responsive/accessibility specifications, threat model and minimum architecture after requirements are stable.
 4. **Phase D — Website vertical slice:** after applicable requirements and architecture/security gates are approved, implement one end-to-end visitor-to-enquiry journey.
 5. **Phase E — Quality hardening:** regression, security, privacy, accessibility, recovery, performance and compatibility checks.
@@ -42,3 +42,6 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 
 
 **M-129 Phase B update — 2026-12-28:** Specification 37 consolidates 15 Phase 2 gates, distinguishes owner/provider/qualified-review dependencies and identifies safe deferrals. Settled decisions DEC-BBE-009–017 are not reopened. Phase B remains ACTIVE / NOT READY FOR EXIT; no live data processing or production release is authorized.
+
+
+**M-130 Phase B update — 2026-12-28:** The requirements baseline now includes the deterministic enquiry validation contract, synthetic edge cases and a corrected Phase 2/downstream gate boundary. Provider, qualified legal, mailbox, physical database, hosting and production evidence remain mandatory in their later phases but are not prerequisites to completing requirements discovery once specified. Phase B is READY FOR OWNER ACCEPTANCE; not formally closed until the owner accepts the baseline.

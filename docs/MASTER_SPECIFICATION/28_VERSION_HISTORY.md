@@ -574,3 +574,6 @@ Added a detailed email-delivery state machine and retry/failure-recovery proposa
 
 
 **M-129 — 2026-12-28:** Phase 2 gate register baseline added as Specification 37. Fifteen gates are mapped to evidence and authority; owner-approved DEC-BBE-009–017 are not reopened. Deferrable capabilities and hard release blockers are distinguished. This is documentation/project-control maturity only; no product runtime or external approval is claimed.
+
+
+**M-130 — 2026-12-28:** Phase 2 requirements baseline expanded with the M-130 validation contract, 20 synthetic cases and corrected downstream-gate classification. Ready for final owner acceptance; not yet formally closed. No product implementation, legal conclusion, provider selection or production authorization is claimed.

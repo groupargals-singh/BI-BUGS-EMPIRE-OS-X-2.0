@@ -611,3 +611,10 @@ WREQ-DATA-001 maps to Security Specification 15 Section 92 and Testing Specifica
 Added Specification 37 as a consolidated 15-gate register. Each gate identifies its canonical decision/requirement, objective closure evidence, authorized owner/provider/reviewer dependency, deferrability, safe current default and release impact. This resolves the documentation navigation problem of scattered open-gate summaries; it does not resolve external approvals or runtime evidence.
 
 The register confirms that DEC-BBE-009–017 are settled within their recorded scope and must not be asked again. It also separates features that can safely be deferred (Previous Work entries, location selector/map assistance, customer-history capability) from hard blockers to live form processing/Admin activation/production. Phase 2 remains NOT READY FOR EXIT. No live personal-data processing or provider selection is authorized.
+
+
+## 53. M-130 — Phase 2 completion-baseline reconciliation (2026-12-28)
+
+Specification 31 Sections 43–44 now define the deterministic enquiry validation contract, 20 synthetic negative/boundary cases, form/error states, accessibility behavior, and the distinction between requirements-discovery exit and downstream provider/legal/runtime gates. Specification 37 Section 7 corrects the earlier over-broad grouping that treated provider procurement, qualified legal review, mailbox configuration, physical database, MFA implementation, hosting purchase and production drills as Phase 2 blockers. Those remain mandatory before affected features are activated or production is released, but Phase 2 can close once their requirements, dependencies, evidence owners and safe non-operational boundaries are fully specified.
+
+The traceability result remains: no owner decision DEC-BBE-001–017 is reopened; no new optional field is treated as approved; the conditional “Other detail” remains disabled; no data processing/provider selection is authorized. Phase 2 is ready for final owner acceptance only after the complete baseline and validators are reconciled. Owner acceptance remains the formal closure condition.

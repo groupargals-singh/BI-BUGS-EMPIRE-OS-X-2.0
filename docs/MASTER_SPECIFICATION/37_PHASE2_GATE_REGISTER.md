@@ -4,7 +4,7 @@
 **Milestone:** M-129 — Phase 2 gate consolidation and readiness evidence  
 **Gate register state:** CONTROLLED — no new owner, legal or provider approval is inferred  
 **Last reconciled:** 2026-12-28
-**Specification status:** ACTIVE — PHASE 2 GATE REGISTER; OWNER/PROVIDER/REVIEWER GATES OPEN
+**Specification status:** PHASE 2 BASELINE READY FOR FINAL OWNER ACCEPTANCE — DOWNSTREAM GATES REMAIN OPEN
 **Implementation status:** NOT APPLICABLE — DOCUMENTATION / PROJECT-CONTROL ARTIFACT
 **Testing status:** M-129 REGRESSION AND LIFECYCLE AUDIT — SEE PROJECT PROGRESS
 **Production status:** NOT APPLICABLE — NOT A PRODUCT RELEASE ARTIFACT
@@ -48,17 +48,9 @@ The following are assistant/engineering-controlled documentation tasks and must 
 7. Preserve source exceptions, missing Ward data and licensing unknowns without guessing.
 8. Keep the form non-operational and avoid live personal-data processing until all hard gates pass.
 
-## 4. Phase 2 exit criteria
+## 4. Phase 2 exit criteria — superseded by M-130 Section 7
 
-Phase 2 may close only when:
-- all Release-1 requirements and exclusions are atomic, traceable and testable;
-- all owner-required product/content choices are either approved or explicitly deferred without blocking Release 1;
-- every hard privacy, security, provider and operations gate is resolved for the features intended to ship;
-- deferred capabilities (Ward selector/map fill/customer history) are removed from the Release-1 implementation scope or their own gates are fully satisfied;
-- the acceptance matrix names objective evidence and authorized approvers;
-- the owner explicitly accepts the Phase 2 requirements baseline.
-
-Passing documentation validators alone does not close Phase 2. The current record remains **NOT READY FOR PHASE 2 EXIT**.
+The original M-129 criteria incorrectly mixed discovery completion with later provider/legal/runtime release readiness. Preserve this historical finding, but apply the corrected Phase 2 exit rule in Section 7: all requirements, owner decisions, exclusions, workflows, data concepts, non-functional constraints, acceptance criteria, dependencies and downstream gates must be specified and traceable; owner acceptance then formally closes Phase 2. Provider procurement, qualified legal review, runtime security implementation and production drills remain mandatory later-phase gates, not discovery-phase prerequisites once specified.
 
 ## 5. Explicit non-authorization
 
@@ -67,3 +59,47 @@ This register does not authorize live form submission, customer-data storage/imp
 ## 6. Change control
 
 Update this register only with dated evidence and links to the canonical decision/requirement. Owner decisions must be recorded in the Decision Log and registry before dependent requirements are changed. Provider/legal evidence must identify its source and review date. Historical decisions and superseded proposals remain preserved.
+
+
+## 7. M-130 — Corrected distinction: Phase 2 exit vs downstream release gates
+
+**Important correction:** the prior register grouped requirements-discovery work and later implementation/production approvals together. That made Phase 2 appear impossible to close until provider procurement, qualified legal review, mailbox configuration, physical database, security implementation and production operations existed. Those are real mandatory gates, but they belong to later architecture, integration, testing and release phases. They are not prerequisites to completing the Phase 2 discovery artifact once their requirements and evidence dependencies are specified.
+
+### 7.1 Gate classification
+
+| Gate | Phase 2 discovery deliverable | Phase 2 state when documented | Downstream gate remains mandatory |
+|---|---|---|---|
+| G-01 Copy/layout | Bilingual draft, three-area sitemap and design constraints documented | READY FOR PHASE 3 REVIEW | Owner editorial/layout approval before publication (Phase 3) |
+| G-02 Previous Work | Evidence and permission rules; empty/withheld fallback | CLOSED FOR RELEASE-1 SCOPE | Actual evidence/permission only if entries are published |
+| G-03 Problem taxonomy | Bilingual 13-choice proposal, required selection, “Other” disabled unless accepted | READY FOR PHASE 3 EDITORIAL REVIEW | Final labels/interaction approval before public form activation |
+| G-04 Validation | Field contract and 20 synthetic boundary cases in Specification 31 §43 | REQUIREMENTS SPECIFIED | Implemented server controls and synthetic endpoint tests before activation |
+| G-05 Privacy | Data inventory, purpose candidate, flow alternatives, rights/notice checklist and no-processing boundary | REQUIREMENTS SPECIFIED; LEGAL REVIEW OPEN | Qualified legal/privacy review and owner processing approval before live data |
+| G-06 Provider | Vendor-neutral provider/API/idempotency/failure requirements | REQUIREMENTS SPECIFIED; PROVIDER UNSELECTED | Provider due diligence, processor terms and region before integration |
+| G-07 Mailbox | Owner-only destination and delivery state/receipt distinctions | REQUIREMENTS SPECIFIED; MAILBOX EVIDENCE OPEN | MFA/recovery/domain authentication and end-to-end test before email activation |
+| G-08 Location source | Hierarchy/source/licensing/coverage requirements and manual fallback | REQUIREMENTS SPECIFIED; WARD SOURCE OPEN | Authorized Ward source/licence and verified coverage before selector activation |
+| G-09 Map provider | Permission-first location UX and provider requirements | REQUIREMENTS SPECIFIED; PROVIDER UNSELECTED | Provider/privacy/data-region review before map/geocoding activation |
+| G-10 Customer data | Conceptual Enquiry/Customer separation, owner lookup and source rules | REQUIREMENTS SPECIFIED; CUSTOMER SOURCE OPEN | Lawful source, privacy review and approved physical schema before lookup activation |
+| G-11 Admin security | Owner-only identity, User ID/password requirement and control/test list | REQUIREMENTS SPECIFIED; IMPLEMENTATION OPEN | Approved authentication/recovery design and negative security tests before Admin activation |
+| G-12 Hosting | Vendor-neutral TLS, secrets, data region, cost and deployment requirements | REQUIREMENTS SPECIFIED; OWNER CHOICE OPEN | Owner/provider selection and purchase approval before deployment |
+| G-13 Operations | Backup/restore, monitoring, incident, rollback and RPO/RTO requirements | REQUIREMENTS SPECIFIED; VALUES/DRILLS OPEN | Owner-approved targets and successful drills before production |
+| G-14 Acceptance | Requirements-level acceptance criteria and evidence matrix | REQUIREMENTS SPECIFIED | Runtime, accessibility, security, compatibility and performance results before release |
+| G-15 Authorization | Explicit separation of owner acceptance of requirements, live-processing approval and production release | REQUIREMENTS SPECIFIED; OWNER SIGN-OFF REQUIRED | Separate dated approvals at implementation/production gates |
+
+### 7.2 Corrected Phase 2 exit criteria
+
+Phase 2 may be marked **READY FOR OWNER ACCEPTANCE** when the completion evidence in Specification 31 §44 is present, the requirement traceability validator passes, the source/lifecycle audits pass, all known contradictions have a disposition, and no accepted owner decision is reopened. The phase is formally **CLOSED at 100%** only after the owner explicitly accepts the complete Phase 2 requirements baseline.
+
+Provider selection, qualified legal/privacy conclusions, mailbox/DNS evidence, Ward source access, physical database, MFA recovery, hosting purchase, runtime security tests, backup drills and production release remain mandatory downstream gates. They must not be falsely marked complete, but they no longer hold the discovery phase open merely because implementation has not begun.
+
+### 7.3 M-130 evidence checklist
+
+- [ ] All 18 WREQ requirements have one canonical definition, approval state, acceptance criteria, dependencies and implementation/release state.
+- [ ] DEC-BBE-001–017 are reconciled and superseded proposals are clearly historical.
+- [ ] OI-00 and OI-01–OI-11 each have one current disposition.
+- [ ] Public and internal scope boundaries, exclusions and no-fabrication rules are explicit.
+- [ ] Enquiry fields, validation, problem choices, location hierarchy, Admin/customer lookup and failure states are testable.
+- [ ] Data concepts, source-of-truth and privacy boundaries are explicit; physical schema remains unclaimed.
+- [ ] Security, hosting, operations, accessibility and acceptance requirements are documented with downstream evidence owners.
+- [ ] All data-source gaps and licensing exceptions are traceable; no hierarchy is invented.
+- [ ] Validators and full suite pass; no unresolved critical contradiction remains.
+- [ ] Owner accepts the Phase 2 baseline (formal closure condition).

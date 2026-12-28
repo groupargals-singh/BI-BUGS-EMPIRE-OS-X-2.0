@@ -31,9 +31,10 @@ class Phase2GateRegisterTests(unittest.TestCase):
         self.assertIn("Empty/withheld state", self.text)
         self.assertIn("Manual entry only; permission not requested", self.text)
 
-    def test_phase_two_exit_is_not_falsely_closed(self):
-        self.assertIn("NOT READY FOR PHASE 2 EXIT", self.text)
-        self.assertIn("Passing documentation validators alone does not close Phase 2", self.text)
+    def test_phase_two_is_ready_but_not_closed_without_owner_acceptance(self):
+        self.assertIn("READY FOR OWNER ACCEPTANCE", self.text)
+        self.assertIn("CLOSED at 100%", self.text)
+        self.assertIn("owner explicitly accepts", self.text)
 
 
 if __name__ == "__main__":

@@ -655,3 +655,8 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 `37_PHASE2_GATE_REGISTER.md`
 
 Consolidates current Phase 2 owner/provider/qualified-review and runtime evidence gates, their canonical requirement/decision links, closure evidence, deferrability, safe defaults and release impact. It does not replace the Decision Log or approve processing, providers or production.
+
+
+## M-130 — Phase 2 completion baseline
+
+Specification 31 Sections 43–44 define the deterministic enquiry validation contract and the complete requirements-discovery exit boundary. Specification 37 Section 7 separates Phase 2 requirements closure from downstream privacy/legal, provider, security implementation and production gates. Formal Phase 2 closure still requires the owner's explicit acceptance of the complete requirements baseline.

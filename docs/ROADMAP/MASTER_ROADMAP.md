@@ -182,3 +182,6 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 
 **M-129 — Phase 2 gate consolidation (2026-12-28):** Specification 37 centralizes 15 open gates and identifies their closure evidence, decision authority, safe deferrals and release impacts. This is a documentation-control improvement; Phase 2 remains active and not ready for exit. No live personal-data processing, provider selection or production deployment is authorized.
+
+
+**M-130 — Phase 2 requirements baseline (2026-12-28):** Specification 31 Sections 43–44 now provide deterministic enquiry validation requirements, 20 synthetic boundary cases and the phase-exit evidence map. Specification 37 Section 7 distinguishes Phase 2 discovery from later provider/legal/runtime/production gates. Phase 2 is ready for final owner acceptance; formal closure requires that acceptance. No live processing or production approval is inferred.

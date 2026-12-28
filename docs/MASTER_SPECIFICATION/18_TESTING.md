@@ -1246,3 +1246,8 @@ Use synthetic payloads and a provider simulator only. Verify:
 ## 89.22 M-129 Phase 2 gate register regression
 
 Documentation/project-control regression must verify that Specification 37 contains all 15 unique gate IDs; maps owner decisions DEC-BBE-009–017 without reopening them; separates owner, provider/publisher and qualified-review dependencies; identifies safe deferrals and fallbacks; preserves hard blocks for live personal-data processing, Admin activation and production; and keeps Phase 2 explicitly NOT READY FOR EXIT. Tests must reject any claim that passing validators alone closes Phase 2. No live customer data, provider call, geolocation or production endpoint is used in this regression.
+
+
+## 89.23 M-130 Phase 2 completion-baseline regression
+
+Verify Specification 31 Section 43 contains all 20 unique N-01–N-20 synthetic cases, preserves DEC-BBE-017 Name/mobile/Email/Message rules, retains DEC-BBE-015 requiredness, and does not promote the proposed Email 254-character limit, 16 KiB request limit or 5-per-10-minute abuse threshold to owner-approved production policy. Confirm conditional “Other detail” remains disabled absent approval. Verify Specification 31 Section 44 and Specification 37 Section 7 separate Phase 2 discovery outputs from later legal/provider/integration/runtime/production gates. Owner acceptance remains required for formal Phase 2 closure. No live customer data, provider, geolocation, mailbox, production endpoint or credentials may be used.
