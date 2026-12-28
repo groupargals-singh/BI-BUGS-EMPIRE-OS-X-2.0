@@ -1162,3 +1162,20 @@ This matrix is a proposed test plan, not evidence that the website is implemente
 | Operations/release | Verify HTTPS, backup/restore, monitoring, incident route, rollback and exact artifact identity | Runbook and witnessed recovery/rollback record | Missing evidence or absent explicit owner release approval |
 
 **Execution rules:** Use synthetic data only until all privacy/security approvals are complete. Mark each case PASS, FAIL, BLOCKED or NOT APPLICABLE with rationale; never collapse these states. A NOT APPLICABLE decision requires documented architecture rationale and reviewer sign-off. Define and approve numeric performance, compatibility, uptime, RPO/RTO and rate-limit thresholds before testing; this specification intentionally invents none. Production release requires a complete evidence package and explicit owner authorization.
+## 89.9 Detailed enquiry validation and privacy-ready UX test proposal — M-116 (2026-12-28)
+
+**Status:** FUTURE TEST PLAN ONLY. No live form processing is approved; use synthetic fixtures and isolated test doubles only.
+
+| Test | Synthetic test cases | Expected result / evidence |
+|---|---|---|
+| Requiredness | Empty Name, Mobile number and Pest-control problem individually and together; empty optional Email, City/District and Message | Required values rejected; optional blanks accepted; exact DEC-BBE-015 matrix retained |
+| Unicode and normalization | Indian/local-language names, combining marks, hyphen/apostrophe, whitespace, non-Latin locality, formatted phone examples | Legitimate Unicode preserved; only approved whitespace/phone normalization applied; no ASCII-only rejection |
+| Length boundaries | Values at proposed min/max and one character below/above each proposed limit | Limits treated as provisional until owner approval; after approval, both client/server boundaries agree |
+| Phone/email | Candidate 10-digit Indian numbers, +91/91 prefixes, malformed lengths, invalid starts, optional email blank/valid/invalid | Do not treat proposed India-first rule as approved; verify only after owner decision and server-side implementation |
+| Injection/output | Markup, script-like strings, control characters and hostile text in all text fields | Server rejects/normalizes per approved contract; output safely encoded; no raw values in logs/errors |
+| Error accessibility | Keyboard-only invalid submission, field association, screen-reader announcement, focus order | Errors are programmatically associated, announced and usable without colour-only cues |
+| Failure/delivery | Synthetic provider accepted, rejected, timeout/unknown, duplicate and mailbox-receipt outcomes | No false success; accepted is not equated with mailbox receipt; retries follow approved idempotency policy |
+| Privacy/security | Inspect URL, browser storage, analytics, logs, source, request body, endpoint and provider configuration | No live personal data; no unapproved provider, tracking, secret or prohibited data exposure |
+| Abuse controls | Synthetic bursts, oversized requests, repeated payloads and bot-like submissions | Approved limits safely enforced; no arbitrary threshold or IP-retention policy invented |
+
+Record commit/build, environment, synthetic fixture identifier, test result, reviewer, evidence location and defects. A test cannot pass by assuming the proposed M-116 values are approved. Before execution against a product, owner approval of detailed validation and the WREQ-DATA-001 privacy/security gates are prerequisites.

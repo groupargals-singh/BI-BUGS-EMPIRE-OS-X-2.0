@@ -153,3 +153,4 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 
 **M-114 update — 2026-12-27:** Added restrained English and Hindi copy drafts for the three approved Release-1 areas. Neither language is selected or approved; publication remains blocked pending owner copy approval.
 **M-115 update — 2026-12-28:** Added a measurable Release-1 acceptance checklist and evidence-based test matrix. Owner approval and implementation/runtime evidence remain pending; no live enquiry processing or production release is authorized.
+**M-116 update — 2026-12-28:** Added a decision-ready enquiry validation/privacy/security proposal and future synthetic test plan. Owner/legal/provider decisions and all live processing gates remain open.

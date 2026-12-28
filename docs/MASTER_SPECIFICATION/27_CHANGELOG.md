@@ -457,3 +457,8 @@ These entries describe source-control changes only. They do not claim a released
 - Added measurable acceptance criteria and evidence rules for the three approved Release-1 areas and enquiry form gates.
 - Added final verification plan covering content, privacy/data flow, validation/failure, accessibility, responsive/browser, security, portfolio and operations.
 - Kept thresholds and unresolved owner/legal/provider decisions explicit; no implementation or production approval.
+## 65. Detailed enquiry validation and privacy-ready UX proposal (2026-12-28, M-116)
+
+- Added proposed field-level limits and validation/interaction rules consistent with DEC-BBE-015 requiredness.
+- Added privacy notice review checklist, provider/mailbox/security evidence and delivery-state boundaries.
+- Added synthetic-only future tests; all numeric values and processing decisions remain unapproved.

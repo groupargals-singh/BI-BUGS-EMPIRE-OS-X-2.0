@@ -863,3 +863,49 @@ Do not invent numeric performance budgets, supported browser versions, device li
 ### 30.4 Release decision record
 
 The release decision must identify the exact commit/artifact, test report, unresolved defects and accepted risks, privacy/security approvals, portfolio evidence status, operational readiness, rollback reference and explicit owner authorization. A passing repository test suite or GitHub push is not a release decision.
+## 31. Detailed enquiry validation and privacy-ready UX proposal — M-116 (2026-12-28)
+
+**Status:** PROPOSAL ONLY — NOT OWNER APPROVED; NOT AN IMPLEMENTATION SPECIFICATION. This proposal converts the already-approved six-field inventory and requiredness into reviewable validation choices. It does not authorize personal-data collection, transmission, storage or email delivery.
+
+### 31.1 Proposed field contract for review
+
+| Field | Requiredness (controlling DEC-BBE-015) | Proposed input/limit | Proposed validation and error behavior |
+|---|---|---|---|
+| Name | Required | Text; 1–100 Unicode characters after trim | Reject blank/control-only input; allow Unicode letters/marks, spaces and ordinary name punctuation; do not apply ASCII-only or title-case rules |
+| Mobile number | Required | Text/tel; 10–16 characters before normalization | Accept common spaces, hyphens and parentheses; normalize only for validation; candidate India-first rule is 10 digits beginning 6–9, optionally prefixed by +91/91; no OTP/SMS. International formats remain unresolved and require explicit decision |
+| Email | Optional | Email; maximum 254 characters | Blank is valid; validate basic syntax only when supplied; no verification email or forced account |
+| City/District | Optional | Text; maximum 100 Unicode characters | Blank is valid; preserve local-language spelling; do not infer service availability or GPS location |
+| Pest-control problem | Required | Plain text; 3–500 characters after trim | Reject blank/too-short content; allow visitor wording rather than an unapproved service dropdown; do not request health or sensitive details |
+| Message | Optional | Plain text; maximum 2,000 characters | Blank is valid; allow ordinary punctuation and Unicode; encode on output and never echo raw content into logs/errors |
+
+All limits and the India-first phone rule above are **proposed values**, not owner-approved facts. Engineering/security review must verify storage/provider limits and safe request-size handling before any implementation. No attachments, photos, exact street address, property type, preferred appointment, payment, account, marketing or additional fields.
+
+### 31.2 Proposed interaction and validation behavior
+
+1. Show required/optional state in visible text and programmatic labels; do not rely on colour or placeholder text alone.
+2. Validate requiredness in the browser for usability and repeat all validation on the server after an approved processing design exists. Client-side validation is never a security boundary.
+3. Trim surrounding whitespace for required text fields; preserve meaningful internal spacing and Unicode. Do not silently rewrite names or local place names.
+4. Associate each error with its field, move focus or announce the first error accessibly, and retain other valid entered values after a validation failure. Never include submitted personal data in error text.
+5. Distinguish validation failure, service unavailable, timeout/unknown delivery state and confirmed provider acceptance. Never show success for an unknown or failed send. Provider acceptance is not proof of mailbox receipt.
+6. Prevent accidental double submission in the interface, but do not claim exactly-once delivery unless the chosen provider/architecture demonstrates it. Retry policy and duplicate handling require provider-specific review.
+7. Do not add external CAPTCHA, OTP, SMS, WhatsApp, analytics, tracking or third-party scripts as a shortcut. Abuse controls and any IP processing require privacy/security review.
+8. Use synthetic data for all pre-approval tests. Do not connect a live endpoint or real mailbox while privacy/security gates remain closed.
+
+### 31.3 Proposed privacy notice content checklist (not final legal copy)
+
+Before live processing, a qualified reviewer must determine the applicable legal requirements and approve: (a) the specific enquiry-response purpose; (b) the appropriate lawful basis and whether consent or another notice/choice is required; (c) the exact fields and necessity of each; (d) the identity/contact details of the responsible entity; (e) provider/processor identity, purpose, data location and any transfers; (f) retention, review/archive and backup behavior consistent with DEC-BBE-010 and applicable rights; (g) access/correction/export/restriction/deletion request route; (h) security and incident contact/process; and (i) the exact notice wording, language and placement.
+
+A candidate purpose statement for review is: “We use the information you submit to review and respond to your pest-control enquiry.” This is not an adopted lawful basis or approved privacy notice. Do not add a mandatory consent checkbox or claim consent is the required legal basis until qualified review determines the correct approach. Do not bundle marketing permission with enquiry handling.
+
+### 31.4 Proposed security and delivery evidence
+
+- No real-data endpoint until WREQ-DATA-001 is approved and the M-112 threat-model controls are implemented and independently checked as appropriate.
+- HTTPS; strict server-side allowlist; bounded request body; safe output encoding; secrets outside source control; no personal data in URLs, analytics, browser storage, debug logs or public errors.
+- Owner-only destination and access under DEC-BBE-009; mailbox MFA/recovery/forwarding and provider access must be verified.
+- Provider/processor contract, subprocessors, data region/transfer, retention, backups, deletion/rights support and failure semantics documented before selection.
+- Synthetic end-to-end tests must prove accepted, rejected, timeout/unknown, provider failure, duplicate and mailbox-receipt states without exposing real visitor data.
+- Rate limits/abuse thresholds must be selected after threat analysis and privacy review; do not invent a threshold or retain IP identifiers without a documented need and approved retention.
+
+### 31.5 Explicit unresolved decisions and gate
+
+Owner/reviewer input is still required for final field limits, phone-number formats, exact error copy, whether free text is retained for both problem/message, launch languages, final notice/consent approach, purpose/lawful basis, provider/processor/data region, mailbox controls, abuse limits, retention/rights workflow, operational failure handling and end-to-end evidence. M-116 is complete as a decision-ready proposal only. It does not close OI-05/OI-06/OI-09/OI-10, approve WREQ-DATA-001, or authorize form implementation/live processing.

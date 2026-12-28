@@ -513,3 +513,8 @@ No software release is declared by these commits. Recheck Git history, remote ta
 - **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
 - **Scope:** Proposed measurable acceptance criteria, evidence matrix and test execution rules.
 - **Approval:** Owner approval, product implementation, privacy/security clearance and production release remain pending.
+## 65. Documentation revision — enquiry validation proposal (2026-12-28, M-116)
+
+- **Status:** DOCUMENTATION COMMIT — NOT A SOFTWARE RELEASE.
+- **Scope:** Proposed six-field validation contract, privacy/security review checklist and future synthetic test plan.
+- **Approval:** Detailed validation, privacy/legal processing, provider selection, implementation and production release remain pending.
