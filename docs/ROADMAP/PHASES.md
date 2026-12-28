@@ -35,3 +35,5 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 **M-125 Phase 2 update — 2026-12-28:** District and Sub-District reference chain is now independently validated across 36 States/UTs. Ward data access, row freshness and bilingual-label review remain blockers before the location selector can be finalized.
 
 **M-126 Phase 3 update — 2026-12-28:** Drafted equivalent Hindi/English copy and a proposed three-section responsive layout. Exact copy, navigation and language-control behavior remain owner-review items.
+
+**M-127 Phase 5 update — 2026-12-28:** Logical Customer/Enquiry entities are proposed and traceable; database vendor, lawful basis, source, key management and lifecycle decisions remain open before physical schema work.

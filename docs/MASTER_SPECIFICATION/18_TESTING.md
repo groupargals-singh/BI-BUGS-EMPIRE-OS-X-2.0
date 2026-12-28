@@ -1221,3 +1221,7 @@ Documentation regression must verify the official LGD Ward report route, CAPTCHA
 ## 89.19 M-126 bilingual copy and three-area IA documentation regression
 
 Verify that the recommended Release-1 content contains exactly Contact, Address and Previous Work; both English and Hindi drafts; exact owner-supplied phone, email and Morena address; evidence-gated Previous Work empty state; no invented services/claims; accessible language-control proposal without assumed default; owner-approved form fields/requiredness; no live submit/success state; and a manual fallback while Ward data is unavailable. This is a copy/IA documentation check, not editorial approval, visual implementation, accessibility conformance or production evidence.
+
+## 89.20 M-127 proposed Customer/Enquiry logical data model regression
+
+Verify that the proposal separates Enquiry from Customer and does not automatically promote or merge records; keeps exactly one owner account and owner-only server-side lookup; identifies DATA-0001–DATA-0012 as proposed rather than physical tables; excludes unapproved booking/payment/staff/public accounts; protects PII with field-level encryption/key separation and no PII in logs; treats HMAC mobile lookup and application-layer name/address search as proposals with leakage review; preserves source/lawful-basis, rights, retention, backup and recovery gates; and explicitly claims no physical database/migration or live processing. Use documentation checks and synthetic test concepts only.

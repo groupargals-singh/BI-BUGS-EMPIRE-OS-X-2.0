@@ -528,3 +528,9 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Added recommended equivalent English/Hindi copy for Contact, Address and evidence-gated Previous Work.
 - Proposed a simple three-section responsive one-page layout without adding unapproved public areas.
 - Reconciled owner packet, OI-01/OI-08 status, traceability and testing; preserved final copy/layout/switcher approval and no-live-form boundary.
+
+## 76. M-127 — Define owner-only Customer/Enquiry logical data model (2026-12-28)
+
+- Added a privacy-minimized conceptual model separating Enquiry, Customer, Interaction, OwnerAccount/Session, delivery metadata, location reference and audit entities.
+- Reserved proposed DATA-0001–DATA-0012 registry IDs without claiming physical tables or a populated database.
+- Defined owner-only bounded lookup, no automatic enquiry promotion/merge, encryption and search leakage boundaries; preserved privacy/provider/lifecycle gates.

@@ -270,3 +270,5 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 **M-125 Phase 2 evidence update — 2026-12-28:** Dedicated OGD District and Sub-District masters are now acquired and parent-validated. Ward report/API access remains unverified pending authorized NAPIX access; row-level Sub-District dates require freshness review.
 
 **M-126 Phase 2/3 update — 2026-12-28:** Recommended bilingual copy and a three-section Contact/Address/Previous Work layout are ready for review. Exact wording, one-page layout and language-control behavior remain unapproved.
+
+**M-127 Phase 5 foundation update — 2026-12-28:** Added a proposed owner-only Customer/Enquiry logical model and data registry identifiers. Phase 5 remains design-only; no physical database or migrations are implemented.

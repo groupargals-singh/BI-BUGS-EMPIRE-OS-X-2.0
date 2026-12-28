@@ -563,3 +563,7 @@ Added dedicated official OGD District/Sub-District snapshots, manifests, parent-
 ## 75. M-126 — Bilingual copy and information architecture review draft (2026-12-28)
 
 Added reconciled bilingual Release-1 copy and a three-section layout proposal. Language scope remains owner-approved; exact editorial and layout choices remain open.
+
+## 76. M-127 — Customer/Enquiry data model proposal (2026-12-28)
+
+Added the BI-BUGS-specific logical data model and proposed registry identifiers. Physical schema, migrations and live data processing remain blocked by privacy, source, provider and security decisions.

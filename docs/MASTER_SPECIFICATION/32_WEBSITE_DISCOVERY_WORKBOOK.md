@@ -1151,3 +1151,11 @@ The Contact section includes the six owner-approved fields and requiredness from
 - The page contains only the three DEC-BBE-011 public areas.
 
 **Still requiring owner review:** exact bilingual wording and CTA; whether the one-page anchor layout is accepted; language-control presentation/default/persistence; final typography/colour/brand assets if any are supplied; final empty-state wording. This proposal is a ready review draft, not a silent owner approval.
+
+## 40. M-127 — Owner-only Customer/Enquiry logical data model proposal
+
+Specification 09 Section 89 defines a proposed logical model separating Enquiry, Customer, CustomerInteraction, owner account/session, delivery metadata, location reference versions and minimal audit events. Specification 23 Section 20 reserves proposed DATA-0001–DATA-0012 identifiers; the verified application database inventory remains empty.
+
+The critical rule is that an Enquiry does not automatically become a Customer. Previous-customer lookup is owner-only, server-side, bounded and paginated. Mobile exact search may use a keyed HMAC index after key-management review; name/address matching is proposed as bounded application-layer matching for an initially low-volume dataset. No plaintext PII search index, automatic fuzzy merge, customer import or free-text notes store is approved.
+
+Physical schema creation is blocked by WREQ-DATA-001 privacy/legal review, customer source/lawful basis, provider/data-region, MFA/recovery, retention/backup/RPO/RTO and search-leakage decisions. No live database or customer processing is implemented.

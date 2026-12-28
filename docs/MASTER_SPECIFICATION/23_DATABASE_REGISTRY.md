@@ -126,3 +126,24 @@ This document does not claim that a database or data registry service is impleme
 Do not create data-entity IDs or define customer fields before the business purpose, collection channel, minimum necessary fields, privacy notice/consent where applicable, access roles, retention, correction/deletion, export, audit, backup, and recovery requirements are approved. A future schema record must link to the accepted requirement and data-flow/security review. Use synthetic test data unless a separately approved test-data process permits otherwise.
 
 **Review result:** Registry schema and privacy-first population gate reviewed. Empty initial application-data inventory is intentional; owner approval and approved workflow requirements remain pending.
+
+## 20. BI-BUGS proposed logical data entities — M-127 (not physical schema)
+
+The following proposed IDs reserve traceability for the BI-BUGS conceptual data model in Specification 09 Section 89. They are not verified database tables, migrations or populated data records.
+
+| Data ID | Logical entity | Owning domain | Status | Blocking conditions |
+|---|---|---|---|---|
+| DATA-0001 | OwnerAccount | Owner authentication | PROPOSED | MFA/recovery and deployment controls |
+| DATA-0002 | OwnerSession | Owner authentication | PROPOSED | Session library and server deployment review |
+| DATA-0003 | Enquiry | Enquiry intake | PROPOSED — PROCESSING BLOCKED | WREQ-DATA-001, privacy/legal, provider/mailbox and security gates |
+| DATA-0004 | Customer | Customer records | PROPOSED — SOURCE/LAWFUL BASIS OPEN | Approved source, purpose, notice, rights and owner confirmation |
+| DATA-0005 | CustomerInteraction | Customer history | CONDITIONAL PROPOSAL | Confirm minimal business need; no free-text notes by default |
+| DATA-0006 | EnquiryCustomerLink | Owner-confirmed relationship | CONDITIONAL PROPOSAL | No automatic promotion or identity merge |
+| DATA-0007 | EnquiryDeliveryAttempt | Delivery metadata | PROPOSED — PROVIDER OPEN | Approved provider and failure/receipt semantics |
+| DATA-0008 | LocationCatalogueVersion | Administrative reference data | PROPOSED | Ward source, freshness, licence and import governance |
+| DATA-0009 | LocationReferenceRow | Administrative reference data | PROPOSED | Ward source and bilingual-label review |
+| DATA-0010 | AuditEvent | Security/audit | PROPOSED | Approved audit policy and redaction tests |
+| DATA-0011 | PrivacyRequest | Privacy rights handling | CONDITIONAL PROPOSAL | Qualified privacy review and approved request process |
+| DATA-0012 | CustomerLookupProjection | Search projection | NOT SELECTED | Leakage/performance analysis and owner/security review |
+
+**Verified application database inventory remains empty.** No physical table, database, migration, account, customer record, enquiry record, index, backup or runtime capability is claimed. Registry state is PROPOSED only.

@@ -175,3 +175,5 @@ The owner-approved release-1 scope is Contact (including enquiry-form presence),
 **M-125 update — 2026-12-28:** Added checksum-pinned District/Tehsil reference data and parent validation. The Ward report/API acquisition gate remains open; no complete four-level selector is claimed.
 
 **M-126 update — 2026-12-28:** Added bilingual Release-1 copy and responsive three-section IA proposal; no extra pages or unsupported claims. Final copy/layout approval remains open.
+
+**M-127 update — 2026-12-28:** Documented proposed Customer/Enquiry data separation, owner-only lookup and privacy gates. No database implementation or live customer data is claimed.

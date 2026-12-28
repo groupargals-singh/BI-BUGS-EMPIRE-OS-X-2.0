@@ -1493,3 +1493,84 @@ Every critical database MUST be recoverable.
 BI-BUGS EMPIRE OS X database architecture MUST evolve deliberately without
 allowing persistent data to become uncontrolled, duplicated, insecure, or
 architecturally ownerless.
+
+## 89. M-127 — BI-BUGS owner-only customer and enquiry logical data model proposal
+
+**Status:** PROPOSED CONCEPTUAL MODEL — OWNER/PRIVACY/SECURITY REVIEW PENDING. No database vendor, schema migration, application table, customer import or live processing is approved or implemented.
+
+### 89.1 Domain separation
+
+Keep the following domains separate:
+- **Enquiry:** a visitor-submitted request. It does not automatically become a Customer.
+- **Customer:** a prior or established customer record created only from an approved source and lawful purpose, or after an owner-confirmed business relationship.
+- **Customer interaction:** a minimal dated business event linked to a Customer only when the event is necessary and its purpose is approved.
+- **Owner identity/session:** the sole owner account and its server-side authenticated sessions.
+- **Reference location catalogue:** versioned administrative source records, not customer data and not service-coverage data.
+- **Audit/security event:** minimal security/accountability metadata, never a copy of personal-data content.
+
+No booking, payment, invoice, inventory, staff, public customer account, marketing, analytics or AI-training table is included in this Release-1 proposal.
+
+### 89.2 Proposed logical entities (not physical tables)
+
+| Proposed ID | Logical entity | Minimum conceptual purpose | State |
+|---|---|---|---|
+| DATA-0001 | OwnerAccount | Exactly one owner identity; adaptive password hash and account security metadata | PROPOSED |
+| DATA-0002 | OwnerSession | Server-side session with hashed token, issue/expiry/revocation timestamps | PROPOSED |
+| DATA-0003 | Enquiry | Six approved enquiry concepts and receipt metadata, only after WREQ-DATA-001 gates | PROPOSED / PROCESSING BLOCKED |
+| DATA-0004 | Customer | Name, mobile and address lookup record; optional email only where justified | PROPOSED / SOURCE AND LAWFUL BASIS OPEN |
+| DATA-0005 | CustomerInteraction | Minimal dated event/reference; no free-text case notes unless separately approved | CONDITIONAL PROPOSAL |
+| DATA-0006 | EnquiryCustomerLink | Explicit owner-confirmed link between an enquiry and a customer; never automatic | CONDITIONAL PROPOSAL |
+| DATA-0007 | EnquiryDeliveryAttempt | Provider reference, attempt time and delivery outcome only; no message payload or PII in diagnostics | PROPOSED / PROVIDER OPEN |
+| DATA-0008 | LocationCatalogueVersion | Source, version, checksum, import time, source-updated date and licensing/review state | PROPOSED |
+| DATA-0009 | LocationReferenceRow | State/District/Sub-District/Ward source codes, parent codes and verified labels | PROPOSED / WARD SOURCE OPEN |
+| DATA-0010 | AuditEvent | Actor, action, target type/id, timestamp, outcome and correlation ID without personal content | PROPOSED |
+| DATA-0011 | PrivacyRequest | Minimal record of access/correction/export/restriction/deletion request and handling state | CONDITIONAL PROPOSAL |
+| DATA-0012 | CustomerLookupProjection | Optional derived search structure; disabled until leakage/performance review | NOT SELECTED |
+
+These IDs are proposed registry identifiers only. They do not mean a table or collection exists.
+
+### 89.3 Enquiry and Customer field boundaries
+
+**Enquiry** may conceptually contain only the six approved field concepts: Name (required), Mobile (required), Email (optional), City/locality (optional), Pest-control problem (required selection), and Message (optional). DEC-BBE-017 validation direction controls Name 2–80, Indian 10-digit mobile with common +91/space/hyphen formatting and no OTP, optional Email syntax validation, optional Message maximum 2,000, and selectable problem choices. Exact final taxonomy, Other detail and residual normalization remain open. Add only the minimum receipt metadata needed to support delivery and accountability after an approved data flow exists.
+
+**Customer** is not a copy of every Enquiry. It is a separate, owner-controlled record with name, mobile, address components and optional email only where necessary. A Customer source, lawful basis, notice, purpose, field inventory and lifecycle must be approved before creation/import. Do not invent customer history or infer a customer from an enquiry.
+
+**CustomerInteraction** must not become an unbounded notes store. Initially model only a date, controlled event type and a source reference if a documented owner need requires it. Free-text notes, attachments, job outcomes and service details require separate approval and evidence.
+
+### 89.4 Identity, sessions and owner-only access
+
+- Exactly one owner account; no public registration, staff account, shared login or customer login.
+- Store a salted adaptive password hash (Argon2id preferred; scrypt alternative); never plaintext or reversible password encryption.
+- Store only a hash of session tokens; rotate on login and privilege change; expire and revoke server-side.
+- Every customer/enquiry read and mutation is authorized server-side for the owner on every request.
+- No direct database access from the browser; no PII in URLs, localStorage, analytics or ordinary logs.
+- MFA and recovery remain design decisions; do not invent email-only recovery or an insecure bypass.
+- Owner lookup is bounded and paginated; ambiguous matches require explicit owner selection and are never merged automatically.
+
+### 89.5 Search and index privacy
+
+For an initial low-volume dataset, prefer application-layer matching over a broad plaintext search index: after owner authorization, fetch a bounded candidate set, decrypt only fields required for the search in protected server memory, compare normalized values, return minimal results and clear transient buffers. Mobile exact lookup may use a keyed HMAC blind index if the key is stored outside the database and threat review accepts equality leakage. Do not use unsalted hashes of phone numbers or addresses. Partial name/address token indexes are not selected; they can reveal sensitive search patterns and require a separate leakage/performance analysis. Do not log search strings or result content.
+
+### 89.6 Encryption, audit and backup
+
+Use TLS in transit and database/storage encryption at rest. Sensitive fields should receive application-level authenticated encryption where the selected deployment supports safe key management; keys must be stored outside the database and rotated under a documented process. Audit only actor/action/target/outcome/time/correlation metadata. No password, session token, enquiry body, full phone, full address, precise coordinates or search term in audit logs.
+
+Backups must be encrypted and access-controlled. Define deployment-specific RPO/RTO, retention and restore drills only after a hosting/provider choice; do not invent numeric targets. A correction/deletion must account for replicas, exports, search projections and backup restoration so removed data is not silently reintroduced.
+
+### 89.7 Import and lifecycle gates
+
+No existing customer list, phone book, spreadsheet, email inbox or third-party CRM is imported until the source, lawful basis, purpose, notice, data quality, rights, matching and retention are approved. Preserve provenance for every imported record. Duplicate detection produces review candidates only; no automatic merge. DEC-BBE-010's long-retention preference remains subject to law, minimization, customer rights and security review.
+
+### 89.8 Implementation readiness checklist
+
+Before physical schema/migrations:
+1. Approve WREQ-DATA-001 purpose, lawful basis, privacy notice and data-rights route after qualified review.
+2. Confirm exact Customer source and whether a Customer record may be created from an enquiry.
+3. Confirm required Customer fields and whether CustomerInteraction is needed.
+4. Select database/hosting/data region and encryption/key-management model.
+5. Approve owner MFA/recovery and session policy.
+6. Define retention, backup, RPO/RTO, restore and deletion propagation.
+7. Approve search semantics and leakage trade-off for name/mobile/address lookup.
+8. Pass synthetic schema, access-denial, IDOR, audit-redaction, migration and backup/restore tests.
+
+Until these gates pass, this remains a conceptual data model only. No application database, migration, persistent customer record or live data path is implemented.

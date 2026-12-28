@@ -644,3 +644,5 @@ Current decision updates: DEC-BBE-009 records sole-owner enquiry authority and `
 **M-125 official location source update (2026-12-28):** Dedicated OGD District and Sub-District snapshots (785 / 7,151 rows) are now checksum-pinned and parent-validated across 36 States/UTs. Specification 35 Section 17 and the audit JSON record source freshness and missing-label caveats. Official Ward report/NAPIX access is identified but not yet acquired; the full four-level selector remains blocked.
 
 **M-126 bilingual copy/IA proposal (2026-12-28):** Specification 32 Section 39 reconciles English/Hindi copy for the three approved public areas and proposes a simple one-page layout. DEC-BBE-016 language scope is already approved; exact wording, layout and switcher/default behavior remain for review.
+
+**M-127 database architecture proposal (2026-12-28):** Specification 09 Section 89 and Database Registry Section 20 define proposed owner-only Customer/Enquiry logical entities DATA-0001–DATA-0012. No physical database/schema/migration exists; privacy, source, provider, key management and lifecycle gates remain open.
