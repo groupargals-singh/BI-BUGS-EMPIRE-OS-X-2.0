@@ -559,3 +559,7 @@ Mapped each M-115 acceptance criterion to its owner decision and remaining evide
 ## 74. M-125 — Official District/Tehsil source acquisition and Ward-source discovery (2026-12-28)
 
 Added dedicated official OGD District/Sub-District snapshots, manifests, parent-integrity audit, import/validation scripts, tests and Ward access boundary. Tehsil reference acquisition is complete for these source snapshots; row freshness and Ward access remain open.
+
+## 75. M-126 — Bilingual copy and information architecture review draft (2026-12-28)
+
+Added reconciled bilingual Release-1 copy and a three-section layout proposal. Language scope remains owner-approved; exact editorial and layout choices remain open.

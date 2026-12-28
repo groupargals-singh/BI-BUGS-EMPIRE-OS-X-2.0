@@ -33,3 +33,5 @@ Exit each phase only on evidence-backed criteria. Planned work, folders, documen
 **M-124 Phase 2 update — 2026-12-28:** OI-11 acceptance direction is partially resolved under DEC-BBE-017; residual thresholds, runtime evidence and separate production approval remain open.
 
 **M-125 Phase 2 update — 2026-12-28:** District and Sub-District reference chain is now independently validated across 36 States/UTs. Ward data access, row freshness and bilingual-label review remain blockers before the location selector can be finalized.
+
+**M-126 Phase 3 update — 2026-12-28:** Drafted equivalent Hindi/English copy and a proposed three-section responsive layout. Exact copy, navigation and language-control behavior remain owner-review items.

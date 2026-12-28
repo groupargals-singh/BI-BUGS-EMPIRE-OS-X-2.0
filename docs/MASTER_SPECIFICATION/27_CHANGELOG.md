@@ -522,3 +522,9 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Validated 36 States/UTs, unique LGD codes and all Sub-District parent District/State relationships; zero orphan or mismatched parents.
 - Recorded Madhya Pradesh, Rajasthan and Uttar Pradesh counts, blank local-language labels and 2024-10-07 row-level freshness caveat.
 - Discovered official LGD Ward report and NAPIX Ward endpoint reference; no authorized NAPIX credentials or Ward import available, so Ward remains blocked.
+
+## 75. M-126 — Reconcile bilingual Release-1 copy and IA proposal (2026-12-28)
+
+- Added recommended equivalent English/Hindi copy for Contact, Address and evidence-gated Previous Work.
+- Proposed a simple three-section responsive one-page layout without adding unapproved public areas.
+- Reconciled owner packet, OI-01/OI-08 status, traceability and testing; preserved final copy/layout/switcher approval and no-live-form boundary.

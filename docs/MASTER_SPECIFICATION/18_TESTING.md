@@ -1217,3 +1217,7 @@ Run python scripts/validate_official_ogd_lgd_admin_hierarchy.py and python -m un
 ## 89.18 M-125 Ward source access boundary regression
 
 Documentation regression must verify the official LGD Ward report route, CAPTCHA boundary, NAPIX authorized-developer access requirement, the Ward endpoint's status as an unverified implementation reference, missing NAPIX credentials, and the fact that no Ward dataset/count has been imported or verified. No CAPTCHA bypass, credential guessing, scraping or fabricated Ward records are allowed. Public four-level selector remains blocked until an approved source is acquired and validated.
+
+## 89.19 M-126 bilingual copy and three-area IA documentation regression
+
+Verify that the recommended Release-1 content contains exactly Contact, Address and Previous Work; both English and Hindi drafts; exact owner-supplied phone, email and Morena address; evidence-gated Previous Work empty state; no invented services/claims; accessible language-control proposal without assumed default; owner-approved form fields/requiredness; no live submit/success state; and a manual fallback while Ward data is unavailable. This is a copy/IA documentation check, not editorial approval, visual implementation, accessibility conformance or production evidence.

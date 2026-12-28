@@ -58,8 +58,8 @@ WB = """# Workbook
 | Register ID | Group | Answer | Conversion | Current status |
 |---|---|---|---|---|
 """ + "\n".join(
-    f"| OI-{n:02d} | " + ("Privacy handling" if n == 5 else "Staff workflow" if n == 6 else "Group") + " | Pending | WREQ | " +
-    ("PARTIALLY RESOLVED" if n <= 4 or n == 6 else "OPEN") + " |"
+    f"| OI-{n:02d} | " + ("Privacy handling" if n == 5 else "Staff workflow" if n == 6 else "Design/accessibility DEC-BBE-016" if n == 8 else "Group") + " | Pending | WREQ | " +
+    ("PARTIALLY RESOLVED" if n <= 4 or n in (6, 8) else "OPEN") + " |"
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
@@ -146,7 +146,7 @@ No live collection/transmission until privacy review and approval.
 ## 37. Layout proposal
 **Requirement ID:** `WREQ-UX-002`
 **Status:** `PROPOSED — NOT OWNER APPROVED`
-**Proposal:** Contact, Address and Previous Work; choose separate page routes or anchor-linked sections; launch language unresolved; no map.
+**Proposal:** Contact, Address and Previous Work; choose separate page routes or anchor-linked sections; Hindi and English scope is owner-approved under DEC-BBE-016; default language unresolved; no map.
 **Acceptance criteria:** only three areas; responsive layout.
 **Dependencies:** OI-07; OI-08; DEC-BBE-011.
 **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.

@@ -429,7 +429,7 @@ This section is the concise working register for completing the open business de
 | OI-05 | Customer data and privacy | Exact minimum fields, purpose, notice/consent, retention/deletion, access roles, exports and incident handling for the approved enquiry form | WREQ for approved data-purpose/privacy/retention controls | PARTIALLY RESOLVED — DEC-BBE-010 records long-term retention preference; DEC-BBE-014 approves the six field concepts and DEC-BBE-015 approves field requiredness only. Purpose/lawful basis, privacy notice/consent, minimization, security, processor, review/archive, rights handling and secure processing remain OPEN; real-data collection remains blocked |
 | OI-06 | Enquiry ownership and operations | Who receives/views enquiries, authorization, assignment, status transitions, response/escalation, audit history and account lifecycle | WREQ for approved enquiry authority and workflow | PARTIALLY RESOLVED — DEC-BBE-009 confirms the project owner is sole owner/founder and sole authorized enquiry handler; official company email bibugspest24@gmail.com is the sole designated destination. No other staff access or recipient. Detailed status/audit workflow and secure delivery remain subject to OI-05 and implementation gates |
 | OI-07 | Sitemap and content | Approved pages, page owner, source material, calls-to-action and legal notices | WREQ for approved sitemap/page/content requirements | PARTIALLY RESOLVED — DEC-BBE-011 limits release 1 to Contact, supplied address and evidence-backed Previous Work / Work Record; exact copy, portfolio evidence/permissions and legal notices remain OPEN |
-| OI-08 | Design and accessibility | Approved visual references, mobile requirements, languages, accessibility target and acceptance method | WREQ-UX-001 for high-level visual direction; detailed design criteria remain gated | OPEN — HIGH-LEVEL DIRECTION APPROVED BY DEC-BBE-014; brand assets, languages, detailed design and measured accessibility criteria remain OWNER INPUT REQUIRED |
+| OI-08 | Design and accessibility | Approved visual references, mobile requirements, languages, accessibility target and acceptance method | WREQ-UX-001 for high-level visual direction; detailed design criteria remain gated | PARTIALLY RESOLVED — mobile-first direction approved by DEC-BBE-014 and Hindi/English language scope approved by DEC-BBE-016; final copy, layout/navigation, switcher/default behavior, brand assets and measured accessibility criteria remain open |
 | OI-09 | Technical and hosting | Domain/DNS owner, hosting preference, budget, data region, framework constraints and integrations | WREQ for approved technical/hosting constraints | OPEN — OWNER INPUT REQUIRED |
 | OI-10 | Operations and release | Support owner, monitoring, backups/recovery, incident contact, release approver and rollback authority | WREQ for approved operational/release requirements | OPEN — OWNER INPUT REQUIRED |
 | OI-11 | Acceptance | Measurable first-release acceptance criteria and explicit documentation/package approval | Acceptance criteria and explicit package-acceptance evidence; do not create a product feature ID solely for approval | OPEN — OWNER INPUT REQUIRED |
@@ -463,7 +463,7 @@ To avoid repeatedly reopening the same discovery topics, this section consolidat
 | OI-05 Privacy/data | An enquiry form is in the approved first-release scope, but do not collect/transmit personal data until minimum fields, purpose, notice/consent, retention/deletion, storage/delivery, access controls and security are approved and tested. No customer account, analytics, advertising pixel or non-essential cookie is approved. | Separates the approved customer-facing form from the still-unapproved processing of personal data. | Owner/legal review of form schema, privacy notice, retention and data handling before implementation/release. |
 | OI-06 Staff operations | No staff portal, admin workflow, enquiry assignment, staff account or internal SLA in release 1. Handle direct calls/emails using existing business processes outside the website. | No staff roles, permissions or response processes have been supplied. | Owner confirms whether this exclusion is acceptable and who handles direct contact. |
 | OI-07 Sitemap/content | SUPERSEDED: DEC-BBE-011 now approves only Contact (including enquiry-form presence), supplied Address text, and evidence-backed Previous Work / Work Record. | Reflects the owner's latest explicit three-area first-release scope; prevents the older broad page proposal from being mistaken as approved. | Exact copy, genuine work evidence and permissions, legal notices and design/content approval remain open. |
-| OI-08 Design/accessibility | Mobile-first responsive design; propose Hindi and English content; target WCAG 2.2 AA as an engineering target, subject to test scope. No certification claim. | Establishes measurable quality without claiming compliance prematurely. | Confirm languages, visual direction, accessibility target and acceptance method. |
+| OI-08 Design/accessibility | Mobile-first responsive design; Hindi and English language scope approved under DEC-BBE-016; WCAG 2.2 AA remains a proposed engineering target, not a compliance claim. | Establishes quality direction without claiming conformance prematurely. | Final copy/layout/switcher behavior, visual tokens, accessibility test scope and evidence. |
 | OI-09 Technical/hosting | Static-first architecture; HTTPS required; no paid domain/hosting purchase, vendor commitment, external API or customer-data region decision until owner approval. | Keeps first release simple and avoids unapproved spending/data processing. | Domain/DNS ownership, provider, budget, data-region constraints and release authority. |
 | OI-10 Operations/release | Do not publish to production until a named release owner, monitoring contact, backup/restore plan (where applicable), incident route and rollback procedure are recorded and tested. | Prevents an unmanaged public launch. | Name/role of responsible people and operational responsibilities. |
 | OI-11 Acceptance | Require approved content and scope, working phone/email links, accurate location selector, no unverified service claims, mobile/browser checks, accessibility checks, security/privacy review, documented exclusions and explicit owner sign-off. | Makes acceptance evidence measurable and prevents a visual-only sign-off. | Owner accepts measurable criteria and signs off the package/release. |
@@ -591,7 +591,7 @@ The project owner instructed: “Pahle ise dalo bad me jab lagega ham update kar
 | OI-05 Privacy/data | No analytics/advertising trackers or unnecessary cookies; no live customer-data processing before review. DEC-BBE-010 retention preference remains bounded by law/customer rights/security. | Fields, lawful basis, notice/consent, processors, access, rights, backup and secure deletion remain mandatory later gates. |
 | OI-06 Operations | Sole owner handles enquiries; sole designated destination remains `bibugspest24@gmail.com`. | No other staff, recipient or live delivery claim; secure delivery, abuse/failure handling and end-to-end tests remain required. |
 | OI-07 Content/portfolio | Release 1 remains Contact, Address and Previous Work; empty/withheld portfolio is acceptable. | Only genuine completed jobs with evidence and publication permission may be shown; exact copy/legal notices remain deferred. |
-| OI-08 Design/accessibility | Responsive mobile-first, semantic HTML, keyboard operability, visible focus, labelled controls and readable contrast. WCAG 2.2 AA is the target. | Brand assets, final visual direction, launch languages and measured conformance remain pending; do not claim compliance before testing. |
+| OI-08 Design/accessibility | Responsive mobile-first, semantic HTML, keyboard operability, visible focus, labelled controls and readable contrast. Hindi/English language scope is approved under DEC-BBE-016; WCAG 2.2 AA remains a target. | Brand assets, final copy/layout/switcher behavior and measured conformance remain pending; do not claim compliance before testing. |
 | OI-09 Technical/hosting | Static-first/minimal-dependency architecture where suitable; HTTPS required. | No domain/hosting purchase, DNS change, external processor, budget commitment or production customer-data storage without separate approval. |
 | OI-10 Operations/release | Owner remains business decision authority; documented monitoring, incident route, backup/recovery and rollback required before launch. | Operational implementation, named support contact, tests and release evidence remain later gates. |
 | OI-11 Acceptance | Apply the Release-1 acceptance criteria in Specification 36 Section 8; documentation acceptance and production release are separate. | Explicit package acceptance and separate production-release approval remain pending; no automatic launch authorization. |
@@ -761,9 +761,9 @@ The candidate manual workflow, conceptual lifecycle, handling boundaries and pre
 
 ## 29. Release-1 public copy drafts — M-114 (2026-12-27)
 
-**Status:** DRAFT COPY OPTIONS — NOT OWNER-APPROVED, NOT PUBLISHED; NO LAUNCH LANGUAGE SELECTED.
+**Status:** HISTORICAL DRAFT OPTIONS — bilingual language scope was later approved under DEC-BBE-016; exact copy remains under editorial review and is not published.
 
-Specification 36 Section 16 contains restrained English and Hindi alternatives for the three approved areas only. Both are drafts, not a decision that the site must be bilingual. They use only owner-supplied identity, contact and address facts; the Previous Work area remains empty/withheld until genuine evidence and publication permission exist.
+Specification 36 Section 16 contains restrained English and Hindi alternatives for the three approved areas only. DEC-BBE-016 later selected both Hindi and English; M-126 provides a reconciled recommended copy/IA proposal. These drafts still require final editorial approval. They use only owner-supplied identity, contact and address facts; the Previous Work area remains empty/withheld until genuine evidence and publication permission exist.
 
 **No implied approval:** No service claim, availability/coverage, operating hours, emergency promise, response-time, certification, guarantee, pricing, testimonial, portfolio example, map pin or live enquiry processing is added. Exact language, CTA and final copy remain owner decisions.
 
@@ -819,7 +819,7 @@ BI-BUGS Pest Control Services Pvt Ltd
 - Do not create sample portfolio entries. Keep Previous Work empty or withheld until genuine completed-work evidence and publication permission exist.
 - Do not add service catalogue, service-area claims, map pin, opening hours, response-time promise, booking/payment, WhatsApp, customer account or staff contact.
 - Preserve the exact supplied phone numbers, email and address. Do not translate or normalize the address or legal/display identity.
-- Final language choice, terminology, CTA, punctuation, capitalization and exact public copy remain owner decisions.
+- Bilingual language scope is closed by DEC-BBE-016. Final terminology, CTA, punctuation, capitalization, switcher/default behavior and exact public copy remain review items under M-126.
 ## 30. Release-1 measurable acceptance checklist and verification matrix — M-115 (2026-12-28)
 
 **Status:** PARTIALLY OWNER-ACCEPTED REQUIREMENT DIRECTION — DEC-BBE-017 accepts the amended Release-1 acceptance direction and the specific validation items it records. The full technical acceptance matrix, unapproved thresholds and all runtime evidence remain open. This does not authorize implementation, live enquiry processing, publication or production release.
@@ -836,7 +836,7 @@ The Release-1 acceptance scope is limited by DEC-BBE-011 to: (1) Contact, includ
 | ACC-FRM-03 | No real customer data is collected, transmitted, stored or logged before WREQ-DATA-001 and security/legal gates are approved | Network inspection, endpoint/configuration inventory, synthetic-only test evidence | Any live endpoint, provider, database or third-party processor without approval |
 | ACC-ADDR-01 | Address text exactly matches the owner-supplied address; no inferred coordinates, map pin, hours, branch or service coverage | Rendered text comparison | Any altered address or unsupported geographic/business claim |
 | ACC-WORK-01 | Every public work item has genuine completed-job evidence and explicit publication permission; absent evidence means empty/withheld state | Per-item evidence and permission record, owner review record, rendered content check | Fabricated/example item, unsupported outcome, or identifiable media without permission |
-| ACC-COPY-01 | Only explicitly owner-approved language and final copy are published | Dated copy approval reference and rendered text diff | English/Hindi draft treated as selected without approval |
+| ACC-COPY-01 | Only explicitly owner-approved language and final copy are published | DEC-BBE-016 approves Hindi and English scope; exact copy still needs editorial approval and rendered text diff | Draft wording or switcher/default behavior treated as approved without review |
 | ACC-SCOPE-01 | Public release contains only the three DEC-BBE-011 areas and approved content | Route/DOM/content inventory | Unapproved Services, Service Areas, FAQ, staff portal, booking, payment, account, WhatsApp, analytics or other page/function |
 | ACC-MOB-01 | At agreed mobile, tablet and desktop viewports there is no unintended horizontal overflow; all content and controls remain usable | Recorded viewport matrix, screenshots and automated overflow checks | Clipped content, overlapping controls, unreadable layout or blocked keyboard access |
 | ACC-A11Y-01 | Semantic headings/landmarks, programmatic labels, keyboard operation, visible focus, meaningful link names and accessible error association are verified; WCAG 2.2 AA remains a target, not a compliance claim | Automated scan plus manual keyboard/screen-reader/contrast review and documented findings | Critical/serious barriers unresolved or conformance claimed without evidence |
@@ -937,21 +937,21 @@ DEC-BBE-017 has since approved Name 2–80 characters, the Indian 10-digit mobil
 
 | Group | Phase 2 discovery disposition | Remaining evidence / gate | Can close by documentation alone? |
 |---|---|---|---|
-| OI-01 Identity/brand | Conservative Release-1 plain-text identity accepted under DEC-BBE-012; copy alternatives drafted | Owner must select final public wording/language; brand assets remain deferred and are not required for the minimal text-only scope | No, final public copy needs owner selection |
+| OI-01 Identity/brand | Conservative Release-1 plain-text identity accepted under DEC-BBE-012; bilingual scope accepted under DEC-BBE-016; M-126 copy draft ready | Owner review of exact public wording/CTA; brand assets remain deferred and are not required for the minimal text-only scope | Partly; language scope is closed, final wording remains open |
 | OI-02 Services/claims | Release-1 Services page and unverified claims excluded under DEC-BBE-011/-012; fertilizer/khad-bhandar exclusion remains | Per-service capability and compliance evidence are future-scope gates | Yes for Release-1 exclusion; no for future service publication |
 | OI-03 Contact/geography | Supplied phones, email and Morena address captured; location selector deferred from Release 1 | Final copy review only for Release 1; service coverage/hours/map remain out of scope | Yes for scope exclusion; no for any new public claim |
 | OI-04 Customer journey | Three-area Release-1 scope, form presence, six fields, requiredness and amended validation direction are recorded under DEC-BBE-011/-014/-015/-017 | Remaining normalization/error copy, unapproved optional-field limits, problem taxonomy/Other behavior, privacy and secure processing gates | Partly; approved rules are closed, remaining details and processing need review/evidence |
 | OI-05 Privacy/data | Data-flow options and threat model documented; DEC-BBE-010 retention preference recorded | Qualified privacy/legal review, purpose/lawful basis, notice, rights, retention controls, data-flow and security evidence | No; qualified review and owner approval required |
 | OI-06 Enquiry operations | Sole owner handler and sole company-email destination recorded under DEC-BBE-009 | Delivery provider, mailbox security, failure/retry evidence and approved operational procedure | No; provider and end-to-end evidence required |
 | OI-07 Content/portfolio | Previous Work is evidence-gated; empty/withheld state is acceptable | Genuine completed-work evidence and publication/customer/media permissions, if any entry is to be shown | Yes for an intentionally empty state; no for publishing entries |
-| OI-08 Design/accessibility | Mobile-first responsive direction accepted; draft layout and English/Hindi copy options exist | Owner selects language and layout direction; measurable accessibility/browser acceptance remains to be approved and tested | No, owner selection and test evidence required |
+| OI-08 Design/accessibility | Mobile-first responsive direction accepted and Hindi/English language scope approved; M-126 proposes a three-area layout | Owner review of one-page layout/navigation and switcher/default behavior; measurable accessibility/browser acceptance remains to be tested | Partly; language scope closed, layout and evidence remain open |
 | OI-09 Technical/hosting | Static-first and HTTPS preference recorded; no spend or DNS change authorized | Owner decision on domain control, provider, budget, data region and permitted integrations | No, explicit owner decision required |
 | OI-10 Operations/release | Owner remains business authority; backup/monitoring/incident/rollback gates documented | Named operational contact/roles, tested recovery/rollback and release procedure | No, operational evidence required |
 | OI-11 Acceptance | M-115 acceptance direction and measurable criteria documented; DEC-BBE-017 approves the amended requirement direction and named validation items | Review residual technical thresholds not covered by DEC-BBE-017; product-level execution evidence and separate production approval remain later gates | Partly; approved direction is closed, residual thresholds/evidence remain open |
 
 **Phase 2 exit rule:** Phase 2 may be marked complete only when every requirement needed to define the approved Release-1 scope is either (a) owner-approved with testable acceptance criteria, or (b) explicitly excluded/deferred with an approved boundary and a named downstream gate; all privacy/data and enquiry-processing requirements must be sufficiently defined to prevent unsafe implementation. Phase 2 closure does not mean the website is implemented, legally cleared, hosted or released.
 
-**Current outcome:** NOT READY FOR PHASE 2 CLOSURE. M-117 closes the reconciliation/documentation gap, not the remaining owner, qualified-review or evidence gates. M-119/DEC-BBE-017 subsequently approved the amended acceptance direction; the remaining matrix thresholds and runtime evidence are not thereby approved. The hard blockers are: (1) owner selection of launch language and final copy/layout direction; (2) finalization of the remaining M-116 details not superseded by DEC-BBE-017 (normalization, error wording and unapproved optional-field/problem-detail limits); (3) qualified privacy/legal review and approved purpose/lawful basis/notice/data-rights process; (4) owner selection of permitted secure delivery/provider and data-region approach; (5) mailbox/security and end-to-end failure evidence; (6) review of residual M-115 acceptance criteria and technical thresholds not covered by DEC-BBE-017; (7) portfolio evidence/permissions if any work item is to be published; (8) owner-confirmed domain/hosting/budget and operational responsibilities before production planning.
+**Current outcome:** NOT READY FOR PHASE 2 CLOSURE. M-117 closes the reconciliation/documentation gap, not the remaining owner, qualified-review or evidence gates. M-119/DEC-BBE-017 subsequently approved the amended acceptance direction; the remaining matrix thresholds and runtime evidence are not thereby approved. The hard blockers are: (1) owner review of final bilingual copy/layout/navigation and language-control behavior (Hindi/English scope is already approved under DEC-BBE-016); (2) finalization of the remaining M-116 details not superseded by DEC-BBE-017 (normalization, error wording and unapproved optional-field/problem-detail limits); (3) qualified privacy/legal review and approved purpose/lawful basis/notice/data-rights process; (4) owner selection of permitted secure delivery/provider and data-region approach; (5) mailbox/security and end-to-end failure evidence; (6) review of residual M-115 acceptance criteria and technical thresholds not covered by DEC-BBE-017; (7) portfolio evidence/permissions if any work item is to be published; (8) owner-confirmed domain/hosting/budget and operational responsibilities before production planning.
 
 **No silent defaults:** This register does not choose a provider, lawful basis, language, domain, budget, service claim, public portfolio item, staff role or production configuration. DEC-BBE-009 through DEC-BBE-015 remain controlling. No live customer data may be collected or transmitted. No product coding is authorized by this reconciliation alone.\n
 
@@ -1077,3 +1077,77 @@ The dedicated Ministry of Panchayati Raj OGD District and Sub-District resources
 **Ward discovery:** official LGD has a dedicated Ward report at https://lgdirectory.gov.in/viewWard.do, but it requires a CAPTCHA and hierarchy/local-body selections. Do not bypass the CAPTCHA or scrape around it. NIC describes NAPIX as an authorized-developer API platform. An OpenForge LGD integration reference lists /wards/v1/page/{} under the NAPIX base URL and requires client ID/secret; no NAPIX credentials are configured here, and the route/schema has not been directly verified with the publisher. No Ward dataset has been imported and no official Ward count is verified. No CAPTCHA bypass, Ward scraping or Ward import is authorized or performed. Obtain authorized NAPIX access or an approved official export, then verify coverage, parent IDs, versioning and terms before using Ward data.
 
 **Design consequence:** the location architecture may use the dedicated OGD District/Sub-District sources as a reference candidate after freshness/language review; Ward remains a separate hard gate. The public selector must not appear complete until Ward data is acquired, validated and licensed. Manual locality/address entry remains available. No public location selector, live geolocation or service-coverage claim is implemented.
+
+## 39. M-126 — Reconciled bilingual Release-1 copy and information architecture proposal
+
+**Status:** RECOMMENDED DRAFT FOR OWNER EDITORIAL REVIEW — NOT FINAL COPY APPROVAL, NOT PUBLISHED. The owner has already selected Hindi and English under DEC-BBE-016; this milestone does not ask the owner to repeat that decision.
+
+### 39.1 Proposed Release-1 information architecture
+
+Keep exactly the three owner-approved public areas from DEC-BBE-011:
+1. Contact — contact details and the approved six-field enquiry-form presence.
+2. Address — the exact supplied Morena head-office address.
+3. Previous Work / Work Record — only genuine evidence-backed items; otherwise the approved empty/withheld state.
+
+**Recommended layout (proposal, not an owner decision):** one responsive page with three clearly labelled sections and simple in-page navigation. Header contains a plain-text BI-BUGS identity and a visible Hindi / English language control. The language control must not imply a default language; the default/switcher persistence and URL behavior remain open. On mobile, stack content vertically and keep the contact methods easy to reach. Use semantic landmarks, visible focus, labelled controls and readable contrast. No logo is invented; no extra Home, About, Services, Service Areas, FAQ, staff portal, booking or payment page is added.
+
+### 39.2 Recommended English copy
+
+**Identity:** BI-BUGS Pest Control Services Pvt Ltd
+
+**Contact — heading:** Contact
+
+**Contact — body:** For enquiries, contact BI-BUGS Pest Control Services using the phone numbers or email below.
+
+**Phone:** 7049967806
+
+**Phone:** 7869120139
+
+**Email:** bibugspest24@gmail.com
+
+**Address — heading:** Head Office
+
+**Address — body:** Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001.
+
+**Previous Work — heading:** Previous Work
+
+**Previous Work — empty-state copy:** Work records will be displayed here only after they have been verified and approved for publication.
+
+### 39.3 Recommended Hindi copy
+
+**व्यावसायिक पहचान:** BI-BUGS Pest Control Services Pvt Ltd
+
+**संपर्क — शीर्षक:** संपर्क करें
+
+**संपर्क — विवरण:** पूछताछ के लिए नीचे दिए गए फोन नंबर या ईमेल पर BI-BUGS Pest Control Services से संपर्क करें।
+
+**फोन:** 7049967806
+
+**फोन:** 7869120139
+
+**ईमेल:** bibugspest24@gmail.com
+
+**पता — शीर्षक:** मुख्य कार्यालय
+
+**पता — विवरण:** Near Railway Station, Manohar Nagar, Tussi Pura, Morena, Madhya Pradesh 476001.
+
+**पूर्व कार्य — शीर्षक:** पूर्व कार्य
+
+**पूर्व कार्य — खाली-अवस्था संदेश:** कार्य रिकॉर्ड की जाँच और प्रकाशन की अनुमति मिलने के बाद ही उन्हें यहाँ दिखाया जाएगा।
+
+### 39.4 Enquiry form presentation boundary
+
+The Contact section includes the six owner-approved fields and requiredness from DEC-BBE-014/-015, as amended by DEC-BBE-017. Use the approved Name/mobile/Email/Message/problem-choice rules reconciled in Section 31. The locality hierarchy is State → District → Tehsil → Ward, but M-125 confirms that Ward data is not yet acquired; manual address entry must remain available. The form may be presented as a design, but the submit action must remain non-operational until WREQ-DATA-001, privacy/legal review, provider/mailbox security and end-to-end synthetic tests pass. Do not show a fake success message. Keep phone/email contact visible as the available route while submission is disabled.
+
+### 39.5 Copy and layout acceptance checks
+
+- English and Hindi communicate equivalent facts and do not add claims in either language.
+- Phone numbers, email, legal/display identity and postal address match the owner-supplied values exactly.
+- No unverified service, service availability, geographic coverage, price, guarantee, certification, opening hours, emergency or response-time claim appears.
+- Previous Work is empty/withheld until genuine evidence and publication permission exist.
+- The language control is keyboard accessible; no default language or persistence behavior is assumed before approval.
+- Contact form requiredness follows DEC-BBE-015 and validation direction follows DEC-BBE-017; no live submission or success state exists before gates pass.
+- The Ward hierarchy never pretends to be complete; manual fallback remains usable.
+- The page contains only the three DEC-BBE-011 public areas.
+
+**Still requiring owner review:** exact bilingual wording and CTA; whether the one-page anchor layout is accepted; language-control presentation/default/persistence; final typography/colour/brand assets if any are supplied; final empty-state wording. This proposal is a ready review draft, not a silent owner approval.

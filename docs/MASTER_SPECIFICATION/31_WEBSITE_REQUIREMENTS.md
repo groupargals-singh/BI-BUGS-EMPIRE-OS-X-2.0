@@ -233,7 +233,7 @@ No new business requirements are created from unknown workbook fields. When an o
 
 `RECEIVED` is not `OWNER_APPROVED`; `OWNER_APPROVED` is not `IMPLEMENTED`; implementation is not `TESTED`; test pass is not release or production verification. Do not skip lifecycle states. Keep a requirement in the workbook until its evidence and approval are traceable here.
 
-**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 high-level responsive design direction WREQ-UX-001 (DEC-BBE-014), and bilingual Release-1 scope WREQ-UX-003 (DEC-BBE-016); three-area sitemap WREQ-WEB-001 (DEC-BBE-011); and atomic Release-1 content/evidence boundaries WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 (DEC-BBE-009, -011 and -012). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, detailed validation/requiredness, exact copy, portfolio evidence/permissions, service-specific public content and production operation remain gated.
+**Current owner-approved website requirement records:** Project-level scope facts WREQ-C-001 through WREQ-C-004; geographic selector WREQ-GEO-001; enquiry-form presence WREQ-CJ-002 (DEC-BBE-007); six-field enquiry inventory WREQ-CJ-004 high-level responsive design direction WREQ-UX-001 (DEC-BBE-014), and bilingual Release-1 scope WREQ-UX-003 (DEC-BBE-016); three-area sitemap WREQ-WEB-001 (DEC-BBE-011); and atomic Release-1 content/evidence boundaries WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 (DEC-BBE-009, -011 and -012). Historical WREQ-CJ-003 remains PROPOSED and is not the owner-approved field inventory. Privacy/data processing, residual validation details, exact copy/layout, portfolio evidence/permissions, service-specific public content and production operation remain gated.
 
 
 ## 19. Comprehensive candidate service catalogue direction — 2026-11-21
@@ -569,11 +569,11 @@ A PASS means the current repository records are internally consistent. It does n
 - **Alternative:** One single page with three anchor-linked sections instead of separate page routes. No choice is made between these alternatives by this proposal.
 - **Explicit exclusions:** No hero marketing claim, service catalogue, service-area selector, map, fabricated portfolio cards, staff login, booking/payment, customer account, chat/WhatsApp, external widgets, analytics or advertising tracker.
 - **Visual direction:** Modern, professional and mobile-first as already accepted at high level. Use a restrained, accessible neutral presentation as a temporary design exercise only; no final brand palette, logo, font family, imagery or visual identity is approved.
-- **Language:** Do not assume Hindi-only, English-only or bilingual publication. Launch language(s), translated copy and translation review remain owner decisions.
+- **Language:** Hindi and English scope is owner-approved under DEC-BBE-016/WREQ-UX-003. Exact translations/editorial approval, default language, switcher behavior and URL/navigation structure remain open.
 - **Acceptance criteria if approved:** (a) only the three approved areas are navigable; (b) navigation labels match the owner-approved copy; (c) Contact is usable on mobile and desktop; (d) Address is exact text without map/coverage inference; (e) Previous Work remains empty/withheld absent approved evidence; (f) no unapproved feature or marketing content appears; (g) keyboard, focus, labels, contrast and responsive tests pass.
-- **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014; WREQ-WEB-001, WREQ-UX-001, WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001, WREQ-WORK-001; OI-07/OI-08.
+- **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014, DEC-BBE-016; WREQ-WEB-001, WREQ-UX-001, WREQ-UX-003, WREQ-ID-001, WREQ-CNT-001, WREQ-ADDR-001, WREQ-WORK-001; OI-07/OI-08.
 - **Lifecycle:** `PROPOSED`; `NOT OWNER APPROVED`, `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
-- **Explicit non-approval:** No single-page vs multi-page choice, navigation labels, final copy, languages, palette, logo, imagery or visual tokens are approved by this proposal.
+- **Explicit non-approval:** No single-page vs multi-page choice, navigation labels, final copy, default language, switcher behavior, palette, logo, imagery or visual tokens are approved by this proposal. Bilingual Hindi/English scope itself is already owner-approved under DEC-BBE-016/WREQ-UX-003.
 
 
 ## 38. WREQ-UX-003 — Bilingual Hindi and English Release-1 content

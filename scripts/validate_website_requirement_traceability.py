@@ -97,7 +97,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         errors.append("WREQ-CJ-005 requiredness must remain owner-approved; only detailed validation is proposed")
 
     layout_proposal = defined.get("WREQ-UX-002", "")
-    for marker in ("PROPOSED", "NOT OWNER APPROVED", "Contact", "Address", "Previous Work", "separate page routes", "anchor-linked sections", "launch language", "map", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
+    for marker in ("PROPOSED", "NOT OWNER APPROVED", "Contact", "Address", "Previous Work", "separate page routes", "anchor-linked sections", "Hindi and English scope is owner-approved", "default language", "map", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
         if marker.lower() not in layout_proposal.lower():
             errors.append(f"WREQ-UX-002 missing proposed layout boundary: {marker}")
     if "OWNER_APPROVED" in layout_proposal:
@@ -161,10 +161,14 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     for rid in ("OI-01", "OI-02", "OI-03", "OI-04"):
         if rid in status and "PARTIALLY RESOLVED" not in status[rid]:
             errors.append(f"{rid} must remain partially resolved")
-    for n in (5, 7, 8, 9, 10, 11):
+    for n in (5, 7, 9, 10, 11):
         rid = f"OI-{n:02d}"
         if rid in status and "OPEN" not in status[rid]:
             errors.append(f"{rid} must remain open")
+    if "OI-08" in status and "PARTIALLY RESOLVED" not in status["OI-08"]:
+        errors.append("OI-08 must be partially resolved after DEC-BBE-016 bilingual language approval; layout/switcher/accessibility details remain open")
+    if "OI-08" in status and "DEC-BBE-016" not in status["OI-08"]:
+        errors.append("OI-08 must reference DEC-BBE-016 for the approved Hindi/English scope")
     if "OI-06" in status and "PARTIALLY RESOLVED" not in status["OI-06"]:
         errors.append("OI-06 must be partially resolved after DEC-BBE-009; privacy and secure workflow gates remain")
     for rid in ("OI-05", "OI-06"):
@@ -186,7 +190,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         "new_owner_approved_requirements": ["WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001"],
         "proposed_requirement": ["WREQ-CJ-003", "WREQ-DATA-001", "WREQ-UX-002"],
         "owner_input_groups": len(oi_ids),
-        "open_owner_input_groups": 6,
+        "open_owner_input_groups": 5,
         "decision_ids": sorted(log_ids),
         "requirement_decision_references": sorted(refs),
         "boundary": "Integrity check only; not owner approval or implementation evidence."

@@ -23,7 +23,7 @@ class ReleaseOneCopyDraftTests(unittest.TestCase):
     def test_english_and_hindi_drafts_precede_later_bilingual_decision(self):
         self.assertIn("English public-copy option", self.section)
         self.assertIn("Hindi public-copy option", self.section)
-        self.assertIn("NO LAUNCH LANGUAGE SELECTED", self.section)
+        self.assertIn("bilingual language scope was later approved", self.section)
         decision = (ROOT / "docs/DECISIONS/DECISION_LOG.md").read_text(encoding="utf-8")
         self.assertIn("DEC-BBE-016", decision)
         self.assertIn("Hindi and English", decision)
@@ -33,8 +33,8 @@ class ReleaseOneCopyDraftTests(unittest.TestCase):
             "Do not add claims",
             "Do not imply the enquiry form is live",
             "Do not create sample portfolio entries",
-            "not owner-approved",
-            "NOT PUBLISHED",
+            "historical draft options",
+            "not published",
         ):
             self.assertIn(boundary.lower(), self.section.lower())
 
@@ -44,8 +44,8 @@ class ReleaseOneCopyDraftTests(unittest.TestCase):
 
     def test_owner_packet_keeps_publication_gate(self):
         section = PACKET.split("## 16. Release-1 public copy options", 1)[1]
-        self.assertIn("NOT APPROVED OR PUBLISHED", section)
-        self.assertIn("No language is selected", section)
+        self.assertIn("HISTORICAL DRAFT", section)
+        self.assertIn("DEC-BBE-016 later approved both Hindi and English", section)
 
 
 if __name__ == "__main__":

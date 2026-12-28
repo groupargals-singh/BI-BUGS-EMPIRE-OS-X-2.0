@@ -268,3 +268,5 @@ Review the near-term roadmap at each major milestone and the strategic horizon a
 **M-124 Phase 2 update — 2026-12-28:** M-115 acceptance criteria are now mapped to owner decisions and evidence gates. DEC-BBE-017 approval is limited to the amended acceptance direction it explicitly records; remaining technical thresholds and runtime evidence remain open.
 
 **M-125 Phase 2 evidence update — 2026-12-28:** Dedicated OGD District and Sub-District masters are now acquired and parent-validated. Ward report/API access remains unverified pending authorized NAPIX access; row-level Sub-District dates require freshness review.
+
+**M-126 Phase 2/3 update — 2026-12-28:** Recommended bilingual copy and a three-section Contact/Address/Previous Work layout are ready for review. Exact wording, one-page layout and language-control behavior remain unapproved.

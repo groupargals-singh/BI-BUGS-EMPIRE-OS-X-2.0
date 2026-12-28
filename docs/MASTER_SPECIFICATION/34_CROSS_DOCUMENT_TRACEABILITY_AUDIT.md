@@ -592,3 +592,7 @@ Specification 32 Section 30.1A maps each M-115 acceptance criterion to its contr
 ## 48. M-125 — WREQ-GEO-002 District/Tehsil source evidence and Ward gate
 
 WREQ-GEO-002 now has direct official OGD evidence for District and Sub-District reference data: 785 District and 7,151 Sub-District rows, 36 States/UTs, all parent District codes resolving with matching State codes. Specification 35 Section 17 and audit JSON record the checksums, freshness caveat and missing local-language labels. The official LGD Ward report and NAPIX route are identified, but no authorized NAPIX credentials or imported Ward snapshot exist. The four-level requirement remains incomplete and cannot be marked implemented. Testing Specification 18 Sections 89.17–89.18 define the regression boundary.
+
+## 49. M-126 — Bilingual Release-1 copy and IA reconciliation
+
+DEC-BBE-016 controls the Hindi/English language scope. Specification 32 Section 39 provides recommended equivalent copy and a proposed one-page, three-section Contact/Address/Previous Work layout. It does not approve exact copy, default/switcher behavior or layout. WREQ-CNT-001, WREQ-ADDR-001 and WREQ-WORK-001 remain controlling; form requiredness/validation follow DEC-BBE-015/-017; live submit remains blocked by WREQ-DATA-001 and security gates. Testing Specification 18 Section 89.19 checks content consistency and scope only.
