@@ -1209,3 +1209,11 @@ Run python scripts/audit_lgd_hierarchy_coverage.py and python -m unittest testin
 ## 89.16 M-123 DEC-BBE-017 validation supersession regression
 
 Documentation regression must confirm that Name 2–80, Indian 10-digit mobile with common +91/space/hyphen formatting and no OTP, optional Email syntax validation, optional Message maximum 2,000, required selectable problem choice and bilingual accessible errors are the current owner-approved direction. It must also confirm that M-116 Name 1–100, Mobile 10–16 and free-text problem 3–500 are marked superseded, while Email 254 and locality 100 remain unapproved proposals. The test must preserve DEC-BBE-015 requiredness and the no-live-processing boundary. This is a documentation regression, not runtime validation or privacy/security approval.
+
+## 89.17 M-125 official OGD District/Sub-District hierarchy regression
+
+Run python scripts/validate_official_ogd_lgd_admin_hierarchy.py and python -m unittest testing.test_official_ogd_lgd_admin_hierarchy -v. Verify the two snapshot SHA-256 manifests and row counts (785 District; 7,151 Sub-District), 36-State/UT coverage, unique codes, all Sub-District parent District codes and matching State codes, zero orphan/mismatch/duplicate/name-conflict rows, selected-state counts, blank local-language labels, the single missing Census code and the row-level last_updated caveat. The test must confirm the generated audit matches the committed JSON. This does not prove every row is current, approve public redistribution beyond the source licence, or satisfy Ward coverage.
+
+## 89.18 M-125 Ward source access boundary regression
+
+Documentation regression must verify the official LGD Ward report route, CAPTCHA boundary, NAPIX authorized-developer access requirement, the Ward endpoint's status as an unverified implementation reference, missing NAPIX credentials, and the fact that no Ward dataset/count has been imported or verified. No CAPTCHA bypass, credential guessing, scraping or fabricated Ward records are allowed. Public four-level selector remains blocked until an approved source is acquired and validated.

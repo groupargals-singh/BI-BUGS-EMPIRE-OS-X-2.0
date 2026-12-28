@@ -265,6 +265,35 @@ The dataset includes 304,348 Full and 48,849 Partial coverage rows. Source date_
 
 **Integrity and limits:** The source snapshot has 17,252 repeated (stateCode, entityType, entityCode) keys and 49 keys with multiple entity names; these reflect repeated/variant coverage associations and must not be treated as unique canonical entities without source-specific review. The audit records 577 exception-register rows, all still UNRESOLVED_REVIEW_ONLY. No missing Ward IDs, Tehsil IDs, parent relationships, names or district mappings are inferred. Source records remain unchanged.
 
-**Conclusion:** The official OGD resource is a mixed local-body and coverage dataset, not a complete canonical State → District → Tehsil → Ward hierarchy. It supplies useful District/Subistrict/Village coverage evidence, but does not supply Ward records. A separate authoritative Ward source and a validated Tehsil master/crosswalk are required before implementing the requested full cascading selector. Until then, a public selector must not pretend the four levels are complete; the eventual product needs a clear manual fallback and source-backed availability state.
+**Conclusion:** The official OGD resource is a mixed local-body and coverage dataset, not a complete canonical State → District → Tehsil → Ward hierarchy. It supplies useful District/Subistrict/Village coverage evidence, but does not supply Ward records. At M-122, a separate authoritative Ward source and a validated Tehsil master/crosswalk were still required. M-125 later acquired and validated the dedicated official OGD Sub-District master (see Section 17); the Ward source remains a separate acquisition gate. Until Ward data is acquired and validated, a public selector must not pretend the four levels are complete; the eventual product needs a clear manual fallback and source-backed availability state.
 
 **Acceptance boundary:** M-122 closes the reproducible source entity-level feasibility audit only. It does not close the 577 exception dispositions, establish complete Tehsil/Ward coverage, resolve redistribution terms for every source, approve a map provider, implement the selector, or assert BI-BUGS service availability.
+
+## 17. Dedicated official OGD District and Sub-District source import — M-125 (2026-12-28)
+
+The dedicated official OGD resources were queried using the existing DATA_GOV_IN_API_KEY from the protected user config; the key was never printed or stored in the repository. Full snapshots and manifests are pinned:
+
+| Resource | Resource UUID | API metadata updated | Imported rows | Snapshot SHA-256 |
+|---|---|---|---:|---|
+| LGD Districts | 37231365-78ba-44d5-ac22-3deec40b9197 | 2026-12-28T03:00:23Z | 785 | bbbde508d660a15a17cc2387fa8d0d956856555c02d595c5b464ba52698666f6 |
+| LGD Sub-Districts | 6be51a29-876a-403a-a6da-42fde795e751 | 2026-12-28T03:30:28Z | 7,151 | e1b5565179c1c5fe92bd9a0cffbabc15bf50b84ed3c41da9b90864ae7329e11e |
+
+**Verified hierarchy:** both resources contain 36 States/UTs; 785 unique state/district codes; 7,151 unique state/subdistrict codes; 783 distinct state/district parent pairs referenced by Sub-District rows. All 7,151 Sub-District rows resolve to a District code in the paired master and the State code matches. There are zero orphan parent rows, zero parent-state mismatches, zero duplicate district/subdistrict code keys and zero English-name conflicts. Two District records have no Sub-District rows; retain that fact rather than inventing children.
+
+**Owner-selected state reference counts:** Madhya Pradesh 55 District / 435 Sub-District; Rajasthan 50 / 426; Uttar Pradesh 75 / 350. These are administrative reference counts only, not BI-BUGS service coverage.
+
+**Data quality caveats:** 37 District rows have no local-language district label; 3,860 Sub-District rows have no local-language subdistrict label; one Sub-District row has no Census 2011 code. Preserve blanks; do not fabricate Hindi labels or census codes. Most importantly, the Sub-District resource metadata reports updated_date 2026-12-28T03:30:28Z, but all 7,151 row-level last_updated values are 2024-10-07. Metadata refresh must not be represented as row-level freshness or proof of current ground truth. Recheck the live LGD/NAPIX source and state-level changes before public use.
+
+**Reproducibility:** regenerate with python scripts/import_official_ogd_lgd_districts.py and python scripts/import_official_ogd_lgd_subdistricts.py (DATA_GOV_IN_API_KEY must be provided in the environment), then run python scripts/validate_official_ogd_lgd_admin_hierarchy.py. The audit is data/LGD_ADMIN_DISTRICT_SUBDISTRICT_AUDIT_2026-12-28.json. Import scripts never print or persist the key.
+
+### 17.1 Ward-source discovery — current acquisition boundary
+
+The official LGD portal exposes a dedicated “LGD Codes of Wards” report at https://lgdirectory.gov.in/viewWard.do. The page requires State, Hierarchy Level, Local Body Type and a CAPTCHA before returning data. Do not bypass the CAPTCHA or scrape around it.
+
+The NIC NAPIX platform is the official authorized-developer API exchange for government APIs. An OpenForge LGD/NAPIX integration reference documents a Ward endpoint pattern /wards/v1/page/{}, API base https://delhigw.napix.gov.in/nic/lgd/, and client credentials API_CLIENT_ID/API_CLIENT_SECRET. This is an implementation reference, not a verified publisher API contract or evidence that BI-BUGS is authorized. NAPIX client credentials are not configured in the project environment. No Ward API call, Ward data import or Ward count has been verified.
+
+**Next Ward gate:** obtain authorized NAPIX access or an official downloadable Ward export through an approved route; verify publisher documentation, schema, pagination, parent local-body IDs, versioning, update timestamps, coverage and redistribution terms; then acquire a pinned snapshot and reconcile it against the LGD Ward report. Until this gate passes, the requested Ward selector remains incomplete. The 3,820,958 baseline shown in the OpenForge integration README is third-party implementation metadata and must not be treated as an official verified count.
+
+**M-125 boundary:** the District → Sub-District/Tehsil reference chain is now independently acquired and parent-validated. Ward data remains unacquired; Sub-District row-level freshness and missing local-language labels remain review issues. No public selector, geolocation, map provider or BI-BUGS service coverage is approved.
+
+**Source references:** https://www.data.gov.in/resource/local-government-directory-lgd-districts ; https://www.data.gov.in/resource/local-government-directory-lgd-sub-districts ; https://lgdirectory.gov.in/viewWard.do ; https://www.nic.gov.in/service/napix/ ; https://openforge.gov.in/plugins/git/lgd-db-sync-using-napix-api/sync-lgd-python?a=blame&f=README.md&hb=35dd6057b468ca2caf16200fa37b699948a6f23c

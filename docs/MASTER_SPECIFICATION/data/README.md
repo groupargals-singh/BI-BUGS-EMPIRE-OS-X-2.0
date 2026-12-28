@@ -113,3 +113,12 @@ The OGD platform's general GODL-India text permits reuse of shareable, non-sensi
 ## M-122 hierarchy-level audit (2026-12-28)
 
 LGD_ADMIN_HIERARCHY_COVERAGE_AUDIT_2026-12-28.json is a reproducible read-only audit of the pinned 353,197-row official OGD LGD Local Bodies API snapshot. It verifies the source SHA-256 against LGD_OGD_LOCAL_BODIES_API_MANIFEST.json and records entityType/coverageType counts, source update-date span, repeated-key/name-variant counts, Madhya Pradesh subset and all 577 unresolved exception-register rows. It finds 3,868 District, 13,429 Subistrict, 335,900 Village and zero Ward rows. Village is not Ward. The snapshot is not a complete canonical four-level administrative hierarchy. Regenerate with python scripts/audit_lgd_hierarchy_coverage.py; verify with python -m unittest testing.test_audit_lgd_hierarchy_coverage -v. No source rows or IDs are modified or inferred.
+
+## M-125 dedicated LGD District and Sub-District snapshots (2026-12-28)
+
+- LGD_OGD_LGD_DISTRICTS_2026-12-28.csv.gz and its manifest: 785 records, resource UUID 37231365-78ba-44d5-ac22-3deec40b9197.
+- LGD_OGD_LGD_SUBDISTRICTS_2026-12-28.csv.gz and its manifest: 7,151 records, resource UUID 6be51a29-876a-403a-a6da-42fde795e751.
+- Regenerate using scripts/import_official_ogd_lgd_districts.py and scripts/import_official_ogd_lgd_subdistricts.py after setting DATA_GOV_IN_API_KEY in the environment. The key is never stored/printed.
+- Validate using scripts/validate_official_ogd_lgd_admin_hierarchy.py; evidence is LGD_ADMIN_DISTRICT_SUBDISTRICT_AUDIT_2026-12-28.json.
+- All Sub-District row-level last_updated values are 2024-10-07 despite the OGD resource updated_date 2026-12-28; 3,860 local-language subdistrict labels are blank. Do not infer freshness or Hindi names.
+- Ward data is not part of these two snapshots. See Specification 35 Section 17 for the official LGD Ward report and NAPIX access boundary.

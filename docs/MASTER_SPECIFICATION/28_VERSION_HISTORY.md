@@ -555,3 +555,7 @@ Corrected active requirements and test documentation so DEC-BBE-017 supersedes c
 ## 73. M-124 — Acceptance matrix owner-decision reconciliation (2026-12-28)
 
 Mapped each M-115 acceptance criterion to its owner decision and remaining evidence. This prevents blanket over-interpretation of DEC-BBE-017 and keeps technical/runtime gates open.
+
+## 74. M-125 — Official District/Tehsil source acquisition and Ward-source discovery (2026-12-28)
+
+Added dedicated official OGD District/Sub-District snapshots, manifests, parent-integrity audit, import/validation scripts, tests and Ward access boundary. Tehsil reference acquisition is complete for these source snapshots; row freshness and Ward access remain open.

@@ -588,3 +588,7 @@ Specification 32 Section 31, Owner Approval Packet Section 18 and Testing Specif
 ## 47. M-124 — M-115 acceptance matrix disposition under DEC-BBE-017
 
 Specification 32 Section 30.1A maps each M-115 acceptance criterion to its controlling owner decision and remaining evidence. DEC-BBE-017 accepts the amended acceptance direction and the explicit validation items it records; it does not approve unspecified performance/browser/device thresholds or waive runtime, privacy, security, accessibility, backup/recovery and release evidence. Owner Approval Packet Section 17 and Testing Specification 18 Section 89.8 now reflect this boundary. OI-11 is partially resolved: approved requirement direction is closed, while residual technical criteria and production evidence remain open. No new owner decision is inferred.
+
+## 48. M-125 — WREQ-GEO-002 District/Tehsil source evidence and Ward gate
+
+WREQ-GEO-002 now has direct official OGD evidence for District and Sub-District reference data: 785 District and 7,151 Sub-District rows, 36 States/UTs, all parent District codes resolving with matching State codes. Specification 35 Section 17 and audit JSON record the checksums, freshness caveat and missing local-language labels. The official LGD Ward report and NAPIX route are identified, but no authorized NAPIX credentials or imported Ward snapshot exist. The four-level requirement remains incomplete and cannot be marked implemented. Testing Specification 18 Sections 89.17–89.18 define the regression boundary.

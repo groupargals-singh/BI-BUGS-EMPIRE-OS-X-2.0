@@ -1,0 +1,42 @@
+{
+  "source": "Open Government Data (OGD) Platform India",
+  "publisher": "Ministry of Panchayati Raj, Government of India",
+  "resource_title": "Local Government Directory (LGD) - Sub-Districts",
+  "resource_uuid": "6be51a29-876a-403a-a6da-42fde795e751",
+  "resource_page": "https://www.data.gov.in/resource/local-government-directory-lgd-sub-districts",
+  "api_endpoint": "https://api.data.gov.in/resource/6be51a29-876a-403a-a6da-42fde795e751",
+  "api_key_storage": "NOT STORED; supplied via DATA_GOV_IN_API_KEY environment variable",
+  "retrieved_utc": "2026-12-28T13:09:08.584457+00:00",
+  "source_updated_date": "2026-12-28T03:30:28Z",
+  "source_total_records": 7151,
+  "imported_rows": 7151,
+  "page_limit": 10000,
+  "page_count": 1,
+  "fields": [
+    "state_code",
+    "state_name_english",
+    "state_name_local",
+    "state_census2011_code",
+    "district_code",
+    "district_name_english",
+    "district_name_local",
+    "district_census2011_code",
+    "subdistrict_code",
+    "subdistrict_name_english",
+    "subdistrict_name_local",
+    "subdistrict_census2011_code",
+    "last_updated"
+  ],
+  "output_path": "docs/MASTER_SPECIFICATION/data/LGD_OGD_LGD_SUBDISTRICTS_2026-12-28.csv.gz",
+  "output_bytes": 220409,
+  "output_sha256": "e1b5565179c1c5fe92bd9a0cffbabc15bf50b84ed3c41da9b90864ae7329e11e",
+  "license_reference": "Government Open Data License - India (MeitY Gazette notification, 10 February 2017); apply only to the published shareable OGD resource and comply with attribution/exclusions.",
+  "attribution_required": true,
+  "no_endorsement_required": true,
+  "limitations": [
+    "Sub-District records are official source reference data, not BI-BUGS service coverage.",
+    "Preserve source codes and parent district codes; do not infer missing mappings.",
+    "Validate state/district parent integrity and licensing before public selector use.",
+    "Sub-District hierarchy alone does not supply Ward records."
+  ]
+}

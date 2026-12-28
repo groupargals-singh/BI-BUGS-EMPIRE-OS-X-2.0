@@ -1,0 +1,227 @@
+{
+  "audit_id": "BBE-LGD-DISTRICT-SUBDISTRICT-AUDIT-2026-12-28",
+  "audit_date": "2026-12-28",
+  "district_source": {
+    "publisher": "Ministry of Panchayati Raj, Government of India",
+    "resource_title": "Local Government Directory (LGD) - Districts",
+    "resource_uuid": "37231365-78ba-44d5-ac22-3deec40b9197",
+    "resource_page": "https://www.data.gov.in/resource/local-government-directory-lgd-districts",
+    "source_updated_date": "2026-12-28T03:00:23Z",
+    "row_count": 785,
+    "unique_state_district_codes": 785,
+    "snapshot_sha256": "bbbde508d660a15a17cc2387fa8d0d956856555c02d595c5b464ba52698666f6",
+    "manifest_sha256": "cee7f3dbb70aada9955b10eb485794b889b8914e8c4e0d1d1e9d8d9052d010a8"
+  },
+  "subdistrict_source": {
+    "publisher": "Ministry of Panchayati Raj, Government of India",
+    "resource_title": "Local Government Directory (LGD) - Sub-Districts",
+    "resource_uuid": "6be51a29-876a-403a-a6da-42fde795e751",
+    "resource_page": "https://www.data.gov.in/resource/local-government-directory-lgd-sub-districts",
+    "source_updated_date": "2026-12-28T03:30:28Z",
+    "row_count": 7151,
+    "unique_state_subdistrict_codes": 7151,
+    "unique_parent_district_codes_referenced": 783,
+    "snapshot_sha256": "e1b5565179c1c5fe92bd9a0cffbabc15bf50b84ed3c41da9b90864ae7329e11e",
+    "manifest_sha256": "1065de3ebecb047c9ff5b1ccf1c7a4fbda6f35760fcd5eedfab2a1ed98801876"
+  },
+  "state_coverage": {
+    "district_source_state_count": 36,
+    "subdistrict_source_state_count": 36,
+    "per_state": {
+      "Andaman And Nicobar Islands": {
+        "district_rows": 3,
+        "subdistrict_rows": 9
+      },
+      "Andhra Pradesh": {
+        "district_rows": 26,
+        "subdistrict_rows": 679
+      },
+      "Arunachal Pradesh": {
+        "district_rows": 25,
+        "subdistrict_rows": 209
+      },
+      "Assam": {
+        "district_rows": 35,
+        "subdistrict_rows": 160
+      },
+      "Bihar": {
+        "district_rows": 38,
+        "subdistrict_rows": 534
+      },
+      "Chandigarh": {
+        "district_rows": 1,
+        "subdistrict_rows": 1
+      },
+      "Chhattisgarh": {
+        "district_rows": 33,
+        "subdistrict_rows": 251
+      },
+      "Delhi": {
+        "district_rows": 11,
+        "subdistrict_rows": 33
+      },
+      "Goa": {
+        "district_rows": 2,
+        "subdistrict_rows": 12
+      },
+      "Gujarat": {
+        "district_rows": 33,
+        "subdistrict_rows": 270
+      },
+      "Haryana": {
+        "district_rows": 22,
+        "subdistrict_rows": 143
+      },
+      "Himachal Pradesh": {
+        "district_rows": 12,
+        "subdistrict_rows": 188
+      },
+      "Jammu And Kashmir": {
+        "district_rows": 20,
+        "subdistrict_rows": 208
+      },
+      "Jharkhand": {
+        "district_rows": 24,
+        "subdistrict_rows": 264
+      },
+      "Karnataka": {
+        "district_rows": 31,
+        "subdistrict_rows": 240
+      },
+      "Kerala": {
+        "district_rows": 14,
+        "subdistrict_rows": 78
+      },
+      "Ladakh": {
+        "district_rows": 2,
+        "subdistrict_rows": 15
+      },
+      "Lakshadweep": {
+        "district_rows": 1,
+        "subdistrict_rows": 10
+      },
+      "Madhya Pradesh": {
+        "district_rows": 55,
+        "subdistrict_rows": 435
+      },
+      "Maharashtra": {
+        "district_rows": 36,
+        "subdistrict_rows": 358
+      },
+      "Manipur": {
+        "district_rows": 16,
+        "subdistrict_rows": 65
+      },
+      "Meghalaya": {
+        "district_rows": 12,
+        "subdistrict_rows": 55
+      },
+      "Mizoram": {
+        "district_rows": 11,
+        "subdistrict_rows": 28
+      },
+      "Nagaland": {
+        "district_rows": 16,
+        "subdistrict_rows": 120
+      },
+      "Odisha": {
+        "district_rows": 30,
+        "subdistrict_rows": 476
+      },
+      "Puducherry": {
+        "district_rows": 4,
+        "subdistrict_rows": 8
+      },
+      "Punjab": {
+        "district_rows": 23,
+        "subdistrict_rows": 97
+      },
+      "Rajasthan": {
+        "district_rows": 50,
+        "subdistrict_rows": 426
+      },
+      "Sikkim": {
+        "district_rows": 6,
+        "subdistrict_rows": 18
+      },
+      "Tamil Nadu": {
+        "district_rows": 38,
+        "subdistrict_rows": 316
+      },
+      "Telangana": {
+        "district_rows": 33,
+        "subdistrict_rows": 594
+      },
+      "The Dadra And Nagar Haveli And Daman And Diu": {
+        "district_rows": 3,
+        "subdistrict_rows": 3
+      },
+      "Tripura": {
+        "district_rows": 8,
+        "subdistrict_rows": 23
+      },
+      "Uttar Pradesh": {
+        "district_rows": 75,
+        "subdistrict_rows": 350
+      },
+      "Uttarakhand": {
+        "district_rows": 13,
+        "subdistrict_rows": 129
+      },
+      "West Bengal": {
+        "district_rows": 23,
+        "subdistrict_rows": 346
+      }
+    }
+  },
+  "madhya_pradesh": {
+    "district_rows": 55,
+    "subdistrict_rows": 435
+  },
+  "rajasthan": {
+    "district_rows": 50,
+    "subdistrict_rows": 426
+  },
+  "uttar_pradesh": {
+    "district_rows": 75,
+    "subdistrict_rows": 350
+  },
+  "row_level_quality": {
+    "district_local_name_blank_rows": 37,
+    "subdistrict_local_name_blank_rows": 3860,
+    "subdistrict_census2011_code_blank_rows": 1,
+    "subdistrict_last_updated_value_counts": {
+      "2024-10-07": 7151
+    }
+  },
+  "parent_integrity": {
+    "orphan_subdistrict_parent_rows": 0,
+    "state_parent_mismatch_rows": 0,
+    "districts_without_subdistrict_rows": [
+      {
+        "state_name": "West Bengal",
+        "district_code": "315",
+        "district_name": "Kolkata"
+      },
+      {
+        "state_name": "Maharashtra",
+        "district_code": "482",
+        "district_name": "Mumbai"
+      }
+    ],
+    "duplicate_district_code_keys": 0,
+    "duplicate_subdistrict_code_keys": 0,
+    "district_name_conflict_keys": 0,
+    "subdistrict_name_conflict_keys": 0
+  },
+  "findings": [
+    "The dedicated OGD District and Sub-District resources provide a validated State → District → Sub-District/Tehsil reference chain for the 36 States/UTs in these snapshots.",
+    "All 7,151 Sub-District rows map to an existing District code with the same State code in the paired 785-row District snapshot.",
+    "The OGD resource-level updated_date is 2026-12-28, but all Sub-District row-level last_updated values are 2024-10-07; resource metadata freshness must not be misrepresented as row-level refresh.",
+    "Local-language district/subdistrict names and one Census 2011 subdistrict code are blank in some rows; preserve blanks and do not invent translations or census codes.",
+    "These snapshots do not contain Ward records and do not by themselves satisfy the full State → District → Tehsil → Ward selector.",
+    "Administrative reference data does not establish BI-BUGS service availability or public service coverage."
+  ],
+  "validation": "PASS — snapshot checksums, record counts, unique codes, 36-state coverage and district-parent/state consistency verified.",
+  "release_boundary": "Reference-data evidence only; no public selector, Ward source, geolocation, service coverage or production feature is approved."
+}

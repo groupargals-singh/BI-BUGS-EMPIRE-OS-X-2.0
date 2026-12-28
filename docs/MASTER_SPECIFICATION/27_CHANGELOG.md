@@ -515,3 +515,10 @@ Documented proposed Hindi/English pest-problem choices and the end-to-end Releas
 - Added criterion-by-criterion owner-decision disposition for M-115 ACC-CNT/FRM/ADDR/WORK/COPY/SCOPE/MOB/A11Y/SEC/COMP/OPS criteria.
 - Recorded the amended acceptance direction as partially owner-accepted only within DEC-BBE-017's explicit scope; retained residual thresholds and runtime evidence gates.
 - Updated owner packet, testing plan, Phase 2 OI-11 status and traceability; no production or processing approval inferred.
+
+## 74. M-125 — Acquire and validate official LGD District/Tehsil reference data (2026-12-28)
+
+- Imported dedicated OGD Districts (785 rows) and Sub-Districts (7,151 rows) with checksummed manifests using the protected existing OGD API key; no key stored or printed.
+- Validated 36 States/UTs, unique LGD codes and all Sub-District parent District/State relationships; zero orphan or mismatched parents.
+- Recorded Madhya Pradesh, Rajasthan and Uttar Pradesh counts, blank local-language labels and 2024-10-07 row-level freshness caveat.
+- Discovered official LGD Ward report and NAPIX Ward endpoint reference; no authorized NAPIX credentials or Ward import available, so Ward remains blocked.
