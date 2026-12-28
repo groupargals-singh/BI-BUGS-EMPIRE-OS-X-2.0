@@ -561,3 +561,7 @@ DEC-BBE-016 records the owner's explicit selection of both Hindi and English for
 ## 41. Bilingual language-scope traceability — M-118 (2026-12-28)
 
 DEC-BBE-016 is the canonical owner decision selecting Hindi and English for Release 1. WREQ-UX-003 is owner-approved for bilingual scope only and requires equivalent factual content across Contact, Address and Previous Work. The M-114 copy alternatives remain draft wording pending editorial review. Language default, switcher behavior, navigation/URL structure, final translations and privacy/legal text remain open. Testing Specification 18 Section 89.11 defines documentation regression checks. No implementation or publication is claimed.\n
+
+## 42. M-119 owner decision reconciliation — DEC-BBE-017
+
+DEC-BBE-017 records the owner's explicit amended Release 1 direction. New detailed requirements WREQ-CJ-006, WREQ-GEO-002, WREQ-ADM-001 and WREQ-SEC-001 map selectable problem choices, cascading location plus permission-based location-assisted autofill, owner-only Admin Panel/customer lookup, and feature-specific security design. The public Contact/Address/Previous Work areas and bilingual scope remain. Earlier exclusions are superseded only within the explicit new decision boundary. Data source, provider, map coordinates, customer-record source/schema, lawful basis, privacy notice, authentication architecture and security evidence remain open. No live data processing, geolocation, import, email delivery or production release is authorized.

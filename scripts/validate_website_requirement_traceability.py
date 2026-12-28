@@ -31,12 +31,12 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
     expected_facts = {f"WREQ-C-{n:03d}" for n in range(1, 5)}
     if set(facts) != expected_facts or len(facts) != len(set(facts)):
         errors.append("confirmed-fact IDs must be exactly WREQ-C-001 through WREQ-C-004, without duplicates")
-    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-DATA-001", "WREQ-CJ-005", "WREQ-UX-002", "WREQ-UX-003"}
+    expected_detailed = {"WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-003", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-DATA-001", "WREQ-CJ-005", "WREQ-UX-002", "WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001"}
     if set(defined) != expected_detailed:
         errors.append(f"detailed requirement IDs mismatch: found {sorted(defined)}")
 
     approved = []
-    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-CJ-005", "WREQ-UX-003"):
+    for rid in ("WREQ-GEO-001", "WREQ-CJ-002", "WREQ-CJ-004", "WREQ-UX-001", "WREQ-WEB-001", "WREQ-ID-001", "WREQ-CNT-001", "WREQ-ADDR-001", "WREQ-WORK-001", "WREQ-CJ-005", "WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001"):
         block = defined.get(rid, "")
         for marker in ("**Approval:** `OWNER_APPROVED`", "**Acceptance criteria:**", "**Dependencies:**", "**Lifecycle:**", "NOT IMPLEMENTED", "NOT TESTED", "NOT RELEASED"):
             if marker not in block:
@@ -183,7 +183,7 @@ def validate(req_path=REQ, wb_path=WB, log_path=LOG, reg_path=REG):
         "owner_approved_requirement_count": len(approved),
         "historical_proposal_count": 1,
         "current_proposal_count": 2,
-        "new_owner_approved_requirement": "WREQ-UX-003",
+        "new_owner_approved_requirements": ["WREQ-UX-003", "WREQ-CJ-006", "WREQ-GEO-002", "WREQ-ADM-001", "WREQ-SEC-001"],
         "proposed_requirement": ["WREQ-CJ-003", "WREQ-DATA-001", "WREQ-UX-002"],
         "owner_input_groups": len(oi_ids),
         "open_owner_input_groups": 6,

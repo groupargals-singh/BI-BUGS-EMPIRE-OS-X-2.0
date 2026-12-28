@@ -63,9 +63,9 @@ WB = """# Workbook
     for n in range(1, 12)
 ) + "\n\nOI-00 — OWNER APPROVED — NEW_WEBSITE_BUILD\nprivacy handling workflow destination\n"
 
-LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 17))
+LOG = "\n".join(f"## DEC-BBE-{n:03d} — Decision" for n in range(1, 18))
 REG = "| Decision ID | Title |\n|---|---|\n" + "\n".join(
-    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 17)
+    f"| DEC-BBE-{n:03d} | Decision |" for n in range(1, 18)
 )
 
 
@@ -186,6 +186,32 @@ Do not invent logo or brand assets.
 **Dependencies:** DEC-BBE-016; OI-01; OI-08.
 **Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 **Open details:** final copy, default language and switcher behavior remain open.
+"""
+        if "WREQ-CJ-006" not in req:
+            req += """
+## 39. **WREQ-CJ-006 — Selectable pest problem**
+**Approval:** `OWNER_APPROVED`
+**Acceptance criteria:** selectable problem; requiredness matches DEC-BBE-015.
+**Dependencies:** DEC-BBE-017; WREQ-DATA-001.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 40. **WREQ-GEO-002 — Location hierarchy**
+**Approval:** `OWNER_APPROVED`
+**Acceptance criteria:** State → District → Tehsil → Ward; permission-based location; manual fallback.
+**Dependencies:** DEC-BBE-017; WREQ-DATA-001.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 41. **WREQ-ADM-001 — Owner Admin Panel**
+**Approval:** `OWNER_APPROVED`
+**Acceptance criteria:** owner-only User ID/password; prior-customer lookup.
+**Dependencies:** DEC-BBE-017; WREQ-DATA-001.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 42. **WREQ-SEC-001 — Security design**
+**Approval:** `OWNER_APPROVED`
+**Acceptance criteria:** controls map to threats and tests.
+**Dependencies:** DEC-BBE-017; WREQ-ADM-001; WREQ-DATA-001.
+**Lifecycle:** `OWNER_APPROVED`; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 """
         for path, content in zip(self.paths, (req, wb, log, reg)):
             path.write_text(content, encoding="utf-8")

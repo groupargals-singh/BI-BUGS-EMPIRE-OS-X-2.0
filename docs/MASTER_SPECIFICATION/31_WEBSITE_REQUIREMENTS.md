@@ -540,6 +540,8 @@ A PASS means the current repository records are internally consistent. It does n
 
 
 ## 36. WREQ-CJ-005 — Owner-approved enquiry requiredness and minimum validation boundary
+**Superseding owner direction (DEC-BBE-017, 2026-12-28):** The former plain-text City/District and free-text-only Pest-control problem guidance in this historical requirement is superseded by WREQ-GEO-002 (cascading State/District/Tehsil/Ward with optional permission-based location assistance) and WREQ-CJ-006 (required selectable problem options). The six-field requiredness in DEC-BBE-015 remains controlling.
+
 
 - **Requirement ID:** `WREQ-CJ-005`
 - **Title:** Owner-approved minimum requiredness for the six approved enquiry field concepts.
@@ -585,3 +587,54 @@ A PASS means the current repository records are internally consistent. It does n
 - **Dependencies:** DEC-BBE-011, DEC-BBE-012, DEC-BBE-014, DEC-BBE-016; WREQ-WEB-001; WREQ-ID-001; WREQ-CNT-001; WREQ-ADDR-001; WREQ-WORK-001; OI-01/OI-08.
 - **Lifecycle:** `OWNER_APPROVED` — bilingual scope only; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
 - **Open details:** Final copy and translations, editorial approver, default language, switcher behavior, navigation/URL structure, typography and layout remain separate design/content decisions. Legal/privacy wording requires qualified review and separate approval. No live enquiry processing or production release is authorized.
+
+## 39. WREQ-CJ-006 — Selectable pest-control problem choices and approved field validation
+
+**WREQ-CJ-006 — Selectable pest-control problem choices and approved field validation**
+
+- **Status:** `OWNER_APPROVED` for the selection-based interaction and the field rules explicitly accepted in DEC-BBE-017; exact problem taxonomy remains `PROPOSED` until documented and reviewed.
+- **Approval:** `OWNER_APPROVED` under DEC-BBE-017 for requirement direction only.
+- **Owner-approved rules:** Name required, 2–80 characters; Indian mobile required, accept 10 digits after normalization and common `+91`, spaces and hyphens; no OTP; Email optional with syntax validation; Message optional, max 2,000 characters; bilingual accessible validation errors. Pest-control problem remains required and must be easy to select from options rather than requiring the visitor to compose a description from scratch.
+- **Still to define:** A concise, non-misleading problem option taxonomy; Hindi/English labels; “Other / अन्य” behavior; whether an optional detail field is needed; exact mobile normalization/error copy; server request-size/rate-limit thresholds. Do not present a candidate service as a confirmed BI-BUGS service or guarantee availability.
+- **Acceptance criteria:** Requiredness matches DEC-BBE-015; approved field limits and phone normalization are enforced server-side; pest problem is selectable; bilingual accessible errors are shown; no live data is processed before WREQ-DATA-001 gates pass.
+- **Dependencies:** DEC-BBE-014, -015, -017; WREQ-DATA-001; security review and testing.
+- **Lifecycle:** Owner-approved interaction direction; taxonomy and implementation not complete; not tested or released. No live data processing authorized.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 40. WREQ-GEO-002 — Cascading locality selection and permission-based location-assisted address fill
+
+**WREQ-GEO-002 — Cascading locality selection and permission-based location-assisted address fill**
+
+- **Status:** `OWNER_APPROVED` for capability direction; source coverage, map/geocoding provider and processing design remain gated.
+- **Approval:** `OWNER_APPROVED` under DEC-BBE-017 for requirement direction only.
+- **Requirement:** Offer cascading State → District → Tehsil → Ward selection. Populate child choices from verified, versioned source data; clearly handle unavailable or ambiguous entries and permit manual correction. Ward selection must not be claimed as complete where authoritative coverage is absent.
+- **Location assistance:** An optional “Use my current location” action may request browser/device location only after a clear user action and contextual explanation. On denial, timeout or unsupported device, the form must continue with manual address entry. Map/geocoding may suggest address components, but the user must review/correct them before submission. Do not request background location or silently read location.
+- **Address fields:** Capture/display complete address components and postal PIN code where available. Public business address must include the owner-supplied postal PIN `476001`. A map marker for the company address requires owner-confirmed coordinates; do not geocode or infer a pin and publish it without confirmation.
+- **Open gates:** Authoritative tehsil/ward source and coverage audit; source licensing/redistribution; map/geocoding provider, processor terms and data region; permission UX; data minimization/retention; location accuracy and error behavior; privacy notice/legal review; security and accessibility tests.
+- **Acceptance criteria:** Cascading hierarchy reflects verified source data; unavailable ward data is disclosed; location is requested only after user action; manual fallback/correction works; no map pin or coverage is invented; no live geolocation before privacy/security approval.
+- **Dependencies:** DEC-BBE-003, -005, -006, -010, -012, -017; Specification 35; WREQ-DATA-001.
+- **Lifecycle:** Owner-approved capability direction; not implemented, not end-to-end tested, not released. No live geolocation or personal-data processing authorized.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 41. WREQ-ADM-001 — Owner-only Admin Panel and previous-customer lookup
+
+**WREQ-ADM-001 — Owner-only Admin Panel and previous-customer lookup**
+
+- **Status:** `OWNER_APPROVED` for capability direction under DEC-BBE-017; detailed architecture and data-processing approval remain gated.
+- **Approval:** `OWNER_APPROVED` under DEC-BBE-017 for requirement direction only.
+- **Requirement:** Provide a non-public, protected Admin Panel. The sole administrator is the project owner, who authenticates using a unique User ID and password. No staff accounts, shared credentials, public customer lookup or unauthenticated access are authorized. Admin Panel access must not be exposed as a public sitemap destination or indexed.
+- **Customer lookup:** The owner may search existing authorized customer records by name, mobile number or address and review matched prior details. Show only records actually present and lawfully held; clearly handle no match and ambiguous matches. Do not fabricate records, scrape contacts, or import data without owner-approved source and lawful/privacy review.
+- **Open gates:** Customer record source and ownership; exact fields and minimum necessary data; matching/duplicate/merge/correction rules; role and account recovery; password hashing and optional MFA; secure session/cookie/CSRF controls; audit logging and access monitoring; backup/recovery; privacy notice, lawful basis, rights and retention review; data-region/hosting; end-to-end security tests.
+- **Acceptance criteria:** Unauthenticated and non-owner access is denied; only owner account is provisioned; customer lookup returns only authorized existing records; credentials and personal records never enter source control; data processing remains blocked until approved.
+- **Dependencies:** DEC-BBE-009, -010, -017; WREQ-DATA-001; Security Specification 15; Database 09; API 10; Testing 18.
+- **Lifecycle:** Owner-approved capability direction; schema/authentication not designed or implemented; not tested or released. No live customer-record storage or processing authorized.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.
+
+## 42. WREQ-SEC-001 — Feature-specific security architecture and acceptance gates
+
+**WREQ-SEC-001 — Feature-specific security architecture and acceptance gates**
+
+- **Status:** `OWNER_APPROVED` as a required design and verification direction; individual controls are requirements to design/test, not claims of implementation or certification.
+- **Approval:** `OWNER_APPROVED` under DEC-BBE-017 for requirement direction only.
+- **Required design coverage:** Secure authentication and password hashing; least-privilege owner-only authorization; session lifecycle and secure cookies; CSRF protection where applicable; server-side validation and output encoding; injection resistance; rate limiting and abuse controls; secrets kept outside source control; HTTPS and encryption in transit; minimal audit events without unnecessary personal-data logging; backup/recovery; incident and account-recovery handling; dependency and configuration hygiene.
+- **Acceptance evidence:** Threat-model review, control-to-threat traceability, synthetic-data tests, authorization-negative tests, session/CSRF tests where applicable, injection/output tests, rate-limit tests, secret scan, backup/recovery exercise and documented residual-risk review. No “secure”, “certified” or “compliant” claim without actual evidence and qualified review.
+- **Acceptance criteria:** Each required control maps to a threat and test; negative authorization, session, injection, abuse, secret and recovery tests pass before release; residual risks are reviewed; no security certification claim is made without evidence.
+- **Dependencies:** DEC-BBE-017; Security 15; Testing 18; WREQ-ADM-001; WREQ-DATA-001.
+- **Lifecycle:** Design requirement accepted; controls not implemented, not tested and not released.; `NOT IMPLEMENTED`, `NOT TESTED`, `NOT RELEASED`.

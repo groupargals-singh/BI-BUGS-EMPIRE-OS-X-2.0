@@ -62,13 +62,13 @@ WRITE → REVIEW → VERIFY → COMMIT → PUSH → PROGRESS UPDATE
 | 22 | API REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified API contracts/endpoints |
 | 23 | DATABASE REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified application database/schema |
 | 24 | AI REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | No verified AI runtime/capability |
-| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Fifteen canonical decisions DEC-BBE-001–015 are reconciled and checked by a read-only validator; owner schema acceptance and any runtime registry service remain pending |
+| 25 | DECISION REGISTRY | REVIEWED — OWNER ACCEPTANCE PENDING | Seventeen canonical decisions DEC-BBE-001–017 are reconciled and checked by a read-only validator; owner schema acceptance and any runtime registry service remain pending |
 | 26 | IDEA VAULT | REVIEWED — OWNER ACCEPTANCE PENDING | No verified idea inventory imported |
 | 27 | CHANGELOG | REVIEWED — OWNER ACCEPTANCE PENDING | Documentation changes recorded; software releases await approved artifacts |
 | 28 | VERSION HISTORY | REVIEWED — OWNER ACCEPTANCE PENDING | External/out-of-repository release history needs owner confirmation |
 | 29 | RELEASE PROCESS | REVIEWED — OWNER ACCEPTANCE PENDING | Hosting, release roles, deployment, recovery and production evidence open |
 | 30 | ROADMAP 20 YEARS | REVIEWED — OWNER ACCEPTANCE PENDING | Budgets, staffing, detailed dates and optional features unapproved |
-| 31 | WEBSITE REQUIREMENTS | PHASE 2 REQUIREMENTS BASELINE EXPANDED | 13 detailed WREQ definitions: 10 owner-approved, 1 historical proposal, 2 current proposals; six owner-input detail groups remain open/deferred |
+| 31 | WEBSITE REQUIREMENTS | PHASE 2 REQUIREMENTS BASELINE EXPANDED | 18 detailed WREQ definitions: 15 owner-approved, 1 historical proposal, 2 current proposals; implementation and qualified-review gates remain open |
 | 32 | WEBSITE DISCOVERY WORKBOOK | OWNER-ACCEPTED DEFAULTS; DETAIL GATES OPEN | OI-01–OI-11 dispositions captured; six groups retain open/deferred details; acceptance matrix, privacy/data-flow, requiredness and layout proposals recorded |
 | 33 | LIFECYCLE STATUS STANDARD | REVIEWED — OWNER ACCEPTANCE PENDING | Owner acceptance; validator checks metadata only |
 | 34 | CROSS-DOCUMENT TRACEABILITY AUDIT | REVIEWED — FINDINGS OPEN | Close or obtain explicit owner disposition for remaining findings |
@@ -2185,3 +2185,17 @@ The owner explicitly selected Hindi and English for Release 1. Added DEC-BBE-016
 **Phase 2 impact:** Language-scope selection is closed. Other owner/reviewer gates remain; no live personal-data processing, provider selection, product coding, hosting purchase/DNS change or production release is authorized by this decision.
 
 **Phase progress:** Phase 0 100%; Phase 1 100% CLOSED; Phase 2 44% provisional; Phase 3 12% provisional; Phase 4 2%; Phase 5 0%; Phase 6 0%; Phase 7 5%; Phases 8–16 0%. Overall project approximately 12% provisional. These are planning estimates, not product implementation claims.
+
+## M-119 — Owner approval of amended enquiry, location, Admin Panel and security direction (2026-12-28)
+
+**Status:** COMPLETE — DEC-BBE-017 RECORDED; REQUIREMENT TRACEABILITY UPDATED; IMPLEMENTATION GATES REMAIN OPEN.
+
+**Owner decisions recorded:** Approved the amended Name/mobile/email/message/error validation direction; required selectable pest-problem choices; cascading State → District → Tehsil → Ward selection; optional permission-based map-assisted address fill with manual correction/fallback; full Morena business address including postal PIN 476001; internal owner-only previous-customer lookup by name/mobile/address; protected Admin Panel with owner User ID/password; professional/easy customer journey; and feature-specific security design requirements. The exact problem taxonomy, authoritative locality source coverage/licensing, map provider and data region, company map coordinates, customer-record source/schema, lawful basis, privacy notice, authentication architecture and security verification remain gated.
+
+**Scope boundaries:** DEC-BBE-017 supersedes earlier exclusions only to the extent explicitly stated. Public information areas remain Contact, Address and Previous Work. Admin Panel and customer history are internal and owner-only; no staff account or public lookup. No live geolocation, customer-record import/storage, real enquiry submission, email delivery or production release is authorized. No credentials or customer personal data may enter Git.
+
+**Phase progress:** Phase 0 Governance & Scope 100%; Phase 1 Documentation 100% (CLOSED); Phase 2 Requirements & Business Discovery 46% provisional; Phase 3 UI/UX & Product Design 15% provisional; Phase 4 Engineering Foundation & Security 4% provisional (security design requirements only); Phase 5 Database & Data Architecture 0%; Phase 6 Backend & API 0%; Phase 7 Frontend Website Development 5%; Phase 8 Business Operations 0%; Phase 9 AI & Automation 0%; Phase 10 Integrations 0%; Phase 11 Mobile Platform 0%; Phase 12 Hardware / IoT / Vision 0%; Phase 13 Testing & QA 0%; Phase 14 Deployment & Production 0%; Phase 15 Operations & Maintenance 0%; Phase 16 Continuous Improvement 0%. Overall project estimate approximately 13% provisional. These are requirements/design maturity estimates, not software implementation progress.
+
+**Verification boundary:** M-119 is a documentation/decision milestone. Runtime location permission, maps/geocoding, admin authentication, customer lookup, privacy compliance, security controls, live form processing and production readiness are not tested or claimed.
+
+**Current controlling update (M-119, 2026-12-28):** Earlier summaries in this progress file that describe no Admin Panel, no location selector/location assistance, or a free-text-only pest-problem field are historical. DEC-BBE-017 and WREQ-CJ-006/WREQ-GEO-002/WREQ-ADM-001/WREQ-SEC-001 now control those features. Admin/customer lookup is owner-only; location access is optional and permission-based; no live processing is authorized.

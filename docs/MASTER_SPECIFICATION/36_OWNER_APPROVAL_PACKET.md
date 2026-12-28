@@ -240,3 +240,13 @@ Specification 32 Section 31 provides proposed field limits and validation behavi
 Release 1 is bilingual: Hindi and English. The three approved public areas (Contact, Address, Previous Work) must provide equivalent, factually consistent content in both languages. This closes the launch-language selection item in OI-01/OI-08.
 
 Exact final wording/translation, default language, language-switcher behavior, URL/navigation model, layout and legal/privacy text remain separate review/approval items. The existing English and Hindi copy in Specification 32 Section 29 remains draft material until editorially approved. No live enquiry processing or production release is authorized.
+
+## 21. DEC-BBE-017 — Owner-approved amended Release 1 direction (2026-12-28)
+
+**Status:** OWNER APPROVED — REQUIREMENT DIRECTION ONLY; IMPLEMENTATION AND DATA GATES OPEN.
+
+The owner approved the amended field validation direction (Name 2–80 required; Indian 10-digit mobile with common `+91`/spaces/hyphens, no OTP; optional Email syntax check; optional Message max 2,000; bilingual accessible errors), cascading State/District/Tehsil/Ward selection, optional user-permission-based map-assisted address fill with manual fallback, selectable pest-problem options, complete public address including PIN 476001, professional/easy customer journey, owner-only User ID/password Admin Panel, owner-only previous-customer lookup by name/mobile/address, and a proper feature-specific security design.
+
+**Implementation gates:** Exact problem-option taxonomy; official locality hierarchy coverage/licensing; map/geocoding provider and data region; exact company map coordinates; customer data source/schema/lawful basis/rights/retention; authentication/session/secrets architecture; privacy notice and qualified review; security test evidence. No customer records or credentials in Git. No staff access or public customer lookup. No live personal-data processing, location access, customer-record import, email delivery, hosting or production release is authorized by this decision.
+
+The public Release 1 areas remain Contact, Address and Previous Work. Admin Panel/customer history are internal owner-only capabilities. DEC-BBE-017 supersedes earlier conflicting exclusions only to the extent expressly recorded in the canonical decision log.

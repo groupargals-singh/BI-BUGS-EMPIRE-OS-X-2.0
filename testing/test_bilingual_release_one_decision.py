@@ -16,7 +16,7 @@ class BilingualReleaseOneDecisionTests(unittest.TestCase):
 
     def test_registry_has_matching_decision(self):
         self.assertIn('| DEC-BBE-016 |', REG)
-        self.assertIn('Sixteen owner decisions are recorded', REG)
+        self.assertIn('Seventeen owner decisions are recorded', REG)
 
     def test_bilingual_requirement_is_owner_approved(self):
         block = REQ.split('## 38. WREQ-UX-003', 1)[1]

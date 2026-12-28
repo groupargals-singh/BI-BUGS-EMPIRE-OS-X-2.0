@@ -528,3 +528,7 @@ No software release is declared by these commits. Recheck Git history, remote ta
 ## 67. M-118 — Bilingual Release-1 language scope (2026-12-28)
 
 Owner selected Hindi and English for Release 1. DEC-BBE-016 is canonical. Scope selection is complete; final copy/translation and language interaction details remain open. No implementation or production release is claimed.
+
+## 68. M-119 — Owner-approved amended Release 1 requirements (2026-12-28)
+
+Recorded DEC-BBE-017 and reconciled the new enquiry, location, owner-only Admin Panel/customer-history and security-design requirements. Exact option taxonomy, locality data coverage/licensing, map provider/coordinates, customer data architecture, privacy review and security implementation remain open. No runtime capability or production release is claimed.

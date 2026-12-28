@@ -1421,3 +1421,7 @@ A future implementation remains BLOCKED until every applicable item is evidenced
 **Residual risk / decision rule:** Unknown provider behavior, unknown legal basis, unresolved mailbox security, untested delivery or missing privacy/rights process are release blockers, not risks to accept by default. If a control cannot be demonstrated, do not enable real-data collection. Return with an evidence-backed alternative for owner decision.
 
 **Lifecycle:** PROPOSED SECURITY BASELINE; NOT IMPLEMENTED, NOT TESTED AGAINST LIVE SERVICES, NOT APPROVED FOR PRODUCTION.
+
+## 90.3 DEC-BBE-017 security-direction supersession note (2026-12-28)
+
+DEC-BBE-017 now explicitly approves a protected owner-only Admin Panel and previous-customer lookup as Release 1 capability direction. Earlier M-108/M-112 discovery recommendations that assumed no staff portal or treated an owner-only mailbox as the only privileged surface are historical and must not be used to exclude the newly approved Admin Panel. The sole administrator remains the project owner under DEC-BBE-009. Authentication, password hashing, session/CSRF protections, authorization, customer-data privacy, audit, recovery and security tests are required design gates; none is claimed implemented or certified. No live customer data processing or production operation is authorized until the relevant gates pass.

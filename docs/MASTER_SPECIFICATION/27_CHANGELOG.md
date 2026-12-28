@@ -476,3 +476,9 @@ These entries describe source-control changes only. They do not claim a released
 - Updated decision registry, requirements, discovery workbook, owner packet, cross-document audit, master index, roadmaps and progress.
 - Both language variants required for Contact, Address and Previous Work; exact copy, default/switcher/navigation behavior and legal/privacy text remain separately gated.
 - No live enquiry processing or production release authorized.
+
+## 68. Owner-approved amended Release 1 requirements — M-119 (2026-12-28)
+
+- Recorded DEC-BBE-017: revised enquiry validation, selectable pest-problem choices, cascading location hierarchy and permission-based location-assisted autofill, full postal address/PIN, owner-only Admin Panel and customer-history lookup, and security design direction.
+- Added WREQ-CJ-006, WREQ-GEO-002, WREQ-ADM-001 and WREQ-SEC-001 with explicit privacy/provider/architecture gates.
+- No live customer-data processing, geolocation, customer import, email delivery or production release authorized.

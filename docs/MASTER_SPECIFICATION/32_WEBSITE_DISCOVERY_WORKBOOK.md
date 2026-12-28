@@ -940,3 +940,31 @@ Owner/reviewer input is still required for final field limits, phone-number form
 The owner selected **Hindi and English both** for Release 1. This closes the language-scope selection previously listed under OI-01/OI-08. Contact, Address and Previous Work must have equivalent Hindi and English content, with all owner-supplied facts kept consistent. Both variants require editorial verification before publication.
 
 **Boundary:** This does not approve exact final wording/translation, default language, switcher/navigation behavior, URL structure, layout, legal/privacy text or publication. Do not infer these. WREQ-DATA-001 remains a separate privacy/security gate; no live personal-data processing is authorized.
+
+**Supersession note for Section 31:** Earlier free-text City/District and free-text-only Pest-control problem suggestions are historical M-116 proposals. DEC-BBE-017 supersedes them with WREQ-GEO-002 and WREQ-CJ-006. Earlier numeric suggestions are superseded only where M-119 records an explicit owner-approved value; unmentioned limits remain unresolved.
+
+## 34. Owner decision update — amended enquiry, location, Admin Panel and security direction (M-119, 2026-12-28)
+
+**Status:** OWNER APPROVED — DEC-BBE-017; detailed architecture, data/provider and privacy/security gates remain open.
+
+| Area | Owner decision | Still open / boundary |
+|---|---|---|
+| Name | Required; 2–80 characters | Final bilingual error copy and server implementation |
+| Mobile | Required; Indian 10-digit number, common `+91`/space/hyphen formatting; no OTP | Normalization details and tests |
+| Email | Optional; syntax validation if supplied | No verification email or live delivery implied |
+| City / locality | Replace free text with State → District → Tehsil → Ward selection | Authoritative tehsil/ward data coverage and licensing |
+| Current location | Optional permission-based map-assisted address fill; manual fallback and correction | Provider, processor, data region, privacy review; no background location |
+| Pest-control problem | Required selectable choices for easy completion | Exact bilingual taxonomy and “Other” behavior to be drafted; do not imply service availability |
+| Message | Optional; max 2,000 characters | Server enforcement and tests |
+| Errors | Clear accessible Hindi/English validation messages | Final wording and rendered accessibility test |
+| Public address | Full supplied Morena address including postal PIN 476001 | Exact map coordinates are not supplied/approved; do not infer a marker |
+| Customer history | Owner can find prior records by name, mobile or address inside Admin Panel | Real data source, lawful basis, schema, matching, rights and retention review |
+| Admin Panel | Protected owner-only User ID/password login | Auth design, hashing, recovery, session security, secrets and tests |
+| Security | Prepare complete feature-specific security design and evidence gates | No control is claimed implemented/certified; no live data processing |
+| Visual design | Complete, professional, trustworthy and easy customer journey | Final visual assets/copy and rendered usability/accessibility review |
+
+**M-115/M-116 disposition:** Owner YES responses approve the amended measurable acceptance direction and the explicit validation rules above. Conflicting earlier proposal values are superseded only for the fields/rules expressly decided here. The selectable problem option taxonomy, full locality data coverage, map provider, customer-record schema and security implementation remain open sub-gates. DEC-BBE-015 requiredness remains in force.
+
+**Hard boundary:** DEC-BBE-017 changes earlier release scope only where explicitly stated. The public information areas remain Contact, Address and Previous Work; Admin Panel and customer-history lookup are internal owner-only capabilities. No staff account, public lookup, live geolocation, customer-record import/storage, real enquiry submission, email delivery or production operation is authorized until applicable architecture, privacy/legal and security gates are approved and tested. Credentials and personal customer records must never be committed to Git.
+
+**Historical proposal note for Sections 24–31:** The earlier free-text City/District and free-text-only pest-problem suggestions, and the assumption that Release 1 has no Admin Panel, are superseded by DEC-BBE-017 only within its explicit scope. The older text is retained as decision history; WREQ-CJ-006, WREQ-GEO-002, WREQ-ADM-001 and WREQ-SEC-001 are the current controlling requirements.
