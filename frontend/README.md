@@ -1,6 +1,6 @@
 # BI-BUGS website frontend — Release 1 static preview
 
-A dependency-free, mobile-first public website prototype for BI-BUGS Pest Control Services Pvt Ltd. The current implementation includes Services (approval-gated catalogue state), Contact/enquiry, Business Address, and Previous Work.
+A dependency-free, mobile-first public website prototype for BI-BUGS Pest Control Services Pvt Ltd. The current implementation includes problem discovery, a bilingual pest knowledge library, Services (approval-gated catalogue state), Contact/enquiry, Business Address, and Previous Work.
 
 ## Run locally
 
@@ -14,14 +14,14 @@ Open `http://127.0.0.1:8080` on the development device/browser.
 
 ## Implemented in the static preview
 
-- Responsive editorial-style design with a custom CSS shield/house illustration, layered CSS 3D depth and optional pointer tilt; no unapproved logo, certification, ratings, testimonials, service claims, or stock imagery. Motion respects reduced-motion settings and falls back to a static scene on touch/mobile.
+- Responsive editorial-style design with an original inline isometric house-and-protection SVG scene, layered CSS 3D depth and optional pointer tilt; no stock-image dependency. No unapproved logo, certification, ratings, testimonials or service claims. Motion respects reduced-motion settings and is static on touch/mobile.
 - Hindi and English content switcher; language choice is in-memory only and is not persisted. Accessible labels and field placeholders switch with the selected language.
 - Accessible mobile navigation with Escape-to-close and focus return, skip link, semantic landmarks, visible keyboard focus, and reduced-motion support.
 - Owner-supplied phone numbers, official email, and Morena business address.
 - Enquiry form interface with the approved field categories and bilingual pest-problem choices with stable language-independent option values, including pipeline/drain/sewer issues; optional manual service-address and postal-PIN fields provide a fallback while the unverified locality selectors remain disabled.
 - The form is preview-only: name length and Indian 10-digit mobile formats (optional +91 and common separators) are validated in the browser, but submission is prevented; no network request, browser storage, email, or customer-data persistence occurs.
 - State and location hierarchy controls remain disabled until authoritative source coverage, Ward data, licensing, privacy, and security gates are met.
-- Interactive bilingual problem guide covers the existing enquiry problem categories and pre-fills the form without implying that a blocked service is available.
+- Interactive bilingual problem guide covers the existing enquiry problem categories and pre-fills the form without implying that a blocked service is available. A separate eight-topic bilingual pest knowledge library explains general observable clues and basic safety boundaries; it is educational, not a diagnosis.
 - Four-step owner-led enquiry journey, truthful FAQs, and persistent mobile call/enquiry actions.
 - Services has a public-facing, bilingual verification state; no candidate service is advertised as available while the 113-row approval matrix remains blocked. Pipeline/drain/sewer pest-control is explicitly distinguished from plumbing, cleaning and utility maintenance.
 - Previous Work remains an honest empty state until genuine evidence and publication permission are provided.
@@ -41,7 +41,7 @@ This is a development preview, not a production website. Do not enter real custo
 
 The current redesign treats “3D / 4D / 5D” as experience goals, not literal web standards:
 
-- **3D:** lightweight CSS perspective, layered depth and pointer tilt on the hero illustration. A full WebGL scene is deferred until real-device performance testing justifies it.
+- **3D:** lightweight CSS perspective, layered depth and pointer tilt on the hero illustration. The hero uses an original inline isometric SVG house/protection scene with CSS perspective and orbit motion; a full WebGL scene is deferred until real-device performance testing justifies it.
 - **4D:** time-based motion and state changes tied to scrolling and user interaction; no forced animation, and reduced-motion preferences are respected.
 - **5D:** a user-controlled, context-aware journey: selected pest concern, chosen language and enquiry context shape the next step. No hidden profiling or location tracking.
 - **AI:** no live AI diagnosis, image analysis or chatbot is claimed or called in this static preview. A later AI assistant may help structure a user's description, but it must remain clearly advisory, avoid treatment diagnosis, and run only after backend, privacy, security and owner approvals.

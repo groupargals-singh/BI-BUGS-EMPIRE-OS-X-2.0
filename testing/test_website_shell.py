@@ -306,3 +306,43 @@ class WebsiteAccessibilityRegressionTests(unittest.TestCase):
             summary = disclosure.find("summary", recursive=False)
             self.assertIsNotNone(summary, f"Disclosure has no summary: {disclosure}")
             self.assertTrue(summary.get_text(" ", strip=True), f"Disclosure summary is empty: {disclosure}")
+
+
+class WebsitePestKnowledgeLibraryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from bs4 import BeautifulSoup
+        cls.soup = BeautifulSoup(HTML.read_text(encoding="utf-8"), "html.parser")
+        cls.css = CSS.read_text(encoding="utf-8")
+
+    def test_pest_library_covers_eight_common_concerns_with_bilingual_clues(self):
+        section = self.soup.select_one("#pest-library")
+        self.assertIsNotNone(section)
+        cards = section.select("details.pest-fact")
+        self.assertEqual(len(cards), 8)
+        for card in cards:
+            summary = card.find("summary", recursive=False)
+            self.assertIsNotNone(summary)
+            self.assertTrue(summary.select_one(".pest-fact-name").get_text(strip=True))
+            clue = card.find("p", recursive=False)
+            self.assertIsNotNone(clue)
+            self.assertTrue(clue.get("data-en"))
+            self.assertTrue(clue.get("data-hi"))
+
+    def test_pest_library_is_educational_not_diagnosis_or_service_promise(self):
+        section = self.soup.select_one("#pest-library")
+        self.assertTrue(section.select_one('[data-en*="not a diagnosis"]'))
+        self.assertTrue(section.select_one('[data-en*="Do not touch"]'))
+        self.assertIn("#pest-library", [a.get("href") for a in self.soup.select("nav a")])
+        self.assertIn(".pest-fact[open] .pest-fact-mark", self.css)
+        self.assertIn(".pest-library-grid{grid-template-columns:1fr}", self.css)
+
+    def test_hero_uses_a_custom_vector_home_and_protection_scene(self):
+        self.assertIn("Pest concern?", self.soup.select_one("h1").get("data-en", ""))
+        self.assertIn("कीट समस्या?", self.soup.select_one("h1").get("data-hi", ""))
+        hero = self.soup.select_one(".hero-art")
+        self.assertIsNotNone(hero)
+        self.assertIsNotNone(hero.select_one(".hero-scene svg"))
+        self.assertIn("sceneShield", str(hero))
+        self.assertIn("@keyframes sceneOrbit", self.css)
+        self.assertIn("@media(prefers-reduced-motion:reduce){.hero-art .orbit-one", self.css)

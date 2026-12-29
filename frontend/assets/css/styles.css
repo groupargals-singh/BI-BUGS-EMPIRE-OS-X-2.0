@@ -36,7 +36,7 @@
 
 /* BI-BUGS immersive but lightweight experience layer */
 .hero-art{perspective:1100px;transform-style:preserve-3d;will-change:transform;transition:transform .35s ease}
-.hero-art .shield{transform:translateZ(34px) rotateY(-9deg);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.hero-art .hero-scene{transform:translateZ(34px) rotateY(-5deg);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .hero-art .art-orbit{transform-style:preserve-3d;translate:0 0 12px}
 .hero-art .tag-top{transform:translateZ(52px)}.hero-art .tag-bottom{transform:translateZ(42px)}
 .hero-art .art-spark{transform:translateZ(65px)}
@@ -75,12 +75,48 @@
 .faq-list details p{font-size:12px;color:#71808a;line-height:1.8;margin:0;padding:0 40px 20px 0;max-width:650px}
 .mobile-quick-actions{display:none}
 @media(max-width:900px){.problem-guide-heading{gap:35px}.problem-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.faq-layout{gap:45px}}
-@media(max-width:700px){.hero-art{transform:none!important}.hero-art .shield{transform:translateZ(18px) scale(.75)}.problem-guide-heading{grid-template-columns:1fr;gap:13px;margin-bottom:25px}.problem-guide-heading h2,.faq-layout h2{font-size:42px}.problem-guide-heading>p{font-size:12px}.problem-grid{gap:9px}.problem-card{min-height:130px;padding:14px 12px}.problem-card strong{font-size:12px}.problem-card>span:last-child{font-size:9px}.journey-grid{grid-template-columns:1fr 1fr}.journey-step{min-height:190px;padding:20px 15px 20px 0}.journey-step+.journey-step{padding-left:15px}.journey-step:nth-child(3){border-left:0;padding-left:0;border-top:1px solid #e6ece8}.journey-step:nth-child(4){border-top:1px solid #e6ece8}.journey-step h3{font-size:14px}.journey-step p{font-size:10px}.faq-layout{grid-template-columns:1fr;gap:24px}.faq-layout>div:first-child>p:last-child{margin-top:10px}.faq-list summary{font-size:13px}.mobile-quick-actions{position:fixed;z-index:30;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:.75fr 1.25fr;gap:8px;padding:7px;background:rgba(255,255,255,.96);border:1px solid rgba(16,43,70,.12);border-radius:15px;box-shadow:0 12px 35px rgba(16,43,70,.2);backdrop-filter:blur(16px)}.mobile-quick-actions a{min-height:42px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:12px;font-weight:800}.quick-call{background:#edf3e8;color:var(--navy)}.quick-enquiry{background:var(--mint);color:var(--navy)}body{padding-bottom:75px}}
+@media(max-width:700px){.hero-art{transform:none!important}.hero-art .hero-scene{transform:translateZ(12px)}.problem-guide-heading{grid-template-columns:1fr;gap:13px;margin-bottom:25px}.problem-guide-heading h2,.faq-layout h2{font-size:42px}.problem-guide-heading>p{font-size:12px}.problem-grid{gap:9px}.problem-card{min-height:130px;padding:14px 12px}.problem-card strong{font-size:12px}.problem-card>span:last-child{font-size:9px}.journey-grid{grid-template-columns:1fr 1fr}.journey-step{min-height:190px;padding:20px 15px 20px 0}.journey-step+.journey-step{padding-left:15px}.journey-step:nth-child(3){border-left:0;padding-left:0;border-top:1px solid #e6ece8}.journey-step:nth-child(4){border-top:1px solid #e6ece8}.journey-step h3{font-size:14px}.journey-step p{font-size:10px}.faq-layout{grid-template-columns:1fr;gap:24px}.faq-layout>div:first-child>p:last-child{margin-top:10px}.faq-list summary{font-size:13px}.mobile-quick-actions{position:fixed;z-index:30;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:.75fr 1.25fr;gap:8px;padding:7px;background:rgba(255,255,255,.96);border:1px solid rgba(16,43,70,.12);border-radius:15px;box-shadow:0 12px 35px rgba(16,43,70,.2);backdrop-filter:blur(16px)}.mobile-quick-actions a{min-height:42px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:12px;font-weight:800}.quick-call{background:#edf3e8;color:var(--navy)}.quick-enquiry{background:var(--mint);color:var(--navy)}body{padding-bottom:75px}}
 @media(max-width:380px){.problem-guide-heading h2,.faq-layout h2{font-size:37px}.problem-card{min-height:125px}.problem-icon{width:31px;height:31px}.journey-step{min-height:205px}}
-@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.hero-art:hover .shield{transform:translateZ(58px) rotateY(-15deg) rotateX(5deg)}}
-@media(prefers-reduced-motion:reduce){.hero-art,.hero-art .shield,.problem-card{transition:none!important}.problem-card:hover{transform:none}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.hero-art:hover .hero-scene{transform:translateZ(58px) rotateY(-11deg) rotateX(5deg)}}
+@media(prefers-reduced-motion:reduce){.hero-art,.hero-art .hero-scene,.problem-card{transition:none!important}.problem-card:hover{transform:none}}
 
 /* Scroll-time reveal: progressive enhancement; content stays visible without IntersectionObserver. */
 html.has-scroll-reveal [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1)}
 html.has-scroll-reveal [data-reveal].is-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){html.has-scroll-reveal [data-reveal],html.has-scroll-reveal [data-reveal].is-visible{opacity:1;transform:none;transition:none}}
+
+
+/* Practical pest knowledge library — inspired by global pest education hubs. */
+.pest-library{background:#fff;position:relative;overflow:hidden}
+.pest-library:before{content:"";position:absolute;left:-180px;top:18%;width:360px;height:360px;border-radius:50%;border:1px solid rgba(16,43,70,.06);box-shadow:0 0 0 34px rgba(16,43,70,.018),0 0 0 68px rgba(16,43,70,.012);pointer-events:none}
+.pest-library-heading{display:grid;grid-template-columns:1fr .68fr;gap:70px;align-items:end;margin-bottom:35px;position:relative}
+.pest-library-heading h2{max-width:640px;font-size:clamp(39px,5vw,59px);line-height:1.08;letter-spacing:-.055em;margin:0;color:var(--navy)}
+.pest-library-heading h2 em{color:#6d9a2b}
+.pest-library-heading>p{max-width:430px;margin:0 0 5px;color:#71808a;font-size:13px;line-height:1.85}
+.pest-library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;border-top:1px solid #dfe7e3;position:relative}
+.pest-fact{border-bottom:1px solid #dfe7e3;min-width:0}
+.pest-fact summary{list-style:none;display:grid;grid-template-columns:42px 1fr 30px;gap:10px;align-items:center;min-height:72px;padding:12px 4px;cursor:pointer;color:var(--navy)}
+.pest-fact summary::-webkit-details-marker{display:none}
+.pest-fact-number{font-size:10px;font-weight:800;letter-spacing:.12em;color:#8aa85c}
+.pest-fact-name{font-size:15px;font-weight:800}
+.pest-fact-mark{width:28px;height:28px;display:grid;place-items:center;border:1px solid #d6e1d4;border-radius:50%;font-size:18px;color:#70983b;transition:transform .2s,background .2s}
+.pest-fact[open] .pest-fact-mark{transform:rotate(45deg);background:#edf3e5}
+.pest-fact p{margin:0 35px 20px 56px;max-width:520px;color:#71808a;font-size:12px;line-height:1.85}
+.pest-fact summary:focus-visible{outline:3px solid #91c94b;outline-offset:2px}
+.pest-library-note{position:relative;margin:24px 0 0;padding:14px 17px;border-left:3px solid #9cbe64;background:#f2f6ed;color:#5f715b;font-size:11px;line-height:1.7}
+@media(max-width:900px){.pest-library-heading{gap:35px}}
+@media(max-width:700px){.pest-library-heading{grid-template-columns:1fr;gap:13px;margin-bottom:24px}.pest-library-heading h2{font-size:42px}.pest-library-heading>p{font-size:12px}.pest-library-grid{grid-template-columns:1fr}.pest-fact summary{min-height:64px}.pest-fact-name{font-size:14px}.pest-fact p{margin-left:52px;margin-right:20px;font-size:11px}.pest-library-note{font-size:10px}}
+@media(max-width:380px){.pest-library-heading h2{font-size:37px}}
+
+
+/* Custom isometric BI-BUGS hero illustration. */
+.hero-scene{width:min(100%,510px);position:relative;transform-style:preserve-3d;transform:translateZ(24px);filter:drop-shadow(0 22px 25px rgba(0,0,0,.12))}
+.hero-scene svg{display:block;width:100%;height:auto;overflow:visible}
+.hero-scene:after{content:"";position:absolute;inset:13% 16% 10%;border-radius:50%;background:radial-gradient(ellipse,rgba(200,243,106,.11),transparent 68%);transform:translateZ(-25px);pointer-events:none}
+.hero-art .orbit-one{animation:sceneOrbit 22s linear infinite}
+.hero-art .orbit-two{animation:sceneOrbit 28s linear infinite reverse}
+@keyframes sceneOrbit{to{rotate:360deg}}
+.hero-art .art-tag{z-index:2}
+@media(max-width:900px){.hero-scene{width:min(100%,440px)}}
+@media(max-width:700px){.hero-scene{width:min(100%,380px);transform:translateZ(12px)}.hero-art .orbit-one{width:280px;height:200px}.hero-art .orbit-two{width:235px;height:290px}}
+@media(prefers-reduced-motion:reduce){.hero-art .orbit-one,.hero-art .orbit-two{animation:none}}
