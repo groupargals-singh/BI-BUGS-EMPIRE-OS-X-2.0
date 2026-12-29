@@ -49,6 +49,9 @@ class WebsiteShellTests(unittest.TestCase):
         self.assertIn('name="mobile"', self.html)
         self.assertIn('name="email"', self.html)
         self.assertIn('name="problem"', self.html)
+        self.assertIn('value="termites"', self.html)
+        self.assertIn('value="pipeline-drain-sewer-pest-issue"', self.html)
+        self.assertIn('value="unsure"', self.html)
 
     def test_owner_only_destination_and_required_problem_categories(self):
         self.assertIn("Every enquiry is intended for the business owner", self.html)
@@ -115,6 +118,28 @@ class WebsiteShellTests(unittest.TestCase):
         self.assertIn("closeNavigation({ returnFocus: true })", self.js)
         self.assertIn("navToggle?.focus()", self.js)
 
+
+    def test_manual_address_fallback_and_optional_postal_pin_are_present(self):
+        self.assertIn('name="address"', self.html)
+        self.assertIn('name="postal_pin"', self.html)
+        self.assertIn('autocomplete="street-address"', self.html)
+        self.assertIn('autocomplete="postal-code"', self.html)
+        self.assertIn('data-en-placeholder=', self.html)
+        self.assertIn('data-hi-placeholder=', self.html)
+        self.assertIn('value="other"', self.html)
+        self.assertIn('maxlength="6"', self.html)
+        self.assertIn('pattern="[0-9]{6}"', self.html)
+        self.assertIn('select disabled aria-disabled="true"', self.html)
+
+    def test_language_switch_updates_accessible_labels_and_placeholders(self):
+        self.assertIn('data-en-aria-label=', self.html)
+        self.assertIn('data-hi-aria-label=', self.html)
+        self.assertIn("[data-en-aria-label][data-hi-aria-label]", self.js)
+        self.assertIn("[data-en-placeholder][data-hi-placeholder]", self.js)
+        self.assertIn("setAttribute('aria-label'", self.js)
+        self.assertIn("setAttribute('placeholder'", self.js)
+        self.assertIn("document.title = document.querySelector('title')?.dataset[selected]", self.js)
+        self.assertIn('data-en-placeholder="10-digit mobile number"', self.html)
 
 if __name__ == "__main__":
     unittest.main()

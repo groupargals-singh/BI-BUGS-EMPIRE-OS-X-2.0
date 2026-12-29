@@ -17,6 +17,15 @@
       const value = element.dataset[selected];
       if (value !== undefined) element.innerHTML = value;
     });
+    document.title = document.querySelector('title')?.dataset[selected] || document.title;
+    document.querySelectorAll('[data-en-aria-label][data-hi-aria-label]').forEach((element) => {
+      element.setAttribute('aria-label', element.dataset[`${selected}AriaLabel`]);
+    });
+    document.querySelectorAll('[data-en-placeholder][data-hi-placeholder]').forEach((element) => {
+      element.setAttribute('placeholder', element.dataset[`${selected}Placeholder`]);
+    });
+    validateName();
+    validateMobile();
     languageButtons.forEach((button) => {
       const active = button.dataset.lang === selected;
       button.classList.toggle('is-active', active);
@@ -58,7 +67,7 @@
 
   function validateMobile() {
     if (!mobileField) return true;
-    let value = mobileField.value.trim().replace(/[\s()-]/g, '');
+    let value = mobileField.value.trim().replace(/[\s().-]/g, '');
     if (value.startsWith('+91')) value = value.slice(3);
     else if (value.startsWith('91') && value.length === 12) value = value.slice(2);
     mobileField.setCustomValidity(/^\d{10}$/.test(value)
