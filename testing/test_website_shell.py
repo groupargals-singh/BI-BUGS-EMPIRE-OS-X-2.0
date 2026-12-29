@@ -118,3 +118,70 @@ class WebsiteShellTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WebsiteMarkupIntegrityTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from html.parser import HTMLParser
+
+        class Collector(HTMLParser):
+            VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+            def __init__(self):
+                super().__init__(convert_charrefs=True)
+                self.ids = []
+                self.fragments = []
+                self.controls = []
+                self.labels = []
+                self.labelled_controls = set()
+                self.labelled_objects = set()
+                self.heading_one = 0
+                self.stack = []
+
+            def handle_starttag(self, tag, attrs):
+                attrs = dict(attrs)
+                if attrs.get("id"):
+                    self.ids.append(attrs["id"])
+                if tag == "a" and attrs.get("href", "").startswith("#"):
+                    self.fragments.append(attrs["href"][1:])
+                if tag == "label":
+                    self.labels.append({"for": attrs.get("for"), "controls": []})
+                    if attrs.get("for"):
+                        self.labelled_controls.add(attrs["for"])
+                if tag in {"input", "select", "textarea"}:
+                    self.controls.append(attrs)
+                    if self.labels:
+                        self.labels[-1]["controls"].append(attrs)
+                        self.labelled_objects.add(id(attrs))
+                        if attrs.get("id") or attrs.get("name"):
+                            self.labelled_controls.add(attrs.get("id") or attrs.get("name"))
+                if tag == "h1":
+                    self.heading_one += 1
+                if tag not in self.VOID:
+                    self.stack.append(tag)
+
+            def handle_endtag(self, tag):
+                if tag == "label" and self.labels:
+                    self.labels.pop()
+                if tag in self.stack:
+                    self.stack = self.stack[:len(self.stack) - 1 - self.stack[::-1].index(tag)]
+
+        cls.parser = Collector()
+        cls.parser.feed(HTML.read_text(encoding="utf-8"))
+
+    def test_internal_fragment_links_resolve_and_ids_are_unique(self):
+        ids = self.parser.ids
+        self.assertEqual(len(ids), len(set(ids)), "HTML id attributes must be unique")
+        missing = sorted(set(self.parser.fragments) - set(ids))
+        self.assertEqual(missing, [], f"Unresolved in-page links: {missing}")
+
+    def test_single_primary_heading_and_form_controls_have_labels(self):
+        self.assertEqual(self.parser.heading_one, 1)
+        labelled = self.parser.labelled_controls
+        for control in self.parser.controls:
+            if control.get("type") == "hidden":
+                continue
+            identifier = control.get("id") or control.get("name")
+            self.assertTrue(id(control) in self.parser.labelled_objects or identifier in labelled or control.get("aria-label") or control.get("aria-labelledby"),
+                            f"Form control lacks an associated label: {control}")
