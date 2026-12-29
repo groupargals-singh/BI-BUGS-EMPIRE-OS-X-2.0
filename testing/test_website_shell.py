@@ -267,3 +267,42 @@ class WebsiteExperienceExpansionTests(unittest.TestCase):
         self.assertNotIn("fetch(", self.js)
         self.assertNotIn("localStorage", self.js)
         self.assertNotIn("navigator.geolocation", self.js)
+
+
+class WebsiteAccessibilityRegressionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from bs4 import BeautifulSoup
+        cls.soup = BeautifulSoup(HTML.read_text(encoding="utf-8"), "html.parser")
+
+    def test_heading_outline_does_not_skip_levels(self):
+        levels = [int(tag.name[1]) for tag in self.soup.select("h1,h2,h3,h4,h5,h6")]
+        self.assertTrue(levels)
+        self.assertEqual(levels.count(1), 1)
+        previous = 0
+        for level in levels:
+            self.assertLessEqual(level, previous + 1, f"Heading level jumps from h{previous} to h{level}")
+            previous = level
+
+    def test_interactive_controls_have_text_or_accessible_names(self):
+        for control in self.soup.select("button, a"):
+            if control.name == "a" and not control.get("href"):
+                self.fail(f"Link has no destination: {control}")
+            if control.name == "a" and control.get("href", "").startswith("#"):
+                continue  # Fragment destinations are validated by WebsiteMarkupIntegrityTests.
+            name = control.get("aria-label") or control.get("aria-labelledby") or control.get_text(" ", strip=True)
+            self.assertTrue(name, f"Interactive control has no accessible name: {control}")
+
+    def test_language_switcher_exposes_pressed_state(self):
+        buttons = self.soup.select(".language-switch button[data-lang]")
+        self.assertEqual({b.get("data-lang") for b in buttons}, {"hi", "en"})
+        self.assertTrue(all(b.get("aria-pressed") in {"true", "false"} for b in buttons))
+        self.assertEqual(sum(b.get("aria-pressed") == "true" for b in buttons), 1)
+
+    def test_disclosure_widgets_have_named_summaries(self):
+        disclosures = self.soup.select("details")
+        self.assertTrue(disclosures)
+        for disclosure in disclosures:
+            summary = disclosure.find("summary", recursive=False)
+            self.assertIsNotNone(summary, f"Disclosure has no summary: {disclosure}")
+            self.assertTrue(summary.get_text(" ", strip=True), f"Disclosure summary is empty: {disclosure}")
