@@ -1,6 +1,6 @@
 # BI-BUGS website frontend — Release 1 static preview
 
-A dependency-free, mobile-first public website prototype for BI-BUGS Pest Control Services Pvt Ltd. The current implementation includes the three approved public areas: Contact/enquiry, Business Address, and Previous Work.
+A dependency-free, mobile-first public website prototype for BI-BUGS Pest Control Services Pvt Ltd. The current implementation includes Services (approval-gated catalogue state), Contact/enquiry, Business Address, and Previous Work.
 
 ## Run locally
 
@@ -21,6 +21,7 @@ Open `http://127.0.0.1:8080` on the development device/browser.
 - Enquiry form interface with the approved field categories and bilingual pest-problem choices, including pipeline/drain/sewer issues.
 - The form is preview-only: client-side validity can be checked, but submission is prevented; no network request, browser storage, email, or customer-data persistence occurs.
 - State and location hierarchy controls remain disabled until authoritative source coverage, Ward data, licensing, privacy, and security gates are met.
+- Services has a public-facing, bilingual verification state; no candidate service is advertised as available while the 113-row approval matrix remains blocked. Pipeline/drain/sewer pest-control is explicitly distinguished from plumbing, cleaning and utility maintenance.
 - Previous Work remains an honest empty state until genuine evidence and publication permission are provided.
 - No third-party analytics, maps, geolocation, CAPTCHA, external form service, or payment integration.
 

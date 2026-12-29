@@ -78,6 +78,27 @@ class WebsiteShellTests(unittest.TestCase):
         self.assertIn("@media (prefers-reduced-motion: reduce)", self.css)
         self.assertIn(":focus-visible", self.css)
 
+    def test_services_experience_is_present_and_reachable(self):
+        self.assertIn('href="#services"', self.html)
+        self.assertIn('id="services"', self.html)
+        self.assertIn('id="services-title"', self.html)
+        self.assertIn('data-en="Services"', self.html)
+        self.assertIn('data-hi="सेवाएँ"', self.html)
+        self.assertIn('href="#contact"', self.html)
+
+    def test_services_catalogue_does_not_claim_blocked_services_are_available(self):
+        self.assertIn("OWNER VERIFICATION IN PROGRESS", self.html)
+        self.assertIn("capability", self.html.lower())
+        self.assertIn("safety", self.html.lower())
+        self.assertIn("confirmed capability", self.html.lower())
+        self.assertIn("Pipeline / drain / sewer pest-control requests", self.html)
+        self.assertIn("not plumbing, cleaning or utility maintenance", self.html)
+        self.assertNotIn("WDS-001", self.html)
+        self.assertNotIn("available services", self.html.lower())
+        self.assertIn(".services-status-panel", self.css)
+        self.assertIn(".services-core", self.css)
+        self.assertIn("@media(max-width:700px)", self.css)
+
 
 if __name__ == "__main__":
     unittest.main()
