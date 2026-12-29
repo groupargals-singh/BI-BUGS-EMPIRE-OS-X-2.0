@@ -88,6 +88,52 @@
       ? 'यह Preview है — आपकी जानकारी कहीं भेजी या सेव नहीं की गई। Live Enquiry सुविधा सुरक्षा और Privacy जाँच के बाद चालू होगी।'
       : 'This is a preview — your details were not sent or saved. Live enquiries will be enabled only after privacy and security checks.';
   });
+  const problemSelect = form?.elements.namedItem('problem');
+  const problemChoices = [...document.querySelectorAll('[data-problem-choice]')];
+  const problemStatus = document.querySelector('#problem-selection-status');
+  const problemNames = {
+    hi: { termites: 'दीमक', cockroaches: 'कॉकरोच', 'rats-mice': 'चूहे', mosquitoes: 'मच्छर', 'bed-bugs': 'खटमल', ants: 'चींटियाँ', flies: 'मक्खियाँ', 'bees-wasps': 'मधुमक्खी या ततैया', 'wood-damaging-insects': 'लकड़ी को नुकसान पहुँचाने वाले कीट', 'multiple-pest-problems': 'एक से अधिक प्रकार की कीट समस्या', unsure: 'पता नहीं', 'pipeline-drain-sewer-pest-issue': 'पाइपलाइन / नाली / सीवर में कीट समस्या', other: 'अन्य समस्या' },
+    en: { termites: 'Termites', cockroaches: 'Cockroaches', 'rats-mice': 'Rats or mice', mosquitoes: 'Mosquitoes', 'bed-bugs': 'Bed bugs', ants: 'Ants', flies: 'Flies', 'bees-wasps': 'Bees or wasps', 'wood-damaging-insects': 'Wood-damaging insects', 'multiple-pest-problems': 'Multiple pest problems', unsure: 'Not sure', 'pipeline-drain-sewer-pest-issue': 'Pipeline / drain / sewer pest concern', other: 'Something else' }
+  };
+  problemChoices.forEach((choice) => choice.addEventListener('click', () => {
+    const value = choice.dataset.problemChoice;
+    if (!problemSelect || ![...problemSelect.options].some((option) => option.value === value)) return;
+    problemSelect.value = value;
+    problemChoices.forEach((item) => item.setAttribute('aria-pressed', String(item === choice)));
+    if (problemStatus) problemStatus.textContent = root.lang === 'hi'
+      ? `${problemNames.hi[value]} चुना गया। Enquiry Form में समस्या भर दी गई है।`
+      : `${problemNames.en[value]} selected. The enquiry form has been prefilled.`;
+    form?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    problemSelect.focus({ preventScroll: true });
+  }));
+  problemSelect?.addEventListener('change', () => {
+    problemChoices.forEach((item) => item.setAttribute('aria-pressed', String(item.dataset.problemChoice === problemSelect.value)));
+  });
+
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    document.documentElement.classList.add('has-scroll-reveal');
+    document.querySelectorAll('[data-reveal]').forEach((element) => revealObserver.observe(element));
+  }
+
+  const heroArt = document.querySelector('.hero-art');
+  if (heroArt && window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
+    heroArt.addEventListener('pointermove', (event) => {
+      const bounds = heroArt.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+      heroArt.style.transform = `perspective(1100px) rotateY(${x * 7}deg) rotateX(${-y * 6}deg)`;
+    });
+    heroArt.addEventListener('pointerleave', () => { heroArt.style.transform = ''; });
+  }
+
   if (year) year.textContent = String(new Date().getFullYear());
   setLanguage('hi');
 })();

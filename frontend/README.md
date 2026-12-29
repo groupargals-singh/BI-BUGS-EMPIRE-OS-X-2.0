@@ -14,13 +14,15 @@ Open `http://127.0.0.1:8080` on the development device/browser.
 
 ## Implemented in the static preview
 
-- Responsive editorial-style design with a custom CSS shield/house illustration; no unapproved logo, certification, ratings, testimonials, service claims, or stock imagery.
+- Responsive editorial-style design with a custom CSS shield/house illustration, layered CSS 3D depth and optional pointer tilt; no unapproved logo, certification, ratings, testimonials, service claims, or stock imagery. Motion respects reduced-motion settings and falls back to a static scene on touch/mobile.
 - Hindi and English content switcher; language choice is in-memory only and is not persisted. Accessible labels and field placeholders switch with the selected language.
 - Accessible mobile navigation with Escape-to-close and focus return, skip link, semantic landmarks, visible keyboard focus, and reduced-motion support.
 - Owner-supplied phone numbers, official email, and Morena business address.
 - Enquiry form interface with the approved field categories and bilingual pest-problem choices with stable language-independent option values, including pipeline/drain/sewer issues; optional manual service-address and postal-PIN fields provide a fallback while the unverified locality selectors remain disabled.
 - The form is preview-only: name length and Indian 10-digit mobile formats (optional +91 and common separators) are validated in the browser, but submission is prevented; no network request, browser storage, email, or customer-data persistence occurs.
 - State and location hierarchy controls remain disabled until authoritative source coverage, Ward data, licensing, privacy, and security gates are met.
+- Interactive bilingual problem guide covers the existing enquiry problem categories and pre-fills the form without implying that a blocked service is available.
+- Four-step owner-led enquiry journey, truthful FAQs, and persistent mobile call/enquiry actions.
 - Services has a public-facing, bilingual verification state; no candidate service is advertised as available while the 113-row approval matrix remains blocked. Pipeline/drain/sewer pest-control is explicitly distinguished from plumbing, cleaning and utility maintenance.
 - Previous Work remains an honest empty state until genuine evidence and publication permission are provided.
 - No third-party analytics, maps, geolocation, CAPTCHA, external form service, or payment integration.
@@ -34,3 +36,16 @@ Open `http://127.0.0.1:8080` on the development device/browser.
 - Public service catalogue, pricing, hours, certifications, work examples, or claims without owner evidence and approval.
 
 This is a development preview, not a production website. Do not enter real customer personal information. Live processing must remain disabled until the applicable privacy, legal, security, provider, mailbox, and owner-authorization gates are satisfied and tested.
+
+## Experience design and implementation sequence
+
+The current redesign treats “3D / 4D / 5D” as experience goals, not literal web standards:
+
+- **3D:** lightweight CSS perspective, layered depth and pointer tilt on the hero illustration. A full WebGL scene is deferred until real-device performance testing justifies it.
+- **4D:** time-based motion and state changes tied to scrolling and user interaction; no forced animation, and reduced-motion preferences are respected.
+- **5D:** a user-controlled, context-aware journey: selected pest concern, chosen language and enquiry context shape the next step. No hidden profiling or location tracking.
+- **AI:** no live AI diagnosis, image analysis or chatbot is claimed or called in this static preview. A later AI assistant may help structure a user's description, but it must remain clearly advisory, avoid treatment diagnosis, and run only after backend, privacy, security and owner approvals.
+
+The build order is: (1) fast, accessible mobile foundation; (2) problem discovery and enquiry journey; (3) owner-approved service and location data; (4) backend and owner-only administration; (5) privacy-approved AI assistance and integrations only if explicitly approved; (6) device/browser performance and release QA.
+
+Performance acceptance will include mobile and desktop measurements for LCP, INP and CLS, targeting Google's “good” thresholds (LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1) rather than adding heavy visual effects at the expense of usability.

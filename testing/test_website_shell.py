@@ -210,3 +210,60 @@ class WebsiteMarkupIntegrityTests(unittest.TestCase):
             identifier = control.get("id") or control.get("name")
             self.assertTrue(id(control) in self.parser.labelled_objects or identifier in labelled or control.get("aria-label") or control.get("aria-labelledby"),
                             f"Form control lacks an associated label: {control}")
+
+
+class WebsiteExperienceExpansionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.html = HTML.read_text(encoding="utf-8")
+        cls.css = CSS.read_text(encoding="utf-8")
+        cls.js = JS.read_text(encoding="utf-8")
+
+    def test_problem_guide_uses_existing_categories_and_does_not_claim_service_availability(self):
+        import re
+        choices = re.findall(r'data-problem-choice="([^"]+)"', self.html)
+        self.assertEqual(len(choices), 13)
+        self.assertEqual(len(choices), len(set(choices)))
+        for value in choices:
+            self.assertIn(f'value="{value}"', self.html)
+            self.assertIn(value, self.js)
+        self.assertIn('href="#problem-guide"', self.html)
+        self.assertIn('href="#how-it-works"', self.html)
+        self.assertIn('id="problem-guide"', self.html)
+        self.assertIn('data-problem-choice="termites"', self.html)
+        self.assertIn('data-problem-choice="cockroaches"', self.html)
+        self.assertIn('data-problem-choice="pipeline-drain-sewer-pest-issue"', self.html)
+        self.assertIn('id="problem-selection-status"', self.html)
+        self.assertIn("not a diagnosis or confirmation that a service is available", self.html)
+        self.assertIn("problemSelect.value = value", self.js)
+        self.assertIn("aria-pressed", self.js)
+
+    def test_journey_steps_preserve_owner_review_and_scope_gates(self):
+        self.assertIn('id="how-it-works"', self.html)
+        self.assertIn("Owner reviews the enquiry", self.html)
+        self.assertIn("Service capability, safety requirements and location coverage", self.html)
+        self.assertIn("No automatic promises", self.html)
+
+    def test_faq_is_accessible_and_truthful_about_preview_and_ai_limits(self):
+        self.assertIn('id="faq"', self.html)
+        self.assertIn("Is the enquiry form live?", self.html)
+        self.assertIn("Can I upload a photo or get an AI diagnosis?", self.html)
+        self.assertIn("not a confirmed diagnosis or treatment recommendation", self.html)
+        self.assertIn("<details data-reveal>", self.html)
+        self.assertIn("<summary", self.html)
+
+    def test_mobile_quick_actions_and_reduced_motion_3d_fallback_exist(self):
+        self.assertIn('class="mobile-quick-actions"', self.html)
+        self.assertIn('href="tel:+917049967806"', self.html)
+        self.assertIn(".hero-art{perspective:", self.css)
+        self.assertIn("IntersectionObserver", self.js)
+        self.assertIn("[data-reveal].is-visible", self.css)
+        self.assertIn("prefers-reduced-motion:reduce", self.css)
+        self.assertIn("window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)')", self.js)
+
+    def test_no_external_ai_or_3d_runtime_added(self):
+        self.assertNotIn("three.module.js", self.html)
+        self.assertNotIn("api.openai.com", self.js)
+        self.assertNotIn("fetch(", self.js)
+        self.assertNotIn("localStorage", self.js)
+        self.assertNotIn("navigator.geolocation", self.js)
