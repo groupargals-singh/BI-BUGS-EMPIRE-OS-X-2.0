@@ -6,6 +6,8 @@
   const navigation = document.querySelector('.primary-navigation');
   const form = document.querySelector('#enquiry-form');
   const feedback = document.querySelector('#form-feedback');
+  const nameField = form?.elements.namedItem('name');
+  const mobileField = form?.elements.namedItem('mobile');
   const year = document.querySelector('#current-year');
 
   function setLanguage(language) {
@@ -27,19 +29,52 @@
 
   languageButtons.forEach((button) => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
 
+  function closeNavigation({ returnFocus = false } = {}) {
+    navigation?.classList.remove('is-open');
+    navToggle?.setAttribute('aria-expanded', 'false');
+    if (returnFocus) navToggle?.focus();
+  }
+
   navToggle?.addEventListener('click', () => {
     const open = navToggle.getAttribute('aria-expanded') !== 'true';
     navToggle.setAttribute('aria-expanded', String(open));
     navigation?.classList.toggle('is-open', open);
   });
-  navigation?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
-    navigation.classList.remove('is-open');
-    navToggle?.setAttribute('aria-expanded', 'false');
-  }));
+  navigation?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => closeNavigation()));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && navToggle?.getAttribute('aria-expanded') === 'true') {
+      closeNavigation({ returnFocus: true });
+    }
+  });
+
+  function validateName() {
+    if (!nameField) return true;
+    const value = nameField.value.trim();
+    nameField.setCustomValidity(value.length < 2 || value.length > 80
+      ? (root.lang === 'hi' ? 'नाम 2 से 80 अक्षरों के बीच होना चाहिए।' : 'Name must be between 2 and 80 characters.')
+      : '');
+    return nameField.checkValidity();
+  }
+
+  function validateMobile() {
+    if (!mobileField) return true;
+    let value = mobileField.value.trim().replace(/[\s()-]/g, '');
+    if (value.startsWith('+91')) value = value.slice(3);
+    else if (value.startsWith('91') && value.length === 12) value = value.slice(2);
+    mobileField.setCustomValidity(/^\d{10}$/.test(value)
+      ? ''
+      : (root.lang === 'hi' ? '10 अंकों का भारतीय मोबाइल नंबर दर्ज करें।' : 'Enter a valid 10-digit Indian mobile number; +91 is optional.'));
+    return mobileField.checkValidity();
+  }
+
+  nameField?.addEventListener('input', validateName);
+  mobileField?.addEventListener('input', validateMobile);
 
   form?.addEventListener('submit', (event) => {
     event.preventDefault();
-    if (!form.reportValidity()) return;
+    const nameValid = validateName();
+    const mobileValid = validateMobile();
+    if (!nameValid || !mobileValid || !form.reportValidity()) return;
     if (feedback) feedback.textContent = root.lang === 'hi'
       ? 'यह Preview है — आपकी जानकारी कहीं भेजी या सेव नहीं की गई। Live Enquiry सुविधा सुरक्षा और Privacy जाँच के बाद चालू होगी।'
       : 'This is a preview — your details were not sent or saved. Live enquiries will be enabled only after privacy and security checks.';

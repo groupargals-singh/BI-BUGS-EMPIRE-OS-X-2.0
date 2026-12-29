@@ -99,6 +99,22 @@ class WebsiteShellTests(unittest.TestCase):
         self.assertIn(".services-core", self.css)
         self.assertIn("@media(max-width:700px)", self.css)
 
+    def test_preview_form_validates_name_and_indian_mobile_without_sending_data(self):
+        self.assertIn('minlength="2"', self.html)
+        self.assertIn("function validateName()", self.js)
+        self.assertIn("function validateMobile()", self.js)
+        self.assertIn("/^\\d{10}$/", self.js)
+        self.assertIn("value.startsWith('+91')", self.js)
+        self.assertIn("nameField.setCustomValidity", self.js)
+        self.assertIn("mobileField.setCustomValidity", self.js)
+        self.assertIn("event.preventDefault()", self.js)
+        self.assertNotIn("fetch(", self.js)
+
+    def test_mobile_navigation_supports_escape_and_restores_focus(self):
+        self.assertIn("event.key === 'Escape'", self.js)
+        self.assertIn("closeNavigation({ returnFocus: true })", self.js)
+        self.assertIn("navToggle?.focus()", self.js)
+
 
 if __name__ == "__main__":
     unittest.main()
