@@ -58,3 +58,11 @@ The private preview now contains nine HTML pages: Home, Services, Residential, C
 Service images are illustrative stock references sourced from Pexels (free-to-use license; source URLs are in `assets/images/services/SOURCES.md`). They are not BI-BUGS staff or completed customer jobs. Service availability, methods, coverage and claims remain owner-approval gated. The contact page must remain preview-only until its approved backend, privacy and email workflow is implemented.
 
 The service pages also use progressive scroll reveals, subtle pointer-driven hero parallax, a floating brand seal, and perspective card tilt on capable desktop pointers. These effects are disabled or simplified for reduced-motion preferences and touch-first devices; the visual content remains available without animation.
+
+## Deploy the current static website to Render
+
+This repository includes a root-level `render.yaml` Blueprint for the existing multi-page frontend. It configures a Render Static Site using `frontend/` as the root directory and publishes the directory as-is; no framework build or server process is required. The Blueprint adds basic browser security headers and deploys commits from `main` when the service is connected.
+
+To create the public preview, sign in to Render, choose **New → Blueprint**, connect the `groupargals-singh/BI-BUGS-EMPIRE-OS-X-2.0` GitHub repository, select `main`, review the `bi-bugs-empire-os-x-2-0` Static Site configuration, and create the service. Render will provide the public `onrender.com` URL after a successful deployment. The repository change alone does not create a Render service or publish the site.
+
+This is only a static public preview. The enquiry form remains non-submitting and does not store or transmit customer information. No backend, database, owner admin, email delivery, domain, or live customer-data processing is deployed or authorized by this configuration. Do not enter real customer information.

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: bi-bugs-empire-os-x-2-0
+    runtime: static
+    branch: main
+    rootDir: frontend
+    buildCommand: echo "Static HTML/CSS/JavaScript site - no build step required"
+    staticPublishPath: .
+    autoDeployTrigger: commit
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: Permissions-Policy
+        value: geolocation=(), camera=(), microphone=()
