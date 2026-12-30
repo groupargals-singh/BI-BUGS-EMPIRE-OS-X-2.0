@@ -31,6 +31,23 @@ class MultiPageVisualWebsiteTests(unittest.TestCase):
                 if href.startswith(('http:','https:','tel:','mailto:','#','javascript:')): continue
                 target=href.split('?',1)[0].split('#',1)[0]
                 if target: self.assertTrue((ROOT/target).is_file(),f'{page}: {href}')
+    def test_internal_fragment_links_resolve_across_all_pages(self):
+        from urllib.parse import urldefrag, urlsplit
+        documents = {}
+        for page in PAGES:
+            parser = Markup(); parser.feed((ROOT/page).read_text())
+            documents[page] = (parser, set(parser.ids))
+        for page, (parser, _) in documents.items():
+            for href in parser.links:
+                if href.startswith(('http:','https:','tel:','mailto:','javascript:')):
+                    continue
+                parts = urlsplit(href)
+                target = parts.path or page
+                if not parts.fragment:
+                    continue
+                self.assertIn(target, documents, f'{page}: missing fragment target page {href}')
+                self.assertIn(parts.fragment, documents[target][1], f'{page}: missing fragment {href}')
+
     def test_service_pages_use_local_photo_assets(self):
         for page in PAGES[1:]:
             parser=Markup(); parser.feed((ROOT/page).read_text())
