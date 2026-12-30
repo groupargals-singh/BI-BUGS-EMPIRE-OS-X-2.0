@@ -66,6 +66,14 @@ class MultiPageVisualWebsiteTests(unittest.TestCase):
                              f"Termite page has unrelated image: {img.get('src')}")
             self.assertTrue(img.get('alt','').strip())
 
+    def test_common_pest_service_cards_open_their_matching_information_sections(self):
+        parser = Markup(); parser.feed((ROOT/'pests.html').read_text())
+        for fragment in ('#cockroach', '#bed-bugs', '#ants'):
+            self.assertIn(fragment, parser.links)
+        ids = set(parser.ids)
+        for fragment in ('cockroach', 'bed-bugs', 'ants'):
+            self.assertIn(fragment, ids)
+
     def test_contact_page_contains_preview_only_owner_enquiry_form(self):
         html=(ROOT/'contact.html').read_text()
         self.assertIn('id="enquiry-form"',html)
