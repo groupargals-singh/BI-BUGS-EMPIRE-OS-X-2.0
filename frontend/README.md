@@ -49,3 +49,12 @@ The current redesign treats “3D / 4D / 5D” as experience goals, not literal 
 The build order is: (1) fast, accessible mobile foundation; (2) problem discovery and enquiry journey; (3) owner-approved service and location data; (4) backend and owner-only administration; (5) privacy-approved AI assistance and integrations only if explicitly approved; (6) device/browser performance and release QA.
 
 Performance acceptance will include mobile and desktop measurements for LCP, INP and CLS, targeting Google's “good” thresholds (LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1) rather than adding heavy visual effects at the expense of usability.
+
+
+## Multi-page visual website preview
+
+The private preview now contains nine HTML pages: Home, Services, Residential, Commercial & Industrial, Termite Information, Common Household Pests, Rodent & Pipeline Pest Concerns, Pest Library, and Contact. The eight supporting pages share a cinematic responsive visual system with photo-led hero scenes, perspective grid overlays, animated entrance transitions, depth cards, and pointer tilt on supported desktop devices. Reduced-motion preferences are respected.
+
+Service images are illustrative stock references sourced from Pexels (free-to-use license; source URLs are in `assets/images/services/SOURCES.md`). They are not BI-BUGS staff or completed customer jobs. Service availability, methods, coverage and claims remain owner-approval gated. The contact page must remain preview-only until its approved backend, privacy and email workflow is implemented.
+
+The service pages also use progressive scroll reveals, subtle pointer-driven hero parallax, a floating brand seal, and perspective card tilt on capable desktop pointers. These effects are disabled or simplified for reduced-motion preferences and touch-first devices; the visual content remains available without animation.

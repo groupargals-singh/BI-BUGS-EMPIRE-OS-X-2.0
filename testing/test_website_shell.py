@@ -354,7 +354,7 @@ class WebsitePestKnowledgeLibraryTests(unittest.TestCase):
         section = self.soup.select_one(".visual-showcase")
         self.assertIsNotNone(section)
         cards = section.select(".visual-card")
-        self.assertEqual(len(cards), 3)
+        self.assertEqual(len(cards), 6)
         for card in cards:
             image = card.select_one("img")
             self.assertTrue(image.get("src", "").startswith("assets/images/"))
