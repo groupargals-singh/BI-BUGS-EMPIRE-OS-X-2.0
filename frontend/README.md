@@ -14,7 +14,7 @@ Open `http://127.0.0.1:8080` on the development device/browser.
 
 ## Implemented in the static preview
 
-- Responsive editorial-style design with an original inline isometric house-and-protection SVG scene, layered CSS 3D depth and optional pointer tilt; no stock-image dependency. No unapproved logo, certification, ratings, testimonials or service claims. Motion respects reduced-motion settings and is static on touch/mobile.
+- Visual-first responsive design with a photographic hero, layered CSS 3D perspective, floating glass information cards, and a three-image showcase for inspection, safety and property care. The illustrative stock visuals are AI-generated and are explicitly not presented as BI-BUGS employees, customers or completed work. The source offers free commercial use; attribution is optional. Source pages: https://photosforbusinesses.com/photo/technician-inspecting-baseboard-with-flashlight-23515/, https://photosforbusinesses.com/photo/pest-control-technicians-in-protective-gear-working-23112/, and https://photosforbusinesses.com/photo/technician-with-black-sprayer-on-porch-23347/. No unapproved logo, certification, ratings, testimonials or service claims. Motion respects reduced-motion settings and is reduced on touch/mobile.
 - Hindi and English content switcher; language choice is in-memory only and is not persisted. Accessible labels and field placeholders switch with the selected language.
 - Accessible mobile navigation with Escape-to-close and focus return, skip link, semantic landmarks, visible keyboard focus, and reduced-motion support.
 - Owner-supplied phone numbers, official email, and Morena business address.
@@ -41,7 +41,7 @@ This is a development preview, not a production website. Do not enter real custo
 
 The current redesign treats “3D / 4D / 5D” as experience goals, not literal web standards:
 
-- **3D:** lightweight CSS perspective, layered depth and pointer tilt on the hero illustration. The hero uses an original inline isometric SVG house/protection scene with CSS perspective and orbit motion; a full WebGL scene is deferred until real-device performance testing justifies it.
+- **3D:** photographic hero and image cards use CSS perspective, layered depth, hover tilt, parallax-like transforms and floating overlays. No heavy WebGL scene is loaded; device performance takes priority.
 - **4D:** time-based motion and state changes tied to scrolling and user interaction; no forced animation, and reduced-motion preferences are respected.
 - **5D:** a user-controlled, context-aware journey: selected pest concern, chosen language and enquiry context shape the next step. No hidden profiling or location tracking.
 - **AI:** no live AI diagnosis, image analysis or chatbot is claimed or called in this static preview. A later AI assistant may help structure a user's description, but it must remain clearly advisory, avoid treatment diagnosis, and run only after backend, privacy, security and owner approvals.

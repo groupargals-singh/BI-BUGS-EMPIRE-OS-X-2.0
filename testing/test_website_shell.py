@@ -337,12 +337,28 @@ class WebsitePestKnowledgeLibraryTests(unittest.TestCase):
         self.assertIn(".pest-fact[open] .pest-fact-mark", self.css)
         self.assertIn(".pest-library-grid{grid-template-columns:1fr}", self.css)
 
-    def test_hero_uses_a_custom_vector_home_and_protection_scene(self):
+    def test_hero_uses_photographic_visual_with_css_depth(self):
         self.assertIn("Pest concern?", self.soup.select_one("h1").get("data-en", ""))
         self.assertIn("कीट समस्या?", self.soup.select_one("h1").get("data-hi", ""))
-        hero = self.soup.select_one(".hero-art")
+        hero = self.soup.select_one(".hero-photo-art")
         self.assertIsNotNone(hero)
-        self.assertIsNotNone(hero.select_one(".hero-scene svg"))
-        self.assertIn("sceneShield", str(hero))
-        self.assertIn("@keyframes sceneOrbit", self.css)
-        self.assertIn("@media(prefers-reduced-motion:reduce){.hero-art .orbit-one", self.css)
+        image = hero.select_one(".hero-photo-frame img")
+        self.assertEqual(image.get("src"), "assets/images/inspection-visual.jpg")
+        self.assertTrue(image.get("alt"))
+        self.assertIsNotNone(hero.select_one(".photo-float-card"))
+        self.assertIn("perspective:1400px", self.css)
+        self.assertIn("rotateY(-13deg)", self.css)
+        self.assertIn("@media(prefers-reduced-motion:reduce)", self.css)
+
+    def test_visual_showcase_uses_local_images_and_discloses_illustrative_status(self):
+        section = self.soup.select_one(".visual-showcase")
+        self.assertIsNotNone(section)
+        cards = section.select(".visual-card")
+        self.assertEqual(len(cards), 3)
+        for card in cards:
+            image = card.select_one("img")
+            self.assertTrue(image.get("src", "").startswith("assets/images/"))
+            self.assertTrue(image.get("alt"))
+        self.assertIn("not photographs of BI-BUGS staff", str(section))
+        self.assertIn(".visual-card:hover", self.css)
+        self.assertIn(".visual-card-grid", self.css)
