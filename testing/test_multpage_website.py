@@ -56,6 +56,16 @@ class MultiPageVisualWebsiteTests(unittest.TestCase):
             for img in imgs:
                 self.assertTrue((ROOT/img['src']).is_file(),f'{page}: {img["src"]}')
                 self.assertTrue(img.get('alt'),page)
+    def test_termite_page_never_uses_unrelated_pest_or_warehouse_photos(self):
+        parser = Markup(); parser.feed((ROOT/'termite.html').read_text())
+        service_images = [img for img in parser.images
+                          if img.get('src','').startswith('assets/images/services/')]
+        self.assertGreaterEqual(len(service_images), 7)
+        for img in service_images:
+            self.assertEqual(img.get('src'), 'assets/images/services/termite.jpg',
+                             f"Termite page has unrelated image: {img.get('src')}")
+            self.assertTrue(img.get('alt','').strip())
+
     def test_contact_page_contains_preview_only_owner_enquiry_form(self):
         html=(ROOT/'contact.html').read_text()
         self.assertIn('id="enquiry-form"',html)
