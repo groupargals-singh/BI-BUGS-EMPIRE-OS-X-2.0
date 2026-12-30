@@ -52,6 +52,24 @@ class MultiPageVisualWebsiteTests(unittest.TestCase):
             html=(ROOT/page).read_text()
             if page != 'contact.html': self.assertIn('OWNER CONFIRMATION REQUIRED',html,page)
             self.assertIn('Owner करेंगे',html,page) if page=='services.html' else None
+    def test_every_topic_page_has_a_unique_deep_dive_section(self):
+        expected = {
+            'services.html': 6, 'residential.html': 4, 'commercial.html': 4,
+            'termite.html': 4, 'pests.html': 5, 'rodent-pipeline.html': 4,
+            'pest-library.html': 5,
+        }
+        for page, count in expected.items():
+            html = (ROOT/page).read_text()
+            self.assertIn('page-deep-dive', html, page)
+            self.assertEqual(html.count('class="deep-dive-card"'), count, page)
+            self.assertIn('इस विषय पर Enquiry', html, page)
+
+    def test_contact_page_has_owner_enquiry_preparation_steps(self):
+        html = (ROOT/'contact.html').read_text()
+        self.assertIn('contact-next-steps', html)
+        self.assertIn('सटीक जगह', html)
+        self.assertIn('Owner समीक्षा', html)
+
     def test_photo_provenance_and_no_fake_work_disclosure(self):
         sources=ROOT/'assets/images/services/SOURCES.md'
         self.assertTrue(sources.is_file())
